@@ -1,0 +1,428 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\museum2_diag.txt",
+  "includes": [],
+  "count": 60,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Ray_EXT_S_001",
+      "category": "subtitle",
+      "en": "We made it to the security office. I can see you guys on the cameras. No sign of Ilyssa or her kidnappers though.",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Ray_EXT_S_002",
+      "category": "subtitle",
+      "en": "In the early 1900s, the museum was run by a board of trustees. Powerful guys, tycoons, captain's of industry. The chairman of the board was Cornelius Wellsley of International Steel.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Ray_EXT_S_003",
+      "category": "subtitle",
+      "en": "The board used the museum as a respectable front for all kinds of dubious activities.  Mainly though, they were part of a club run by our favorite evil architect.",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Ray_EXT_S_004",
+      "category": "subtitle",
+      "en": "They hired women from the St. Nicholas Rehabilitation  Mission for Wayward Angels.  Rumor has it, the board conducted all kinds of nasty rituals using these women.",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Ray_MUS_S_163",
+      "category": "subtitle",
+      "en": "The Egyptian main room? Check the West wall. There should be a door leading through to the next exhibit.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Ray_MUS_S_165",
+      "category": "subtitle",
+      "en": "Well, I'm looking right at the blueprints, and uh...",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Ray_MUS_S_169",
+      "category": "subtitle",
+      "en": "What you're seeing is a fold in reality. The ghosts removed the door from this plane of existence.",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Ray_MUS_S_171",
+      "category": "subtitle",
+      "en": "Well, this is an educated guess, but since they're gone, the ghosts' influence should fade, and eventually the door will return to its rightful place. Few hours, probably.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Ray_MUS_S_173",
+      "category": "subtitle",
+      "en": "So hold it. Not sure what else to tell ya. The analysis we're working on is largely theoretical.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Winston_MUS_S_175",
+      "category": "subtitle",
+      "en": "Just slime the damn thing!",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Ilyssa_MUS_S_179",
+      "category": "subtitle",
+      "en": "Campa astracha noto burm fui gorfin.",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Ray_MUS_S_182",
+      "category": "subtitle",
+      "en": "Wow, I've only ever read about those!",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Ray_MUS_S_185",
+      "category": "subtitle",
+      "en": "They can only be harmed by the explosions from their own projectiles.",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Ray_MUS_S_187",
+      "category": "subtitle",
+      "en": "That would certainly work, but if you use your Tether Stream, you can throw cannonballs back at them yourself!",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Ray_MUS_S_191",
+      "category": "subtitle",
+      "en": "Okay. What you do is...",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Ray_MUS_S_195",
+      "category": "subtitle",
+      "en": "Sorry. No can do. We've left the security office.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Ray_MUS_S_197",
+      "category": "subtitle",
+      "en": "No can do. We're following a big PKE signal. Don't want to lose it.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Ray_MUS_S_198",
+      "category": "subtitle",
+      "en": "Can you find another way around?",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Ray_MUS_S_202",
+      "category": "subtitle",
+      "en": "Dr. Venkman.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Winston_MUS_S_203_a",
+      "category": "subtitle",
+      "en": "How could you know that?",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Winston_MUS_S_203_b",
+      "category": "subtitle",
+      "en": "Looks like he's pulling a lot of power from those obelisks.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Ilyssa_MUS_S_204",
+      "category": "subtitle",
+      "en": "(low moan)",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Ilyssa_MUS_F_205_c",
+      "category": "subtitle",
+      "en": "What a nightmare.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Egon_MUS_F_208",
+      "category": "subtitle",
+      "en": "Peter! I've made an extraordinarily frightening discovery. All my data indicate that the Ghostworld is beginning to push through multiple cross portals from their dimension into ours.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Winston_MUS_F_209",
+      "category": "subtitle",
+      "en": "Sounds like we're gonna making time-and-a-half until New Year's.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Ray_MUS_F_210",
+      "category": "subtitle",
+      "en": "Egon, we must get Ilyssa back to the firehouse for tests.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Ilyssa_MUS_F_212",
+      "category": "subtitle",
+      "en": "Yeah, I think I'm done for the night.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Winston_MUS_F_213",
+      "category": "subtitle",
+      "en": "Guys! Look!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Egon_MUS_F_214",
+      "category": "subtitle",
+      "en": "Just like the other one. Those nodes might indicate the locations of all the cross portals to the Ghostworld.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Winston_MUS_F_215",
+      "category": "subtitle",
+      "en": "Might be.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Ray_MUS_F_216",
+      "category": "subtitle",
+      "en": "...and that one's dark because we shut it down at the library.",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Egon_MUS_F_218",
+      "category": "subtitle",
+      "en": "Yeah, simple. Now all we have to do is find them.",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Winston_MUS_F_219",
+      "category": "subtitle",
+      "en": "Uh, men? There's only one light out there. So if this place is depicted on that symbol too...",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Egon_MUS_F_220",
+      "category": "subtitle",
+      "en": "Then the museum is still active.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Ray_MUS_F_221",
+      "category": "subtitle",
+      "en": "Whooaa!!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Ilyssa_MUS_F_222",
+      "category": "subtitle",
+      "en": "Venkman help!",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Ray_MUS_F_224",
+      "category": "subtitle",
+      "en": "Block the exits!",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Egon_MUS_F_225",
+      "category": "subtitle",
+      "en": "Don't let it escape with her!",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Ilyssa_MUS_F_225",
+      "category": "subtitle",
+      "en": "Definitely don't let it escape with her!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Winston_MUS_F_226",
+      "category": "subtitle",
+      "en": "You guys hit it with slime! We'll finish him with boson darts.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Egon_MUS_F_228",
+      "category": "subtitle",
+      "en": "Aim for the big yellow eye!",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Winston_MUS_F_229",
+      "category": "subtitle",
+      "en": "Ready!",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Ilyssa_MUS_F_229",
+      "category": "subtitle",
+      "en": "Thanks a lot guys. What's next? Tilt-a-Whirl?",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Curator_MUS_S_062_b",
+      "category": "subtitle",
+      "en": "Anytime. What about that sticker?",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Peter_MUS_F_206",
+      "category": "subtitle",
+      "en": "Thank you. Not the words a rescuing hero wants to hear from his damsel in distress. May I say your eyes are much prettier when they're not glowing like hot coals.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Peter_MUS_F_207",
+      "category": "subtitle",
+      "en": "Why don't you all go away?",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Peter_MUS_F_209",
+      "category": "subtitle",
+      "en": "Well, more overtime.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Peter_MUS_F_211",
+      "category": "subtitle",
+      "en": "And a nice Cianti. Followed by rest on a comfy couch like the pullout in my office. Guys, I'm gonna rush her to safety if you don't mind.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Peter_MUS_F_217",
+      "category": "subtitle",
+      "en": "Okay...so... we shut down the rest. It's a poodle-walk, right?",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Peter_MUS_F_223_a",
+      "category": "subtitle",
+      "en": "Now she's calls my name! Does that mean I'm suppose to help her?",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Peter_MUS_F_223_b",
+      "category": "subtitle",
+      "en": "I could get blamed too.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Peter_MUS_F_227",
+      "category": "subtitle",
+      "en": "Yeah, okay.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Peter_MUS_F_230",
+      "category": "subtitle",
+      "en": "Winston! Get the lady outta here before he hits on her again!",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Peter_MUS_F_231",
+      "category": "subtitle",
+      "en": "Who wouldn't like to have that special quality?",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Egon_MUS_F_208a",
+      "category": "subtitle",
+      "en": "Peter!",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Egon_MUS_F_208b",
+      "category": "subtitle",
+      "en": "I've made an extraordinarily frightening discovery.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Egon_MUS_F_208c",
+      "category": "subtitle",
+      "en": "All my data indicate that the Ghostworld is beginning to push through multiple cross portals from their dimension into ours.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Peter_MUS_F_223_c",
+      "category": "subtitle",
+      "en": "Now she calls my name!",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Winston_MUS_F_226_d",
+      "category": "subtitle",
+      "en": "Hit it with slime!",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Peter_MUS_F_231_b",
+      "category": "subtitle",
+      "en": "Who wouldn't like to have that super power?",
+      "id": ""
+    }
+  ]
+}

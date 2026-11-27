@@ -1,0 +1,99 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\boss_warden.txt",
+  "includes": [],
+  "count": 13,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Boss Prototype",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "m00_06_ray03",
+      "category": "ui_or_other",
+      "en": "Ray: I think this guy's getting a lot of his power from that sword! See if you can pull it out of his hand or something!",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "m00_07_egon01",
+      "category": "ui_or_other",
+      "en": "Egon: We need to capture that elemental! Unfortunatly the trap needed to hold it hasn�t been invented yet!",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "m00_07_ray01",
+      "category": "ui_or_other",
+      "en": "Ray: It seems to be trying to stay out of that portal! I say we put it in there! You know, use our capture beams on it!",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "m00_07_egon02",
+      "category": "ui_or_other",
+      "en": "Egon: Ok! Though once it's in there, there's only one way to close that portal!",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "m00_07_ray02",
+      "category": "ui_or_other",
+      "en": "Ray: I know... Cross the streams!!",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "m00_07_egon03",
+      "category": "ui_or_other",
+      "en": "Egon: Right.  Rook, fire a proton stream at the center of that portal. We'll take care of the rest.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "m00_07_egon04",
+      "category": "ui_or_other",
+      "en": "Egon: Now! Everyone cross the streams!",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "m00_07_egon05",
+      "category": "ui_or_other",
+      "en": "Egon: Good thing he didn�t ask if you were a God...",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "m00_07_ray03",
+      "category": "ui_or_other",
+      "en": "Ray: At least I know the answer... now!",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "m00_07_egon06",
+      "category": "ui_or_other",
+      "en": "Egon: Yeah.  Well, I think the damage bill on this one is going to be steep...",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "m00_07_ray04",
+      "category": "ui_or_other",
+      "en": "Ray: Great job! Not many can say they've closed a trans-dimensional portal with a full protonic reversal.  Last time we did this left a pretty gooey mess of marshmallow. Remember, Spengler?",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "m00_07_egon07",
+      "category": "ui_or_other",
+      "en": "Egon: Ray...",
+      "id": ""
+    }
+  ]
+}

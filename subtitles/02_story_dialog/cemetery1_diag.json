@@ -1,0 +1,393 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\cemetery1_diag.txt",
+  "includes": [],
+  "count": 55,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Winston_CEM_F_001",
+      "category": "subtitle",
+      "en": "Ya know, just once, I wouldn't mind running with these other fools away from the trouble.",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Winston_CEM_F_001_b",
+      "category": "subtitle",
+      "en": "Just once, I wouldn't mind running with these other fools away from the trouble.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Winston_CEM_F_003_a",
+      "category": "subtitle",
+      "en": "That's it. I'm gonna finally file that complaint with OSHA.",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Winston_CEM_F_003_b",
+      "category": "subtitle",
+      "en": "That's it. I'm gonna file that complaint with OSHA.",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Winston_CEM_F_003_c",
+      "category": "subtitle",
+      "en": "Ha. Yeah, you're probably right, Venkman.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Egon_CEM_F_004",
+      "category": "subtitle",
+      "en": "Anybody wanna guess where we'll find Peck and Ilyssa?",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Egon_CEM_F_004_a",
+      "category": "subtitle",
+      "en": "Any guesses on where we'll find Peck and Ilyssa?",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Egon_CEM_S_008",
+      "category": "subtitle",
+      "en": "That's probably why it's closed.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Ray_CEM_S_009",
+      "category": "subtitle",
+      "en": "I suspect that we're going to need the Super Slammer up there. No telling how powerful Peck has grown.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Winston_CEM_S_010",
+      "category": "subtitle",
+      "en": "That means we gotta take the Ecto-1. I'll drive.",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Egon_CEM_S_011",
+      "category": "subtitle",
+      "en": "Maybe the trainee should drive.",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Ray_CEM_S_012",
+      "category": "subtitle",
+      "en": "Naaahhhhhh.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Egon_CEM_S_013",
+      "category": "subtitle",
+      "en": "Naaahhhhhh.",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Winston_CEM_S_015_a",
+      "category": "subtitle",
+      "en": "Nahh.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Winston_CEM_S_015_b",
+      "category": "subtitle",
+      "en": "That's not gonna happen.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Egon_CEM_PU_016_a",
+      "category": "subtitle",
+      "en": "I never thought I'd say this again! Cross the streams!",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Ray_CEM_S_018",
+      "category": "subtitle",
+      "en": "Thanks, Winston.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Ray_CEM_S_020",
+      "category": "subtitle",
+      "en": "Any ideas?",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Ray_CEM_S_021",
+      "category": "subtitle",
+      "en": "Junior's pretty spry, even with that hundred pounds of Proton Accelerator.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Egon_CEM_S_022",
+      "category": "subtitle",
+      "en": "Make your way around to the other side and open this gate for us.",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Winston_CEM_S_024",
+      "category": "subtitle",
+      "en": "After you.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Ray_CEM_S_026",
+      "category": "subtitle",
+      "en": "The energy of the escaped ghosts from our grid might be enough to produce a cross-dimensional event in itself.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Egon_CEM_S_027",
+      "category": "subtitle",
+      "en": "Yes, and with Ilyssa here, I'm sure her Shandor ancestors aren't far behind.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Winston_CEM_S_031",
+      "category": "subtitle",
+      "en": "I don't get it. We shut down the mandala. How can all this still be happening?",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Ray_CEM_S_032",
+      "category": "subtitle",
+      "en": "In the Gozerian Codex it's written that a blood sacrifice and a tremendous amount of spiritual energy are needed to generate the Supreme Destructor Form.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Winston_CEM_S_033",
+      "category": "subtitle",
+      "en": "A Destructor Form again?",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Egon_CEM_S_034",
+      "category": "subtitle",
+      "en": "Peck probably couldn't draw sufficient energy from the mandala before we shut it down. He found an alternate source in our containment unit.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Ray_CEM_S_036",
+      "category": "subtitle",
+      "en": "Wow! Look at the storm system building above that tower!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Egon_CEM_S_037",
+      "category": "subtitle",
+      "en": "Remember the last time we saw that kind of atmospheric disturbance?",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Winston_CEM_S_038",
+      "category": "subtitle",
+      "en": "That's right. At Dana Barrett's building the night she turned into a dog.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Winston_CEM_S_040_a",
+      "category": "subtitle",
+      "en": "Earthquakes... great. Could plague, pestilence, and death be far behind?",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Winston_CEM_S_040_b",
+      "category": "subtitle",
+      "en": "Earthquakes... great. Could pestilence and plague be far behind?",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Ray_CEM_S_041",
+      "category": "subtitle",
+      "en": "I'd bet on it.",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Ray_CEM_S_043",
+      "category": "subtitle",
+      "en": "Speed it up there, Tiger.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Winston_CEM_S_044",
+      "category": "subtitle",
+      "en": "Yeah, we don't want to stand here all day.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Ray_CEM_S_046",
+      "category": "subtitle",
+      "en": "Hoss, you alright? How's that gate coming?",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Ray_CEM_S_049",
+      "category": "subtitle",
+      "en": "I'll go with the intern. Nobody should wander around alone in this place.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Ray_CEM_S_050",
+      "category": "subtitle",
+      "en": "We'll meet you guys a little further on.",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Ray_CEM_S_051",
+      "category": "subtitle",
+      "en": "You saw 'em too, didn't ya? They think they're sneaky. Let's spread out and flank 'em.",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Ray_CEM_S_052",
+      "category": "subtitle",
+      "en": "\"Flanking\" means I go this way, and you go that way. I know you're new, but that's basic stuff.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Ray_CEM_S_053",
+      "category": "subtitle",
+      "en": "They aren't very happy about us being here.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Ray_CEM_S_054",
+      "category": "subtitle",
+      "en": "All right, Youngblood. It's all you.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Ray_CEM_S_055",
+      "category": "subtitle",
+      "en": "Nicely done.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Ray_CEM_S_056",
+      "category": "subtitle",
+      "en": "That's a bit ominous...",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Ray_CEM_S_057",
+      "category": "subtitle",
+      "en": "Dead guys incoming!",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Ray_CEM_S_058",
+      "category": "subtitle",
+      "en": "Uh-oh...run!",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Ray_CEM_S_059",
+      "category": "subtitle",
+      "en": "Watch it!",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Ray_CEM_S_061",
+      "category": "subtitle",
+      "en": "Ouch! That hurt just watching.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Ray_CEM_S_062",
+      "category": "subtitle",
+      "en": "There's some kind of ethereal-covalent force holding that steamroller together. We can slow it down, but we can't hurt it.",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Ray_CEM_S_063",
+      "category": "subtitle",
+      "en": "There's gotta be a way to stop this thing! Look around!",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Ray_CEM_S_064",
+      "category": "subtitle",
+      "en": "Look! There's a flaw in the formation!",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Ray_CEM_S_065",
+      "category": "subtitle",
+      "en": "That's a start! You're weakening it. Pull that piece out!",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Ray_CEM_S_066",
+      "category": "subtitle",
+      "en": "Hit it again!",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Ray_CEM_S_067",
+      "category": "subtitle",
+      "en": "Where's your cover now, punks?!",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Peter_CEM_F_002",
+      "category": "subtitle",
+      "en": "Where's the fun in that?",
+      "id": ""
+    }
+  ]
+}

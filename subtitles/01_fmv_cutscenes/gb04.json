@@ -1,0 +1,82 @@
+{
+  "version": 3,
+  "guid_hex": "f3feb543fb4ef912ed8905bf8fab8dbc",
+  "flags": 0,
+  "count": 3,
+  "entries": [
+    {
+      "index": 0,
+      "start_sec": 40.14,
+      "end_sec": 45.012,
+      "start_hex": "5c8f2042",
+      "end_hex": "4a0c3442",
+      "en": "Eerie place. I wonder if this is where the Collector killed The Librarian?",
+      "id": "Tempat yang menyeramkan. Aku penasaran apakah di sini The Collector membunuh The Librarian?",
+      "_orig_langs": [
+        "Eerie place. I wonder if this is where the Collector killed The Librarian?",
+        "Drôle d'endroit. Je me demande si c'est ici que le Collectionneur a tué la bibliothécaire.",
+        "Strano posto. Chissà se è qui che il Collezionista ha ucciso la Bibliotecaria.",
+        "Un sitio inquietante. Me pregunto si fue aquí donde el Coleccionista mató a la Bibliotecaria.",
+        "Ein schauriger Ort. Ob der Sammler hier die Bibliothekarin getötet hat?",
+        "Eerie place. I wonder if this is where the Collector killed The Librarian?",
+        "Eerie place. I wonder if this is where the Collector killed The Librarian?",
+        "Enge plek. Zou de Verzamelaar hier de moord hebben gepleegd?",
+        "Eerie place. I wonder if this is where the Collector killed The Librarian?",
+        "Eerie place. I wonder if this is where the Collector killed The Librarian?",
+        "Eerie place. I wonder if this is where the Collector killed The Librarian?",
+        "Eerie place. I wonder if this is where the Collector killed The Librarian?",
+        "Eerie place. I wonder if this is where the Collector killed The Librarian?"
+      ]
+    },
+    {
+      "index": 1,
+      "start_sec": 46.046,
+      "end_sec": 49.816,
+      "start_hex": "1b2f3842",
+      "end_hex": "96434742",
+      "en": "I think that would be a safe assumption. That book she's reading is emitting massive energy.",
+      "id": "Kurasa itu asumsi yang tepat. Buku yang sedang dibacanya memancarkan energi yang sangat besar.",
+      "_orig_langs": [
+        "I think that would be a safe assumption. That book she's reading is emitting massive energy.",
+        "Ca semble logique. Le livre qu'elle lit émet une énergie très importante.",
+        "Suppongo sia molto probabile. Quel libro emette una grande quantità di energia.",
+        "Pues lo más seguro. El libro que está leyendo emite una energía enorme.",
+        "Ich glaube, davon könnte man mit Sicherheit ausgehen. Dieses Buch gibt massiv Energie ab.",
+        "I think that would be a safe assumption. That book she's reading is emitting massive energy.",
+        "I think that would be a safe assumption. That book she's reading is emitting massive energy.",
+        "Dat zou heel goed kunnen. Dat boek dat ze leest, straalt enorm veel energie uit.",
+        "I think that would be a safe assumption. That book she's reading is emitting massive energy.",
+        "I think that would be a safe assumption. That book she's reading is emitting massive energy.",
+        "I think that would be a safe assumption. That book she's reading is emitting massive energy.",
+        "I think that would be a safe assumption. That book she's reading is emitting massive energy.",
+        "I think that would be a safe assumption. That book she's reading is emitting massive energy."
+      ]
+    },
+    {
+      "index": 2,
+      "start_sec": 50.851,
+      "end_sec": 53.153,
+      "start_hex": "6d674b42",
+      "end_hex": "ac9c5442",
+      "en": "Ah, that's your cue, Killer. Go get 'em.",
+      "id": "Ah, itu giliranmu, Jagoan. Maju dan tangkap dia.",
+      "_orig_langs": [
+        "Ah, that's your cue, Killer. Go get 'em.",
+        "A toi de jouer, champion. Va les chercher.",
+        "Ora tocca a te, Killer. Prendili.",
+        "Ah, te toca a ti, matador. Ve a por ellos.",
+        "Ah, das ist dein Stichwort, Killer. Los, auf sie.",
+        "Ah, that's your cue, Killer. Go get 'em.",
+        "Ah, that's your cue, Killer. Go get 'em.",
+        "Dat is jouw teken, tijger. Pak ze!",
+        "Ah, that's your cue, Killer. Go get 'em.",
+        "Ah, that's your cue, Killer. Go get 'em.",
+        "Ah, that's your cue, Killer. Go get 'em.",
+        "Ah, that's your cue, Killer. Go get 'em.",
+        "Ah, that's your cue, Killer. Go get 'em."
+      ]
+    }
+  ],
+  "source_pod": "COMMON.POD",
+  "internal_path": "data\\subtitle\\gb04.subb"
+}

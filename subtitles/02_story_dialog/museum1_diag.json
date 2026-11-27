@@ -1,0 +1,1023 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\museum1_diag.txt",
+  "includes": [],
+  "count": 145,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Ray_MUS_F_001",
+      "category": "subtitle",
+      "en": "Venkman. Are you in?",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Ray_MUS_S_003",
+      "category": "subtitle",
+      "en": "Yes, we just arrived at the loading dock. Keep Peck distracted. We're going to poke around.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Ray_MUS_S_005",
+      "category": "subtitle",
+      "en": "No sign of the curator. Ilyssa told me he'd meet us right here.",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Winston_MUS_S_006",
+      "category": "subtitle",
+      "en": "It's crackling. There must be something really bad about this place.",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Ray_MUS_S_007",
+      "category": "subtitle",
+      "en": "Good idea. We should probably have a look around.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Winston_MUS_S_008",
+      "category": "subtitle",
+      "en": "Guess that means we're not alone here.",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Ray_MUS_S_009",
+      "category": "subtitle",
+      "en": "Yep.",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Winston_MUS_S_010",
+      "category": "subtitle",
+      "en": "Something wanted out of this box in a big way.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Ray_MUS_S_011",
+      "category": "subtitle",
+      "en": "These are unusual flux patterns.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Winston_MUS_S_012",
+      "category": "subtitle",
+      "en": "Somebody get the lights!",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Winston_MUS_S_013",
+      "category": "subtitle",
+      "en": "Look at this. Something's trailed packing material down the hall here.",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Ray_MUS_S_014",
+      "category": "subtitle",
+      "en": "Packing material and slime.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Ray_MUS_S_015",
+      "category": "subtitle",
+      "en": "Whoa, wait! Don't touch that!",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Ray_MUS_S_016",
+      "category": "subtitle",
+      "en": "That's what I thought. Black slime.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Winston_MUS_S_017",
+      "category": "subtitle",
+      "en": "Oh, man! Do we hate black slime!",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Ray_MUS_S_018",
+      "category": "subtitle",
+      "en": "Black slime is a hazardous form of ectoplasmic residue. Toxic to both body and soul. Very dangerous. Egon and I haven't developed clothes and boots sufficient enough to insulate against the negative psychokinetic effects of this stuff yet, so be careful.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Winston_MUS_S_019",
+      "category": "subtitle",
+      "en": "In other words, the stains don't ever come out.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Ray_MUS_S_020",
+      "category": "subtitle",
+      "en": "However, after some painstaking research by Dr. Spengler and myself, we have devised a solution.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Winston_MUS_S_021",
+      "category": "subtitle",
+      "en": "Whoah! Re-modified Slime Blowers!",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Ray_MUS_S_022",
+      "category": "subtitle",
+      "en": "Yep. Switch out the nozzles and hose down the goo. The positively charged slime from your pack reacts with black slime, negating its emanations. Give it a try.",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Ray_MUS_S_023",
+      "category": "subtitle",
+      "en": "See! Neutronized Slime.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Winston_MUS_S_024",
+      "category": "subtitle",
+      "en": "My tank's on bingo. Empty.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Ray_MUS_S_025",
+      "category": "subtitle",
+      "en": "No worries, man. The ectoplasmic culture will regenerate itself. Just give it a little time. Believe me it took Egon more than a few late nights to get that working right.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Winston_MUS_S_025_a",
+      "category": "subtitle",
+      "en": "Good work, Eagle-Eye.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Winston_MUS_S_025_b",
+      "category": "subtitle",
+      "en": "Hit him! Whoah! Okay. Just manniquins. Mannequins never hurt anybody.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Winston_MUS_S_025_c",
+      "category": "subtitle",
+      "en": "Mannequin looking at getting a protonic cap busted in his ass. I'll tell you what.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Ray_MUS_S_026",
+      "category": "subtitle",
+      "en": "There's someone in there!",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Winston_MUS_S_027",
+      "category": "subtitle",
+      "en": "Everybody, hold up!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Ray_MUS_S_028",
+      "category": "subtitle",
+      "en": "Get a scan on her.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Winston_MUS_S_029",
+      "category": "subtitle",
+      "en": "Damn! She got away!",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Ray_MUS_S_030",
+      "category": "subtitle",
+      "en": "I'm more worried that she'll stir things up around here. I expect we'll see her again sooner than we want to.",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Winston_MUS_S_031",
+      "category": "subtitle",
+      "en": "Was that a possessor?",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Ray_MUS_S_032",
+      "category": "subtitle",
+      "en": "Maybe. Looked like a Level 7 or above, too.",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Winston_MUS_S_033",
+      "category": "subtitle",
+      "en": "Didn't we used to fight class two's and three's every now and then? What happened to them? They were easy.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Ray_MUS_S_034",
+      "category": "subtitle",
+      "en": "Ahh, the good old days.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Ray_MUS_S_035",
+      "category": "subtitle",
+      "en": "Hello? Who's in there?",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Winston_MUS_S_036",
+      "category": "subtitle",
+      "en": "Somebody that wants out, is who.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Ray_MUS_S_037",
+      "category": "subtitle",
+      "en": "Hey, cadet! Get in here and clear this off please.",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Winston_MUS_S_038",
+      "category": "subtitle",
+      "en": "Be ready for anything. Possessors are tricky and powerful.",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Ray_MUS_S_039",
+      "category": "subtitle",
+      "en": "Oh, Dr. Rutherford. Uh, Z, meet the Assistant Curator of the Museum.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Curator_MUS_S_040",
+      "category": "subtitle",
+      "en": "Is that horrible, terrible thing gone?",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Winston_MUS_S_041",
+      "category": "subtitle",
+      "en": "Yeah, she's gone. You good?",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Curator_MUS_S_042",
+      "category": "subtitle",
+      "en": "I, uh, yes I suppose so. I'm a big fan. I even had you over for my daughter's birthday a couple years ago.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Ray_MUS_S_043",
+      "category": "subtitle",
+      "en": "Is that so? Well, I think we can get you a sticker or button or mug or T-shirt or something when we're done here.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Winston_MUS_S_044",
+      "category": "subtitle",
+      "en": "Ah, the birthday parties. During our lean years.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Ray_MUS_S_045",
+      "category": "subtitle",
+      "en": "Or as Venkman would say, \"Our corporate restructuring.\"",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Curator_MUS_S_046",
+      "category": "subtitle",
+      "en": "Oh, that would be wonderful. Follow me...we'll go through the restoration department.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Winston_MUS_S_049",
+      "category": "subtitle",
+      "en": "Aww, Ray! Damn! How many times do we have to talk about you using your words more carefully?!",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Ray_MUS_S_050",
+      "category": "subtitle",
+      "en": "Mwa ta natch calla worn ormon!!",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Winston_MUS_S_051",
+      "category": "subtitle",
+      "en": "Okay. Ray went and got his dumb heroic self possessed.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Curator_MUS_S_052",
+      "category": "subtitle",
+      "en": "Can you help him?",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Winston_MUS_S_053",
+      "category": "subtitle",
+      "en": "Yeah, let me teach the youngblood something. So, when somebody gets possessed, you gotta knock the possessor out. To do that hose down the possessee with slime. Be my guest.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Winston_MUS_S_054",
+      "category": "subtitle",
+      "en": "Voila! That's fusion-based exorcism in a nutshell. Cleaner than somebody's head spinning all around and barfing pea soup.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Curator_MUS_S_055",
+      "category": "subtitle",
+      "en": "Will he be okay?",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Winston_MUS_S_056",
+      "category": "subtitle",
+      "en": "How you doin', Ray?",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Ray_MUS_S_057",
+      "category": "subtitle",
+      "en": "Hazza buzza. Hazza buzza? Bozza wazza shum.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Winston_MUS_S_058",
+      "category": "subtitle",
+      "en": "Aw, he'll be fine in a second.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Ray_MUS_S_059",
+      "category": "subtitle",
+      "en": "Ugh. Thanks, I think. Alright, let's show this plasmbag who's boss.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Winston_MUS_S_060",
+      "category": "subtitle",
+      "en": "You mind opening the gate first, Ray?",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Winston_MUS_S_061",
+      "category": "subtitle",
+      "en": "Bring it down!",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Curator_MUS_S_062_a",
+      "category": "subtitle",
+      "en": "Alright! You guys are really good!",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Winston_MUS_S_063",
+      "category": "subtitle",
+      "en": "After you.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Ray_MUS_S_065",
+      "category": "subtitle",
+      "en": "Venkman! We found the curator - we're checking out the museum now.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Winston_MUS_S_067",
+      "category": "subtitle",
+      "en": "Dig it, Peter. Ray got possessed...again.",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Ray_MUS_S_068",
+      "category": "subtitle",
+      "en": "Awww, Z!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Ray_MUS_S_072",
+      "category": "subtitle",
+      "en": "Sure. That's what we're doing.",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Ray_MUS_S_074",
+      "category": "subtitle",
+      "en": "We're on our way.",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Ray_MUS_S_075",
+      "category": "subtitle",
+      "en": "Thanks for the tour. Gotta go!",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Peck_MUS_F_076",
+      "category": "subtitle",
+      "en": "No, No, NO! I want the Ghostbusters ejected from this facility immediately.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Socialite_MUS_F_077",
+      "category": "subtitle",
+      "en": "Oh look! The Ghostbusters! What a wonderful surprise!",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Ray_MUS_F_078",
+      "category": "subtitle",
+      "en": "I think they like us.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Winston_MUS_F_078",
+      "category": "subtitle",
+      "en": "It cannot be a good idea to collect all this evil in one rom.",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Peck_MUS_F_082",
+      "category": "subtitle",
+      "en": "The Mayor is indisposed right now. Anything you need to tell him goes through me.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Peck_MUS_F_084",
+      "category": "subtitle",
+      "en": "Have it your way. Security, remove these men...with excessive force!",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Harold_MUS_F_085",
+      "category": "subtitle",
+      "en": "No offense, sir, but I'm glad they're here. You didn't see what me and Benny saw the other night.",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Peck_MUS_F_086",
+      "category": "subtitle",
+      "en": "Really? And what was that?",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Danny_MUS_F_087",
+      "category": "subtitle",
+      "en": "Some crazy stuff!",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Ilyssa_MUS_S_088",
+      "category": "subtitle",
+      "en": "I'm feeling really strange again...",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Ilyssa_MUS_S_089",
+      "category": "subtitle",
+      "en": "Venkman! Get me down from here!",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Ilyssa_MUS_S_089b",
+      "category": "subtitle",
+      "en": "Darwof fwa itso nondoka. Kana rito ipso flaht. Darmata! Daiwa!",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Mayor_MUS_S_091",
+      "category": "subtitle",
+      "en": "Hey, fellas! It's all my favorite Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Mayor_MUS_S_092",
+      "category": "subtitle",
+      "en": "What in the hell is going on here?!",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Ray_MUS_S_093",
+      "category": "subtitle",
+      "en": "Oh, wow! It's a Thermian Possession event! I haven't ever seen one of these. It's beautiful!",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Winston_MUS_S_095",
+      "category": "subtitle",
+      "en": "More possessor ghosts! Kid, you know what to do!",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Ray_MUS_S_097",
+      "category": "subtitle",
+      "en": "Well I know what not to do.",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Winston_MUS_S_098_a",
+      "category": "subtitle",
+      "en": "They're attacking the guests!",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Winston_MUS_S_098_b",
+      "category": "subtitle",
+      "en": "Party's over, folks! Clear the room!",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Winston_MUS_S_098_c",
+      "category": "subtitle",
+      "en": "Ray, you stay in the back.",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Winston_MUS_S_099",
+      "category": "subtitle",
+      "en": "They got Peck!",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Winston_MUS_S_101",
+      "category": "subtitle",
+      "en": "The kid sprang Peck!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Peck_MUS_S_103",
+      "category": "subtitle",
+      "en": "Bahm bahmth....blith-o-wootz!",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Ray_MUS_S_104",
+      "category": "subtitle",
+      "en": "Hurts, doesn't it? Let it all out.",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Peck_MUS_S_106",
+      "category": "subtitle",
+      "en": "I'll see you all on Rikers Island for this!",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Winston_MUS_S_108",
+      "category": "subtitle",
+      "en": "Ilyssa! Wow! She just caused all kinds of damage!",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Ray_MUS_S_109",
+      "category": "subtitle",
+      "en": "Alright, Venkman, you take the Recruit and follow her. Be careful. Winston and I are going to find the assistant curator and get him to open some of these gates.",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Ray_MUS_S_111",
+      "category": "subtitle",
+      "en": "Okay. Listen. Equip your Slime Blower for traction-levitation. Flip that switch on the nozzle. Got it? That activates the Tether function. Use this alternate feature to launch a glob of slime. Then pick a second point and launch another glob. Two consecutive globs stretch a plasmic strand between them. The strands contract, and pull the two ends together. It works for all sorts of things: move heavy objects, slow down fast-moving enemies, hell, even make a web.",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Ray_MUS_S_133",
+      "category": "subtitle",
+      "en": "Peter, come in.",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Ray_MUS_S_135",
+      "category": "subtitle",
+      "en": "We've reached the security office - somebody gave it a real going over. Black slime everywhere. Its going to take some time to clean this up.",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Ray_MUS_S_137",
+      "category": "subtitle",
+      "en": "Three four eight seven. Three four eight seven? Alright, I think we've got it.",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Ray_MUS_S_138",
+      "category": "subtitle",
+      "en": "Whoa! We're under attack! We'll get back to you!",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Ray_MUS_S_140",
+      "category": "subtitle",
+      "en": "Kazza gorba smotz chorzig glump!! Froga! Froga!",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Winston_MUS_S_141",
+      "category": "subtitle",
+      "en": "Uh... can you hold that thought for a minute, Venkman? I gotta go catch Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Ray_MUS_S_144",
+      "category": "subtitle",
+      "en": "Cool! Ectoplasmic mitosis! Great! Each of the two parts are too insubstantial to affect your nutrona stream! Try using the slime tether to snap them back together again! Then you might have a chance to capture it!",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Ray_MUS_S_149",
+      "category": "subtitle",
+      "en": "Be careful, guys. Only split ghosts of the same chromatic resonance can be tethered together to form a capturable entity.",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Ray_MUS_S_150",
+      "category": "subtitle",
+      "en": "Alright, we've got things under control. Opening the gates now.",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Peter_MUS_F_079",
+      "category": "subtitle",
+      "en": "They most certainly do.",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Peter_MUS_F_080",
+      "category": "subtitle",
+      "en": "Where's his honor, Pecker? We've got news for him...and a photo-op.",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Peter_MUS_F_081",
+      "category": "subtitle",
+      "en": "I just saw him here...",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Peter_MUS_F_083",
+      "category": "subtitle",
+      "en": "Not happening, Peck-a-bee. This is for Jock and Jock alone. We will wait for him to get redisposal.",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Peter_MUS_F_088",
+      "category": "subtitle",
+      "en": "A little something like that, wasn't it, fellas?",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Peter_MUS_S_089",
+      "category": "subtitle",
+      "en": "What can I say? I get up for girls that get up.",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Peter_MUS_S_090",
+      "category": "subtitle",
+      "en": "Why do the good ones always play hard to get?",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Peter_MUS_S_094",
+      "category": "subtitle",
+      "en": "Kinda like the 4th of July in hell.",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Peter_MUS_S_096",
+      "category": "subtitle",
+      "en": "Ray...",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Peter_MUS_S_098",
+      "category": "subtitle",
+      "en": "Ray? That ghost is hot...and I'm feeling conflicted.",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Peter_MUS_S_100",
+      "category": "subtitle",
+      "en": "I never got him.",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Peter_MUS_S_108",
+      "category": "subtitle",
+      "en": "Ilyssa! Wow, that chick is a wrecking ball!",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Peter_MUS_S_110",
+      "category": "subtitle",
+      "en": "Heads up, Ray. We've got a bunch of rubble and stuff blocking us. Any suggestions?",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_Peter_MUS_S_112",
+      "category": "subtitle",
+      "en": "And slices super easy frenchfries, right?",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Peter_MUS_S_113",
+      "category": "subtitle",
+      "en": "Okay, boss. Get together with the tether.",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Peter_MUS_S_114",
+      "category": "subtitle",
+      "en": "Ungh! Well, I could do this but I'd like to see the equipment tested even further.",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Peter_MUS_S_116",
+      "category": "subtitle",
+      "en": "Yeah, that'll work.",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Peter_MUS_S_119",
+      "category": "subtitle",
+      "en": "Wait till you find out she's my girlfriend. W..wait till she finds out she's my girlfriend.",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Peter_MUS_S_120",
+      "category": "subtitle",
+      "en": "Looks like a yard sale. But...who's yard sale?",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Peter_MUS_S_121",
+      "category": "subtitle",
+      "en": "Hittite.",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Peter_MUS_S_122",
+      "category": "subtitle",
+      "en": "Menonite.",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Peter_MUS_S_123",
+      "category": "subtitle",
+      "en": "Phoenician.",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Peter_MUS_S_124",
+      "category": "subtitle",
+      "en": "Babylonian.",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Peter_MUS_S_125",
+      "category": "subtitle",
+      "en": "Assyrian.",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Peter_MUS_S_126",
+      "category": "subtitle",
+      "en": "Sumerian.",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Peter_MUS_S_127",
+      "category": "subtitle",
+      "en": "Just one of those things. Ah, you pick this stuff up. You know, around the office.",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Peter_MUS_S_128",
+      "category": "subtitle",
+      "en": "Ladies and gentleman.",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Peter_MUS_S_130",
+      "category": "subtitle",
+      "en": "This is just a wild guess, but the slime should work on these clankers too.",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Peter_MUS_S_131_a",
+      "category": "subtitle",
+      "en": "Excuse me, you have Prince Valiant in a can?",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_Peter_MUS_S_131_b",
+      "category": "subtitle",
+      "en": "Excuse me, aren't you Thai Babylonian?",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "Diag_Peter_MUS_S_131_c",
+      "category": "subtitle",
+      "en": "Turn this one into Babaloney.",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "Diag_Peter_MUS_S_134",
+      "category": "subtitle",
+      "en": "Hi honey. How was your day?",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_Peter_MUS_S_136",
+      "category": "subtitle",
+      "en": "When you're free, no rush, open gate 3487. Just for kicks.",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_Peter_MUS_S_139",
+      "category": "subtitle",
+      "en": "Roger, Raymond. And think about what you're doing.",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "Diag_Peter_MUS_S_142",
+      "category": "subtitle",
+      "en": "Just like a puppy...every day's the first day.",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "Diag_Peck_MUS_F_084_c",
+      "category": "subtitle",
+      "en": "Security! Remove these men...with excessive force.",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "Diag_Peter_MUS_C_109",
+      "category": "subtitle",
+      "en": "Uhhhh...",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Peter_MUS_C_126",
+      "category": "subtitle",
+      "en": "Boys?",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "Diag_Curator_MUS_S_047",
+      "category": "subtitle",
+      "en": "There it is again! Don't let it get me!",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_Ray_MUS_S_048",
+      "category": "subtitle",
+      "en": "Don't you worry. She'll have to go through me first.",
+      "id": ""
+    }
+  ]
+}

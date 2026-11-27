@@ -1,0 +1,400 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\timessquare2_vignette.txt",
+  "includes": [],
+  "count": 55,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "revive_tutorial",
+      "category": "tutorial",
+      "en": "Peter's been knocked out! To revive your teammates, move close to them and press @@InteractButtonName@@. Any other ghostbusters in the area will try to help out as well.",
+      "id": "",
+      "macros": [
+        "@@InteractButtonName@@"
+      ]
+    },
+    {
+      "line_no": 2,
+      "key": "capture_tutorial1",
+      "category": "tutorial",
+      "en": "Once a ghost has been worn down enough, press @@DeployCaptBeamButtonName@@ or @@InteractButtonName@@ while firing your proton beam to snare the ghost in your containment beam.",
+      "id": "",
+      "macros": [
+        "@@DeployCaptBeamButtonName@@",
+        "@@InteractButtonName@@"
+      ]
+    },
+    {
+      "line_no": 3,
+      "key": "capture_tutorial2",
+      "category": "tutorial",
+      "en": "This technique can be used to snare ghosts before they are \"dazed\".",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "shotgun_tutorial",
+      "category": "tutorial",
+      "en": "The Electron Shock Blaster works great when it comes to close quarters combat. Try it out!",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "TS_R_S_041",
+      "category": "ui_or_other",
+      "en": "Ray: Keep up! I'm sure there's more fun up ahead.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "TS_R_S_042",
+      "category": "ui_or_other",
+      "en": "Ray: That could be an awkward elevator ride...",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "TS_R_S_043",
+      "category": "ui_or_other",
+      "en": "Ray: Something tells me this isn't your typical office party.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "TS_R_S_043alt1",
+      "category": "ui_or_other",
+      "en": "Ray: Who says office work isn't fun?",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "TS_R_S_043alt2",
+      "category": "ui_or_other",
+      "en": "Ray: Ya know, it could be a lot worse.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "TS_R_S_044",
+      "category": "ui_or_other",
+      "en": "Ray: Uh-oh. No sudden movements.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "TS_R_C_035",
+      "category": "ui_or_other",
+      "en": "Whew! That was a lot of evil marshmallow.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "TS_R_S_045",
+      "category": "ui_or_other",
+      "en": "Ray: Like crazed, drunken teenagers on a post-Finals exam bender.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "TS_R_S_045alt1",
+      "category": "ui_or_other",
+      "en": "Ray: Typical sugar high.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "TS_R_S_045alt2",
+      "category": "ui_or_other",
+      "en": "Ray: Egon and I were talking about creating minions to get more work done at the office. From the looks of this we'd still have to hire temps.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "TS_R_S_046",
+      "category": "ui_or_other",
+      "en": "Ray: Wow! What a view! Uh. This might mean trouble...",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "TS_R_C_037",
+      "category": "ui_or_other",
+      "en": "Ray: Aah! There he is! Put one in his eye!",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "TS_I_S_001",
+      "category": "ui_or_other",
+      "en": "Ilyssa: No...somebody help me!",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "TS_R_S_047",
+      "category": "ui_or_other",
+      "en": "Ray: Peter, come in. It's pandemonium up here...destruction everywhere...we need you.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "TS_P_S_052",
+      "category": "ui_or_other",
+      "en": "Peter: I'm pinned down here, Ray. Don't think there's any way I can get past these things. Oh! It's horrible!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "TS_R_S_048",
+      "category": "ui_or_other",
+      "en": "Ray: Did I mention there's a beautiful woman in distress?",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "TS_P_S_053",
+      "category": "ui_or_other",
+      "en": "Peter: I'll be right there.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "TS_R_S_049",
+      "category": "ui_or_other",
+      "en": "Ray: Easy, now, miss...no sudden movements...",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "TS_R_S_050",
+      "category": "ui_or_other",
+      "en": "Ray: Sudden movements! Sudden movements!",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "TS_P_S_054",
+      "category": "ui_or_other",
+      "en": "Peter: It's okay...Dr. Venkman's got you. You're safe now.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "TS_R_S_051",
+      "category": "ui_or_other",
+      "en": "Ray: You didn't spill your coffee, did you Peter?",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "TS_P_S_055",
+      "category": "ui_or_other",
+      "en": "Peter: Ray, I got coffee for all of us. But the monsters spilled it.",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "TS_I_S_002",
+      "category": "ui_or_other",
+      "en": "Ilyssa: Wh--...was that Gozer?",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "TS_P_S_056",
+      "category": "ui_or_other",
+      "en": "Peter: Yeah. Uh. We think...yeah. We should get out of here. Any ideas?",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "TS_I_S_003",
+      "category": "ui_or_other",
+      "en": "Ilyssa: There's a stairwell over here.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "TS_P_S_057",
+      "category": "ui_or_other",
+      "en": "Peter: Grace under pressure...like Papa Hemingway...I like that in a woman.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "TS_I_S_004",
+      "category": "ui_or_other",
+      "en": "Ilyssa: I need to get my notes...",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "TS_R_S_052",
+      "category": "ui_or_other",
+      "en": "Ray: Okay, Slugger. Let's do this quick and quiet. Before soft-squeeze out there figures out what we're up to.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "TS_P_S_058",
+      "category": "ui_or_other",
+      "en": "Peter: I think Soft-squeeze has a pretty good set of ears, Ray!",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "TS_P_S_059",
+      "category": "ui_or_other",
+      "en": "Peter: Between the elevators and stairs in this town, it's amazing we get anywhere at all.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "TS_R_S_053",
+      "category": "ui_or_other",
+      "en": "Ray: Guess we go up then. To the roof!",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "TS_E_S_031",
+      "category": "ui_or_other",
+      "en": "Egon: This is not meant to alarm you, but we lost sight of Stay-puft.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "TS_I_S_005",
+      "category": "ui_or_other",
+      "en": "Ilyssa: Please kill that thing!",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "TS_I_S_005alt",
+      "category": "ui_or_other",
+      "en": "Ilyssa: What're you waiting for?! GET him!",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "TS_R_S_054",
+      "category": "ui_or_other",
+      "en": "Ray: That's the plan, Ma'am!",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "TS_P_S_060",
+      "category": "ui_or_other",
+      "en": "Peter: You hear the lady, Junior. Chime in!",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "TS_R_S_055",
+      "category": "ui_or_other",
+      "en": "Peter: We're coming up on an overheat, kid. Put your two cents in here, will ya?",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "TS_P_S_060alt",
+      "category": "ui_or_other",
+      "en": "Peter: What's the matter, Kid? you only get paid if we live!",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "TS_R_S_056",
+      "category": "ui_or_other",
+      "en": "Ray: All for one!",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "TS_P_S_061",
+      "category": "ui_or_other",
+      "en": "Peter: There he goes. All the way to the ...nope, not quite. Hey Ray, say three guys the size of your fingers knocked you almost all the way to the bottom of a thirty story building and you had to climb all the way back up. How mad would you be at those guys?",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "TS_R_S_057",
+      "category": "ui_or_other",
+      "en": "Ray: I'd go with pissed!",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "TS_P_S_062",
+      "category": "ui_or_other",
+      "en": "Peter: That would about cover it!",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "TS_R_C_031",
+      "category": "ui_or_other",
+      "en": "Ray: Okay, wanna get cute, huh?",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "TS_R_C_033",
+      "category": "ui_or_other",
+      "en": "Ray: Look up! They're coming from the vents!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "TS_R_C_034",
+      "category": "ui_or_other",
+      "en": "Ray: Keep shooting! They can't keep this up forever!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "TS_R_C_038",
+      "category": "ui_or_other",
+      "en": "Ray: Nothing. He's headed towards something though.",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "TS_P_C_031",
+      "category": "ui_or_other",
+      "en": "Peter: Why are we trying to rescue HER? She's ready for the Olympics!",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "TS_P_C_032",
+      "category": "ui_or_other",
+      "en": "Peter: Where's this so-called 'roof' anyway?",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "TS_R_C_045",
+      "category": "ui_or_other",
+      "en": "Ray: Shoot for the hard hats!",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "TS_P_C_034",
+      "category": "ui_or_other",
+      "en": "Peter: Come on, guys! What do ya say we knock off early?",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "TS_P_C_037",
+      "category": "ui_or_other",
+      "en": "Peter: Heads up, boys! OSHA inspector coming!",
+      "id": ""
+    }
+  ]
+}

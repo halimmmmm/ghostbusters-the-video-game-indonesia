@@ -1,0 +1,1331 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\ui_spark.txt",
+  "includes": [],
+  "count": 189,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Spark_UIFieldID_NbPublic",
+      "category": "ui_or_other",
+      "en": "Public Slots",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Spark_UIFieldID_NbPrivate",
+      "category": "ui_or_other",
+      "en": "Private Slots",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Spark_UIFieldID_GameMode",
+      "category": "ui_or_other",
+      "en": "Game Mode",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Spark_UINotificationID_GameInvite",
+      "category": "ui_or_other",
+      "en": "Game Invitation",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Spark_UINotificationID_AcceptGameInvite",
+      "category": "ui_or_other",
+      "en": "Accept Game Invitation",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Spark_UINotificationID_DeclineGameInvite",
+      "category": "ui_or_other",
+      "en": "Decline Game Invitation",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Spark_UINotificationID_CancelGameParticipation",
+      "category": "ui_or_other",
+      "en": "Cancel Game Participation",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Spark_UINotificationID_CancelGameInvitation",
+      "category": "ui_or_other",
+      "en": "Cancel Game Invitation",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Spark_UINotificationID_FriendshipRequest",
+      "category": "ui_or_other",
+      "en": "Friendship Request",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Spark_UINotificationID_AcceptFriendship",
+      "category": "ui_or_other",
+      "en": "Accept Friendship",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Spark_UINotificationID_DeclineFriendship",
+      "category": "ui_or_other",
+      "en": "Friendship Declined or Deleted",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Spark_UINotificationID_ChangeFriendStatus",
+      "category": "ui_or_other",
+      "en": "Status of Friend has Changed",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Spark_UIActionID_Select",
+      "category": "ui_or_other",
+      "en": "Select",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Spark_UIActionID_Next",
+      "category": "ui_or_other",
+      "en": "Next",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Spark_UIActionID_Back",
+      "category": "ui_or_other",
+      "en": "Back",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Spark_UIActionID_Login",
+      "category": "ui_or_other",
+      "en": "Login",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Spark_UIActionID_Cancel",
+      "category": "ui_or_other",
+      "en": "Cancel",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Spark_UIActionID_Ok",
+      "category": "ui_or_other",
+      "en": "Ok",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Spark_UIActionID_Retry",
+      "category": "ui_or_other",
+      "en": "Retry",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Spark_UIActionID_Logout",
+      "category": "ui_or_other",
+      "en": "Logout",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Spark_UIActionID_Update",
+      "category": "ui_or_other",
+      "en": "Update",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Spark_UIActionID_SearchAgain",
+      "category": "ui_or_other",
+      "en": "Search Again",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Spark_UIActionID_Join",
+      "category": "ui_or_other",
+      "en": "Join",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Spark_UIActionID_Browse",
+      "category": "ui_or_other",
+      "en": "Browse",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Spark_UIActionID_Accept",
+      "category": "ui_or_other",
+      "en": "Accept",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Spark_UIActionID_Decline",
+      "category": "ui_or_other",
+      "en": "Decline",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Spark_UIActionID_AddFriend",
+      "category": "ui_or_other",
+      "en": "Add Friend",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Spark_UIActionID_ViewPlayerInfo",
+      "category": "ui_or_other",
+      "en": "View Player Info",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Spark_UIActionID_Friends",
+      "category": "ui_or_other",
+      "en": "Friends",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Spark_UIActionID_Stats",
+      "category": "ui_or_other",
+      "en": "Stats",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Spark_UIActionID_QuitGame",
+      "category": "ui_or_other",
+      "en": "Quit",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Spark_UIActionID_ExitOnline",
+      "category": "ui_or_other",
+      "en": "Exit Online",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Spark_UIActionID_PlayOnline",
+      "category": "ui_or_other",
+      "en": "Play Online",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Spark_UIActionID_Launch",
+      "category": "ui_or_other",
+      "en": "Launch",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Spark_UIActionID_RequestFriendship",
+      "category": "ui_or_other",
+      "en": "Request Friendship",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Spark_UIActionID_NextPlayer",
+      "category": "ui_or_other",
+      "en": "Next Player",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Spark_UIActionID_PlayAgain",
+      "category": "ui_or_other",
+      "en": "Play Again",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Spark_UIActionID_Apply",
+      "category": "ui_or_other",
+      "en": "Apply",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Spark_UIActionID_Refresh",
+      "category": "ui_or_other",
+      "en": "Refresh",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Spark_UIActionID_Quit",
+      "category": "ui_or_other",
+      "en": "Quit",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Spark_UIActionID_InviteAnother",
+      "category": "ui_or_other",
+      "en": "Invite Another",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Spark_UIActionID_FriendsStats",
+      "category": "ui_or_other",
+      "en": "Friends Stats",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Spark_UIActionID_ParticipantsStats",
+      "category": "ui_or_other",
+      "en": "Participant Stats",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Spark_UIActionID_OwnStats",
+      "category": "ui_or_other",
+      "en": "Own Stats",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Spark_UIActionID_LeaderboardStats",
+      "category": "ui_or_other",
+      "en": "Leaderboard Stats",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Spark_UIActionID_Rating",
+      "category": "ui_or_other",
+      "en": "Rating",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Spark_UIActionID_Success",
+      "category": "ui_or_other",
+      "en": "Success",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Spark_UIActionID_Error",
+      "category": "ui_or_other",
+      "en": "Error",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Spark_UIActionID_GameOver",
+      "category": "ui_or_other",
+      "en": "Game Over",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Spark_UIActionID_BackToGame",
+      "category": "ui_or_other",
+      "en": "Back to Game",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Spark_UIActionID_InternalAction",
+      "category": "ui_or_other",
+      "en": "Internal Action",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Spark_UIActionID_StartGame",
+      "category": "ui_or_other",
+      "en": "StartGame",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Spark_UIPageID_PlayOnline",
+      "category": "ui_or_other",
+      "en": "Play Online",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Spark_UIPageID_ConnectionError",
+      "category": "ui_or_other",
+      "en": "Connection Error",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Spark_UIPageID_Multiplayer",
+      "category": "ui_or_other",
+      "en": "Multiplayer",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Spark_UIPageID_Invitations",
+      "category": "ui_or_other",
+      "en": "Invitations",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Spark_UIPageID_InvitedGame",
+      "category": "ui_or_other",
+      "en": "Invited Game",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Spark_UIPageID_CreateMatch",
+      "category": "ui_or_other",
+      "en": "Create Match",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Spark_UIPageID_BrowseMatches",
+      "category": "ui_or_other",
+      "en": "Browse Matches",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Spark_UIPageID_BrowseMatchesResult",
+      "category": "ui_or_other",
+      "en": "Browse Matches Result",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Spark_UIPageID_CreatingGame",
+      "category": "ui_or_other",
+      "en": "Creating Game",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Spark_UIPageID_JoiningGame",
+      "category": "ui_or_other",
+      "en": "Joining Game",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Spark_UIPageID_DeletingGame",
+      "category": "ui_or_other",
+      "en": "Deleting Game",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Spark_UIPageID_Playing",
+      "category": "ui_or_other",
+      "en": "Playing",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Spark_UIPageID_WaitingForPlayers",
+      "category": "ui_or_other",
+      "en": "Waiting for Players",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Spark_UIPageID_AcceptingGameInvitation",
+      "category": "ui_or_other",
+      "en": "Accepting Game Invitation",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Spark_UIPageID_GameDebriefing",
+      "category": "ui_or_other",
+      "en": "Game Debriefing",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Spark_UIPageID_QuickMatch",
+      "category": "ui_or_other",
+      "en": "Quick Match",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Spark_UIPageID_SearchingGames",
+      "category": "ui_or_other",
+      "en": "Searching Games",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Spark_UIPageID_FoundGame",
+      "category": "ui_or_other",
+      "en": "Found Game",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Spark_UIPageID_PlayerActions",
+      "category": "ui_or_other",
+      "en": "Player Actions",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Spark_UIPageID_PlayerName",
+      "category": "ui_or_other",
+      "en": "Player Name",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Spark_UIPageID_Friends",
+      "category": "ui_or_other",
+      "en": "Friends",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Spark_UIPageID_InviteToGame",
+      "category": "ui_or_other",
+      "en": "Invite to Game",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Spark_UIPageID_RetryAddFriend",
+      "category": "ui_or_other",
+      "en": "Retry Add Friend",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Spark_UIPageID_FriendsStats",
+      "category": "ui_or_other",
+      "en": "Friends Statistics",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Spark_UIPageID_Stats",
+      "category": "ui_or_other",
+      "en": "Own Statistics",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Spark_UIPageID_LeaderboardStats",
+      "category": "ui_or_other",
+      "en": "Leaderboard Statistics",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Spark_UIPageID_ParticipantsStats",
+      "category": "ui_or_other",
+      "en": "Participants Statistics",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Spark_UIPageID_PlayAgainJoin",
+      "category": "ui_or_other",
+      "en": "Play Again",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Spark_UIPageID_External",
+      "category": "ui_or_other",
+      "en": "Outside UIFlow",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Spark_UIPageID_Error",
+      "category": "ui_or_other",
+      "en": "Error",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Spark_UIMenuItemID_QuickMatch",
+      "category": "ui_or_other",
+      "en": "Quick Match",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Spark_UIMenuItemID_BrowseMatches",
+      "category": "ui_or_other",
+      "en": "Browse Matches",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Spark_UIMenuItemID_CreateMatch",
+      "category": "ui_or_other",
+      "en": "Create Match",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Spark_UIMenuItemID_EditAccountInfo",
+      "category": "ui_or_other",
+      "en": "Edit Account Info",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Spark_UIMenuItemID_Logout",
+      "category": "ui_or_other",
+      "en": "Logout",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Spark_UIMenuItemID_Friends",
+      "category": "ui_or_other",
+      "en": "Friends",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Spark_UIMenuItemID_Stats",
+      "category": "ui_or_other",
+      "en": "Stats",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Spark_UIMenuItemID_InviteToGame",
+      "category": "ui_or_other",
+      "en": "Invite To Game",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Spark_UIMenuItemID_AcceptGameInvite",
+      "category": "ui_or_other",
+      "en": "Accept Game Invite",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Spark_UIMenuItemID_DeclineGameInvite",
+      "category": "ui_or_other",
+      "en": "Decline Game Invite",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Spark_UIMenuItemID_RequestFriendship",
+      "category": "ui_or_other",
+      "en": "Request Friendship",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Spark_UIMenuItemID_DeleteFriend",
+      "category": "ui_or_other",
+      "en": "Delete Friend",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Spark_UIMenuItemID_AcceptFriendship",
+      "category": "ui_or_other",
+      "en": "Accept Friendship",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Spark_UIMenuItemID_DenyFriendship",
+      "category": "ui_or_other",
+      "en": "Deny Friendship",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Spark_UIMenuItemID_JoinGame",
+      "category": "ui_or_other",
+      "en": "Join Game",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Spark_UITextID_NoGameFound",
+      "category": "ui_or_other",
+      "en": "No Game Found",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Spark_UITextID_NoInvitFound",
+      "category": "ui_or_other",
+      "en": "No Invitation Found",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Spark_UITextID_JoiningGame",
+      "category": "ui_or_other",
+      "en": "Joining Game",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Spark_UITextID_StartingGame",
+      "category": "ui_or_other",
+      "en": "Starting Game",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Spark_UITextID_Players",
+      "category": "ui_or_other",
+      "en": "Players %s",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Spark_UITextID_Ranked",
+      "category": "ui_or_other",
+      "en": "Ranked %s",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Spark_UITextID_Ranking",
+      "category": "ui_or_other",
+      "en": "Ranking",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Spark_UITextID_AvgRating",
+      "category": "ui_or_other",
+      "en": "Avg Rating is %s",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Spark_UITextID_Description",
+      "category": "ui_or_other",
+      "en": "Description %s",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Spark_UITextID_GameMode",
+      "category": "ui_or_other",
+      "en": "Game Mode %s",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Spark_UITextID_InvalidPassword",
+      "category": "ui_or_other",
+      "en": "Invalid Password",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Spark_UITextID_ErrMsgInvitation",
+      "category": "ui_or_other",
+      "en": "Invitation Failed",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Spark_UITextID_ErrMsgGameCreation",
+      "category": "ui_or_other",
+      "en": "Failed to Create Game",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Spark_UITextID_ErrMsgQuickMatch",
+      "category": "ui_or_other",
+      "en": "Quick Match Failed",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Spark_UITextID_ErrMsgJoiningGame",
+      "category": "ui_or_other",
+      "en": "Failed to Join Game Session",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Spark_UITextID_ErrMsgMatchNotExist",
+      "category": "ui_or_other",
+      "en": "Match does not Exist Anymore",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "Spark_UITextID_ErrMsgLoginUser",
+      "category": "ui_or_other",
+      "en": "Failed to Login",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Spark_UITextID_ErrMsgGetFriends",
+      "category": "ui_or_other",
+      "en": "Get Friends Failed",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Spark_UITextID_ErrMsgAddFriend",
+      "category": "ui_or_other",
+      "en": "Failed to Add Friend. Ensure the Name is Entered Correctly",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Spark_UITextID_ErrMsgGetInvitations",
+      "category": "ui_or_other",
+      "en": "Failed to get Invitations",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Spark_UITextID_ErrMsgConnection",
+      "category": "ui_or_other",
+      "en": "Connection Error",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Spark_UITextID_ErrMsgServerNotFound",
+      "category": "ui_or_other",
+      "en": "Server not Found",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Spark_UITextID_ErrMsgOperation",
+      "category": "ui_or_other",
+      "en": "Operation Failed",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Spark_UITextID_ErrMsgStartingGame",
+      "category": "ui_or_other",
+      "en": "Failed to Start Game Session",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Spark_UITextID_ErrNoSlots",
+      "category": "ui_or_other",
+      "en": "No Slot Specified",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Spark_UITextID_MsgInvitation",
+      "category": "ui_or_other",
+      "en": "%s has been Invited to your Game",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Spark_UITextID_NameNotFound",
+      "category": "ui_or_other",
+      "en": "Name not Found",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Spark_UITextID_SearchGames",
+      "category": "ui_or_other",
+      "en": "Searching for Games",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "Spark_UITextID_WaitingForHost",
+      "category": "ui_or_other",
+      "en": "Waiting for the Host",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Spark_UITextID_Any",
+      "category": "ui_or_other",
+      "en": "Any",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Spark_UITextID_True",
+      "category": "ui_or_other",
+      "en": "True",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Spark_UITextID_False",
+      "category": "ui_or_other",
+      "en": "False",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "Spark_UITextID_Yes",
+      "category": "ui_or_other",
+      "en": "Yes",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "Spark_UITextID_No",
+      "category": "ui_or_other",
+      "en": "No",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "Spark_UITextID_Pingtime",
+      "category": "ui_or_other",
+      "en": "Ping Time is %s",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "Spark_UITextID_Notavailable",
+      "category": "ui_or_other",
+      "en": "N/A",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "Spark_UITableHeaderID_Name",
+      "category": "ui_or_other",
+      "en": "Name",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "Spark_UITableHeaderID_Status",
+      "category": "ui_or_other",
+      "en": "Status",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "Spark_UITableHeaderID_Rating",
+      "category": "ui_or_other",
+      "en": "Rating",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Spark_UITableHeaderID_AvgRating",
+      "category": "ui_or_other",
+      "en": "Avg Rating",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "Spark_UITableHeaderID_Playing",
+      "category": "ui_or_other",
+      "en": "Playing",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "Spark_UITableHeaderID_PlayingStatus",
+      "category": "ui_or_other",
+      "en": "Status",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Spark_UITableHeaderID_Description",
+      "category": "ui_or_other",
+      "en": "Description",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "Spark_UITableHeaderID_NbPlayers",
+      "category": "ui_or_other",
+      "en": "Players",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "Spark_UITableHeaderID_Ranked",
+      "category": "ui_or_other",
+      "en": "Ranked",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "Spark_UITableHeaderID_Ranking",
+      "category": "ui_or_other",
+      "en": "Rank",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "Spark_UITableHeaderID_NewRating",
+      "category": "ui_or_other",
+      "en": "New Rating",
+      "id": ""
+    },
+    {
+      "line_no": 151,
+      "key": "Spark_UITableHeaderID_Score",
+      "category": "ui_or_other",
+      "en": "Score",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "Spark_UITableHeaderID_Playtime",
+      "category": "ui_or_other",
+      "en": "Play Time",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "Spark_UITableHeaderID_Pingtime",
+      "category": "ui_or_other",
+      "en": "Ping Time",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "Spark_GameModeCampaignName",
+      "category": "ui_or_other",
+      "en": "Campaign",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "Spark_GameModeInstantName",
+      "category": "ui_or_other",
+      "en": "Instant",
+      "id": ""
+    },
+    {
+      "line_no": 158,
+      "key": "Spark_AttributeCampaign1",
+      "category": "ui_or_other",
+      "en": "Campaign1",
+      "id": ""
+    },
+    {
+      "line_no": 159,
+      "key": "Spark_AttributeCampaign2",
+      "category": "ui_or_other",
+      "en": "Campaign2",
+      "id": ""
+    },
+    {
+      "line_no": 160,
+      "key": "Spark_AttributeCampaign3",
+      "category": "ui_or_other",
+      "en": "Campaign3",
+      "id": ""
+    },
+    {
+      "line_no": 161,
+      "key": "Spark_AttributeCampaign4",
+      "category": "ui_or_other",
+      "en": "Campaign4",
+      "id": ""
+    },
+    {
+      "line_no": 163,
+      "key": "Spark_AttributeLevel01",
+      "category": "ui_or_other",
+      "en": "LevelA1",
+      "id": ""
+    },
+    {
+      "line_no": 164,
+      "key": "Spark_AttributeLevel02",
+      "category": "ui_or_other",
+      "en": "LevelA2",
+      "id": ""
+    },
+    {
+      "line_no": 165,
+      "key": "Spark_AttributeLevel03",
+      "category": "ui_or_other",
+      "en": "LevelA3",
+      "id": ""
+    },
+    {
+      "line_no": 166,
+      "key": "Spark_AttributeLevel04",
+      "category": "ui_or_other",
+      "en": "LevelB1",
+      "id": ""
+    },
+    {
+      "line_no": 167,
+      "key": "Spark_AttributeLevel05",
+      "category": "ui_or_other",
+      "en": "LevelB2",
+      "id": ""
+    },
+    {
+      "line_no": 168,
+      "key": "Spark_AttributeLevel06",
+      "category": "ui_or_other",
+      "en": "LevelB3",
+      "id": ""
+    },
+    {
+      "line_no": 169,
+      "key": "Spark_AttributeLevel07",
+      "category": "ui_or_other",
+      "en": "LevelC1",
+      "id": ""
+    },
+    {
+      "line_no": 170,
+      "key": "Spark_AttributeLevel08",
+      "category": "ui_or_other",
+      "en": "LevelC2",
+      "id": ""
+    },
+    {
+      "line_no": 171,
+      "key": "Spark_AttributeLevel09",
+      "category": "ui_or_other",
+      "en": "LevelC3",
+      "id": ""
+    },
+    {
+      "line_no": 172,
+      "key": "Spark_AttributeLevel10",
+      "category": "ui_or_other",
+      "en": "LevelD1",
+      "id": ""
+    },
+    {
+      "line_no": 173,
+      "key": "Spark_AttributeLevel11",
+      "category": "ui_or_other",
+      "en": "LevelD2",
+      "id": ""
+    },
+    {
+      "line_no": 174,
+      "key": "Spark_AttributeLevel12",
+      "category": "ui_or_other",
+      "en": "LevelD3",
+      "id": ""
+    },
+    {
+      "line_no": 176,
+      "key": "Spark_AttributeJob1",
+      "category": "ui_or_other",
+      "en": "Containment",
+      "id": ""
+    },
+    {
+      "line_no": 177,
+      "key": "Spark_AttributeJob2",
+      "category": "ui_or_other",
+      "en": "Survival",
+      "id": ""
+    },
+    {
+      "line_no": 178,
+      "key": "Spark_AttributeJob3",
+      "category": "ui_or_other",
+      "en": "Destruction",
+      "id": ""
+    },
+    {
+      "line_no": 179,
+      "key": "Spark_AttributeJob4",
+      "category": "ui_or_other",
+      "en": "Slime Dunk",
+      "id": ""
+    },
+    {
+      "line_no": 180,
+      "key": "Spark_AttributeJob5",
+      "category": "ui_or_other",
+      "en": "Protect",
+      "id": ""
+    },
+    {
+      "line_no": 181,
+      "key": "Spark_AttributeJob6",
+      "category": "ui_or_other",
+      "en": "Thief",
+      "id": ""
+    },
+    {
+      "line_no": 183,
+      "key": "Spark_AttributeDiffEasy",
+      "category": "ui_or_other",
+      "en": "Easy",
+      "id": ""
+    },
+    {
+      "line_no": 184,
+      "key": "Spark_AttributeDiffMedium",
+      "category": "ui_or_other",
+      "en": "Medium",
+      "id": ""
+    },
+    {
+      "line_no": 185,
+      "key": "Spark_AttributeDiffHard",
+      "category": "ui_or_other",
+      "en": "Hard",
+      "id": ""
+    },
+    {
+      "line_no": 187,
+      "key": "Spark_LeaderboardCash",
+      "category": "ui_or_other",
+      "en": "Cash",
+      "id": ""
+    },
+    {
+      "line_no": 188,
+      "key": "Spark_LeaderboardJobType1",
+      "category": "ui_or_other",
+      "en": "Job Type 1",
+      "id": ""
+    },
+    {
+      "line_no": 189,
+      "key": "Spark_LeaderboardJobType2",
+      "category": "ui_or_other",
+      "en": "Job Type 2",
+      "id": ""
+    },
+    {
+      "line_no": 190,
+      "key": "Spark_LeaderboardJobType3",
+      "category": "ui_or_other",
+      "en": "Job Type 3",
+      "id": ""
+    },
+    {
+      "line_no": 191,
+      "key": "Spark_LeaderboardWavesAchieved",
+      "category": "ui_or_other",
+      "en": "Waves Achieved",
+      "id": ""
+    },
+    {
+      "line_no": 192,
+      "key": "Spark_LeaderboardGhostEliminated",
+      "category": "ui_or_other",
+      "en": "Ghost Eliminated",
+      "id": ""
+    },
+    {
+      "line_no": 193,
+      "key": "Spark_LeaderboardTalismansDestroyed",
+      "category": "ui_or_other",
+      "en": "Talismans Destroyed",
+      "id": ""
+    },
+    {
+      "line_no": 194,
+      "key": "Spark_LeaderboardCompletionTime",
+      "category": "ui_or_other",
+      "en": "Completion Time",
+      "id": ""
+    },
+    {
+      "line_no": 195,
+      "key": "Spark_LeaderboardItemsLeft",
+      "category": "ui_or_other",
+      "en": "Items Left",
+      "id": ""
+    },
+    {
+      "line_no": 196,
+      "key": "Spark_LeaderboardDunkPoints",
+      "category": "ui_or_other",
+      "en": "Dunk Points",
+      "id": ""
+    },
+    {
+      "line_no": 197,
+      "key": "Spark_LeaderboardMap",
+      "category": "ui_or_other",
+      "en": "Map",
+      "id": ""
+    },
+    {
+      "line_no": 199,
+      "key": "Spark_GameAttributeCampaign",
+      "category": "ui_or_other",
+      "en": "Campaign",
+      "id": ""
+    },
+    {
+      "line_no": 200,
+      "key": "Spark_GameAttributeLevel",
+      "category": "ui_or_other",
+      "en": "Level",
+      "id": ""
+    },
+    {
+      "line_no": 201,
+      "key": "Spark_GameAttributeJob",
+      "category": "ui_or_other",
+      "en": "Job",
+      "id": ""
+    },
+    {
+      "line_no": 202,
+      "key": "Spark_GameAttributeDifficulty",
+      "category": "ui_or_other",
+      "en": "Difficulty",
+      "id": ""
+    }
+  ]
+}

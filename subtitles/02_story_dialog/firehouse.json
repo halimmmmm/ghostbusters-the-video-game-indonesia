@@ -1,0 +1,1979 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\firehouse.txt",
+  "includes": [
+    "#include \"firehouse_diag.txt\""
+  ],
+  "count": 274,
+  "entries": [
+    {
+      "line_no": 9,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Firehouse",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "stasis_tutorial",
+      "category": "tutorial",
+      "en": "Press @@EquipLeftButtonName@@ to equip the Dark Matter Generator. Press @@ItemMode1ButtonName@@ to fire the Shock Blast, a disruptive burst of stripped Dark Matter particles. Press @@ItemMode2ButtonName@@ to release a stream of order-reversing particles that can slow - and even stop - some paranormal entities in their tracks.",
+      "id": "",
+      "macros": [
+        "@@EquipLeftButtonName@@",
+        "@@ItemMode1ButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 14,
+      "key": "move_tutorial",
+      "category": "tutorial",
+      "en": "Use @@StrafeAxisName@@ to move your character.",
+      "id": "",
+      "macros": [
+        "@@StrafeAxisName@@"
+      ]
+    },
+    {
+      "line_no": 15,
+      "key": "look_tutorial",
+      "category": "tutorial",
+      "en": "Use @@CameraHAxisName@@ to look around.",
+      "id": "",
+      "macros": [
+        "@@CameraHAxisName@@"
+      ]
+    },
+    {
+      "line_no": 16,
+      "key": "look_tutorial_mouse",
+      "category": "tutorial",
+      "en": "Use mouse to look around.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "move_tutorial_wasd",
+      "category": "tutorial",
+      "en": "Use @@MoveForwardButtonName@@@@MoveLeftButtonName@@@@MoveBackwardButtonName@@@@MoveRightButtonName@@ to move your character.",
+      "id": "",
+      "macros": [
+        "@@MoveForwardButtonName@@",
+        "@@MoveLeftButtonName@@",
+        "@@MoveBackwardButtonName@@",
+        "@@MoveRightButtonName@@"
+      ]
+    },
+    {
+      "line_no": 18,
+      "key": "look_tutorial1",
+      "category": "tutorial",
+      "en": "Use @@CameraHAxisName@@ to look at Janine's desk.",
+      "id": "",
+      "macros": [
+        "@@CameraHAxisName@@"
+      ]
+    },
+    {
+      "line_no": 19,
+      "key": "look_tutorial2",
+      "category": "tutorial",
+      "en": "Use @@CameraHAxisName@@ to look at the Vigo painting.",
+      "id": "",
+      "macros": [
+        "@@CameraHAxisName@@"
+      ]
+    },
+    {
+      "line_no": 20,
+      "key": "look_tutorial3",
+      "category": "tutorial",
+      "en": "Use @@CameraHAxisName@@ to look at Slimer.",
+      "id": "",
+      "macros": [
+        "@@CameraHAxisName@@"
+      ]
+    },
+    {
+      "line_no": 21,
+      "key": "look_tutorial1_mouse",
+      "category": "tutorial",
+      "en": "Use mouse to look at Janine's desk.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "look_tutorial2_mouse",
+      "category": "tutorial",
+      "en": "Use mouse to look at the Vigo painting.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "look_tutorial3_mouse",
+      "category": "tutorial",
+      "en": "Use mouse to look at Slimer.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "health_tutorial",
+      "category": "tutorial",
+      "en": "Remember to hide if your health is low, allowing yourself time to recharge.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "fireBeam_tutorial",
+      "category": "tutorial",
+      "en": "Press @@ItemMode1ButtonName@@ to fire your Blast Stream.",
+      "id": "",
+      "macros": [
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 27,
+      "key": "ventPack_tutorial",
+      "category": "tutorial",
+      "en": "Press @@ManualVentButtonName@@ to vent your Proton Pack.",
+      "id": "",
+      "macros": [
+        "@@ManualVentButtonName@@"
+      ]
+    },
+    {
+      "line_no": 28,
+      "key": "deployTrap_tutorial",
+      "category": "tutorial",
+      "en": "Press @@DeployTrapButtonName@@ to throw your trap.",
+      "id": "",
+      "macros": [
+        "@@DeployTrapButtonName@@"
+      ]
+    },
+    {
+      "line_no": 29,
+      "key": "containBeam_tutorial",
+      "category": "tutorial",
+      "en": "Press @@DeployCaptBeamButtonName@@ to fire your Capture Stream.",
+      "id": "",
+      "macros": [
+        "@@DeployCaptBeamButtonName@@"
+      ]
+    },
+    {
+      "line_no": 31,
+      "key": "dodge_tutorialLeft",
+      "category": "tutorial",
+      "en": "Use @@StrafeAxisName@@ and tap @@JumpButtonName@@ to dodge to the left.",
+      "id": "",
+      "macros": [
+        "@@StrafeAxisName@@",
+        "@@JumpButtonName@@"
+      ]
+    },
+    {
+      "line_no": 32,
+      "key": "dodge_tutorialRight",
+      "category": "tutorial",
+      "en": "Use @@StrafeAxisName@@ and tap @@JumpButtonName@@ to dodge to the right.",
+      "id": "",
+      "macros": [
+        "@@StrafeAxisName@@",
+        "@@JumpButtonName@@"
+      ]
+    },
+    {
+      "line_no": 34,
+      "key": "wrangle_tutorial",
+      "category": "tutorial",
+      "en": "@@BigArrowLeft@@ @@CameraHAxisName@@ @@BigArrowRight@@",
+      "id": "",
+      "macros": [
+        "@@BigArrowLeft@@",
+        "@@CameraHAxisName@@",
+        "@@BigArrowRight@@"
+      ]
+    },
+    {
+      "line_no": 35,
+      "key": "wrangle_tutorialPS3",
+      "category": "tutorial",
+      "en": "Tilt the controller left and right.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "objShort_FH1_MeetTheGBs",
+      "category": "objective",
+      "en": "Head Upstairs.",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "objLong_FH1_MeetTheGBs",
+      "category": "objective",
+      "en": "Explore the firehouse. Find Ray and Egon in their lab on the second floor.",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "objLong_FH1_End",
+      "category": "objective",
+      "en": "Well, now you look the part. You're ready for anything.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "objShort_FH1_FollowEgonAndRay",
+      "category": "objective",
+      "en": "Follow Egon and Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "objLong_FH1_FollowEgonAndRay",
+      "category": "objective",
+      "en": "Looks like Slimer's escaped! Follow Egon and Ray downstairs to investigate.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "objLong_FH1_SlimerContainmentUnit",
+      "category": "objective",
+      "en": "Slimer's sticking his nose where it isn't supposed to be. Get him!",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "objShort_FH1_RayBasement",
+      "category": "objective",
+      "en": "Follow Ray down to the basement.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "objLong_FH1_RayBasement",
+      "category": "objective",
+      "en": "Your first ghost hunt! Looks like Slimer and a friend went down to the basement. Ray will show you the ropes.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "objLong_FH1_SlimerBasement",
+      "category": "objective",
+      "en": "Let's try this again. Get Slimer!",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "objShort_FH1_FindSloth",
+      "category": "objective",
+      "en": "Find the hidden ghost.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "objLong_FH1_FindSloth",
+      "category": "objective",
+      "en": "Looks like Slimer's \"friend\" is hiding somewhere. See if you can find him! I hear he's pretty noisy...",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "objShort_FH1_CaptureSloth",
+      "category": "objective",
+      "en": "Capture the sloth ghost.",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "objLong_FH1_CaptureSloth",
+      "category": "objective",
+      "en": "Ray will help you out with this one. Sap 'em, Cap 'em, and Trap 'em!",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "objLong_FH2_Shockblast",
+      "category": "objective",
+      "en": "Learn about the new Shockblast weapon.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "objShort_FH2_Ilyssa",
+      "category": "objective",
+      "en": "Interview Dr. Ilyssa Selwyn.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "objLong_FH2_Ilyssa",
+      "category": "objective",
+      "en": "We've brought Dr. Ilyssa Selwyn back to the firehouse for a precautionary examination. We should learn more about her.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "objLong_FH2_203",
+      "category": "objective",
+      "en": "Meet Dr. Venkman in his \"office\" to plan the next mission.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "objLong_FH3_EgonAndJanine",
+      "category": "objective",
+      "en": "Meet the Ghostbusters downstairs.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "objShrt_FH3_Codex",
+      "category": "objective",
+      "en": "Investigate the Codex With Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "objLong_FH3_Codex",
+      "category": "objective",
+      "en": "Ray is sitting at the kitchen table trying to figure out the significance of the Codex you brought back from the Library.",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "objLong_FH4_Heroes",
+      "category": "objective",
+      "en": "Plan the Next Move with the Team.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "objShrt_FH4_Symbol",
+      "category": "objective",
+      "en": "Find Ray and Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "objLong_FH4_Symbol",
+      "category": "objective",
+      "en": "Ray and Egon are having trouble discovering the purpose of the symbol you found. Meet with them in Peter's office.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "objLong_FH4_FreezeRay",
+      "category": "objective",
+      "en": "Looks like Egon has a new gadget to show off before you leave for the next mission.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "objShort_FH5_Crisis",
+      "category": "objective",
+      "en": "Go to Ecto-1 When You are Ready to Leave.",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "objLong_FH5_Crisis",
+      "category": "objective",
+      "en": "Another day, another crisis averted but something doesn't seem quite right... The other Ghostbusters are waiting. Go to Ecto-1 when you are ready to leave.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Peter_SPLIT_047",
+      "category": "subtitle",
+      "en": "Whhat?!",
+      "id": "Apaaa?!"
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Peter_SPLIT_086",
+      "category": "subtitle",
+      "en": "Nice.",
+      "id": "Mantap."
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Peter_SPLIT_092",
+      "category": "subtitle",
+      "en": "Ah! Aaaahhhhh!",
+      "id": "Ah! Aaaahhhhh!"
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Peter_SPLIT_104",
+      "category": "subtitle",
+      "en": "Nyhaahh ha ha!",
+      "id": "Nyhaahh ha ha!"
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Peter_SPLIT_028",
+      "category": "subtitle",
+      "en": "Whoa!",
+      "id": "Whoa!"
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Peter_SPLIT_117",
+      "category": "subtitle",
+      "en": "Why does this always happen to me?",
+      "id": "Kenapa hal seperti ini selalu menimpaku?"
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Peter_SPLIT_077",
+      "category": "subtitle",
+      "en": "Don't be timid.",
+      "id": "Jangan malu-malu."
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Peter_GEN_C_178_a",
+      "category": "subtitle",
+      "en": "Scooter? We need to go, let's roll.",
+      "id": "Scooter? Kita harus pergi, ayo berangkat."
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Ray_GEN_E_653",
+      "category": "subtitle",
+      "en": "Let's move!",
+      "id": "Ayo bergerak!"
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Ray_GEN_E_668",
+      "category": "subtitle",
+      "en": "Missing an opportunity.",
+      "id": "Kau melewatkan kesempatan."
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Egon_GEN_C_455",
+      "category": "subtitle",
+      "en": "The employee handbook suggests you check out all significant alerts.",
+      "id": "Buku panduan karyawan menyarankan agar kau memeriksa semua peringatan penting."
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Ray_GEN_E_663",
+      "category": "subtitle",
+      "en": "Oh, you're too busy, huh?",
+      "id": "Oh, kau terlalu sibuk, ya?"
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Ray_GEN_E_052",
+      "category": "subtitle",
+      "en": "There it is!",
+      "id": "Itu dia!"
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Ray_HT2_S_082",
+      "category": "subtitle",
+      "en": "Ugh. And I thought Slimer was disgusting.",
+      "id": "Ugh. Padahal kupikir Slimer sudah menjijikkan."
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Vigo_FH_E_001",
+      "category": "subtitle",
+      "en": "Mmmm...not bad for a mortal.",
+      "id": "Mmmm... lumayan juga untuk ukuran manusia fana."
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Vigo_FH_E_002",
+      "category": "subtitle",
+      "en": "Congratulations. Come stare into my eyes to claim your reward.",
+      "id": "Selamat. Kemari dan tatap mataku untuk mengambil hadiahmu."
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Vigo_FH_E_003",
+      "category": "subtitle",
+      "en": "Such a pithy victory in the face of the vast pool of chaos rising around you!",
+      "id": "Kemenangan yang sungguh tak berarti di hadapan lautan kekacauan luas yang bangkit mengepungmu!"
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Vigo_FH_E_004",
+      "category": "subtitle",
+      "en": "You win this round, Ghostbusters!",
+      "id": "Kalian memenangkan babak ini, Ghostbusters!"
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Vigo_FH_E_005",
+      "category": "subtitle",
+      "en": "Araghhh...the smell of happiness stings my nose!",
+      "id": "Araghhh... bau kebahagiaan ini menyengat hidungku!"
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Vigo_FH_E_006",
+      "category": "subtitle",
+      "en": "Hahaha!",
+      "id": "Hahaha!"
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Vigo_FH_E_007",
+      "category": "subtitle",
+      "en": "What a wretched display of ineptitude.",
+      "id": "Sungguh tontonan ketidakbecusan yang menyedihkan."
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Vigo_FH_E_008",
+      "category": "subtitle",
+      "en": "If this were my castle, I'd have you strung up for that.",
+      "id": "Jika ini kastelku, kau sudah kusuruh gantung karena itu."
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Vigo_FH_E_009",
+      "category": "subtitle",
+      "en": "Oh, such delicious despair.",
+      "id": "Oh, keputusasaan yang sungguh nikmat."
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Vigo_FH_E_010",
+      "category": "subtitle",
+      "en": "Your weaknesses feed me! Please continue to fail!",
+      "id": "Kelemahan kalian memberiku makan! Silakan terus gagal!"
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_Vigo_FH_E_011",
+      "category": "subtitle",
+      "en": "Compete for my amusement.",
+      "id": "Bersainglah demi hiburanku."
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Vigo_FH_E_013",
+      "category": "subtitle",
+      "en": "It is the dawn of another struggle for power!",
+      "id": "Inilah fajar dari perebutan kekuasaan yang baru!"
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Vigo_FH_E_015",
+      "category": "subtitle",
+      "en": "In the grand scheme, you all must realize these diversions mean nothing!",
+      "id": "Dalam rencana besar semesta, kalian semua harus sadar bahwa pengalihan ini tak berarti apa-apa!"
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Vigo_FH_E_016",
+      "category": "subtitle",
+      "en": "The time of war is over.",
+      "id": "Masa peperangan telah usai."
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Vigo_FH_E_017",
+      "category": "subtitle",
+      "en": "Time to end this foolish display!",
+      "id": "Saatnya mengakhiri tontonan konyol ini!"
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Vigo_FH_E_018",
+      "category": "subtitle",
+      "en": "Ohhh...this bores me.",
+      "id": "Ohhh... ini membuatku bosan."
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Vigo_FH_E_019",
+      "category": "subtitle",
+      "en": "I was just beginning to savor your burgeoning anger towards one another!",
+      "id": "Padahal aku baru mulai menikmati amarah kalian yang kian memuncak satu sama lain!"
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Vigo_FH_E_020",
+      "category": "subtitle",
+      "en": "Enough!",
+      "id": "Cukup!"
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Vigo_FH_E_021",
+      "category": "subtitle",
+      "en": "Time is but a window - and that window is closing.",
+      "id": "Waktu hanyalah sebuah jendela - dan jendela itu hampir tertutup."
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Vigo_FH_E_022",
+      "category": "subtitle",
+      "en": "The end is near.",
+      "id": "Akhir segalanya sudah dekat."
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Vigo_FH_E_023",
+      "category": "subtitle",
+      "en": "Judgment approaches.",
+      "id": "Hari penghakiman kian mendekat."
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Vigo_FH_E_024",
+      "category": "subtitle",
+      "en": "Prepare yourselves for the inevitable.",
+      "id": "Bersiaplah menghadapi kepastian yang tak terelakkan."
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Vigo_FH_E_025",
+      "category": "subtitle",
+      "en": "Your inexorable march towards finality begins here, Ghostbusters.",
+      "id": "Langkah pasti kalian menuju kehancuran akhir dimulai di sini, Ghostbusters."
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Vigo_FH_E_026",
+      "category": "subtitle",
+      "en": "Oh! The battle intensifies!",
+      "id": "Oh! Pertempurannya semakin sengit!"
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Vigo_FH_E_030",
+      "category": "subtitle",
+      "en": "If only I could have delivered such humiliation in person.",
+      "id": "Andai saja aku bisa memberikan penghinaan semacam itu secara langsung."
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Vigo_FH_E_031",
+      "category": "subtitle",
+      "en": "That was almost as painful as being stabbed and pulled apart...ermmmmm, but perhaps not.",
+      "id": "Itu nyaris sama menyakitkannya dengan ditikam dan dicabik-cabik... ermmmmm, tetapi mungkin tidak juga."
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_Vigo_FH_E_032",
+      "category": "subtitle",
+      "en": "You call that an accomplishment?",
+      "id": "Kau menyebut itu sebuah pencapaian?"
+    },
+    {
+      "line_no": 136,
+      "key": "Diag_Vigo_FH_E_033",
+      "category": "subtitle",
+      "en": "Congratulate yourself now mortal, while you still have time.",
+      "id": "Banggakan dirimu sekarang, manusia fana, selagi kau masih punya waktu."
+    },
+    {
+      "line_no": 137,
+      "key": "Diag_Vigo_FH_E_034",
+      "category": "subtitle",
+      "en": "Look deep inside yourself and ask if this was a true victory.",
+      "id": "Lihatlah jauh ke dalam dirimu dan tanyakan apakah ini benar-benar kemenangan sejati."
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_Vigo_FH_E_035",
+      "category": "subtitle",
+      "en": "Foolish Mortal!",
+      "id": "Manusia Fana yang Bodoh!"
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_Vigo_FH_E_036",
+      "category": "subtitle",
+      "en": "What a miserable pile of weakness.",
+      "id": "Dasar tumpukan kelemahan yang menyedihkan."
+    },
+    {
+      "line_no": 140,
+      "key": "Diag_Vigo_FH_E_037",
+      "category": "subtitle",
+      "en": "Another thousand failures and I'll have enough negative energy to return to the world of the living. HAhahaha!",
+      "id": "Seribu kegagalan lagi dan aku akan punya cukup energi negatif untuk kembali ke dunia orang hidup. HAhahaha!"
+    },
+    {
+      "line_no": 141,
+      "key": "Diag_Vigo_FH_E_038",
+      "category": "subtitle",
+      "en": "I should've painted myself a bathroom in this thing.",
+      "id": "Seharusnya dulu aku melukis kamar mandi untuk diriku sendiri di dalam lukisan ini."
+    },
+    {
+      "line_no": 142,
+      "key": "Diag_Vigo_FH_E_039",
+      "category": "subtitle",
+      "en": "I tire of the pity meanderings of you simpering fools.",
+      "id": "Aku muak melihat mondar-mandir menyedihkan dari kalian para bodoh yang cengengesan."
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Vigo_FH_E_041",
+      "category": "subtitle",
+      "en": "Just another thousand years, Vigo, hang in there. Hang in.",
+      "id": "Tinggal seribu tahun lagi, Vigo, bertahanlah. Bertahanlah."
+    },
+    {
+      "line_no": 144,
+      "key": "Diag_Vigo_FH_E_042",
+      "category": "subtitle",
+      "en": "In my day, we had no time for such trifling amusements.",
+      "id": "Pada zamanku, kami tak punya waktu untuk hiburan remeh semacam ini."
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_Vigo_FH_E_045",
+      "category": "subtitle",
+      "en": "I loathe you from the darkest spume of my craven, boiling bowels!",
+      "id": "Aku membencimu dari buih tergelap di dalam isi perutku yang mendidih dan keji!"
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_Vigo_FH_E_046",
+      "category": "subtitle",
+      "en": "My veins spurt white hot bile and broken glass as I'm forced to look upon you.",
+      "id": "Pembuluh darahku menyemburkan empedu panas membara dan pecahan kaca saat aku terpaksa menatapmu."
+    },
+    {
+      "line_no": 147,
+      "key": "Diag_Vigo_FH_E_047",
+      "category": "subtitle",
+      "en": "Sure, my cranium is large, but so is my devastation!",
+      "id": "Memang tengkorak kepalaku besar, begitu pula daya hancurku!"
+    },
+    {
+      "line_no": 148,
+      "key": "Diag_Vigo_FH_E_050",
+      "category": "subtitle",
+      "en": "Pay tribute to Lord Vigo, peasant.",
+      "id": "Beri penghormatan kepada Lord Vigo, rakyat jelata."
+    },
+    {
+      "line_no": 149,
+      "key": "Diag_Vigo_FH_E_051",
+      "category": "subtitle",
+      "en": "Death is in the air.",
+      "id": "Aroma kematian menyelimuti udara."
+    },
+    {
+      "line_no": 150,
+      "key": "Diag_Vigo_FH_E_052",
+      "category": "subtitle",
+      "en": "No heart ever beat as black as my own. Come closer...and I'll let you hear it.",
+      "id": "Tak ada jantung yang pernah berdetak sehitam milikku. Mendekatlah... dan akan kubiarkan kau mendengarnya."
+    },
+    {
+      "line_no": 151,
+      "key": "Diag_Vigo_FH_E_053",
+      "category": "subtitle",
+      "en": "So many mothers have twisted in agony at the horror I visited upon their sons.",
+      "id": "Begitu banyak ibu yang menggeliat kesakitan melihat kengerian yang kutimpakan pada putra-putra mereka."
+    },
+    {
+      "line_no": 152,
+      "key": "Diag_Vigo_FH_E_054",
+      "category": "subtitle",
+      "en": "What was will be. What is, will be no more.",
+      "id": "Apa yang dulu pernah ada akan kembali. Apa yang kini ada akan tiada."
+    },
+    {
+      "line_no": 153,
+      "key": "Diag_Vigo_FH_E_055",
+      "category": "subtitle",
+      "en": "You'll be squirming soon enough.",
+      "id": "Tak lama lagi kau akan menggeliat ketakutan."
+    },
+    {
+      "line_no": 154,
+      "key": "Diag_Vigo_FH_E_056",
+      "category": "subtitle",
+      "en": "Now is the season of evil.",
+      "id": "Kini tiba musim kejahatan."
+    },
+    {
+      "line_no": 155,
+      "key": "Diag_Vigo_FH_E_057",
+      "category": "subtitle",
+      "en": "I am Vigo the Cruel, Vigo the Torturer.",
+      "id": "Aku adalah Vigo yang Kejam, Vigo sang Penyiksa."
+    },
+    {
+      "line_no": 156,
+      "key": "Diag_Vigo_FH_E_058",
+      "category": "subtitle",
+      "en": "You will know the torments of a million babies eaten alive in searing fire.",
+      "id": "Kau akan merasakan siksaan sejuta bayi yang dilahap hidup-hidup di dalam api membara."
+    },
+    {
+      "line_no": 157,
+      "key": "Diag_Vigo_FH_E_059",
+      "category": "subtitle",
+      "en": "Not even these shackles can hold the demon-beast of Romania forever!",
+      "id": "Bahkan belenggu ini pun tak sanggup menahan iblis buas dari Rumania selamanya!"
+    },
+    {
+      "line_no": 158,
+      "key": "Diag_Vigo_FH_E_061",
+      "category": "subtitle",
+      "en": "I am Prince Vigo Von Homburg Deutschendorf!",
+      "id": "Aku adalah Pangeran Vigo Von Homburg Deutschendorf!"
+    },
+    {
+      "line_no": 159,
+      "key": "Diag_Vigo_FH_E_062",
+      "category": "subtitle",
+      "en": "Vigo the Carpathian will taste the blood of men, again.",
+      "id": "Vigo the Carpathian akan mengecap darah manusia sekali lagi."
+    },
+    {
+      "line_no": 160,
+      "key": "Diag_Vigo_FH_E_063",
+      "category": "subtitle",
+      "en": "On a mountain of skulls, in a castle of pain, I shall sit on a throne of blood once more.",
+      "id": "Di atas gunung tengkorak, di dalam kastel penderitaan, aku akan duduk di singgasana darah sekali lagi."
+    },
+    {
+      "line_no": 161,
+      "key": "Diag_Vigo_FH_E_068",
+      "category": "subtitle",
+      "en": "My dreams are blood-soaked dark things filled with furious vengeance.",
+      "id": "Mimpi-mimpiku adalah kegelapan bersimbah darah yang penuh dengan dendam membara."
+    },
+    {
+      "line_no": 162,
+      "key": "Diag_Vigo_FH_E_069",
+      "category": "subtitle",
+      "en": "When the day comes, you will be the first.",
+      "id": "Saat harinya tiba nanti, kaulah yang pertama."
+    },
+    {
+      "line_no": 163,
+      "key": "Diag_Vigo_FH_E_070",
+      "category": "subtitle",
+      "en": "When my vindication comes, you'll wish you'd been born inside-out.",
+      "id": "Saat pembalasanku tiba, kau akan berharap terlahir dengan tubuh terbalik luar-dalam."
+    },
+    {
+      "line_no": 164,
+      "key": "Diag_Vigo_FH_E_073",
+      "category": "subtitle",
+      "en": "The stench of fear permeates this place.",
+      "id": "Bau busuk ketakutan meresap ke seluruh tempat ini."
+    },
+    {
+      "line_no": 165,
+      "key": "Diag_Vigo_FH_E_074",
+      "category": "subtitle",
+      "en": "I loathe the living.",
+      "id": "Aku membenci kaum yang hidup."
+    },
+    {
+      "line_no": 166,
+      "key": "Diag_Vigo_FH_E_075",
+      "category": "subtitle",
+      "en": "The fires of hell feed me.",
+      "id": "Api neraka menjadi santapanku."
+    },
+    {
+      "line_no": 167,
+      "key": "Diag_Vigo_FH_E_077",
+      "category": "subtitle",
+      "en": "Have you ever savored the exquisite anguish of tortured souls?",
+      "id": "Pernahkah kau menyesap pedihnya penderitaan jiwa-jiwa yang tersiksa?"
+    },
+    {
+      "line_no": 168,
+      "key": "Diag_Vigo_FH_E_078",
+      "category": "subtitle",
+      "en": "What I sense coming is far more horrible than I. Are you prepared?",
+      "id": "Apa yang kurasakan akan datang jauh lebih mengerikan dariku. Apakah kau sudah siap?"
+    },
+    {
+      "line_no": 169,
+      "key": "Diag_Vigo_FH_E_079",
+      "category": "subtitle",
+      "en": "The demons in this realm are gathering to conquer. You have not a chance.",
+      "id": "Para iblis di alam ini sedang berkumpul untuk menaklukkan segalanya. Kau tak punya harapan sedikit pun."
+    },
+    {
+      "line_no": 170,
+      "key": "Diag_Vigo_FH_E_082",
+      "category": "subtitle",
+      "en": "With every passing day, you grow weaker, and I gain power.",
+      "id": "Seiring berlalunya hari, kau semakin melemah, sedangkan kekuatanku bertambah."
+    },
+    {
+      "line_no": 171,
+      "key": "Diag_Vigo_FH_E_083",
+      "category": "subtitle",
+      "en": "This pitiful makeshift prison will not last forever.",
+      "id": "Penjara darurat yang menyedihkan ini tidak akan bertahan selamanya."
+    },
+    {
+      "line_no": 172,
+      "key": "Diag_Vigo_FH_E_085",
+      "category": "subtitle",
+      "en": "I see the fear in your soul. You're losing the battle you engage in.",
+      "id": "Aku melihat ketakutan di dalam jiwamu. Kau mulai kalah dalam pertempuran yang kau hadapi."
+    },
+    {
+      "line_no": 173,
+      "key": "Diag_Vigo_FH_E_087",
+      "category": "subtitle",
+      "en": "The dead shall walk and the mighty shall fall.",
+      "id": "Orang mati akan bangkit berjalan dan yang perkasa akan tumbang."
+    },
+    {
+      "line_no": 174,
+      "key": "Diag_Vigo_FH_E_088",
+      "category": "subtitle",
+      "en": "Rivers of blood flow beneath us.",
+      "id": "Sungai darah mengalir di bawah kita."
+    },
+    {
+      "line_no": 175,
+      "key": "Diag_Vigo_FH_E_089",
+      "category": "subtitle",
+      "en": "Distant worlds beckon. Evil spirits howl.",
+      "id": "Dunia-dunia nun jauh memanggil. Roh-roh jahat melolong."
+    },
+    {
+      "line_no": 176,
+      "key": "Diag_Vigo_FH_E_090",
+      "category": "subtitle",
+      "en": "My sword will taste your flesh.",
+      "id": "Pedangku akan mencicipi dagingmu."
+    },
+    {
+      "line_no": 177,
+      "key": "Diag_Vigo_FH_E_091",
+      "category": "subtitle",
+      "en": "Your zipper is down.",
+      "id": "Ritsletingmu terbuka."
+    },
+    {
+      "line_no": 178,
+      "key": "Diag_Vigo_FH_E_093",
+      "category": "subtitle",
+      "en": "Psst! Shoes are untied.",
+      "id": "Psst! Tali sepatumu lepas."
+    },
+    {
+      "line_no": 179,
+      "key": "Diag_Vigo_FH_E_094",
+      "category": "subtitle",
+      "en": "Psst! Over here.",
+      "id": "Psst! Di sebelah sini."
+    },
+    {
+      "line_no": 180,
+      "key": "Diag_Vigo_FH_E_095",
+      "category": "subtitle",
+      "en": "Please stop burning the microwave popcorn.",
+      "id": "Tolong berhenti menghanguskan berondong jagung di microwave."
+    },
+    {
+      "line_no": 181,
+      "key": "Diag_Vigo_FH_E_096",
+      "category": "subtitle",
+      "en": "May the hooves of a thousand steeds trample you underfoot.",
+      "id": "Semoga tapak kaki seribu kuda perang menginjak-injak tubuhmu."
+    },
+    {
+      "line_no": 182,
+      "key": "Diag_Vigo_FH_E_097",
+      "category": "subtitle",
+      "en": "Bow to your master.",
+      "id": "Bertekuk lututlah di hadapan tuanmu."
+    },
+    {
+      "line_no": 183,
+      "key": "Diag_Vigo_FH_E_098",
+      "category": "subtitle",
+      "en": "My scalding wrath shall pour out upon your tender soul.",
+      "id": "Murkaku yang mendidih akan tercurah ke atas jiwamu yang rapuh."
+    },
+    {
+      "line_no": 184,
+      "key": "Diag_Vigo_FH_E_099",
+      "category": "subtitle",
+      "en": "I am Vigo the Destroyer!",
+      "id": "Aku adalah Vigo sang Penghancur!"
+    },
+    {
+      "line_no": 185,
+      "key": "Diag_Vigo_FH_E_100",
+      "category": "subtitle",
+      "en": "From the dust of the dead rise the unholy.",
+      "id": "Dari debu orang-orang mati, bangkitlah yang terkutuk."
+    },
+    {
+      "line_no": 186,
+      "key": "Diag_Vigo_FH_E_101",
+      "category": "subtitle",
+      "en": "Don't you know me? I am Prince Vigo Von Homburg Deutschendorf.",
+      "id": "Tidakkah kau mengenalku? Aku adalah Pangeran Vigo Von Homburg Deutschendorf."
+    },
+    {
+      "line_no": 187,
+      "key": "Diag_Vigo_FH_E_102",
+      "category": "subtitle",
+      "en": "Oh, this really is a good likeness of me.",
+      "id": "Oh, lukisan ini memang sangat mirip denganku."
+    },
+    {
+      "line_no": 188,
+      "key": "Diag_Vigo_FH_E_104",
+      "category": "subtitle",
+      "en": "Keep walking. Go on!",
+      "id": "Teruslah berjalan. Sana pergi!"
+    },
+    {
+      "line_no": 189,
+      "key": "Diag_Vigo_FH_E_105",
+      "category": "subtitle",
+      "en": "Call me Vigo the Despised or Vigo the Unholy or... ahh...uh...never mind.",
+      "id": "Panggil aku Vigo yang Dibenci atau Vigo yang Nista atau... ahh... eh... lupakan saja."
+    },
+    {
+      "line_no": 190,
+      "key": "Diag_Vigo_FH_E_106",
+      "category": "subtitle",
+      "en": "Nobody ever listens to me.",
+      "id": "Tidak pernah ada yang mendengarkanku."
+    },
+    {
+      "line_no": 191,
+      "key": "Diag_Vigo_FH_E_107",
+      "category": "subtitle",
+      "en": "Find me a child that I may live again.",
+      "id": "Carikan aku seorang anak agar aku bisa hidup kembali."
+    },
+    {
+      "line_no": 192,
+      "key": "Diag_Vigo_FH_E_109",
+      "category": "subtitle",
+      "en": "You sniveling, pitiful, half-man.",
+      "id": "Dasar manusia setengah matang yang cengeng dan menyedihkan."
+    },
+    {
+      "line_no": 193,
+      "key": "Diag_Vigo_FH_E_110",
+      "category": "subtitle",
+      "en": "Upon the splintered bones of men, I feed.",
+      "id": "Tulang-belulang manusia yang remuk adalah santapanku."
+    },
+    {
+      "line_no": 194,
+      "key": "Diag_Vigo_FH_E_111",
+      "category": "subtitle",
+      "en": "Be gone, peasant.",
+      "id": "Enyahlah, rakyat jelata."
+    },
+    {
+      "line_no": 195,
+      "key": "Diag_Vigo_FH_E_112",
+      "category": "subtitle",
+      "en": "Get me outta here, will ya?!",
+      "id": "Keluarkan aku dari sini, bisa tidak?!"
+    },
+    {
+      "line_no": 196,
+      "key": "Diag_Vigo_FH_E_113",
+      "category": "subtitle",
+      "en": "In my grasp, your bones will turn to dust.",
+      "id": "Dalam genggamanku, tulang-tulangmu akan hancur menjadi debu."
+    },
+    {
+      "line_no": 197,
+      "key": "Diag_Vigo_FH_E_114",
+      "category": "subtitle",
+      "en": "On a river of blood, I will rise.",
+      "id": "Di atas sungai darah, aku akan bangkit."
+    },
+    {
+      "line_no": 198,
+      "key": "Diag_Vigo_FH_E_115",
+      "category": "subtitle",
+      "en": "The souls of men feed my rebirth.",
+      "id": "Jiwa-jiwa manusia menyokong kelahiranku kembali."
+    },
+    {
+      "line_no": 199,
+      "key": "Diag_Vigo_FH_E_116",
+      "category": "subtitle",
+      "en": "Spirits call...the day of reckoning has begun.",
+      "id": "Roh-roh memanggil... hari perhitungan telah dimulai."
+    },
+    {
+      "line_no": 200,
+      "key": "Diag_Vigo_FH_E_121",
+      "category": "subtitle",
+      "en": "Open the door so I might destroy again.",
+      "id": "Bukakan pintunya agar aku bisa menghancurkan lagi."
+    },
+    {
+      "line_no": 201,
+      "key": "Diag_Vigo_FH_E_122",
+      "category": "subtitle",
+      "en": "This city will taste my wrath again.",
+      "id": "Kota ini akan merasakan murkaku sekali lagi."
+    },
+    {
+      "line_no": 202,
+      "key": "Diag_Vigo_FH_E_123",
+      "category": "subtitle",
+      "en": "How about a little sacrifice? Not a baby, but maybe a dog or a cat?",
+      "id": "Bagaimana kalau sedikit persembahan kurban? Tidak perlu bayi, mungkin anjing atau kucing saja?"
+    },
+    {
+      "line_no": 203,
+      "key": "Diag_Vigo_FH_E_124",
+      "category": "subtitle",
+      "en": "The screams of the damned call for you!",
+      "id": "Jeritan jiwa-jiwa terkutuk memanggil namamu!"
+    },
+    {
+      "line_no": 204,
+      "key": "Diag_Vigo_FH_E_125",
+      "category": "subtitle",
+      "en": "May an army of demons devour you!",
+      "id": "Semoga pasukan iblis melahapmu habis!"
+    },
+    {
+      "line_no": 205,
+      "key": "Diag_Vigo_FH_E_128",
+      "category": "subtitle",
+      "en": "Come here boy! I'll wear you like pants.",
+      "id": "Kemari kau, Nak! Akan kupakai kau seperti celana."
+    },
+    {
+      "line_no": 206,
+      "key": "Diag_Vigo_FH_E_129",
+      "category": "subtitle",
+      "en": "Release me from this torment. I can make it worth your while.",
+      "id": "Bebaskan aku dari siksaan ini. Aku bisa memberimu imbalan yang setimpal."
+    },
+    {
+      "line_no": 207,
+      "key": "Diag_Vigo_FH_E_130",
+      "category": "subtitle",
+      "en": "Did you know that the human large intestine, when stretched out, will wrap around a city block? You have to get a running start.",
+      "id": "Tahukah kau bahwa usus besar manusia, jika direntangkan, bisa mengelilingi satu blok kota? Kau harus mengambil ancang-ancang sambil berlari."
+    },
+    {
+      "line_no": 208,
+      "key": "Diag_Vigo_FH_E_131",
+      "category": "subtitle",
+      "en": "Have you savored the exquisite anguish of tortured souls? Salty...",
+      "id": "Pernahkah kau menyesap pedihnya penderitaan jiwa-jiwa yang tersiksa? Rasanya asin..."
+    },
+    {
+      "line_no": 209,
+      "key": "Diag_Vigo_FH_E_132",
+      "category": "subtitle",
+      "en": "Pull my finger! I command you!",
+      "id": "Tarik jariku! Aku memerintahkanmu!"
+    },
+    {
+      "line_no": 210,
+      "key": "Diag_Vigo_FH_E_134",
+      "category": "subtitle",
+      "en": "I dreamt I was in a painting with ponies. It was nice.",
+      "id": "Aku bermimpi berada di dalam lukisan bersama kuda-kuda poni. Menyenangkan sekali."
+    },
+    {
+      "line_no": 211,
+      "key": "Diag_Vigo_FH_E_135",
+      "category": "subtitle",
+      "en": "Ohh...I have an itch...ah...right...here!",
+      "id": "Ohh... aku gatal... ah... tepat di sebelah... sini!"
+    },
+    {
+      "line_no": 212,
+      "key": "Diag_Vigo_FH_E_136",
+      "category": "subtitle",
+      "en": "I see the evil of the times to come. Three more far away wars will come and they will tarnish even the undisputed glory of the first three.",
+      "id": "Aku melihat kejahatan di masa yang akan datang. Tiga perang lagi di tempat nan jauh di sana akan tiba dan menodai kejayaan tak terbantahkan dari tiga yang pertama."
+    },
+    {
+      "line_no": 213,
+      "key": "Diag_Vigo_FH_E_137",
+      "category": "subtitle",
+      "en": "I see the evil of the times to come. No flying cars - ever! HAHAhahahaha!",
+      "id": "Aku melihat kejahatan di masa yang akan datang. Tidak akan ada mobil terbang - selamanya! HAHAhahahaha!"
+    },
+    {
+      "line_no": 214,
+      "key": "Diag_Vigo_FH_E_138",
+      "category": "subtitle",
+      "en": "I see the evil of the times to come. You will choose a king far more evil than myself to rule you. Twice!",
+      "id": "Aku melihat kejahatan di masa yang akan datang. Kalian akan memilih seorang raja yang jauh lebih jahat dariku untuk memerintah kalian. Dua kali!"
+    },
+    {
+      "line_no": 215,
+      "key": "Diag_Vigo_FH_E_139",
+      "category": "subtitle",
+      "en": "I see the evil of the times to come. In time all music will be free, but for the cost of your soul.",
+      "id": "Aku melihat kejahatan di masa yang akan datang. Kelak semua musik akan gratis, tetapi harus ditebus dengan jiwamu."
+    },
+    {
+      "line_no": 216,
+      "key": "Diag_Vigo_FH_E_140",
+      "category": "subtitle",
+      "en": "I see the evil of the times to come. You will remember paying $1.45 for gas and will weep hot tears for yesterday.",
+      "id": "Aku melihat kejahatan di masa yang akan datang. Kalian akan mengenang masa saat bensin masih seharga $1,45 dan menangisi hari kemarin dengan air mata panas."
+    },
+    {
+      "line_no": 217,
+      "key": "Diag_Vigo_FH_E_141",
+      "category": "subtitle",
+      "en": "I see the evil of the times to come. Millennial apocalypse! Your world unravels...maybe. Maybe not.",
+      "id": "Aku melihat kejahatan di masa yang akan datang. Kiamat milenium! Dunia kalian akan runtuh... mungkin. Mungkin juga tidak."
+    },
+    {
+      "line_no": 218,
+      "key": "Diag_Vigo_FH_E_144",
+      "category": "subtitle",
+      "en": "I see the evil of the times to come. The glove won't fit.",
+      "id": "Aku melihat kejahatan di masa yang akan datang. Sarung tangannya tidak akan muat."
+    },
+    {
+      "line_no": 219,
+      "key": "Diag_Vigo_FH_E_147",
+      "category": "subtitle",
+      "en": "I see the evil of the times to come. \"It\" is just a scooter.",
+      "id": "Aku melihat kejahatan di masa yang akan datang. \"It\" ternyata hanyalah sebuah skuter."
+    },
+    {
+      "line_no": 220,
+      "key": "Diag_Vigo_FH_E_148",
+      "category": "subtitle",
+      "en": "I see the evil of the times to come. They're all juicing. All of them!",
+      "id": "Aku melihat kejahatan di masa yang akan datang. Mereka semua memakai steroid. Semuanya!"
+    },
+    {
+      "line_no": 221,
+      "key": "Diag_Vigo_FH_E_149",
+      "category": "subtitle",
+      "en": "Mha-ha-ha-ha-ha!",
+      "id": "Mha-ha-ha-ha-ha!"
+    },
+    {
+      "line_no": 224,
+      "key": "Diag_Janine_FH_PHC_001",
+      "category": "subtitle",
+      "en": "Oh, hi. Really? Mm-hmm. So I told him that if they start evacuating Manhattan, that I don't plan on coming in on Monday. And he says... and he says I've already used all my floating holidays this year...  Right? I tell him, \"Dr. Venkman. Catastrophic exodus of the city doesn't count as a floating holiday.\" No, it doesn't. I looked it up. So he hands me the employee handbook and tells me to look again, and that what is and isn't covered is very clearly defined.  What? Yeah it was in there! In his handwriting...in pencil! He wrote it in when he asked me to get his coffee. Anyway. I can take a half-day on Monday if they evacuate the city. Alright. Goodbye.",
+      "id": "Oh, hai. Benarkah? Mm-hmm. Jadi kukatakan padanya, kalau mereka mulai mengevakuasi Manhattan, aku tidak berencana masuk kerja hari Senin. Lalu katanya... katanya jatah cuti fleksibelku tahun ini sudah habis semua... Iya, kan? Kukatakan padanya, \"Dr. Venkman. Eksodus besar-besaran akibat bencana kota tidak dihitung sebagai cuti fleksibel.\" Tidak, memang tidak termasuk. Aku sudah mengeceknya. Lalu dia menyodorkan buku panduan karyawan dan menyuruhku melihat lagi, katanya apa yang ditanggung dan tidak ditanggung sudah diatur dengan sangat jelas. Apa? Iya, memang tertulis di situ! Pakai tulisan tangannya... pakai pensil! Dia menambahkannya waktu menyuruhku mengambilkan kopinya. Yah, sudahlah. Aku boleh mengambil cuti setengah hari pada hari Senin kalau mereka jadi mengevakuasi kota. Baiklah. Sampai jumpa."
+    },
+    {
+      "line_no": 225,
+      "key": "Diag_Janine_FH_PHC_002",
+      "category": "subtitle",
+      "en": "Hello, Ghostbusters. Mmm, mm-hmm. No, we do not advise that you attempt to perform a Peruvian type-5 exorcism on yourself! Mm-hmm. But listen, listen, once you've tied yourself to the chair, it's very difficult to do that to the cat even if you could catch it.",
+      "id": "Halo, Ghostbusters. Mmm, mm-hmm. Tidak, kami tidak menyarankan Anda mencoba melakukan pengusiran setan tipe-5 ala Peru pada diri sendiri! Mm-hmm. Tetapi dengar, dengar ya, begitu Anda sudah mengikat diri sendiri di kursi, akan sangat sulit melakukan hal itu pada kucingnya, kalaupun Anda berhasil menangkapnya."
+    },
+    {
+      "line_no": 226,
+      "key": "Diag_Janine_FH_PHC_003",
+      "category": "subtitle",
+      "en": "Ghostbusters. Oh, hi. Are you serious, they did? Brent and Donna? He did?! Ugh, with Dylan right there?! What did Steve say? (gasps) You're kidding! Ugh, I know. I know. The little tramp. Right. Right...  I don't think so. Mmm, mm-hmm. Alright. Goodbye.",
+      "id": "Ghostbusters. Oh, hai. Kamu serius, mereka melakukannya? Brent dan Donna? Dia nekat begitu?! Ugh, padahal ada Dylan tepat di situ?! Apa kata Steve? (terkesiap) Kamu pasti bercanda! Ugh, aku tahu. Aku tahu. Dasar perempuan murahan. Benar. Benar... Kurasa tidak. Mmm, mm-hmm. Baiklah. Sampai jumpa."
+    },
+    {
+      "line_no": 227,
+      "key": "Diag_Janine_FH_PHC_004",
+      "category": "subtitle",
+      "en": "Hello, Ghostbusters. Yes. I don't think so. No. It didn't just stop working and it doesn't just need toner! It literally exploded...after it screamed obscenities at me. No, I don't think the nature of our business has anything at all to do with whether or not you honor your product's warranty. Uh huh. So what you're telling me is that none of your other copiers that you've sold throughout the entire world have screamed and exploded before breaking down? Uh huh. Sir, I have to tell you that I find that very hard to believe. They are willing to believe you...but I wasn't born yesterday. No. Goodbye.",
+      "id": "Halo, Ghostbusters. Ya. Saya rasa tidak begitu. Bukan. Mesinnya bukan sekadar mati dan bukan hanya kehabisan tinta toner! Mesin itu benar-benar meledak... setelah meneriakkan kata-kata kotor kepada saya. Tidak, saya rasa jenis bisnis kami sama sekali tidak ada hubungannya dengan apakah Anda menghormati garansi produk Anda atau tidak. Uh-huh. Jadi maksud Anda, tidak satu pun mesin fotokopi lain yang Anda jual di seluruh dunia pernah menjerit lalu meledak sebelum rusak? Uh-huh. Pak, harus saya katakan bahwa hal itu sangat sulit saya percayai. Orang lain mungkin mau percaya pada Anda... tetapi saya bukan anak kemarin sore. Tidak. Selamat tinggal."
+    },
+    {
+      "line_no": 228,
+      "key": "Diag_Janine_FH_PHC_005",
+      "category": "subtitle",
+      "en": "Ghostbusters. No. Mmm, mm-hmm. Okay. So cancel next Thursday then. But I ordered seven cases of Holy Water and you send an additional seven cases of...what is this stuff...?...\"Dragon Blood\"? Please. This is one of those bait and switch jobs, isn't it? Listen, seriously. This is not the company you want to toy with, Sir. Ghosts can be introduced into an environment just as easily as they can be extracted. And we just got in a couple of, let's see here... Large Taiwanese Terror Demons and... What? Keep the Dragon Blood free of charge? It's a gift? That's very nice of you. We'll do that. Alright. Thank you so much for calling.",
+      "id": "Ghostbusters. Tidak. Mmm, mm-hmm. Oke. Kalau begitu batalkan saja pengiriman Kamis depan. Namun saya memesan tujuh peti Air Suci dan Anda malah mengirim tambahan tujuh peti... barang apa ini...? \"Darah Naga\"? Yang benar saja. Ini salah satu akal-akalan penipuan dagang, bukan? Dengar ya, serius. Ini bukan perusahaan yang ingin Anda permainkan, Pak. Memasukkan hantu ke suatu tempat itu sama mudahnya dengan mengeluarkannya. Kebetulan kami baru saja menangkap sepasang, coba saya lihat di sini... Iblis Peneror Besar asal Taiwan dan... Apa? Simpan saja Darah Naganya secara gratis? Itu hadiah? Anda baik sekali. Kami terima kalau begitu. Baiklah. Terima kasih banyak sudah menelepon."
+    },
+    {
+      "line_no": 229,
+      "key": "Diag_Janine_FH_PHC_006",
+      "category": "subtitle",
+      "en": "Hello. Mmm, mm-hmm. Oh you don't know the half of it. They have been racing in and out of here since that shockwave hit. How would I know? I'm just here trying to keep the lights on. Sure, I can ask what's going on but then they might actually tell me. What? Yeah I'd say it's pretty big. That shnook from the city isn't helping ease the tension either. Anyway. Going away for Thanksgiving might be on hold until things settle down...yeah, I know. But, we have to roll the Ghostbusters' way. Don't ask. Alright. Goodbye.",
+      "id": "Halo. Mmm, mm-hmm. Oh, kamu belum tahu separuhnya. Mereka terus keluar masuk terburu-buru sejak gelombang kejut itu menghantam. Mana kutahu? Aku di sini hanya berusaha menjaga agar kantor tetap jalan. Tentu saja aku bisa bertanya apa yang terjadi, tetapi nanti mereka malah benar-benar menceritakannya padaku. Apa? Ya, menurutku masalahnya cukup besar. Si dungu utusan pemerintah kota itu juga sama sekali tidak membantu meredakan ketegangan. Pokoknya, rencana liburan Thanksgiving mungkin harus ditunda sampai keadaan tenang... ya, aku tahu. Namun mau bagaimana lagi, kita harus mengikuti cara kerja Ghostbusters. Jangan tanya. Baiklah. Sampai jumpa."
+    },
+    {
+      "line_no": 230,
+      "key": "Diag_Janine_FH_PHC_007",
+      "category": "subtitle",
+      "en": "Hello, Ghostbusters. Oh yes, they're very busy right now. No. For the foreseeable future they are not available for weddings, Bar Mitzvahs, debutante balls, proms, supermarket openings, half-time shows, company retreats, car washes, book signings, talk show appearances or productivity seminars. And they definitely don't do birthday parties. Not at the present time. No. Goodbye.",
+      "id": "Halo, Ghostbusters. Oh ya, mereka sedang sangat sibuk saat ini. Tidak. Untuk waktu dekat ini mereka tidak tersedia untuk acara pernikahan, Bar Mitzvah, pesta dansa debutan, pesta prom, pembukaan supermarket, pertunjukan paruh waktu, retret perusahaan, pencucian mobil, penandatanganan buku, bintang tamu gelar wicara, maupun seminar produktivitas. Dan mereka jelas tidak menerima panggilan pesta ulang tahun. Tidak untuk saat ini. Tidak. Selamat tinggal."
+    },
+    {
+      "line_no": 231,
+      "key": "Diag_Janine_FH_PHC_008",
+      "category": "subtitle",
+      "en": "Ghostbusters, what do you want? We can schedule a visit, umm...next Thursday? Sometime between 8 A.M. and 4 P.M.? I'm afraid that's the soonest opening we have. Alright, I've got you down for then. Oh it won't be necessary to call before they arrive. Believe me, you'll know it. That'll be fine. Goodbye.",
+      "id": "Ghostbusters, mau apa? Kami bisa menjadwalkan kunjungan, umm... Kamis depan? Sekitar pukul 8 pagi sampai 4 sore? Sayangnya itu jadwal kosong paling cepat yang kami miliki. Baiklah, sudah saya catat untuk jadwal itu. Oh, mereka tidak perlu menelepon sebelum tiba. Percayalah, Anda pasti akan langsung tahu. Baik. Selamat tinggal."
+    },
+    {
+      "line_no": 232,
+      "key": "Diag_Janine_FH_PHC_009",
+      "category": "subtitle",
+      "en": "Oh, hi. Mm-hmm. Well, if they go ahead with this franchise thing, I can tell you one thing - I am not shlepping out to Brooklyn or Philadelphia or God-knows-where everytime someone needs a fresh pot of coffee. Right. Right...  Thank you. Goodbye.",
+      "id": "Oh, hai. Mm-hmm. Yah, kalau mereka jadi menjalankan urusan Franchise ini, satu hal yang pasti - aku tidak sudi repot-repot pergi jauh ke Brooklyn atau Philadelphia atau entah ke mana setiap kali ada yang butuh seteko kopi hangat. Benar. Benar... Terima kasih. Sampai jumpa."
+    },
+    {
+      "line_no": 234,
+      "key": "Diag_Janine_FH_PHC_010",
+      "category": "subtitle",
+      "en": "Ghostbusters, what do you want? Mm-hmm. Let me write this down. Really? I can schedule an appointment. What's the address? Fine. Goodbye.",
+      "id": "Ghostbusters, mau apa? Mm-hmm. Biar saya catat dulu. Benarkah? Saya bisa menjadwalkan janji temu. Apa alamatnya? Baik. Selamat tinggal."
+    },
+    {
+      "line_no": 235,
+      "key": "Diag_Janine_FH_PHC_011",
+      "category": "subtitle",
+      "en": "Ghostbusters. Hold, please.",
+      "id": "Ghostbusters. Mohon tunggu sebentar."
+    },
+    {
+      "line_no": 236,
+      "key": "Diag_Janine_FH_PHC_012",
+      "category": "subtitle",
+      "en": "Ghostbusters, what do you want? Let me get a pen. Mmm, mm-hmm. Really? You did? I can schedule an appointment. Thank you so much for calling.",
+      "id": "Ghostbusters, mau apa? Biar saya ambil pulpen dulu. Mmm, mm-hmm. Benarkah? Anda melakukan itu? Saya bisa menjadwalkan janji temu. Terima kasih banyak sudah menelepon."
+    },
+    {
+      "line_no": 237,
+      "key": "Diag_Janine_FH_PHC_013",
+      "category": "subtitle",
+      "en": "Hello, Ghostbusters. Oh, hi. Yes. Mm-hmm. You did? I don't think so. No. No. Goodbye.",
+      "id": "Halo, Ghostbusters. Oh, hai. Ya. Mm-hmm. Kamu melakukan itu? Kurasa tidak. Tidak. Tidak. Sampai jumpa."
+    },
+    {
+      "line_no": 238,
+      "key": "Diag_Janine_FH_PHC_014",
+      "category": "subtitle",
+      "en": "Hello, Ghostbusters. Just one moment. Let me get a pen. It did what? When did this occur? I can schedule an appointment. And a number where you can be reached? Thank you so much for calling.",
+      "id": "Halo, Ghostbusters. Tunggu sebentar. Biar saya ambil pulpen dulu. Apa yang dilakukannya? Kapan kejadian ini berlangsung? Saya bisa menjadwalkan janji temu. Dan nomor telepon yang bisa dihubungi? Terima kasih banyak sudah menelepon."
+    },
+    {
+      "line_no": 239,
+      "key": "Diag_Janine_FH_PHC_015",
+      "category": "subtitle",
+      "en": "Ghostbusters, what do you want? Mmm, mm-hmm. Just one moment. I'm looking up your file. No. Not at the present time. Fine.",
+      "id": "Ghostbusters, mau apa? Mmm, mm-hmm. Tunggu sebentar. Saya sedang mencari berkas Anda. Tidak. Tidak untuk saat ini. Baik."
+    },
+    {
+      "line_no": 240,
+      "key": "Diag_Janine_FH_PHC_016",
+      "category": "subtitle",
+      "en": "Ghostbusters, what do you want? Let me write this down. Mmm, mm-hmm. When did this occur? Mm-hmm. What's the address? And a number where you can be reached? I can schedule an appointment. Alright. Goodbye.",
+      "id": "Ghostbusters, mau apa? Biar saya catat dulu. Mmm, mm-hmm. Kapan kejadian ini berlangsung? Mm-hmm. Apa alamatnya? Dan nomor telepon yang bisa dihubungi? Saya bisa menjadwalkan janji temu. Baiklah. Selamat tinggal."
+    },
+    {
+      "line_no": 241,
+      "key": "Diag_Janine_FH_PHC_017",
+      "category": "subtitle",
+      "en": "Hello, Ghostbusters. Oh, hi. I don't think so. No. Really? Right. Right. Goodbye.",
+      "id": "Halo, Ghostbusters. Oh, hai. Kurasa tidak. Tidak. Benarkah? Benar. Benar. Sampai jumpa."
+    },
+    {
+      "line_no": 242,
+      "key": "Diag_Janine_FH_PHC_018",
+      "category": "subtitle",
+      "en": "Ghostbusters. No. Not at the present time. Goodbye.",
+      "id": "Ghostbusters. Tidak. Tidak untuk saat ini. Selamat tinggal."
+    },
+    {
+      "line_no": 243,
+      "key": "Diag_Janine_FH_PHC_019",
+      "category": "subtitle",
+      "en": "Hello, Ghostbusters.  Just one moment.  I'm looking up your file.  Mmm, mm-hmm.  It did what?  Mm-hmm.  You did?  Really?  I can schedule an appointment.  And a number where you can be reached?  Alright.  Thank you so much for calling.",
+      "id": "Halo, Ghostbusters. Tunggu sebentar. Saya sedang mencari berkas Anda. Mmm, mm-hmm. Apa yang dilakukannya? Mm-hmm. Anda melakukan itu? Benarkah? Saya bisa menjadwalkan janji temu. Dan nomor telepon yang bisa dihubungi? Baiklah. Terima kasih banyak sudah menelepon."
+    },
+    {
+      "line_no": 264,
+      "key": "Peck_FH2_Damage_Bad",
+      "category": "subtitle",
+      "en": "I hardly think you did an adequate job here, do you?  Keep that up and you'll be out of this business in no time.",
+      "id": "Saya sama sekali tidak menganggap pekerjaan kalian di sini memadai, bagaimana menurut kalian? Teruskan saja seperti itu dan bisnis kalian akan gulung tikar dalam sekejap."
+    },
+    {
+      "line_no": 265,
+      "key": "Peck_FH2_Damage_Neutral",
+      "category": "subtitle",
+      "en": "So squeaking by, doing the bare minimum once again. What are you doing? Pacing yourself?",
+      "id": "Jadi lolos tipis lagi dengan hanya bekerja ala kadarnya. Apa yang sedang kalian lakukan? Menghemat tenaga?"
+    },
+    {
+      "line_no": 266,
+      "key": "Peck_FH2_Damage_Good",
+      "category": "subtitle",
+      "en": "Yeah, that was alright for a bunch of hacks. It's gonna cost us a mint but you got the job done. Reimbursement approved.",
+      "id": "Ya, lumayan juga untuk ukuran segerombolan amatir gadungan. Ini akan menguras banyak biaya kami, tetapi kalian berhasil menuntaskan pekerjaannya. Penggantian biaya disetujui."
+    },
+    {
+      "line_no": 267,
+      "key": "Peck_FH3_Damage_Bad",
+      "category": "subtitle",
+      "en": "Excuse me, you're getting paid to catch ghosts. Not to blow the place to bits.",
+      "id": "Permisi, kalian dibayar untuk menangkap hantu. Bukan untuk meledakkan tempat itu hingga berkeping-keping."
+    },
+    {
+      "line_no": 268,
+      "key": "Peck_FH3_Damage_Neutral",
+      "category": "subtitle",
+      "en": "Huh. Well you dodged a bullet this time. Not bad. Not good either, mind you.",
+      "id": "Huh. Yah, kalian selamat dari masalah kali ini. Tidak buruk. Namun ingat, tidak bagus juga."
+    },
+    {
+      "line_no": 269,
+      "key": "Peck_FH3_Damage_Good",
+      "category": "subtitle",
+      "en": "Okay, fine! So you can catch a few ghosts. That was satisfactory. Barely satisfactory, but satisfactory.",
+      "id": "Oke, baiklah! Jadi kalian memang bisa menangkap beberapa hantu. Itu memuaskan. Nyaris tidak memuaskan, tetapi tetap memuaskan."
+    },
+    {
+      "line_no": 270,
+      "key": "Peck_FH4_Damage_Bad",
+      "category": "subtitle",
+      "en": "You clowns know you're on the clock, right?",
+      "id": "Kalian para badut sadar sedang dalam jam kerja, bukan?"
+    },
+    {
+      "line_no": 271,
+      "key": "Peck_FH4_Damage_Neutral",
+      "category": "subtitle",
+      "en": "Your performance is so barely adequate. Are you sure you don't want to hold on to your amateur status? Because you can.",
+      "id": "Kinerja kalian benar-benar pas-pasan. Yakin kalian tidak ingin mempertahankan status amatir kalian saja? Karena itu sangat bisa diatur."
+    },
+    {
+      "line_no": 272,
+      "key": "Peck_FH4_Damage_Good",
+      "category": "subtitle",
+      "en": "That was better than I expected.",
+      "id": "Itu lebih baik dari yang saya duga."
+    },
+    {
+      "line_no": 273,
+      "key": "Peck_FH5_Damage_Bad",
+      "category": "subtitle",
+      "en": "The governor's petitioning for declaration of natural disaster. You \"geniuses\" are not helping.  Reimbursement: Denied. The city will not support such overt vandalism.",
+      "id": "Gubernur sedang mengajukan petisi penetapan bencana alam. Kalian para \"jenius\" sama sekali tidak membantu. Penggantian biaya: Ditolak. Pemerintah kota tidak akan mendanai vandalisme terang-terangan semacam ini."
+    },
+    {
+      "line_no": 274,
+      "key": "Peck_FH5_Damage_Neutral",
+      "category": "subtitle",
+      "en": "Mm hmm. Sufficient. Don't you aspire to more?",
+      "id": "Mm-hmm. Cukup memadai. Tidakkah kalian punya ambisi untuk berbuat lebih baik?"
+    },
+    {
+      "line_no": 275,
+      "key": "Peck_FH5_Damage_Good",
+      "category": "subtitle",
+      "en": "Wow! Even losers win occasionally. Nicely done. It kills me to say that.",
+      "id": "Wow! Bahkan pecundang pun sesekali bisa menang. Kerja bagus. Rasanya menyiksa sekali harus mengatakan itu."
+    },
+    {
+      "line_no": 278,
+      "key": "Diag_Answer_Machine_Sys_You_Have",
+      "category": "subtitle",
+      "en": "You have",
+      "id": "Anda memiliki"
+    },
+    {
+      "line_no": 279,
+      "key": "Diag_Answer_Machine_Sys_New_Msgs",
+      "category": "subtitle",
+      "en": "new messages",
+      "id": "pesan baru"
+    },
+    {
+      "line_no": 280,
+      "key": "Diag_Answer_Machine_Sys_No",
+      "category": "subtitle",
+      "en": "no",
+      "id": "tidak ada"
+    },
+    {
+      "line_no": 281,
+      "key": "Diag_Answer_Machine_Sys_One",
+      "category": "subtitle",
+      "en": "one",
+      "id": "satu"
+    },
+    {
+      "line_no": 282,
+      "key": "Diag_Answer_Machine_Sys_Two",
+      "category": "subtitle",
+      "en": "two",
+      "id": "dua"
+    },
+    {
+      "line_no": 283,
+      "key": "Diag_Answer_Machine_Sys_Three",
+      "category": "subtitle",
+      "en": "three",
+      "id": "tiga"
+    },
+    {
+      "line_no": 284,
+      "key": "Diag_Answer_Machine_Sys_Four",
+      "category": "subtitle",
+      "en": "four",
+      "id": "empat"
+    },
+    {
+      "line_no": 285,
+      "key": "Diag_Answer_Machine_Sys_Five",
+      "category": "subtitle",
+      "en": "five",
+      "id": "lima"
+    },
+    {
+      "line_no": 286,
+      "key": "Diag_Answer_Machine_Sys_Six",
+      "category": "subtitle",
+      "en": "six",
+      "id": "enam"
+    },
+    {
+      "line_no": 287,
+      "key": "Diag_Answer_Machine_Sys_Seven",
+      "category": "subtitle",
+      "en": "seven",
+      "id": "tujuh"
+    },
+    {
+      "line_no": 288,
+      "key": "Diag_Answer_Machine_Sys_Eight",
+      "category": "subtitle",
+      "en": "eight",
+      "id": "delapan"
+    },
+    {
+      "line_no": 289,
+      "key": "Diag_Answer_Machine_Sys_Nine",
+      "category": "subtitle",
+      "en": "nine",
+      "id": "sembilan"
+    },
+    {
+      "line_no": 290,
+      "key": "Diag_Answer_Machine_Sys_Ten",
+      "category": "subtitle",
+      "en": "ten",
+      "id": "sepuluh"
+    },
+    {
+      "line_no": 291,
+      "key": "Diag_Answer_Machine_Sys_Eleven",
+      "category": "subtitle",
+      "en": "eleven",
+      "id": "sebelas"
+    },
+    {
+      "line_no": 292,
+      "key": "Diag_Answer_Machine_Sys_Twelve",
+      "category": "subtitle",
+      "en": "twelve",
+      "id": "dua belas"
+    },
+    {
+      "line_no": 293,
+      "key": "Diag_Answer_Machine_Sys_Thirteen",
+      "category": "subtitle",
+      "en": "thirteen",
+      "id": "tiga belas"
+    },
+    {
+      "line_no": 294,
+      "key": "Diag_Answer_Machine_Sys_Fourteen",
+      "category": "subtitle",
+      "en": "fourteen",
+      "id": "empat belas"
+    },
+    {
+      "line_no": 295,
+      "key": "Diag_Answer_Machine_Sys_Fifteen",
+      "category": "subtitle",
+      "en": "fifteen",
+      "id": "lima belas"
+    },
+    {
+      "line_no": 296,
+      "key": "Diag_Answer_Machine_Sys_Sixteen",
+      "category": "subtitle",
+      "en": "sixteen",
+      "id": "enam belas"
+    },
+    {
+      "line_no": 297,
+      "key": "Diag_Answer_Machine_Sys_Seventeen",
+      "category": "subtitle",
+      "en": "seventeen",
+      "id": "tujuh belas"
+    },
+    {
+      "line_no": 300,
+      "key": "Diag_Answer_Machine_GEN_PU_001",
+      "category": "subtitle",
+      "en": "Ghostbustas? Ghostbustas?! Whooo!! You cats r-r-ROCK, man! Number-one fan, right here, f-in' CERTIFIED!! Rock on, Bustas!! Somebody owes me nine grand to replace the awning that a bunch of ghost crap ripped off the building. Call me back. Seriously.",
+      "id": "Ghostbustas? Ghostbustas?! Whooo!! Kalian benar-benar k-k-KEREN, Bung! Penggemar nomor satu ada di sini, benar-benar TERBUKTI RESMI!! Terus beraksi, Bustas!! Ada yang berutang sembilan ribu dolar padaku untuk mengganti kanopi yang koyak tercabut dari gedung gara-gara ulah hantu sialan itu. Telepon aku balik. Serius."
+    },
+    {
+      "line_no": 301,
+      "key": "Diag_Answer_Machine_GEN_PU_002",
+      "category": "subtitle",
+      "en": "Hello! Who am I to calling? Who am I going to call? Am I calling to you. Ghost-a-bustas! Oh, yes!",
+      "id": "Halo! Siapa yang harus saya menelepon? Siapa yang akan saya panggil? Apakah saya menelepon kalian. Ghost-a-bustas! Oh, ya!"
+    },
+    {
+      "line_no": 302,
+      "key": "Diag_Answer_Machine_GEN_PU_003",
+      "category": "subtitle",
+      "en": "Uhh, yeah. The lady down the hall is having trouble with some sort of poltergeist. It keeps taking pictures of her coming out of the shower and m-mailing them to me. Uh. This needs to stop. Seriously, by the end of the month. Uh. Three months to a year at the absolute latest.",
+      "id": "Uhh, ya. Wanita di ujung lorong sedang diganggu semacam Poltergeist. Hantunya terus memotret dia saat keluar dari kamar mandi dan m-mengirimkannya lewat pos kepadaku. Eh. Ini harus dihentikan. Serius, paling lambat akhir bulan ini. Eh. Tiga bulan sampai setahun paling lambat."
+    },
+    {
+      "line_no": 303,
+      "key": "Diag_Answer_Machine_GEN_PU_004",
+      "category": "subtitle",
+      "en": "Yes.  What you feed ghost?  I have blue one.  It's nice.  Want to keep it, make do tricks.  Maybe fetch vodka.  This okay, no?",
+      "id": "Ya. Apa makanan untuk hantu? Saya punya satu yang biru. Dia manis. Ingin pelihara saja, suruh lakukan trik. Mungkin ambilkan vodka. Ini boleh, tidak?"
+    },
+    {
+      "line_no": 304,
+      "key": "Diag_Answer_Machine_GEN_PU_005",
+      "category": "subtitle",
+      "en": "Uh...Ghostbusters? We're having what you'd most likely call a 'disturbance'. You guys feel like uh stopping by when you've got a minute? You know, whenever it's conVENient?",
+      "id": "Eh... Ghostbusters? Kami sedang mengalami apa yang kemungkinan besar kalian sebut 'gangguan'. Apakah kalian eh bersedia mampir kalau ada waktu sebentar? Yah, kapan pun kalian sengGANG?"
+    },
+    {
+      "line_no": 305,
+      "key": "Diag_Answer_Machine_GEN_PU_006",
+      "category": "subtitle",
+      "en": "Hi. My nephew says it's...What? 'Culturally insensitive' to try to banish the spirits of Native Americans during Thanksgiving. Is it okay if I ask them not to sit in my stuffing?",
+      "id": "Hai. Keponakanku berkata itu... Apa tadi? 'Tidak peka budaya' kalau mencoba mengusir roh suku asli Amerika saat perayaan Thanksgiving. Apakah boleh kalau aku sekadar meminta mereka untuk tidak duduk di atas isian kalkunku?"
+    },
+    {
+      "line_no": 306,
+      "key": "Diag_Answer_Machine_GEN_PU_007",
+      "category": "subtitle",
+      "en": "I don't know from no ghosts, but let me tell you this. Getting the slimes on the train to work is a DRAG. What gets it out? Soda?",
+      "id": "Aku tidak paham urusan hantu-hantuan, tetapi dengar ya. Kena lendir di kereta saat berangkat kerja itu benar-benar MENYEBALKAN. Pakai apa membersihkannya? Air soda?"
+    },
+    {
+      "line_no": 307,
+      "key": "Diag_Answer_Machine_GEN_PU_008",
+      "category": "subtitle",
+      "en": "Hello? I'm gonna need you to come and remove the ghost of my husband in about twenty minutes, if he doesn't haul his lumpy keister off the couch. He'll be easy to recognize: it's the fat lazy ghost that's NOT cutting the grass for the third weekend in a row. Shut up! Oh, and he's gonna have a table lamp sticking out of his head.",
+      "id": "Halo? Saya butuh kalian datang dan mengangkut hantu suami saya sekitar dua puluh menit lagi, kalau dia tidak segera mengangkat bokong besarnya itu dari sofa. Dia akan mudah dikenali: hantu gemuk pemalas yang TIDAK memotong rumput selama tiga akhir pekan berturut-turut. Diam kau! Oh, dan nanti akan ada lampu meja yang menancap di kepalanya."
+    },
+    {
+      "line_no": 308,
+      "key": "Diag_Answer_Machine_GEN_PU_009",
+      "category": "subtitle",
+      "en": "Who Busts the Ghostbusters? Mwa-ha-ha-ha.",
+      "id": "Siapa yang Membasmi para Ghostbusters? Mwa-ha-ha-ha."
+    },
+    {
+      "line_no": 309,
+      "key": "Diag_Answer_Machine_GEN_PU_010",
+      "category": "subtitle",
+      "en": "Hello, Slate Wentzel. I was at the Museum Opening last night, and seem to have been possessed by a ghost from hell? Do you think you can put me in touch with her again, please?  Oh, thank you very much.",
+      "id": "Halo, saya Slate Wentzel. Tadi malam saya hadir di acara Pembukaan Pameran Museum, dan sepertinya sempat dirasuki sesosok hantu wanita dari neraka? Kira-kira bisakah kalian menghubungkan saya dengannya lagi, tolong? Oh, terima kasih banyak."
+    },
+    {
+      "line_no": 311,
+      "key": "Diag_Answer_Machine_GEN_PU_013",
+      "category": "subtitle",
+      "en": "Name's Shawn Ghostbusters. Ready to become part of the Ghostbusters team.  Get back to me quick.  I ain't afraid a no ghost.",
+      "id": "Namaku Shawn Ghostbusters. Siap bergabung menjadi bagian dari tim Ghostbusters. Segera hubungi aku balik. Aku tidak takut pada hantu mana pun."
+    },
+    {
+      "line_no": 312,
+      "key": "Diag_Answer_Machine_GEN_PU_014",
+      "category": "subtitle",
+      "en": "Emergency! Please call me back NOW! Outside my window I see multiple ghosts in my garbage...they look like hobos!!!",
+      "id": "Darurat! Tolong telepon saya balik SEKARANG JUGA! Di luar jendela saya melihat banyak hantu mengacak-acak tempat sampah saya... wujud mereka persis seperti gelandangan!!!"
+    },
+    {
+      "line_no": 313,
+      "key": "Diag_Answer_Machine_GEN_PU_015",
+      "category": "subtitle",
+      "en": "So last night I come back from getting a cup of coffee and find my truck upside down in the middle of Times Square.  I know you're saving the city and all, but ya think you could just take it a little easier?",
+      "id": "Jadi semalam aku kembali sehabis membeli secangkir kopi dan mendapati trukku sudah terbalik di tengah Times Square. Aku tahu kalian sedang menyelamatkan kota dan semacamnya, tetapi bisakah kalian sedikit menahan diri?"
+    },
+    {
+      "line_no": 314,
+      "key": "Diag_Answer_Machine_GEN_PU_016",
+      "category": "subtitle",
+      "en": "This is Mr. Schlecter at the Public Library; who do we contact to remove the black goo from all over our break room? Please get back to us soon it seems to be talking to us and we think it's stealing money from the vending machines. Also, Mr. Stantz still has a number of books checked out that are overdue. The current fine is four hundred seventeen dollars and forty-two cents. Please. We just want them back.",
+      "id": "Ini Mr. Schlecter dari Public Library; siapa yang harus kami hubungi untuk membersihkan lendir hitam yang memenuhi ruang istirahat kami? Mohon segera hubungi kami kembali, tampaknya lendir itu mulai mengajak kami bicara dan kami curiga dia mencuri uang dari mesin penjual otomatis. Selain itu, Mr. Stantz masih meminjam sejumlah buku yang sudah melewati batas waktu pengembalian. Denda saat ini mencapai empat ratus tujuh belas dolar empat puluh dua sen. Tolonglah. Kami hanya ingin buku-buku itu dikembalikan."
+    },
+    {
+      "line_no": 315,
+      "key": "Diag_Answer_Machine_GEN_PU_017",
+      "category": "subtitle",
+      "en": "Renny Hanrahan with ComCorp Corp. Stay Puft Marshmallows are one of the many high-quality products we make here at ComCorp. Frankly we're outraged!  You may have fooled the city with your little puppet show, but not us! This company has worked for over 75 years to cultivate the family-friendly image of Mr. Stay Puft! He was modeled after somebody's uncle, for crying out loud! And it wasn't all so you could go to war with him in downtown Manhattan! This is defamation of character on the grandest scale!  You'll be hearing from us, Ghostbusters! Have a sunny funny ComCorp Corp day!",
+      "id": "Saya Renny Hanrahan dari ComCorp Corp. Stay Puft Marshmallows adalah salah satu dari sekian banyak produk berkualitas tinggi yang kami produksi di ComCorp. Terus terang kami sangat berang! Kalian mungkin berhasil membodohi seisi kota dengan pertunjukan boneka kecil kalian itu, tetapi tidak dengan kami! Perusahaan ini telah bekerja lebih dari 75 tahun untuk membangun citra ramah keluarga dari Mr. Stay Puft! Asal kalian tahu, sosoknya dibuat berdasarkan paman seseorang! Dan semua itu bukan supaya kalian bisa berperang melawannya di pusat kota Manhattan! Ini adalah pencemaran nama baik dalam skala paling akbar! Tunggu saja kabar dari kami, Ghostbusters! Semoga hari Anda cerah ceria bersama ComCorp Corp!"
+    },
+    {
+      "line_no": 316,
+      "key": "Diag_Answer_Machine_GEN_PU_018",
+      "category": "subtitle",
+      "en": "Yeah man, so. Have you ever stopped to think, I mean really think, about how the ghosts feel, all cramped up inside those little boxes of yours? That could be somebody's gramma in there. You know? It's not right. That kind of cruelty is a DRAG. Have a nice day. Oppressors.",
+      "id": "Ya Bung, jadi begini. Pernahkah kalian berhenti sejenak untuk berpikir, maksudku benar-benar memikirkan, bagaimana perasaan para hantu itu, berdesak-desakan di dalam kotak-kotak kecil milik kalian? Bisa saja itu nenek seseorang di dalam sana. Kau tahu, kan? Itu tidak benar. Kekejaman semacam itu sungguh KETERLALUAN. Semoga hari kalian menyenangkan. Dasar penindas."
+    },
+    {
+      "line_no": 317,
+      "key": "Diag_Answer_Machine_GEN_PU_019",
+      "category": "subtitle",
+      "en": "Yeah, I was wondering... is it safe to eat all this marshmallow goop that's covering my balcony? And, as a follow-up question, what if I already did?",
+      "id": "Ya, aku hanya ingin bertanya... apakah aman memakan semua lelehan marshmallow yang menutupi balkonku ini? Dan sebagai pertanyaan lanjutan, bagaimana kalau aku telanjur memakannya?"
+    },
+    {
+      "line_no": 318,
+      "key": "Diag_Answer_Machine_GEN_PU_020",
+      "category": "subtitle",
+      "en": "Ghostbustas. This is Manny Repidowitz. So you guys sell ghosts, right? How much for a dozen? Can you give 'em to me wholesale? Call me, let's talk business.",
+      "id": "Ghostbustas. Ini Manny Repidowitz. Jadi kalian menjual hantu, bukan? Berapa harga selusinnya? Bisa beri harga grosir untukku? Telepon aku, mari bicara bisnis."
+    },
+    {
+      "line_no": 319,
+      "key": "Diag_Answer_Machine_GEN_PU_021",
+      "category": "subtitle",
+      "en": "Hey! Hey guys! I was there in front of the library when you went in! Did...Did you see me? I was...I was waving at you. Did you see me waving, bro? I was wearing a sweet blue sweater! Did you guys see a guy in a blue sweater waving? That was me waving! You guys are AWESOME!  WICKED AWESOME!  See you again soon! We're an awesome team!",
+      "id": "Hei! Hei, teman-teman! Aku ada di depan perpustakaan waktu kalian masuk ke dalam! Apa... apa kalian melihatku? Aku... aku melambaikan tangan ke arah kalian. Apa kalian melihatku melambai, Kawan? Aku memakai sweter biru yang keren! Apa kalian melihat seorang pria bersweter biru sedang melambai? Itu aku yang melambai! Kalian benar-benar HEBAT! LUAR BIASA HEBAT! Sampai jumpa lagi segera! Kita tim yang hebat!"
+    },
+    {
+      "line_no": 320,
+      "key": "Diag_Answer_Machine_GEN_PU_022",
+      "category": "subtitle",
+      "en": "So, I'm a little short on funds, but I definitely got ghosts. You got some kind of home kit or something I can buy? Like, some sort of sticky paper to lay down?",
+      "id": "Jadi begini, danaku sedang agak tipis, tetapi rumahku jelas ada hantunya. Apakah kalian menjual semacam perlengkapan mandiri untuk di rumah atau semacamnya? Misalnya seperti kertas perekat yang bisa digelar di lantai?"
+    },
+    {
+      "line_no": 321,
+      "key": "Diag_Answer_Machine_GEN_PU_023",
+      "category": "subtitle",
+      "en": "Hey, this is Stacy from the band Cool, Hot, but not too Hot. Big tour coming up: we were wondering if you guys do any stage lighting?",
+      "id": "Hei, ini Stacy dari grup musik Cool, Hot, But Not Too Hot. Kami akan mengadakan tur besar sebentar lagi: kami ingin tahu apakah kalian menerima jasa tata cahaya panggung?"
+    },
+    {
+      "line_no": 322,
+      "key": "Diag_Answer_Machine_GEN_PU_024",
+      "category": "subtitle",
+      "en": "Hi, Janine. This is Mark. We met the other night at the \"I have a crush on my boss but I'm afraid to tell them,\" seminar.  I was wondering if you would be interested in a job? As my personal assistant? Call me.",
+      "id": "Hai, Janine. Ini Mark. Kita bertemu beberapa malam lalu di seminar \"Aku jatuh hati pada atasanku tetapi takut mengatakannya\". Aku ingin tahu apakah kau tertarik dengan sebuah pekerjaan? Sebagai asisten pribadiku? Hubungi aku, ya."
+    },
+    {
+      "line_no": 323,
+      "key": "Diag_Answer_Machine_GEN_PU_026",
+      "category": "subtitle",
+      "en": "Yeah, this is Hyam Rodriguez.  I just want to thank you guys for breaking up my kid's Bar Mitzvah.  That was great.  Cost me over fifty grand, for what?  A busted-up ballroom and a hotel manager that won't stop crying? Fan-tast-tic. It's all good. We'll just wait for my precious son to become a man for the second time. How does that sound? We'll just wait it out. Or, you know, he'll probably be getting married in eight years or so. Maybe you can come and destroy the wedding, too. Or maybe his son's bris? Would you like to attend that blessed occasion with your lasers and your hollering? We look forward to it. Invitation's will be in the mail.",
+      "id": "Ya, ini Hyam Rodriguez. Saya hanya ingin berterima kasih kepada kalian karena sudah membubarkan acara Bar Mitzvah anak saya. Hebat sekali. Saya sudah menghabiskan lebih dari lima puluh ribu dolar, untuk apa? Aula pesta yang hancur lebur dan manajer hotel yang tidak berhenti menangis? Sung-guh fan-tas-tis. Tidak masalah. Kami tinggal menunggu putra kesayangan saya beranjak dewasa untuk kedua kalinya saja. Bagaimana menurut kalian? Kami tunggu saja. Atau, yah, dia mungkin akan menikah sekitar delapan tahun lagi. Mungkin kalian bisa datang dan menghancurkan pesta pernikahannya juga. Atau mungkin upacara khitanan putranya nanti? Maukah kalian menghadiri acara suci penuh berkah itu lengkap dengan tembakan laser dan teriakan heboh kalian? Kami sangat menantikannya. Undangannya akan segera dikirim lewat pos."
+    },
+    {
+      "line_no": 324,
+      "key": "Diag_Answer_Machine_GEN_PU_027",
+      "category": "subtitle",
+      "en": "Hi, this is Edmond Dumas. I'm the general manager over here at the Sultan Suites. Right down the street from the Sedgewick Hotel?  We just want to thank you gents for your 'work' over there. You guys must have done a real number on them; our business has...heh, heh, heh...quadrupled over night.  Listen, come on over sometime for dinner and drinks on the house.  Go ahead and leave your backpacks of destruction at home, though. Okay?",
+      "id": "Hai, saya Edmond Dumas. Saya manajer umum di Sultan Suites. Tepat di ujung jalan dekat Sedgewick Hotel, tahu kan? Kami hanya ingin berterima kasih kepada kalian semua atas 'hasil kerja' kalian di sana. Kalian pasti benar-benar membuat tempat mereka porak-poranda; bisnis kami... heh, heh, heh... melonjak empat kali lipat dalam semalam. Dengar, mampirlah kapan-kapan untuk makan malam dan minum gratis ditraktir hotel. Namun tolong tinggalkan saja ransel penghancur kalian itu di rumah, ya. Oke?"
+    },
+    {
+      "line_no": 325,
+      "key": "Diag_Answer_Machine_GEN_PU_028",
+      "category": "subtitle",
+      "en": "Dr. Spengler, this is James from We-Ship-It.  Listen, you gotta come down and pick up this package of Carpathian Dunbach mold we've been holding for you; it's started to spread; it's taken over half the loading docks. And...I think it's singing?",
+      "id": "Dr. Spengler, ini James dari ekspedisi We-Ship-It. Dengar, Anda harus segera datang dan mengambil paket jamur Dunbach Carpathia yang kami simpankan untuk Anda; jamurnya mulai menyebar dan sudah menguasai separuh dermaga bongkar muat. Dan... sepertinya jamurnya sedang bernyanyi?"
+    },
+    {
+      "line_no": 326,
+      "key": "Diag_Answer_Machine_GEN_PU_029",
+      "category": "subtitle",
+      "en": "Oh man, I just saw you guys on TV!  Man, that marshmallow dude was all like BLEARGH and FZzzzzztt KABlam!  And you guys were like all like \"not in my city\", ZAP and FREEOW and people were all AAAAAHH!.   Ha ha!! Ah man, you guys are AWESOME! So, like, how's it going?",
+      "id": "Ya ampun, aku baru saja melihat kalian di TV! Wah, si raksasa marshmallow itu berteriak seperti BLEARGH lalu FZzzzzztt KABlam! Dan kalian semua langsung beraksi seperti \"tidak di kotaku\", ZAP dan FREEOW lalu orang-orang berteriak AAAAAHH! Ha ha!! Ah Bung, kalian benar-benar KEREN! Jadi, yah, bagaimana kabar kalian?"
+    },
+    {
+      "line_no": 327,
+      "key": "Diag_Answer_Machine_GEN_PU_030",
+      "category": "subtitle",
+      "en": "Hey this is Ed.  I hear you're looking to hire?  I'm real good at catching things.  Just the other day, I climbed up a tree and rescued my neighbor's cat. Anyway, give me a call; you won't regret it.",
+      "id": "Hei, ini Ed. Kudengar kalian sedang membuka lowongan kerja? Aku sangat ahli menangkap sesuatu. Baru beberapa hari lalu, aku memanjat pohon dan menyelamatkan kucing tetanggaku. Pokoknya, hubungi aku ya; kalian tidak akan menyesal."
+    },
+    {
+      "line_no": 328,
+      "key": "Diag_Answer_Machine_GEN_PU_031",
+      "category": "subtitle",
+      "en": "Hi this is Ed again. Uh, I haven't heard back from you so...so I thought I'd  just check in. Hello? Alright, well uh... Since I last called, I made my own prot...uh...w-wut I...wuh I made my own proton pack out of some car batteries and wires. I didn't catch any ghosts with it, but I don't need to be worrying about those pesky gophers in my garden anymore. I have pictures if you want me to send 'em. Alright, get back to me!",
+      "id": "Hai, ini Ed lagi. Eh, aku belum mendapat kabar dari kalian jadi... jadi kupikir aku mau menanyakan kabarnya saja. Halo? Baiklah, yah eh... Sejak terakhir kali menelepon, aku merakit Prot... eh... a-apa itu... eh aku merakit Proton Pack buatanku sendiri dari beberapa aki mobil dan kabel. Aku memang belum menangkap hantu satu pun, tetapi aku tidak perlu pusing lagi memikirkan tikus-tikus tanah pengganggu di kebunku. Aku punya foto-fotonya kalau kalian mau kukirimkan. Baiklah, segera hubungi aku balik!"
+    },
+    {
+      "line_no": 330,
+      "key": "Diag_Answer_Machine_GEN_PU_033",
+      "category": "subtitle",
+      "en": "Hello, this is Grey Hannart with Hannart & Hannart attorneys at law.  I'm calling regarding the incident in which one of you opened fire on my client at the Sedgewick Hotel earlier this evening. It's really a shame: we've never seen such extensive soft tissue damage.  Perhaps we can work something out. Call me back at your earliest convenience.",
+      "id": "Halo, saya Grey Hannart dari firma hukum Hannart & Hannart. Saya menelepon terkait insiden ketika salah satu dari kalian menembaki klien saya di Sedgewick Hotel petang tadi. Sungguh disayangkan: kami belum pernah melihat kerusakan jaringan lunak yang sedemikian parah. Mungkin kita bisa mencari jalan tengahnya. Hubungi saya kembali secepatnya."
+    },
+    {
+      "line_no": 331,
+      "key": "Diag_Answer_Machine_GEN_PU_034",
+      "category": "subtitle",
+      "en": "Hello, Dr. Spengler, this is Gilgamer Electronics Supply.  We have all the parts you've requested, but a representative from the Mayor's office, a Mr. Peck, has recently informed us that all invoices from you must be approved through his office first.  We called him about your order and he just.... laughed.  Then hung up. For all we know, he's still laughing.",
+      "id": "Halo, Dr. Spengler, ini dari Gilgamer Electronics Supply. Kami memiliki semua suku cadang yang Anda pesan, tetapi perwakilan dari kantor Wali Kota, seorang bernama Mr. Peck, baru-baru ini memberi tahu kami bahwa semua tagihan dari Anda harus disetujui melalui kantornya terlebih dahulu. Kami sudah menghubunginya soal pesanan Anda dan dia hanya... tertawa. Lalu menutup teleponnya. Setahu kami, jangan-jangan sekarang dia masih tertawa."
+    },
+    {
+      "line_no": 332,
+      "key": "Diag_Answer_Machine_GEN_PU_035",
+      "category": "subtitle",
+      "en": "...Hello?...  Is this the Ghostbusters?  Is your containment unit running?   WELL YOU BETTER CATCH IT!  Ha ha ha!  Hurry!",
+      "id": "...Halo?... Apakah ini Ghostbusters? Apakah Containment Unit kalian sedang berjalan? KALAU BEGITU SEBAIKNYA KALIAN KEJAR! Ha ha ha! Cepat!"
+    },
+    {
+      "line_no": 333,
+      "key": "Diag_Answer_Machine_GEN_PU_036",
+      "category": "subtitle",
+      "en": "...I was just calling because I was really confused about something...   Me and my buddies have been going fly-fishing for years, and we never once had any trouble crossing the streams...",
+      "id": "...Saya menelepon hanya karena benar-benar bingung soal sesuatu... Saya dan teman-teman sudah bertahun-tahun pergi memancing di sungai, dan tidak sekali pun kami kena masalah saat menyilangkan aliran sungai..."
+    },
+    {
+      "line_no": 335,
+      "key": "Diag_Answer_Machine_GEN_PU_038",
+      "category": "subtitle",
+      "en": "Is this the Ghostbusters? I'm trying to get some sleep over here, but it's non-stop with all the screaming and moaning and opera-singing and things flying around throwing rocks.  Am I the ONLY one in this city that has to get up for work tomorrow?   KEEP IT DOWN.",
+      "id": "Apakah ini Ghostbusters? Saya sedang berusaha tidur di sini, tetapi suara jeritan, erangan, nyanyian opera, dan makhluk-makhluk beterbangan yang melempar batu tidak berhenti-berhenti sejak tadi. Memangnya hanya SAYA SATU-SATUNYA orang di kota ini yang besok harus bangun pagi untuk bekerja? JANGAN BERISIK."
+    },
+    {
+      "line_no": 336,
+      "key": "Diag_Answer_Machine_GEN_PU_039",
+      "category": "subtitle",
+      "en": "Ghostbusters?  I think there is something fishy going on with the Teamsters working on the building next door.  They're...floating around, shooting rivet guns, and cackling constantly.  So is that supernatural, or some union thing?",
+      "id": "Ghostbusters? Kurasa ada yang mencurigakan dengan para buruh bangunan yang bekerja di gedung sebelah. Mereka... melayang-layang di udara, menembakkan pistol paku keling, dan terus-terusan terkekeh jahat. Jadi apakah itu ulah supranatural, atau memang tradisi serikat pekerja?"
+    },
+    {
+      "line_no": 338,
+      "key": "Diag_Answer_Machine_GEN_PU_041",
+      "category": "subtitle",
+      "en": "Peter? Peter, pick up. I know you're there. This is Missy. From the airport last week? And the laundromat? And the roof of the bank? Call me back. Peter? Are you there?",
+      "id": "Peter? Peter, angkat teleponnya. Aku tahu kau ada di situ. Ini Missy. Yang dari bandara minggu lalu? Dan di tempat binatu? Dan di atap gedung bank? Telepon aku balik. Peter? Kau di sana?"
+    },
+    {
+      "line_no": 339,
+      "key": "Diag_Answer_Machine_GEN_PU_042",
+      "category": "subtitle",
+      "en": "Yeah, Andy Dyson. I'm the super over at 1412 Lex. I got a toilet screaming in 9b, belching sofa in 9a, teddy bear with turrets in 11e, and let me see...chairs moving around in 12c. You got a bulk rate?",
+      "id": "Ya, ini Andy Dyson. Saya pengelola gedung di 1412 Lex. Ada kloset menjerit-jerit di unit 9B, sofa bersendawa di 9A, boneka beruang pengidap sindrom Tourette di 11E, dan coba saya lihat... kursi-kursi bergerak sendiri di 12C. Apakah kalian punya tarif borongan?"
+    },
+    {
+      "line_no": 340,
+      "key": "Diag_Answer_Machine_GEN_PU_043",
+      "category": "subtitle",
+      "en": "This is Bill Ertrachter, over at DeLuxe Chocolates? I don't suppose you guys would know if there was a possibility of you fighting a graham cracker monster in the near future? K, cause if so, perhaps we could work a deal where Stay Puft could just be captured and not destroyed? Thanks!",
+      "id": "Ini Bill Ertrachter dari DeLuxe Chocolates. Kira-kira kalian tahu tidak apakah ada kemungkinan kalian akan melawan monster biskuit gandum dalam waktu dekat? Oke, soalnya kalau iya, mungkin kita bisa membuat kesepakatan agar Stay Puft cukup ditangkap saja dan tidak dihancurkan? Terima kasih!"
+    },
+    {
+      "line_no": 341,
+      "key": "Diag_Answer_Machine_GEN_PU_044",
+      "category": "subtitle",
+      "en": "Hi this is Speedy Delivery Pizza: we deliver anywhere, anytime? We don't have any drivers willing to deliver to you. So you gotta come pick up your own. I got two extra large sausage-and-shrooms and a mega-veg waiting. Have a Speedy Delivery Day!",
+      "id": "Hai, ini Speedy Delivery Pizza: kami mengantar ke mana saja, kapan saja? Tidak ada satu pun kurir kami yang berani mengantar pesanan ke tempat kalian. Jadi kalian harus datang mengambilnya sendiri. Sudah ada dua piza ekstra besar sosis-jamur dan satu piza sayur jumbo yang menunggu. Semoga hari Anda menyenangkan bersama Speedy Delivery!"
+    },
+    {
+      "line_no": 342,
+      "key": "Diag_Answer_Machine_GEN_PU_045",
+      "category": "subtitle",
+      "en": "Dr. Venkman? You-know-who. I think I somehow left a pair of earrings at your place. And my shoes. Maybe my cat? I had a really great time! Call me!",
+      "id": "Dr. Venkman? Kau-tahu-siapa. Sepertinya entah bagaimana sepasang antingku tertinggal di tempatmu. Juga sepatuku. Dan mungkin kucingku? Aku benar-benar bersenang-senang! Hubungi aku, ya!"
+    },
+    {
+      "line_no": 343,
+      "key": "Diag_Answer_Machine_GEN_PU_046",
+      "category": "subtitle",
+      "en": "What's going on, Peter?  Who's that girl I saw you with on the news? Little tramp.  You told me you don't like brunettes!  In fact, you told me you actually can't see them.  That your eyes don't register on the brunette wavelength spectrum! Hmmph! Is that even possible?",
+      "id": "Apa-apaan ini, Peter? Siapa gadis yang kulihat bersamamu di berita TV itu? Dasar perempuan murahan. Kau berkata padaku kau tidak suka wanita berambut cokelat! Malah kau berkata kau benar-benar tidak bisa melihat mereka. Katamu matamu tidak bisa menangkap spektrum panjang gelombang rambut cokelat! Hmmph! Memangnya hal seperti itu mungkin?"
+    },
+    {
+      "line_no": 344,
+      "key": "Diag_Answer_Machine_GEN_PU_047",
+      "category": "subtitle",
+      "en": "Yeah, Dr. Venkman. About that...sum...you still owe. It is sad when your pony doesn't run. Believe me, I know. Still, unlike the horse in question, you have such a wonderful pair of functioning legs: walk, walk, walk. They're great. We'd hate for anything sudden or blunt to happen to them. The clock is ticking, Dr. Venkman. And you ain't exactly incognito these days.",
+      "id": "Ya, Dr. Venkman. Soal... sejumlah uang... yang masih kau utang itu. Memang menyedihkan kalau kuda jagoanmu gagal menang pacuan. Percayalah, aku paham. Namun, tidak seperti kuda yang dimaksud, kau masih punya sepasang kaki sehat yang berfungsi dengan sangat baik: jalan, jalan, jalan. Sepasang kaki yang bagus. Kami tentu tidak ingin sesuatu yang mendadak atau benda tumpul menimpa kaki itu. Waktu terus berjalan, Dr. Venkman. Apalagi belakangan ini kau sama sekali tidak sulit ditemukan."
+    },
+    {
+      "line_no": 345,
+      "key": "Diag_Answer_Machine_GEN_PU_048",
+      "category": "subtitle",
+      "en": "Hey! Ghostbusters! Ron Fremel, out in sunny California. Hey, do you guys have an agent yet? Heh. Let me rephrase. I've been talking to the studios, and I sort of let it slip that I'm representing you. There's big interest in a summer tentpole out here.  I smell a bidding war! Gimme a call.",
+      "id": "Hei! Ghostbusters! Ini Ron Fremel, dari California yang cerah. Hei, apakah kalian sudah punya agen? Heh. Biar kuulangi kalimatku. Aku sudah berbicara dengan pihak studio film, dan aku agak keceplosan mengatakan kalau akulah agen perwakilan kalian. Ada minat besar untuk membuat film unggulan musim panas di sini. Aku mencium aroma perang penawaran harga! Hubungi aku."
+    },
+    {
+      "line_no": 346,
+      "key": "Diag_Answer_Machine_GEN_PU_049",
+      "category": "subtitle",
+      "en": "Hi. I hope I have the right number. I'm trying to find Ray's Occult Bookstore? The number there is out of service. Walpurgisnacht is coming up, and I had some...party favors on order. If you know anything about it, please let me know: we have an important guest coming up from...the deep South, and nobody wants to disappoint him. Reach me at the Westchester Coven number.",
+      "id": "Hai. Semoga saya tidak salah sambung. Saya sedang mencari toko buku Ray's Occult Bookstore? Nomor telepon di sana sedang tidak aktif. Malam Walpurgis sebentar lagi tiba, dan saya sudah memesan beberapa... suvenir pesta. Jika kalian tahu sesuatu mengenainya, tolong beri tahu saya: kami kedatangan tamu penting dari... Selatan paling bawah, dan tidak ada yang ingin mengecewakannya. Hubungi saya di nomor Perkumpulan Penyihir Westchester."
+    },
+    {
+      "line_no": 347,
+      "key": "Diag_Answer_Machine_GEN_PU_050",
+      "category": "subtitle",
+      "en": "...Professor Jones. Trying to find out information on the whereabouts of the Vigo painting. Do you have any idea what's happened to it? It's priceless historical treasure. It belongs in a museum.",
+      "id": "...Profesor Jones di sini. Saya sedang mencari informasi mengenai keberadaan lukisan Vigo. Apakah kalian tahu apa yang terjadi pada lukisan itu? Itu adalah harta bersejarah yang tak ternilai harganya. Lukisan itu seharusnya berada di museum."
+    },
+    {
+      "line_no": 348,
+      "key": "Diag_Answer_Machine_GEN_PU_051",
+      "category": "subtitle",
+      "en": "Yeah, hi. My house keeps telling me to 'Get Out.' You think it means permanently, or just, like, for the weekend?",
+      "id": "Ya, hai. Rumahku terus-menerus menyuruhku 'Keluar'. Menurut kalian maksudnya permanen, atau hanya untuk akhir pekan saja?"
+    },
+    {
+      "line_no": 349,
+      "key": "Diag_Answer_Machine_GEN_PU_052",
+      "category": "subtitle",
+      "en": "Hello. There's blood dripping from my fireplace since, I don't know...last Christmas. If you aren't available before the holidays, can you recommend a good chimney sweep?",
+      "id": "Halo. Ada darah yang terus menetes dari perapian saya sejak, entahlah... Natal tahun lalu. Jika kalian tidak punya jadwal kosong sebelum musim liburan tiba, bisakah kalian merekomendasikan tukang pembersih cerobong asap yang bagus?"
+    },
+    {
+      "line_no": 350,
+      "key": "Diag_Answer_Machine_GEN_PU_053",
+      "category": "subtitle",
+      "en": "Hey, Winston! It's your Uncle Raymond! I'm comin to town and I wanna see you.  Break out the food.  Turn on the T.V.  I'll call ya later.",
+      "id": "Hei, Winston! Ini Paman Raymond! Paman mau datang ke kota dan ingin menemuimu. Siapkan makanannya. Nyalakan TV-nya. Nanti Paman telepon lagi."
+    },
+    {
+      "line_no": 351,
+      "key": "Diag_Answer_Machine_GEN_PU_054",
+      "category": "subtitle",
+      "en": "Help! There's a man he's going to jump from the ledge! I've called the Fire Department, you guys should really get here fast, in case they don't make it in time!",
+      "id": "Tolong! Ada seorang pria yang hendak melompat dari tepi gedung! Saya sudah menelepon Pemadam Kebakaran, sebaiknya kalian cepat datang ke sini juga, untuk berjaga-jaga kalau mereka tidak tiba tepat waktu!"
+    },
+    {
+      "line_no": 352,
+      "key": "Diag_Answer_Machine_GEN_PU_055",
+      "category": "subtitle",
+      "en": "Sgt. Glauman down at harbor patrol. Okay, so there wasn't an island in the Hudson. Then there was. Then there wasn't. So guess who I'm calling first?",
+      "id": "Sersan Glauman dari patroli pelabuhan. Oke, jadi tadinya tidak ada pulau di Sungai Hudson. Lalu tiba-tiba ada. Lalu hilang lagi. Jadi coba tebak siapa yang langsung kuhubungi pertama kali?"
+    }
+  ]
+}

@@ -1,0 +1,920 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\timessquare1b_ts_05.txt",
+  "includes": [
+    "#include \"timessquare1b_diag.txt\""
+  ],
+  "count": 130,
+  "entries": [
+    {
+      "line_no": 15,
+      "key": "objective_ts1bLong",
+      "category": "objective",
+      "en": "Stay Puft is definitely looking for something. Follow him and find out what it is.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "objective_ts1bShort",
+      "category": "objective",
+      "en": "Discover what Stay Puft is searching for (Primary)",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "objective_followRayLong",
+      "category": "objective",
+      "en": "Follow Ray Across Times Square. Stay Puft seems to have made it a throwing gallery so be careful! A squashed Ghostbuster is an ineffective Ghostbuster.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "objective_followRayShort",
+      "category": "objective",
+      "en": "Follow Ray Across Times Square.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "objective_ElevatorLong",
+      "category": "objective",
+      "en": "Stay Puft has gone vertical on this building. Take the elevator up and find out what he is so interested in",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "objective_ElevatorShort",
+      "category": "objective",
+      "en": "Take the Elevator and Investigate the Upper Floors.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Stay Puft Ahoy!",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "checkpoint_levelStartCheck",
+      "category": "ui_or_other",
+      "en": "Shadow of the Stay Puft",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "checkpoint_enterLobby",
+      "category": "ui_or_other",
+      "en": "Marshmallow Minis",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Firefighter_GEN_E_021",
+      "category": "subtitle",
+      "en": "Yah!",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Firefighter_GEN_E_022",
+      "category": "subtitle",
+      "en": "Geez!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Firefighter_GEN_E_023",
+      "category": "subtitle",
+      "en": "Aaah!",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Firefighter_GEN_E_024",
+      "category": "subtitle",
+      "en": "(heavy breathing)",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Firefighter_GEN_E_025",
+      "category": "subtitle",
+      "en": "Ugh!",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Firefighter_GEN_E_026",
+      "category": "subtitle",
+      "en": "Having trouble!",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Firefighter_GEN_E_027",
+      "category": "subtitle",
+      "en": "Man down!",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Firefighter_GEN_E_028",
+      "category": "subtitle",
+      "en": "Love the sound of that siren!",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Firefighter_GEN_E_029",
+      "category": "subtitle",
+      "en": "Finally, Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Firefighter_GEN_E_030",
+      "category": "subtitle",
+      "en": "Show us how it's done, guys.",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Firefighter_GEN_E_031",
+      "category": "subtitle",
+      "en": "They'll know what to do.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Firefighter_GEN_E_032",
+      "category": "subtitle",
+      "en": "Help's on the way.",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Firefighter_GEN_E_033",
+      "category": "subtitle",
+      "en": "Go Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Policeman_GEN_E_001",
+      "category": "subtitle",
+      "en": "Everyone, try to remain calm!",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Policeman_GEN_E_002",
+      "category": "subtitle",
+      "en": "Get that one!",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Policeman_GEN_E_003",
+      "category": "subtitle",
+      "en": "Do not panic!",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Policeman_GEN_E_004",
+      "category": "subtitle",
+      "en": "Call for backup!",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Policeman_GEN_E_005",
+      "category": "subtitle",
+      "en": "Help is on the way, people!",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Policeman_GEN_E_006",
+      "category": "subtitle",
+      "en": "Where'd it go?",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Policeman_GEN_E_007",
+      "category": "subtitle",
+      "en": "Got the street blocked off!",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Policeman_GEN_E_008",
+      "category": "subtitle",
+      "en": "Keep them off the street!",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Policeman_GEN_E_009",
+      "category": "subtitle",
+      "en": "Please help each other!",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Policeman_GEN_E_010",
+      "category": "subtitle",
+      "en": "There's more of them!",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Policeman_GEN_E_011",
+      "category": "subtitle",
+      "en": "And what would you suggest I shoot it with, sir? A ghost gun?",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Policeman_GEN_E_012",
+      "category": "subtitle",
+      "en": "Uh-oh. Central said the Marshmallow Man has entered Times Square.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Policeman_GEN_E_013",
+      "category": "subtitle",
+      "en": "We've got it in our sights",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Policeman_GEN_E_014",
+      "category": "subtitle",
+      "en": "It's bashing the hell out of the 34 North! Don't think I didn't want to do that.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Policeman_GEN_E_059",
+      "category": "subtitle",
+      "en": "Stop!",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Policeman_GEN_E_060",
+      "category": "subtitle",
+      "en": "Hey!",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Policeman_GEN_E_061",
+      "category": "subtitle",
+      "en": "Stand down!",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Policeman_GEN_E_062",
+      "category": "subtitle",
+      "en": "What do you think you're doing?!",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Policeman_GEN_E_064",
+      "category": "subtitle",
+      "en": "Retreat!",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_ConstructWorker_GEN_E_012",
+      "category": "subtitle",
+      "en": "Holy geez!",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_ConstructWorker_GEN_E_013",
+      "category": "subtitle",
+      "en": "Whoah, whoah!",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_ConstructWorker_GEN_E_014",
+      "category": "subtitle",
+      "en": "Ahh!",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_ConstructWorker_GEN_E_015",
+      "category": "subtitle",
+      "en": "(heavy breathing)",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_ConstructWorker_GEN_E_016",
+      "category": "subtitle",
+      "en": "Ugh!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_ConstructWorker_GEN_E_017",
+      "category": "subtitle",
+      "en": "Somebody give me a hand here!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_ConstructWorker_GEN_E_018",
+      "category": "subtitle",
+      "en": "Well look who decided to join us",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_ConstructWorker_GEN_E_019",
+      "category": "subtitle",
+      "en": "You guys do whatever it is you do, huh?",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_ConstructWorker_GEN_E_020",
+      "category": "subtitle",
+      "en": "Show them spooks who's boss, GBs!",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_CrowdF1_GEN_E_001",
+      "category": "subtitle",
+      "en": "Keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_CrowdF1_GEN_E_002",
+      "category": "subtitle",
+      "en": "Stop pushing me.",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_CrowdF1_GEN_E_006",
+      "category": "subtitle",
+      "en": "But Stay Puft is nice on TV.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_CrowdF1_GEN_E_007",
+      "category": "subtitle",
+      "en": "Get out of my way!",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_CrowdF1_GEN_E_008",
+      "category": "subtitle",
+      "en": "Why are you stopping?",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_CrowdF1_GEN_E_009",
+      "category": "subtitle",
+      "en": "We have to get out of here.",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_CrowdF1_GEN_E_010",
+      "category": "subtitle",
+      "en": "Get out of the way.",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_CrowdF1_GEN_E_012",
+      "category": "subtitle",
+      "en": "This is a catastrophe!",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_CrowdF1_GEN_E_017",
+      "category": "subtitle",
+      "en": "Let's go! Let's go!",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_CrowdF1_GEN_E_018",
+      "category": "subtitle",
+      "en": "This is a nightmare!",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_CrowdF1_GEN_E_021",
+      "category": "subtitle",
+      "en": "The other way!",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_CrowdF1_GEN_E_028",
+      "category": "subtitle",
+      "en": "Move!",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_CrowdF1_GEN_E_030",
+      "category": "subtitle",
+      "en": "Run!",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_CrowdF1_GEN_E_031",
+      "category": "subtitle",
+      "en": "Don't leave me.",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_CrowdF1_GEN_E_032",
+      "category": "subtitle",
+      "en": "Ahh!",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_CrowdF1_GEN_E_033_a",
+      "category": "subtitle",
+      "en": "Ugh!",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_CrowdF1_GEN_E_033_b",
+      "category": "subtitle",
+      "en": "Ugh!",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_CrowdF1_GEN_E_034",
+      "category": "subtitle",
+      "en": "Please, I need help!",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_CrowdF1_GEN_E_035",
+      "category": "subtitle",
+      "en": "It's them, the Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_CrowdF1_GEN_E_036",
+      "category": "subtitle",
+      "en": "We're saved!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_CrowdF1_GEN_E_037",
+      "category": "subtitle",
+      "en": "Hi Peter! Hi Ray!",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_CrowdF1_GEN_E_038",
+      "category": "subtitle",
+      "en": "I hope it's not too late.",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_CrowdF2_GEN_E_006",
+      "category": "subtitle",
+      "en": "Run!",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_CrowdF2_GEN_E_007",
+      "category": "subtitle",
+      "en": "No!",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_CrowdF2_GEN_E_008",
+      "category": "subtitle",
+      "en": "Somebody? Anybody?",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_CrowdF2_GEN_E_009",
+      "category": "subtitle",
+      "en": "Ahh!",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_CrowdF2_GEN_E_010",
+      "category": "subtitle",
+      "en": "Save me!",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_CrowdF2_GEN_E_011",
+      "category": "subtitle",
+      "en": "I love those guys!",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_CrowdF2_GEN_E_012",
+      "category": "subtitle",
+      "en": "Thank god, Ghostbusters.",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_CrowdF2_GEN_E_013",
+      "category": "subtitle",
+      "en": "Looking good GBs.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_TSCrowdM_GEN_E_016",
+      "category": "subtitle",
+      "en": "So much for cleaning up Times Square!",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_TSCrowdM_GEN_E_011",
+      "category": "subtitle",
+      "en": "Ack! Tourists!",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_TSCrowdM_GEN_E_008",
+      "category": "subtitle",
+      "en": "Isn't the Marshmallow Man a good guy now?",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_TSCrowdM_GEN_E_034",
+      "category": "subtitle",
+      "en": "Yo, Busters!",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_TSCrowdM_GEN_E_035",
+      "category": "subtitle",
+      "en": "Alright! Ghostbusters will fix this.",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_TSCrowdM_GEN_E_037_a",
+      "category": "subtitle",
+      "en": "Hey Ghostbusters! Say cheese!",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_CrowdM2_GEN_E_001",
+      "category": "subtitle",
+      "en": "Keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_CrowdM2_GEN_E_005",
+      "category": "subtitle",
+      "en": "Aw man, what a mess!",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_CrowdM2_GEN_E_008",
+      "category": "subtitle",
+      "en": "Isn't the Marshmallow Man a good guy now?",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_CrowdM2_GEN_E_010",
+      "category": "subtitle",
+      "en": "Get out the way!",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_CrowdM2_GEN_E_013",
+      "category": "subtitle",
+      "en": "Some much for cleaning up Times Square!",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_CrowdM2_GEN_E_014",
+      "category": "subtitle",
+      "en": "Let's go, man! Let's go!",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_CrowdM2_GEN_E_016",
+      "category": "subtitle",
+      "en": "The other way!",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_CrowdM2_GEN_E_027",
+      "category": "subtitle",
+      "en": "Run!",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_CrowdM2_GEN_E_028",
+      "category": "subtitle",
+      "en": "No!",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_CrowdM2_GEN_E_029",
+      "category": "subtitle",
+      "en": "Get down!",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_CrowdM2_GEN_E_030",
+      "category": "subtitle",
+      "en": "What the- !",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_CrowdM2_GEN_E_031",
+      "category": "subtitle",
+      "en": "Help!",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_CrowdM2_GEN_E_032",
+      "category": "subtitle",
+      "en": "They'll figure this out!",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_CrowdM2_GEN_E_034",
+      "category": "subtitle",
+      "en": "Ghostbusters! It's about time!",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_CrowdM2_GEN_E_035",
+      "category": "subtitle",
+      "en": "Egon's my man!",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_CrowdM3_GEN_E_015",
+      "category": "subtitle",
+      "en": "Move!",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_CrowdM3_GEN_E_019",
+      "category": "subtitle",
+      "en": "What the- !",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_CrowdM3_GEN_E_020",
+      "category": "subtitle",
+      "en": "Aaah!",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_CrowdM3_GEN_E_022",
+      "category": "subtitle",
+      "en": "Hello Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_CrowdM3_GEN_E_023",
+      "category": "subtitle",
+      "en": "Ghostbusters rock and roll!",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_TouristF_GEN_E_017",
+      "category": "subtitle",
+      "en": "Is that the Ghostbusters?",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_TouristF_GEN_E_019",
+      "category": "subtitle",
+      "en": "I saw it. There was a huge explosion.",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_TouristF_GEN_E_042",
+      "category": "subtitle",
+      "en": "That one's Peter, there's Ray. Egon, Hi Winston! Oh, I don't know who that is.",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_TouristF_GEN_E_043",
+      "category": "subtitle",
+      "en": "Oh my gosh! Do you believe it!",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "Diag_TouristF_GEN_E_044",
+      "category": "subtitle",
+      "en": "Wave, wave at the Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "Diag_TouristF_GEN_E_045",
+      "category": "subtitle",
+      "en": "Yay, Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_TouristF_GEN_E_046",
+      "category": "subtitle",
+      "en": "I was hoping we'd see the Ghostbusters.",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_TouristF_GEN_E_047",
+      "category": "subtitle",
+      "en": "Those guys are great!",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "Diag_ReporterM_GEN_E_002",
+      "category": "subtitle",
+      "en": "If you can see behind me, the streets are in absolute chaos!",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "Diag_ReporterM_GEN_E_003",
+      "category": "subtitle",
+      "en": "Authorities are doing everything they can to quell the panic and maintain order.",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_ReporterM_GEN_E_004",
+      "category": "subtitle",
+      "en": "It is madness out here!",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "Diag_ReporterM_GEN_E_005",
+      "category": "subtitle",
+      "en": "The Stay Puft Marshmallow Man, star of the popular children's television show, is on a rampage!",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_ReporterM_GEN_E_006",
+      "category": "subtitle",
+      "en": "This is NOT the Stay Puft we've come to love!",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_ReporterM_GEN_E_007",
+      "category": "subtitle",
+      "en": "Fortunately, the Ghostbusters have arrived to put everything back to normal!",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "Diag_Ray_GEN_E_488",
+      "category": "subtitle",
+      "en": "Follow my lead.",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "Diag_Ray_GEN_E_499",
+      "category": "subtitle",
+      "en": "It's just shrugging that off.",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "Diag_Ray_GEN_E_517",
+      "category": "subtitle",
+      "en": "Draw him over here.",
+      "id": ""
+    },
+    {
+      "line_no": 151,
+      "key": "Diag_Ray_GEN_E_545",
+      "category": "subtitle",
+      "en": "Hit him with Boson Darts!",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "Diag_Ray_GEN_E_546",
+      "category": "subtitle",
+      "en": "Soften him up with your Boson Darts!",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "Diag_Ray_GEN_E_547",
+      "category": "subtitle",
+      "en": "Pepper him with Boson Darts!",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "Diag_Ray_GEN_E_548",
+      "category": "subtitle",
+      "en": "Boson Darts should do the trick.",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "Diag_Ray_GEN_E_549",
+      "category": "subtitle",
+      "en": "Boson will loosen him up.",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "Diag_Ray_GEN_E_550",
+      "category": "subtitle",
+      "en": "Boson Darts!",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "Diag_Ray_GEN_E_069",
+      "category": "subtitle",
+      "en": "What the...!",
+      "id": ""
+    }
+  ]
+}

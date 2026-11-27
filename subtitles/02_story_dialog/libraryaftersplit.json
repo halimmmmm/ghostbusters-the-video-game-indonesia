@@ -1,0 +1,1462 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\libraryaftersplit.txt",
+  "includes": [],
+  "count": 206,
+  "entries": [
+    {
+      "line_no": 2,
+      "key": "m0d_S01_ray01",
+      "category": "ui_or_other",
+      "en": "It's incredible! A fully realized, semi-stable, covalent levitation! And we're, what-?",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "m0d_S01_EGON01",
+      "category": "ui_or_other",
+      "en": "Seventeen. And a half.",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "m0d_S01_ray02",
+      "category": "ui_or_other",
+      "en": "-Seventeen and a HALF feet underground! Inside a concrete structure!? This has never happened! Even the Guadalajaran beanfield--",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "m0d_S01_egon02",
+      "category": "ui_or_other",
+      "en": "Ray-",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "m0d_S01_librarian01",
+      "category": "ui_or_other",
+      "en": "SSSsshhhhhh!!!",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "m0d_S02_ray01",
+      "category": "ui_or_other",
+      "en": "It's her! The Grey Lady! I've been wanting to come back to bag her since '84!",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "m0d_S02_egon01",
+      "category": "ui_or_other",
+      "en": "Steady...",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "m0d_S02_ray02",
+      "category": "ui_or_other",
+      "en": "Come on! Let's cut her off!",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "m0d_S02_egon02",
+      "category": "ui_or_other",
+      "en": "You! Get a sample of that ectoplasm!",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "m0d_S03_egon01",
+      "category": "ui_or_other",
+      "en": "93...125...we're off the charts. I'll have to make new charts.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "m0d_S03_ray01",
+      "category": "ui_or_other",
+      "en": "Alright. This place is a pressure cooker. We should all stick close to-",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "m0d_S03_ray02",
+      "category": "ui_or_other",
+      "en": "Okay! That's okay! We can do it this way too! Uh, fan out. Look around. Keep in contact.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "m0d_S03_egon02",
+      "category": "ui_or_other",
+      "en": "Avoid getting murdered.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "m0d_S03_ray03",
+      "category": "ui_or_other",
+      "en": "That, too. We'll meet back up at the, eh...",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "m0d_S03_egon03",
+      "category": "ui_or_other",
+      "en": "At the end. Take samples and scans.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "m0d_S04_ray01",
+      "category": "ui_or_other",
+      "en": "Loads of ectoplasmic residue. Like the morning after a wild 'ghost party.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "m0d_S04_egon01",
+      "category": "ui_or_other",
+      "en": "I doubt that. Your Grey Lady likes it quiet. Ghost parties on the whole tend to get very loud.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "m0d_S04_egon02",
+      "category": "ui_or_other",
+      "en": "Temperature's dropping. Brace yourselves.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "m0d_S04_egon03",
+      "category": "ui_or_other",
+      "en": "What's her background, Ray?",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "m0d_S04_Ray02",
+      "category": "ui_or_other",
+      "en": "Oh, man. The Grey Lady. I've been trying to get this one for years, but she's really slippery.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "m0d_S04_ray03",
+      "category": "ui_or_other",
+      "en": "Nobody knows. A lot of librarians went missing after a boarding house fire in the 20's, but that's all I've been able to find.",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "m0d_S04_ray04",
+      "category": "ui_or_other",
+      "en": "Wow! Did you guys hear that?",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "m0d_S04_ray05",
+      "category": "ui_or_other",
+      "en": "That smell. I know that smell.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "m0d_S04_ray06",
+      "category": "ui_or_other",
+      "en": "Something is doing everything it can to keep us out of Special Collections. There must be some real nasties in there.",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "m0d_S04_egon04",
+      "category": "ui_or_other",
+      "en": "I'm in Special Collections, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "m0d_S04_egon05",
+      "category": "ui_or_other",
+      "en": "This place is so active it might as well be alive. Take all the scans and readings that you can.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "m0d_S07_Ray01",
+      "category": "ui_or_other",
+      "en": "Oh, wow. The walls. Look at the walls! They're COVERED in--*static*",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "m0d_S05_ray01",
+      "category": "ui_or_other",
+      "en": "Hey, whoa. Anybody lose a string of self-propelled books? Looks sort of like a spastic python?",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "m0d_S05_egon01",
+      "category": "ui_or_other",
+      "en": "Why?",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "m0d_S05_ray02",
+      "category": "ui_or_other",
+      "en": "Oh. It just slithered over my left foot and atae a mouse.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "m0d_S05_egon02",
+      "category": "ui_or_other",
+      "en": "Leave it alone, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "m0d_S06_ray01",
+      "category": "ui_or_other",
+      "en": "C'mere, ya little...What? Oh no! Kid, look out! It's coming your way! Run, kid!",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "m0d_S08_Egon01",
+      "category": "ui_or_other",
+      "en": "I'm at one of the microfiche readers.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "m0d_S08_Egon02",
+      "category": "ui_or_other",
+      "en": "There's an article here from 1918 about the Shandor firm designing an additional wing for the Library, in the middle of some scandal...",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "m0d_S08_Ray01",
+      "category": "ui_or_other",
+      "en": "I've never heard that. Where'd you find the article?",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "m0d_S08_Egon03",
+      "category": "ui_or_other",
+      "en": "It was already loaded when the reader turned itself on.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "m0d_S09_Ray01",
+      "category": "ui_or_other",
+      "en": "Hey. Kid. What's your 40? I'm in a dark tunnel, moving towards a beautiful bright light. Real fast, too. Hey! Something's biting at my...",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "m0d_S09_Ray02",
+      "category": "ui_or_other",
+      "en": "I KNEW it! Gimme a hand here, willya?",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "m0d_S09_Ray03",
+      "category": "ui_or_other",
+      "en": "Up high, Kid! They like to hid in thsoe dark corners!",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "m0d_S09_Ray04",
+      "category": "ui_or_other",
+      "en": "Hey, not bad. A real natural, huh?",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "m0d_S09_Ray05",
+      "category": "ui_or_other",
+      "en": "Whup! Who let this one out of its cage?",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "m0d_S09_Ray06",
+      "category": "ui_or_other",
+      "en": "Hoo, boy. A Class-IV, full-torso free-floating animator.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "m0d_S09_Ray07",
+      "category": "ui_or_other",
+      "en": "He's playing with us, too!",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "m0d_S09_Ray08",
+      "category": "ui_or_other",
+      "en": "Flash him with the ghostlight, kid!",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "m0d_S09_Ray09",
+      "category": "ui_or_other",
+      "en": "Spengler! Found the Rookie. Looks like...the 5th Avenue Sorting Room.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "m0d_S09_Egon01",
+      "category": "ui_or_other",
+      "en": "I'm near Special Collections. This entire area seems very...restless. How soon can you get here?",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "m0d_S09_Ray10",
+      "category": "ui_or_other",
+      "en": "On the way now.",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "m0d_S09_Ray11",
+      "category": "ui_or_other",
+      "en": "Sure! i'd be glad to give it a little bootsauce!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "m0d_S09_Ray12",
+      "category": "ui_or_other",
+      "en": "Easy as kicking in a steel door.",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "m0d_S09_Ray13",
+      "category": "ui_or_other",
+      "en": "Haah! And that's that.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "m0d_S10_Ray01",
+      "category": "ui_or_other",
+      "en": "Keep an eye on the twitchers: They'll really crease ya if you aren't careful.",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "m0d_S12_Ray01",
+      "category": "ui_or_other",
+      "en": "Looks like the Grey Lady makes her own reinforcements.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "m0d_S12_Ray02",
+      "category": "ui_or_other",
+      "en": "Keep your eyes open, Egon. She's upping the ante.",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "m0d_S12_Egon01",
+      "category": "ui_or_other",
+      "en": "Thanks for the warning, Ray. I'll take that under advisement.",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "m0d_S13_Ray01",
+      "category": "ui_or_other",
+      "en": "There she is...quiet, now...let's get a solid scan...",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "m0d_S13_Egon01",
+      "category": "ui_or_other",
+      "en": "I MISSED THAT, RAY. PLEASE REPEAT.",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "m0d_S13_Ray02",
+      "category": "ui_or_other",
+      "en": "Shh. She's there! Right THERE!",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "m0d_S13_Egon02",
+      "category": "ui_or_other",
+      "en": "CAN YOU CHECK YOUR TRANSMITTER! I SUSPECT IT MAY BE MALFUNCTIONING.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "m0d_S13_Ray03",
+      "category": "ui_or_other",
+      "en": "Ah, man. But look at that signal strength! We can track her to the moon if we need to.",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "m0d_S13_Egon03",
+      "category": "ui_or_other",
+      "en": "COULDN'T MAKE OUT A WORD OF THAT, RAY.",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "m0d_S14_Ray01",
+      "category": "ui_or_other",
+      "en": "See that? The door's been ectoplasmically charged. Give me a hand, here.",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "m0d_S14_Ray02",
+      "category": "ui_or_other",
+      "en": "That's it...now one...good...PULL!",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "m0d_S14_Ray03",
+      "category": "ui_or_other",
+      "en": "Okay, let's try it again.",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "m0d_S15_Ray01",
+      "category": "ui_or_other",
+      "en": "Guh. Gives you the willies, doesn't it?",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "m0d_S11_Ray01",
+      "category": "ui_or_other",
+      "en": "Hey. Whatcha find there?",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "m0d_S11_Ray02",
+      "category": "ui_or_other",
+      "en": "Yeah. Great! Let's get to a reader & check it out!",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "m0d_S15_Ray02",
+      "category": "ui_or_other",
+      "en": "Egon. The boy detective here found another microfiche!",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "m0d_S15_Egon01",
+      "category": "ui_or_other",
+      "en": "*static*",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "m0d_S15_Ray03",
+      "category": "ui_or_other",
+      "en": "Hey. Egon!",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "m0d_S15_Ray04",
+      "category": "ui_or_other",
+      "en": "We'd better get to Special Collections.",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "m0d_S16_Egon01",
+      "category": "ui_or_other",
+      "en": "shh...almost...",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "m0d_S16_Librarian01",
+      "category": "ui_or_other",
+      "en": "QUIII-ETTT!!!",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "m0d_S16_Ray01",
+      "category": "ui_or_other",
+      "en": "Oh, boy.",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "m0d_S16_Egon02",
+      "category": "ui_or_other",
+      "en": "You said it, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "m0d_S16_Ray02",
+      "category": "ui_or_other",
+      "en": "Remember how you used to think print was dead?",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "m0d_S16_Egon03",
+      "category": "ui_or_other",
+      "en": "I wish.",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "m0d_S16_Ray03",
+      "category": "ui_or_other",
+      "en": "There's the slime. Quick, before the charge fades.",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "m0d_S16_Egon04",
+      "category": "ui_or_other",
+      "en": "Everyone pick a different spot. Don't cross the-",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "m0d_S16_Ray04",
+      "category": "ui_or_other",
+      "en": "Got it, Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "m0d_S17_Ray01",
+      "category": "ui_or_other",
+      "en": "I've never been down here before...I didn't even know it existed.",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "m0d_S17_Egon01",
+      "category": "ui_or_other",
+      "en": "My grandparents used to bring us to a place like this when we were young.",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "m0d_S17_Egon02",
+      "category": "ui_or_other",
+      "en": "On Sunday afternoons. They told us it was the park.",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "m0d_S17_Egon03",
+      "category": "ui_or_other",
+      "en": "Grandfather Spengler used to tell us to go feed the pigeons. We never found any.",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "m0d_S17_Ray02",
+      "category": "ui_or_other",
+      "en": "Oh Egon. That's just...",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "m0d_S17_Ray03",
+      "category": "ui_or_other",
+      "en": "They just keep coming!",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "m0d_S17_Egon04",
+      "category": "ui_or_other",
+      "en": "Yes. There are a lot of really bad books down here.",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "m0d_S17_RAY02_01",
+      "category": "ui_or_other",
+      "en": "Egon: Ray. Is that the book?",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "m0d_S17_RAY02_02",
+      "category": "ui_or_other",
+      "en": "Ray: Oh! That�s great. She must�ve left it for us!",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "m0d_S17_EGON02_01",
+      "category": "ui_or_other",
+      "en": "Egon: I�m not convinced that that�s entirely the...",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "m0d_S17_RAY02_03",
+      "category": "ui_or_other",
+      "en": "Ray: C�mon!",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "m0d_S17_RAY02_04",
+      "category": "ui_or_other",
+      "en": "Ray: Wow. Come take a look at this!",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "m0d_S17_RAY02_05",
+      "category": "ui_or_other",
+      "en": "Ray: Wait! This might be a trap!",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "m0d_S17_EGON02_02",
+      "category": "ui_or_other",
+      "en": "Egon: That�s using your head, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "m0d_S17_Egon05",
+      "category": "ui_or_other",
+      "en": "Tch. The building's foundation and plumbing are completely substandard",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "m0d_S17_Ray04",
+      "category": "ui_or_other",
+      "en": "The 'haunted deathtrap' must've been a real popular model for the Shandor architectural firm.",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "m0d_S17_Egon06",
+      "category": "ui_or_other",
+      "en": "Nice lighting. Very moody. But it's not empty.",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "m0d_S17_Ray05",
+      "category": "ui_or_other",
+      "en": "What's she doing here? She's got no books to protect her!",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "m0d_S17_Egon07",
+      "category": "ui_or_other",
+      "en": "Maybe she was cold, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "m0d_S17_Ray06",
+      "category": "ui_or_other",
+      "en": "Can we pry it up with beams?",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "m0d_S17_Egon08",
+      "category": "ui_or_other",
+      "en": "I don't think so. She didn't touch the bars, so there's no ectoplasmic residue",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "m0d_S17_Ray07",
+      "category": "ui_or_other",
+      "en": "I left my crowbar in the car. Guess we'll have to take the long way, down.",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "m0d_S17_Ray08",
+      "category": "ui_or_other",
+      "en": "What do you think's down there?",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "m0d_S17_Egon09",
+      "category": "ui_or_other",
+      "en": "Pigeons.",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "m0d_S17_RAY07_01",
+      "category": "ui_or_other",
+      "en": "Ray: Oh. Oh, this doesn�t look good.",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "m0d_S17_EGON08_01",
+      "category": "ui_or_other",
+      "en": "Egon: On the contrary, Ray: it looks extremely bad.",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "m0d_S17_RAY08_01",
+      "category": "ui_or_other",
+      "en": "Ray: Can you imagine the energy it takes to animate something like that?",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "m0d_S17_EGON09_01",
+      "category": "ui_or_other",
+      "en": "Egon: It takes a lot. I think your Grey Lady is very unhappy with us.",
+      "id": ""
+    },
+    {
+      "line_no": 151,
+      "key": "m0d_S18_Egon01",
+      "category": "ui_or_other",
+      "en": "Wait...",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "m0d_S18_Ray01",
+      "category": "ui_or_other",
+      "en": "It makes perfect sense - if her psychokinetic energy is tied to the book. Now that we have the book, her echo must have been released. She's gone!",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "m0d_S18_Egon02",
+      "category": "ui_or_other",
+      "en": "I'm not entirely sure about that, Ray...",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "m0d_S18_Egon03",
+      "category": "ui_or_other",
+      "en": "Ray, it's still here...and it's moving...",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "m0d_S18_Ray02",
+      "category": "ui_or_other",
+      "en": "Okay. I've got a plan, but I don't think you're going to like it...",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "m0d_S18_Egon04",
+      "category": "ui_or_other",
+      "en": "Now would be a good time, Ray. We'll take anything you've got.",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "m0d_S18_Ray03",
+      "category": "ui_or_other",
+      "en": "Get her!",
+      "id": ""
+    },
+    {
+      "line_no": 158,
+      "key": "m0d_S18_Egon05",
+      "category": "ui_or_other",
+      "en": "Clear a path to her! Wrangle the objects out of the way!",
+      "id": ""
+    },
+    {
+      "line_no": 159,
+      "key": "m0d_S18_Ray04",
+      "category": "ui_or_other",
+      "en": "Uh! Almost had her! Let's try it again!",
+      "id": ""
+    },
+    {
+      "line_no": 160,
+      "key": "m0d_S18_Ray05",
+      "category": "ui_or_other",
+      "en": "You're a real beauty, aren't you?",
+      "id": ""
+    },
+    {
+      "line_no": 161,
+      "key": "m0d_S18_Egon06",
+      "category": "ui_or_other",
+      "en": "Don't cajole the ghosts, Ray. It causes trouble in the containment grid.",
+      "id": ""
+    },
+    {
+      "line_no": 162,
+      "key": "m0d_S18_Ray06",
+      "category": "ui_or_other",
+      "en": "Alright. You've got the book. I've got the babe. Egon's got...",
+      "id": ""
+    },
+    {
+      "line_no": 163,
+      "key": "m0d_S18_Egon07",
+      "category": "ui_or_other",
+      "en": "...the look",
+      "id": ""
+    },
+    {
+      "line_no": 164,
+      "key": "m0d_S18_Ray07",
+      "category": "ui_or_other",
+      "en": "Let's roll.",
+      "id": ""
+    },
+    {
+      "line_no": 165,
+      "key": "m0d_S18_Ray08",
+      "category": "ui_or_other",
+      "en": "And THAT was a long day's work!",
+      "id": ""
+    },
+    {
+      "line_no": 168,
+      "key": "m00_s04_egon01",
+      "category": "ui_or_other",
+      "en": "Egon: The spike isn't moving and it's still here, and it appears to be fairly weak. There must be some sort of residue causing the reading. Here, I've modified this flashlight with a PK Filter - it should reveal any invisible or feint PK emission.",
+      "id": ""
+    },
+    {
+      "line_no": 169,
+      "key": "m00_s04_egon03",
+      "category": "ui_or_other",
+      "en": "Egon: See, there it is. Whatever took that book went that way. Follow the path and lets see where they are hiding.",
+      "id": ""
+    },
+    {
+      "line_no": 170,
+      "key": "m00_s04_egon04",
+      "category": "ui_or_other",
+      "en": "Egon: Sometimes, you may come upon slime which you can collect. We use the slime to power our Psychokinetically Charged Proton bolts, as well as our Slime Projector.",
+      "id": ""
+    },
+    {
+      "line_no": 171,
+      "key": "m00_s04_venkman01",
+      "category": "ui_or_other",
+      "en": "Venkman: What was that?",
+      "id": ""
+    },
+    {
+      "line_no": 172,
+      "key": "m00_s04_ray01",
+      "category": "ui_or_other",
+      "en": "Ray: I think that was the old librarian! She won't chase us out of here again - get her!",
+      "id": ""
+    },
+    {
+      "line_no": 175,
+      "key": "m00_s06_ray01",
+      "category": "ui_or_other",
+      "en": "Ray: Let's move it Rook, time is wasting!",
+      "id": ""
+    },
+    {
+      "line_no": 178,
+      "key": "m00_s05_egon01",
+      "category": "ui_or_other",
+      "en": "Egon: I'm getting multiple PKE signals. There's a lot of activity down here.",
+      "id": ""
+    },
+    {
+      "line_no": 179,
+      "key": "m00_s05_ray01",
+      "category": "ui_or_other",
+      "en": "Ray: Alright, let's go - we know she is down there.",
+      "id": ""
+    },
+    {
+      "line_no": 182,
+      "key": "m00_s07_ray01",
+      "category": "ui_or_other",
+      "en": "Ray: AAAAAAAAaaaaaaaa........oof!",
+      "id": ""
+    },
+    {
+      "line_no": 183,
+      "key": "m00_s07_ray02",
+      "category": "ui_or_other",
+      "en": "Ray: Trouble!",
+      "id": ""
+    },
+    {
+      "line_no": 184,
+      "key": "m00_s07_ray03",
+      "category": "ui_or_other",
+      "en": "Ray: Great job, Kid. You're a natural...",
+      "id": ""
+    },
+    {
+      "line_no": 185,
+      "key": "m00_s07_venkman01",
+      "category": "ui_or_other",
+      "en": "Venkman: A natural disaster...",
+      "id": ""
+    },
+    {
+      "line_no": 186,
+      "key": "m00_s07_egon01",
+      "category": "ui_or_other",
+      "en": "Egon: PKE Readings are only increasing. Whoever is behind this doesn't seem particularly pleased at our progress.",
+      "id": ""
+    },
+    {
+      "line_no": 187,
+      "key": "m00_s07_venkman02",
+      "category": "ui_or_other",
+      "en": "Venkman: The Lion?",
+      "id": ""
+    },
+    {
+      "line_no": 188,
+      "key": "m00_s07_egon02",
+      "category": "ui_or_other",
+      "en": "Egon: A distinct possibility.",
+      "id": ""
+    },
+    {
+      "line_no": 189,
+      "key": "m00_s07_ray04",
+      "category": "ui_or_other",
+      "en": "Ray: Wait, Egon, where are you?",
+      "id": ""
+    },
+    {
+      "line_no": 190,
+      "key": "m00_s07_venkman03",
+      "category": "ui_or_other",
+      "en": "Venkman: We found our way down to a heating and cooling service area.",
+      "id": ""
+    },
+    {
+      "line_no": 191,
+      "key": "m00_s07_egon03",
+      "category": "ui_or_other",
+      "en": "Egon: The entire ventilation system is substandard, but not haunted. We're working our way back up into the stacks now.",
+      "id": ""
+    },
+    {
+      "line_no": 192,
+      "key": "m00_s07_ray05",
+      "category": "ui_or_other",
+      "en": "Ray: Well, me and the kid have hooked back up; we'll keep an eye for you two.",
+      "id": ""
+    },
+    {
+      "line_no": 193,
+      "key": "m00_s07_ray06",
+      "category": "ui_or_other",
+      "en": "Ray: Lets keep moving and see if we can't find that book.",
+      "id": ""
+    },
+    {
+      "line_no": 196,
+      "key": "m00_s08_egon01",
+      "category": "ui_or_other",
+      "en": "Egon:  Good, you're here. The Psychokinetic Energy in this place is spiking - I haven't seen readings like this since 1986.",
+      "id": ""
+    },
+    {
+      "line_no": 197,
+      "key": "m00_s08_ray01",
+      "category": "ui_or_other",
+      "en": "Ray: Good thing we got help then!",
+      "id": ""
+    },
+    {
+      "line_no": 200,
+      "key": "m00_s08_egon02",
+      "category": "ui_or_other",
+      "en": "Egon: It's here!",
+      "id": ""
+    },
+    {
+      "line_no": 201,
+      "key": "m00_s08_ray02",
+      "category": "ui_or_other",
+      "en": "Ray: After her! Don't lose her!",
+      "id": ""
+    },
+    {
+      "line_no": 204,
+      "key": "m00_s08_ray03",
+      "category": "ui_or_other",
+      "en": "Ray: Who...is...that...",
+      "id": ""
+    },
+    {
+      "line_no": 205,
+      "key": "m00_s08_venkman01",
+      "category": "ui_or_other",
+      "en": "Venkman: ...and I don't think they are friendly.",
+      "id": ""
+    },
+    {
+      "line_no": 208,
+      "key": "m00_s08_ray04",
+      "category": "ui_or_other",
+      "en": "Ray: Amazing! Her PKE imprint has been left behind in the cracks in this plaster.",
+      "id": ""
+    },
+    {
+      "line_no": 209,
+      "key": "m00_s08_venkman02",
+      "category": "ui_or_other",
+      "en": "Venkman: And this means what?",
+      "id": ""
+    },
+    {
+      "line_no": 210,
+      "key": "m00_s08_egon03",
+      "category": "ui_or_other",
+      "en": "Egon: The thing is pulsating with PKE",
+      "id": ""
+    },
+    {
+      "line_no": 211,
+      "key": "m00_s08_venkman03",
+      "category": "ui_or_other",
+      "en": "Venkman: Is that bad?",
+      "id": ""
+    },
+    {
+      "line_no": 212,
+      "key": "m00_s08_ray05",
+      "category": "ui_or_other",
+      "en": "Ray: Of course! The Librarian passing through it must have rubbed some of her energy off onto it, charging the ancient symbol with her power.",
+      "id": ""
+    },
+    {
+      "line_no": 213,
+      "key": "m00_s08_egon04",
+      "category": "ui_or_other",
+      "en": "Egon: According to my scans, there is some sort of corridor behind this - if we focus our proton beams on the wall, they will interact with the residual charge and blow open the passage.",
+      "id": ""
+    },
+    {
+      "line_no": 214,
+      "key": "m00_s08_venkman04",
+      "category": "ui_or_other",
+      "en": "Venkman: Wait, blow open the passage? Is that safe?",
+      "id": ""
+    },
+    {
+      "line_no": 215,
+      "key": "m00_s08_egon05",
+      "category": "ui_or_other",
+      "en": "Egon: This entire subbasement is structurally unsound - I'm surprised our beams haven't brought this whole place down...",
+      "id": ""
+    },
+    {
+      "line_no": 216,
+      "key": "m00_s08_venkman05",
+      "category": "ui_or_other",
+      "en": "Venkman: Always full of good news, eh Egon?",
+      "id": ""
+    },
+    {
+      "line_no": 217,
+      "key": "m00_s08_egon06",
+      "category": "ui_or_other",
+      "en": "Egon: ...already, any further fire shouldn't endanger us any more than our weapons' fire has thus far.",
+      "id": ""
+    },
+    {
+      "line_no": 220,
+      "key": "m00_s09_venkman01",
+      "category": "ui_or_other",
+      "en": "Venkman: I'm almost afraid to ask what that is",
+      "id": ""
+    },
+    {
+      "line_no": 221,
+      "key": "m00_s09_egon01",
+      "category": "ui_or_other",
+      "en": "Egon: Whatever it is, it's moving this way, fast!",
+      "id": ""
+    },
+    {
+      "line_no": 222,
+      "key": "m00_s09_ray01",
+      "category": "ui_or_other",
+      "en": "Ray: They're beautiful!",
+      "id": ""
+    },
+    {
+      "line_no": 223,
+      "key": "m00_s09_egon02",
+      "category": "ui_or_other",
+      "en": "Egon: The PKE spike is increasing in power, we need to keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 226,
+      "key": "m00_s10_venkman01",
+      "category": "ui_or_other",
+      "en": "Venkman: Oh...no...",
+      "id": ""
+    },
+    {
+      "line_no": 227,
+      "key": "m00_s10_egon01",
+      "category": "ui_or_other",
+      "en": "Egon: Wait...",
+      "id": ""
+    },
+    {
+      "line_no": 228,
+      "key": "m00_s10_ray01",
+      "category": "ui_or_other",
+      "en": "Ray: It makes perfect sense - if her psychokinetic energy is tied to the book.  Now that we have the book, her echo must have been released. She's gone!",
+      "id": ""
+    },
+    {
+      "line_no": 229,
+      "key": "m00_s10_venkman02",
+      "category": "ui_or_other",
+      "en": "Venkman: Are you sure Ray? I mean, are you 100% without a doubt certain?",
+      "id": ""
+    },
+    {
+      "line_no": 230,
+      "key": "m00_s10_ray02",
+      "category": "ui_or_other",
+      "en": "Without a doubt!",
+      "id": ""
+    },
+    {
+      "line_no": 231,
+      "key": "m00_s10_venkman03",
+      "category": "ui_or_other",
+      "en": "Venkman: Then let's get out of here!",
+      "id": ""
+    },
+    {
+      "line_no": 232,
+      "key": "m00_s10_egon02",
+      "category": "ui_or_other",
+      "en": "Egon: Ray, it's still here...and it's moving...",
+      "id": ""
+    },
+    {
+      "line_no": 233,
+      "key": "m00_s10_venkman04",
+      "category": "ui_or_other",
+      "en": "Venkman: Wait for it...",
+      "id": ""
+    },
+    {
+      "line_no": 234,
+      "key": "m00_s10_venkman05",
+      "category": "ui_or_other",
+      "en": "Venkman: Get her!",
+      "id": ""
+    },
+    {
+      "line_no": 236,
+      "key": "m0d_S18_EGON08",
+      "category": "ui_or_other",
+      "en": "Egon: That seems to be the case. Until those books come down, she's completely shielded",
+      "id": ""
+    },
+    {
+      "line_no": 237,
+      "key": "m0d_S18_RAY09",
+      "category": "ui_or_other",
+      "en": "Ray: It's amazing! The books are protecting her",
+      "id": ""
+    },
+    {
+      "line_no": 238,
+      "key": "m0d_S18_RAY10",
+      "category": "ui_or_other",
+      "en": "Ray: No good! She's just pulling reinforcements from the stacks!",
+      "id": ""
+    },
+    {
+      "line_no": 239,
+      "key": "m0d_S18_EGON09",
+      "category": "ui_or_other",
+      "en": "Egon: The protective books are dying off!",
+      "id": ""
+    },
+    {
+      "line_no": 240,
+      "key": "m0d_S18_RAY11",
+      "category": "ui_or_other",
+      "en": "Ray: Whatever you did kid, do it again!",
+      "id": ""
+    },
+    {
+      "line_no": 241,
+      "key": "m0d_S18_EGON10",
+      "category": "ui_or_other",
+      "en": "Egon: It's working!",
+      "id": ""
+    },
+    {
+      "line_no": 242,
+      "key": "m0d_S18_EGON11",
+      "category": "ui_or_other",
+      "en": "Egon: Douse those candles!",
+      "id": ""
+    },
+    {
+      "line_no": 243,
+      "key": "m0d_S18_RAY12",
+      "category": "ui_or_other",
+      "en": "Ray: Can somebody douse those candles?!",
+      "id": ""
+    },
+    {
+      "line_no": 244,
+      "key": "m0d_S18_LIBRARIAN01",
+      "category": "ui_or_other",
+      "en": "Librarian: No!! Not my books!!!",
+      "id": ""
+    },
+    {
+      "line_no": 248,
+      "key": "microfichePowerOnMsg",
+      "category": "ui_or_other",
+      "en": "Use microfiche machine",
+      "id": ""
+    },
+    {
+      "line_no": 249,
+      "key": "waterDrinkMsg",
+      "category": "ui_or_other",
+      "en": "Drank water. Confidence Boost.",
+      "id": ""
+    },
+    {
+      "line_no": 250,
+      "key": "usedBathroomMsg",
+      "category": "ui_or_other",
+      "en": "Used bathroom. Confidence Boost.",
+      "id": ""
+    },
+    {
+      "line_no": 251,
+      "key": "pkeFindLibrarianMsg",
+      "category": "ui_or_other",
+      "en": "Use your ghostlight to reveal the Librarian.",
+      "id": ""
+    },
+    {
+      "line_no": 252,
+      "key": "pkeFindGenteelLibrarianMsg",
+      "category": "ui_or_other",
+      "en": "FIXME: pkeFindGenteelLibrarianMsg",
+      "id": ""
+    },
+    {
+      "line_no": 253,
+      "key": "pkeScanBookwormClueMsg",
+      "category": "ui_or_other",
+      "en": "Someone's been here recently... Look for a slime trail with the Ghost Light.",
+      "id": ""
+    },
+    {
+      "line_no": 254,
+      "key": "SpiritGuideUpdateMsg",
+      "category": "ui_or_other",
+      "en": "Spirit Guide Updated",
+      "id": ""
+    },
+    {
+      "line_no": 255,
+      "key": "emptyMsg",
+      "category": "ui_or_other",
+      "en": "",
+      "id": ""
+    },
+    {
+      "line_no": 258,
+      "key": "clueBookwormText01",
+      "category": "ui_or_other",
+      "en": "Sublime artifacts to delight viewers and provide researchers \\",
+      "id": ""
+    },
+    {
+      "line_no": 261,
+      "key": "There's no doubt about it",
+      "category": "ui_or_other",
+      "en": "the collection that has arrived at the New York Public Library is one \\",
+      "id": ""
+    },
+    {
+      "line_no": 263,
+      "key": "Department of Antiquities",
+      "category": "ui_or_other",
+      "en": "via London, the collection of ancient artifacts, stone tablets, and \\",
+      "id": ""
+    },
+    {
+      "line_no": 264,
+      "key": "thought-forgotten parchments will form the foundation for our libariries new Antiquities Collection",
+      "category": "ui_or_other",
+      "en": "\\",
+      "id": ""
+    },
+    {
+      "line_no": 265,
+      "key": "headed by Doctor Eleanor Twitty",
+      "category": "ui_or_other",
+      "en": "head librarian. @@doublenewline@@ \\",
+      "id": "",
+      "macros": [
+        "@@doublenewline@@"
+      ]
+    },
+    {
+      "line_no": 266,
+      "key": "Doctor Twitty",
+      "category": "ui_or_other",
+      "en": "who has been with the library since \\",
+      "id": ""
+    },
+    {
+      "line_no": 267,
+      "key": "it opened",
+      "category": "ui_or_other",
+      "en": "has expressed great hope that the new collection will make New York the center for ancient \\",
+      "id": ""
+    },
+    {
+      "line_no": 268,
+      "key": "cultural studies",
+      "category": "ui_or_other",
+      "en": "with a focus on ancient persian and arabian cultures. The second shipment, including \\",
+      "id": ""
+    },
+    {
+      "line_no": 269,
+      "key": "many rare texts and archeolngical notes taken from sites in Palestine",
+      "category": "ui_or_other",
+      "en": "Egypt and Persia.",
+      "id": ""
+    },
+    {
+      "line_no": 270,
+      "key": "clueBookwormText02",
+      "category": "ui_or_other",
+      "en": "Librarian thought kidnapped and feared dead. Foul play suspected. @@newline@@ \\",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 272,
+      "key": "Not long ago",
+      "category": "ui_or_other",
+      "en": "this newspaper reported on Doctor Eleanor Twitty and her instrumental position in helping \\",
+      "id": ""
+    },
+    {
+      "line_no": 274,
+      "key": "help begin its new Antiquities Collection. Now",
+      "category": "ui_or_other",
+      "en": "it is our sad duty to report that Doctor Eleanor Twitty \\",
+      "id": ""
+    },
+    {
+      "line_no": 276,
+      "key": "kidnapped and is dead. Every effort has been made to find her",
+      "category": "ui_or_other",
+      "en": "including repeated room-to-room searches \\",
+      "id": ""
+    },
+    {
+      "line_no": 277,
+      "key": "of the underground library stacks where she was last seen",
+      "category": "ui_or_other",
+      "en": "but so far, she has not been found. The \\",
+      "id": ""
+    },
+    {
+      "line_no": 280,
+      "key": "clueBookwormText03",
+      "category": "ui_or_other",
+      "en": "Paranormal Experts seen running from the building. @@newline@@ \\",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 282,
+      "key": "Yesterday afternoon",
+      "category": "ui_or_other",
+      "en": "students and researchers at the main branch of the New York Public Library were able \\",
+      "id": ""
+    },
+    {
+      "line_no": 284,
+      "key": "University",
+      "category": "ui_or_other",
+      "en": "after they were called in to investigate the sighting of a 'ghost' in the lower stacks. @@doublenewline@@ \\",
+      "id": "",
+      "macros": [
+        "@@doublenewline@@"
+      ]
+    },
+    {
+      "line_no": 286,
+      "key": "seeing a ghost in the stacks",
+      "category": "ui_or_other",
+      "en": "and that it tried to attack her. The experts were unavailable for comment, \\",
+      "id": ""
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "version": 3,
+  "guid_hex": "e97173d582d8093ac6794b7f757d4aec",
+  "flags": 0,
+  "count": 4,
+  "entries": [
+    {
+      "index": 0,
+      "start_sec": 1.001,
+      "end_sec": 1.301,
+      "start_hex": "c520803f",
+      "end_hex": "2b87a63f",
+      "en": "Peter!",
+      "id": "Peter!",
+      "_orig_langs": [
+        "Peter!",
+        "Peter !",
+        "Peter!",
+        "¡Peter!",
+        "Peter!",
+        "Peter!",
+        "Peter!",
+        "Peter!",
+        "Peter!",
+        "Peter!",
+        "[Undefined text tag 'Diag_Winston_LOS_C_281']",
+        "[Undefined text tag 'Diag_Winston_LOS_C_281']",
+        "[Undefined text tag 'Diag_Winston_LOS_C_281']"
+      ]
+    },
+    {
+      "index": 1,
+      "start_sec": 1.668,
+      "end_sec": 2.402,
+      "start_hex": "0681d53f",
+      "end_hex": "5eba1940",
+      "en": "Get out of there!",
+      "id": "Keluar dari sana!",
+      "_orig_langs": [
+        "Get out of there!",
+        "Sors de là !",
+        "Esci di lì!",
+        "¡Sal de ahí!",
+        "Nichts wie raus da!",
+        "Get out of there!",
+        "Get out of there!",
+        "Ga daar weg!",
+        "Get out of there!",
+        "Get out of there!",
+        "[Undefined text tag 'Diag_Winston_LOS_C_308']",
+        "[Undefined text tag 'Diag_Winston_LOS_C_308']",
+        "[Undefined text tag 'Diag_Winston_LOS_C_308']"
+      ]
+    },
+    {
+      "index": 2,
+      "start_sec": 7.908,
+      "end_sec": 13.78,
+      "start_hex": "560efd40",
+      "end_hex": "e17a5c41",
+      "en": "How was it!? Was it cool!? What did it look like!? Did you get any samples?! Did it have multiple eyes!?",
+      "id": "Bagaimana rasanya di sana?! Keren tidak?! Seperti apa wujudnya?! Kalian sempat mengambil sampel?! Apakah matanya banyak?!",
+      "_orig_langs": [
+        "How was it!? Was it cool!? What did it look like!? Did you get any samples?! Did it have multiple eyes!?",
+        "Comment c'était ?! C'était grand ?! A quoi ça ressemblait ?! Tu as des échantillons ?! Ca avait combien d'yeux ?!",
+        "Com'è andata?! Era forte?! Che aspetto aveva?! Avete preso dei campioni?! Aveva molti occhi!?",
+        "¡¿Qué tal?! ¡¿Ha sido chulo?! ¿Cómo era? ¡¿Habéis cogido muestras?! ¡¿Tenía muchos ojos?!",
+        "Wie war es? War es cool? Wie hat es ausgesehen? Habt ihr irgendwelche Proben? Hatte es mehrere Augen!?",
+        "How was it!? Was it cool!? What did it look like!? Did you get any samples?! Did it have multiple eyes!?",
+        "How was it!? Was it cool!? What did it look like!? Did you get any samples?! Did it have multiple eyes!?",
+        "Hoe was het? Was het cool? Hoe zag het eruit? Hebben jullie monsters? Had hij meerdere ogen?",
+        "How was it!? Was it cool!? What did it look like!? Did you get any samples?! Did it have multiple eyes!?",
+        "How was it!? Was it cool!? What did it look like!? Did you get any samples?! Did it have multiple eyes!?",
+        "[Undefined text tag 'Diag_Ray_LOS_F_149_a']",
+        "[Undefined text tag 'Diag_Ray_LOS_F_149_a']",
+        "[Undefined text tag 'Diag_Ray_LOS_F_149_a']"
+      ]
+    },
+    {
+      "index": 3,
+      "start_sec": 16.483,
+      "end_sec": 17.017,
+      "start_hex": "2fdd8341",
+      "end_hex": "d1228841",
+      "en": "SHUT UP!",
+      "id": "DIAM!",
+      "_orig_langs": [
+        "SHUT UP!",
+        "La ferme !",
+        "STA ZITTO!",
+        "¡CALLA!",
+        "SCHNAUZE!",
+        "SHUT UP!",
+        "SHUT UP!",
+        "Kop dicht!",
+        "SHUT UP!",
+        "SHUT UP!",
+        "SHUT UP!",
+        "SHUT UP!",
+        "SHUT UP!"
+      ]
+    }
+  ],
+  "source_pod": "COMMON.POD",
+  "internal_path": "data\\subtitle\\gb09.subb"
+}

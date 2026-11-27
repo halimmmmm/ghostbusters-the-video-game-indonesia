@@ -1,0 +1,2421 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\handbook.txt",
+  "includes": [],
+  "count": 311,
+  "entries": [
+    {
+      "line_no": 3,
+      "key": "HBNavigateMsg",
+      "category": "ui_or_other",
+      "en": "Navigate",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "HBSelectMsg",
+      "category": "ui_or_other",
+      "en": "Select",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "HBOKMsg",
+      "category": "ui_or_other",
+      "en": "OK",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "HBBackMsg",
+      "category": "ui_or_other",
+      "en": "Back",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "HBExitMsg",
+      "category": "ui_or_other",
+      "en": "Exit",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "HBScrollMsg",
+      "category": "ui_or_other",
+      "en": "Scroll",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "HBAdjustMsg",
+      "category": "ui_or_other",
+      "en": "Adjust",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "HBSaveMsg",
+      "category": "ui_or_other",
+      "en": "Save",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "HBTabLeftMsg",
+      "category": "ui_or_other",
+      "en": "Tab Left",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "HBTabRightMsg",
+      "category": "ui_or_other",
+      "en": "Tab Right",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "HBTabMsg",
+      "category": "ui_or_other",
+      "en": "Tab",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "HBDeleteMsg",
+      "category": "ui_or_other",
+      "en": "Delete",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "HBPurchaseMsg",
+      "category": "ui_or_other",
+      "en": "Purchase",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "HBDefaultsMsg",
+      "category": "ui_or_other",
+      "en": "Defaults",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "HBObjectivesMsg",
+      "category": "ui_or_other",
+      "en": "Objectives",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "HBOptionsMsg",
+      "category": "ui_or_other",
+      "en": "Options",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "HBUpgradesMsg",
+      "category": "ui_or_other",
+      "en": "Upgrades",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "HBRecordsMsg",
+      "category": "ui_or_other",
+      "en": "Statistics",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "HBArtifactsMsg",
+      "category": "ui_or_other",
+      "en": "Artifacts",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "HBTrainingMsg",
+      "category": "ui_or_other",
+      "en": "Training",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "HBTobinsSpiritGuideMsg",
+      "category": "ui_or_other",
+      "en": "Tobin's Spirit Guide",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "HBGamePausedMsg",
+      "category": "ui_or_other",
+      "en": "Game Paused",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "HBResumeMsg",
+      "category": "ui_or_other",
+      "en": "Resume Game",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "HBSettingsMsg",
+      "category": "ui_or_other",
+      "en": "Settings",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "HBGameplayMsg",
+      "category": "ui_or_other",
+      "en": "Gameplay",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "HBControlsMsg",
+      "category": "ui_or_other",
+      "en": "Controls",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "HBGraphicsAndAudioMsg",
+      "category": "ui_or_other",
+      "en": "Audio / Video",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "HBMappingMsg",
+      "category": "ui_or_other",
+      "en": "Control Mapping",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "HBLayoutMsg",
+      "category": "ui_or_other",
+      "en": "Controller Layout",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "HBXBox360LayoutMsg",
+      "category": "ui_or_other",
+      "en": "Xbox 360 Controller",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "HBChangeStorageDeviceMsg",
+      "category": "ui_or_other",
+      "en": "Change Storage Device",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "HBSaveGameMsg",
+      "category": "ui_or_other",
+      "en": "Save Game",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "HBLoadGameMsg",
+      "category": "ui_or_other",
+      "en": "Load Game",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "HBMainMenuMsg",
+      "category": "ui_or_other",
+      "en": "Quit to Main Menu",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "HBControlMapperMsg",
+      "category": "ui_or_other",
+      "en": "Map Controls",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "HBStatisticsMsg",
+      "category": "ui_or_other",
+      "en": "Statistics",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "HBEquipmentMsg",
+      "category": "ui_or_other",
+      "en": "Equipment",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "HBTutorialsMsg",
+      "category": "tutorial",
+      "en": "Training",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "HBCareerOverviewMsg",
+      "category": "ui_or_other",
+      "en": "Career Overview",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "HBFinancialRecordsMsg",
+      "category": "ui_or_other",
+      "en": "Financial Records",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "HBMedicalRecordsMsg",
+      "category": "ui_or_other",
+      "en": "Medical Records",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "HBCombatPerformanceMsg",
+      "category": "ui_or_other",
+      "en": "Combat Performance",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "HBMoneyEarnedMsg",
+      "category": "ui_or_other",
+      "en": "Money Earned",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "HBDamageBillsMsg",
+      "category": "ui_or_other",
+      "en": "Damage Claim",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "HBWeaponsMsg",
+      "category": "ui_or_other",
+      "en": "Equipment",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "HBTrappingMsg",
+      "category": "ui_or_other",
+      "en": "Trapping",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "HBMissionsMsg",
+      "category": "ui_or_other",
+      "en": "Missions",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "HBWeaponUpgradsMsg",
+      "category": "ui_or_other",
+      "en": "Equipment",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "HBProtonEquipmentMsg",
+      "category": "ui_or_other",
+      "en": "Proton Equipment",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "HBDarkMatterMsg",
+      "category": "ui_or_other",
+      "en": "Dark Matter",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "HBSlimerBlowerMsg",
+      "category": "ui_or_other",
+      "en": "Slimer Blower",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "HBNeutrinoColliderMsg",
+      "category": "ui_or_other",
+      "en": "Neutrino Collider",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "HBPlasmaDistributionMsg",
+      "category": "ui_or_other",
+      "en": "Plasm Distribution",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "HBCompositeParticleMsg",
+      "category": "ui_or_other",
+      "en": "Composite Particle Systems",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "HBMuonTrapMsg",
+      "category": "ui_or_other",
+      "en": "Muon Trap",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "HBOtherMsg",
+      "category": "ui_or_other",
+      "en": "Other Equipment",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "HBConfirmMsg",
+      "category": "ui_or_other",
+      "en": "Confirm",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "HBCancelMsg",
+      "category": "ui_or_other",
+      "en": "Cancel",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "HBOwnedMsg",
+      "category": "ui_or_other",
+      "en": "Owned",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "HBUnknownMsg",
+      "category": "ui_or_other",
+      "en": "Unknown",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "HBTypeMsg",
+      "category": "ui_or_other",
+      "en": "Type",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "HBProjectedUpgradeMsg",
+      "category": "ui_or_other",
+      "en": "Projected Upgrade Costs:",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "HBCurrentFundsMsg",
+      "category": "ui_or_other",
+      "en": "Current Funds",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "HBUpgradeCostsMsg",
+      "category": "ui_or_other",
+      "en": "Upgrade Costs",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "HBFundsAfterUpgradeMsg",
+      "category": "ui_or_other",
+      "en": "Funds After Upgrade",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "HBConfirmUpgradeMsg",
+      "category": "ui_or_other",
+      "en": "Are you sure you want to upgrade?",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "HBPressToPurchase",
+      "category": "ui_or_other",
+      "en": "Press @@okButtonName@@ to purchase",
+      "id": "",
+      "macros": [
+        "@@okButtonName@@"
+      ]
+    },
+    {
+      "line_no": 82,
+      "key": "HBChangedDifficultyMsg",
+      "category": "ui_or_other",
+      "en": "For this playthrough, changing difficulty will disqualify you from earning:",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "HBChangedDifficultyYesMsg",
+      "category": "ui_or_other",
+      "en": "Yes, Change Difficulty",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "HBChangedDifficultyNoMsg",
+      "category": "ui_or_other",
+      "en": "Do Not Change Difficulty",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "HBYesMsg",
+      "category": "ui_or_other",
+      "en": "Yes",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "HBNoMsg",
+      "category": "ui_or_other",
+      "en": "No",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "HBInsufficientFundsMsg",
+      "category": "ui_or_other",
+      "en": "Insufficient Funds",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "HBPurchasedMsg",
+      "category": "ui_or_other",
+      "en": "Purchased",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "HBFundsMsg",
+      "category": "ui_or_other",
+      "en": "Funds:",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "HBCreateNewSave",
+      "category": "ui_or_other",
+      "en": "Are you sure you want to create a new save file?",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "HBCreateOverwriteSave",
+      "category": "ui_or_other",
+      "en": "Are you sure you want to overwrite?",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "HBQuestionMark",
+      "category": "ui_or_other",
+      "en": "?",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "HBLoadGame",
+      "category": "ui_or_other",
+      "en": "Are you sure you want to load a new game?  Your current game will be lost!",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "HBGameSavedMsg",
+      "category": "ui_or_other",
+      "en": "Game was successfully saved@@newline@@ @@newline@@@@OkButtonName@@ Ok",
+      "id": "",
+      "macros": [
+        "@@newline@@",
+        "@@newline@@",
+        "@@OkButtonName@@"
+      ]
+    },
+    {
+      "line_no": 95,
+      "key": "HBDeleteSaveGameMsg",
+      "category": "ui_or_other",
+      "en": "Are you sure you want to delete this game?",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "HBBackToMainMenuMsg",
+      "category": "ui_or_other",
+      "en": "Return to Main Menu?@@newline@@All unsaved progress will be lost!",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 97,
+      "key": "HBBackToMainMenuNoSaveMsg",
+      "category": "ui_or_other",
+      "en": "Return to Main Menu?",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "HBRestoreDefaultControlsMsg",
+      "category": "ui_or_other",
+      "en": "Restore defaults?",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "HBCreateNewFile",
+      "category": "ui_or_other",
+      "en": "Create New File",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "HBCheckpointConfirmMsg",
+      "category": "ui_or_other",
+      "en": "Are you sure you want to restart from the last checkpoint?@@newline@@All unsaved progress will be lost!",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 105,
+      "key": "HBRestartFromCheckpointMsg",
+      "category": "ui_or_other",
+      "en": "Reload Checkpoint",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "HBRestartLevelConfirmMsg",
+      "category": "ui_or_other",
+      "en": "Are you sure you want to restart the level?",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "HBRestartLevelMsg",
+      "category": "ui_or_other",
+      "en": "Restart Level",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "HBCategoryMsg",
+      "category": "ui_or_other",
+      "en": "Category",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "HBEncounteredMsg",
+      "category": "ui_or_other",
+      "en": "Scanned",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "HBCapturedMsg",
+      "category": "ui_or_other",
+      "en": "Captured",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "HBKilledMsg",
+      "category": "ui_or_other",
+      "en": "Killed:",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "HBKnownBehaviorsMsg",
+      "category": "ui_or_other",
+      "en": "Behaviors",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "HBNoSpiritPagesMsg",
+      "category": "ui_or_other",
+      "en": "No spirit pages have been unlocked",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "HBNoEnvironmentPagesMsg",
+      "category": "ui_or_other",
+      "en": "No Cursed Artifact pages have been unlocked",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "HBNoEquipmentAvailableMsg",
+      "category": "ui_or_other",
+      "en": "No equipment is currently available",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "HBNoUpgradesAvailableMsg",
+      "category": "ui_or_other",
+      "en": "No upgrades are currently available",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "HBControlsMsg",
+      "category": "ui_or_other",
+      "en": "Controls",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "HBUpgradeSynopsisMsg",
+      "category": "ui_or_other",
+      "en": "Upgrade Effect",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "HBPriceMsg",
+      "category": "ui_or_other",
+      "en": "Price",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "HBLevelMsg",
+      "category": "ui_or_other",
+      "en": "Level",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "HBDazedDurationMsg",
+      "category": "ui_or_other",
+      "en": "Dazed Duration",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "HBTrapResistanceMsg",
+      "category": "ui_or_other",
+      "en": "Trap Resistance",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "HBStatTotal",
+      "category": "ui_or_other",
+      "en": "(Total)",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "HBStatFirehouse",
+      "category": "ui_or_other",
+      "en": "Firehouse",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "HBStatHotel",
+      "category": "ui_or_other",
+      "en": "Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "HBStatTimesSquare",
+      "category": "ui_or_other",
+      "en": "Times Square",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "HBStatLibrary",
+      "category": "ui_or_other",
+      "en": "Public Library",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "HBStatMuseum",
+      "category": "ui_or_other",
+      "en": "History Museum",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "HBStatHotel2",
+      "category": "ui_or_other",
+      "en": "Return to Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "HBStatIsland",
+      "category": "ui_or_other",
+      "en": "Lost Island",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "HBStatCemetery",
+      "category": "ui_or_other",
+      "en": "Central Park Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "HBStatCareerPlayTimeDays",
+      "category": "ui_or_other",
+      "en": "%d days, %d hours, %d minutes",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "HBStatCareerPlayTimeHours",
+      "category": "ui_or_other",
+      "en": "%d hours, %d minutes",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "HBStatCareerPlayTimeMinutes",
+      "category": "ui_or_other",
+      "en": "%d minutes",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "HBStatTotalKills",
+      "category": "ui_or_other",
+      "en": "Total Eliminations",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "blaststream_b1_name",
+      "category": "ui_or_other",
+      "en": "Proton Pack Neutrona Wand",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "blaststream_b1_category",
+      "category": "ui_or_other",
+      "en": "Proton",
+      "id": ""
+    },
+    {
+      "line_no": 158,
+      "key": "blaststream_b1_desc",
+      "category": "ui_or_other",
+      "en": "An unlicensed nuclear accelerator on your back that functions by concentrating protons through the Neutrona Wand; your main tool against negatively charged ectoplasmic entities.",
+      "id": ""
+    },
+    {
+      "line_no": 161,
+      "key": "blaststream_b2_name",
+      "category": "ui_or_other",
+      "en": "Blast Stream",
+      "id": ""
+    },
+    {
+      "line_no": 162,
+      "key": "blaststream_b2_category",
+      "category": "ui_or_other",
+      "en": "Proton",
+      "id": ""
+    },
+    {
+      "line_no": 163,
+      "key": "blaststream_b2_desc",
+      "category": "ui_or_other",
+      "en": "Using the Proton Pack's particle accelerator, the Neutrona Wand releases a concentrated stream of protons that fluctuates as it reaches its target. The fluctuations of the Blast Stream tend to cause extensive property damage.",
+      "id": ""
+    },
+    {
+      "line_no": 164,
+      "key": "blaststream_b2_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipUpButtonName@@, @@ItemMode1ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipUpButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 167,
+      "key": "blaststream_u1_name",
+      "category": "ui_or_other",
+      "en": "Blast Stream Focusing",
+      "id": ""
+    },
+    {
+      "line_no": 168,
+      "key": "blaststream_u1_category",
+      "category": "ui_or_other",
+      "en": "Proton",
+      "id": ""
+    },
+    {
+      "line_no": 169,
+      "key": "blaststream_u1_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipUpButtonName@@, @@ItemMode1ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipUpButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 170,
+      "key": "blaststream_u1_upgrade1",
+      "category": "ui_or_other",
+      "en": "Reduces Beam Wandering",
+      "id": ""
+    },
+    {
+      "line_no": 171,
+      "key": "blaststream_u1_desc",
+      "category": "ui_or_other",
+      "en": "Utilizing a series of charged nucleon jackets, the Blast Stream Focuser increases the proton stream's stability, greatly reducing the amount of beam perturbation or 'wander'.",
+      "id": ""
+    },
+    {
+      "line_no": 174,
+      "key": "blaststream_u2_name",
+      "category": "ui_or_other",
+      "en": "Blast Stream Recoil Decrease",
+      "id": ""
+    },
+    {
+      "line_no": 175,
+      "key": "blaststream_u2_category",
+      "category": "ui_or_other",
+      "en": "Proton",
+      "id": ""
+    },
+    {
+      "line_no": 176,
+      "key": "blaststream_u2_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipUpButtonName@@, @@ItemMode1ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipUpButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 177,
+      "key": "blaststream_u2_upgrade1",
+      "category": "ui_or_other",
+      "en": "Removes Movement Restrictions",
+      "id": ""
+    },
+    {
+      "line_no": 178,
+      "key": "blaststream_u2_desc",
+      "category": "ui_or_other",
+      "en": "Increasing the pack's number of nucleon jackets as well as adding a second proton buffer reduces the Proton Stream's negative energy kick back allowing the user to move more quickly while firing his weapons. Note: Smoking emitter coils are considered normal and should not cause undue concern.",
+      "id": ""
+    },
+    {
+      "line_no": 181,
+      "key": "boson_b1_name",
+      "category": "ui_or_other",
+      "en": "Boson Dart",
+      "id": ""
+    },
+    {
+      "line_no": 182,
+      "key": "boson_b1_category",
+      "category": "ui_or_other",
+      "en": "Proton",
+      "id": ""
+    },
+    {
+      "line_no": 183,
+      "key": "boson_b1_desc",
+      "category": "ui_or_other",
+      "en": "Boson Darts are super de-polarized bursts of extremely volatile, but very effective, boson particles. Boson particles quickly overheat the Proton pack so sparse usage is recommended. Accidental Neutrona Wand blockage could vaporize the surrounding 3 square miles.",
+      "id": ""
+    },
+    {
+      "line_no": 184,
+      "key": "boson_b1_control1",
+      "category": "ui_or_other",
+      "en": "@@ItemMode2ButtonName@@ while firing Blast Stream",
+      "id": "",
+      "macros": [
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 187,
+      "key": "boson_u1_name",
+      "category": "ui_or_other",
+      "en": "Boson Dart Supercharge",
+      "id": ""
+    },
+    {
+      "line_no": 188,
+      "key": "boson_u1_category",
+      "category": "ui_or_other",
+      "en": "Proton",
+      "id": ""
+    },
+    {
+      "line_no": 189,
+      "key": "boson_u1_control1",
+      "category": "ui_or_other",
+      "en": "@@ItemMode2ButtonName@@ while firing Blast Stream",
+      "id": "",
+      "macros": [
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 190,
+      "key": "boson_u1_upgrade1",
+      "category": "ui_or_other",
+      "en": "Heat Cost Reduction and Damage Increase",
+      "id": ""
+    },
+    {
+      "line_no": 191,
+      "key": "boson_u1_desc",
+      "category": "ui_or_other",
+      "en": "It has been discovered that the addition of a fermion absorption ring to the Proton Pack's Neutrona Wand substantially reduces boson particle overheating allowing more Boson Darts to be fired before causing pack shutdown. Boson Dart impact damage is also increased. Also, accidental Neutrona Wand blockage vaporization damage is reduced to only 1 mile!",
+      "id": ""
+    },
+    {
+      "line_no": 194,
+      "key": "boson_u2_name",
+      "category": "ui_or_other",
+      "en": "Boson Damage Immunity",
+      "id": ""
+    },
+    {
+      "line_no": 195,
+      "key": "boson_u2_category",
+      "category": "ui_or_other",
+      "en": "Proton",
+      "id": ""
+    },
+    {
+      "line_no": 196,
+      "key": "boson_u2_control1",
+      "category": "ui_or_other",
+      "en": "@@ItemMode2ButtonName@@ while firing Blast Stream",
+      "id": "",
+      "macros": [
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 197,
+      "key": "boson_u2_upgrade1",
+      "category": "ui_or_other",
+      "en": "User Damage Reduction",
+      "id": ""
+    },
+    {
+      "line_no": 198,
+      "key": "boson_u2_desc",
+      "category": "ui_or_other",
+      "en": "In addition to the installation of a secondary fermion absorption ring, extensive modifications to the Boson emitter's integer field have led to the absorption of close range boson particles. This dramatically reduces the amount of damage taken by point-blank and close proximity Boson Dart impacts. Please note that these Z-based modifications in no way compromise the dart's Bose-Einstein statistics!",
+      "id": ""
+    },
+    {
+      "line_no": 201,
+      "key": "capstream_b1_name",
+      "category": "ui_or_other",
+      "en": "Capture Stream",
+      "id": ""
+    },
+    {
+      "line_no": 202,
+      "key": "capstream_b1_category",
+      "category": "ui_or_other",
+      "en": "Proton",
+      "id": ""
+    },
+    {
+      "line_no": 203,
+      "key": "capstream_b1_desc",
+      "category": "ui_or_other",
+      "en": "The Capture Stream allows for the containment of ghosts. The Capture Stream can be used to contain Ghosts over a trap and to manipulate ethereal objects away from specters. Once contained in a Capture Stream, ghosts can be thrown against walls causing damage or even complete neutronization.",
+      "id": ""
+    },
+    {
+      "line_no": 204,
+      "key": "capstream_b1_control1",
+      "category": "ui_or_other",
+      "en": "@@DeployCaptBeamButtonName@@ while firing Blast Stream, Automatic for dazed ghosts",
+      "id": "",
+      "macros": [
+        "@@DeployCaptBeamButtonName@@"
+      ]
+    },
+    {
+      "line_no": 207,
+      "key": "slimeblow_b1_name",
+      "category": "ui_or_other",
+      "en": "Slime Blower",
+      "id": ""
+    },
+    {
+      "line_no": 208,
+      "key": "slimeblow_b1_category",
+      "category": "ui_or_other",
+      "en": "PDS",
+      "id": ""
+    },
+    {
+      "line_no": 209,
+      "key": "slimeblow_b1_desc",
+      "category": "ui_or_other",
+      "en": "The Plasm Distribution System is an integration of the Proton Pack that uses a self-regulating strain of ectoplasm to impair entities, neutralize caustic black slime, and reveal otherwise invisible structures that reside on the ethereal plane.",
+      "id": ""
+    },
+    {
+      "line_no": 210,
+      "key": "slimeblow_b1_control1",
+      "category": "ui_or_other",
+      "en": "Automatic for wounded ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 213,
+      "key": "slimeblow_u1_name",
+      "category": "ui_or_other",
+      "en": "Slime Blower Force Increase",
+      "id": ""
+    },
+    {
+      "line_no": 214,
+      "key": "slimeblow_u1_category",
+      "category": "ui_or_other",
+      "en": "PDS",
+      "id": ""
+    },
+    {
+      "line_no": 215,
+      "key": "slimeblow_u1_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipDownButtonName@@, @@ItemMode1ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipDownButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 216,
+      "key": "slimeblow_u1_upgrade1",
+      "category": "ui_or_other",
+      "en": "Range and Damage Increases",
+      "id": ""
+    },
+    {
+      "line_no": 217,
+      "key": "slimeblow_u1_desc",
+      "category": "ui_or_other",
+      "en": "Channeling a low-level stream from the pack's proton emitters directly into the Plasm Containment Vessel has nearly tripled the ectoplasm's replication rate providing the Slime Blower with a range and damage increase. Take note that the impressive amount of pressure exerted by this super-agitated ectoplasm will most likely not result in a Plasm Tank rupture.",
+      "id": ""
+    },
+    {
+      "line_no": 220,
+      "key": "slimeblow_u2_name",
+      "category": "ui_or_other",
+      "en": "Reduced Slime Consumption",
+      "id": ""
+    },
+    {
+      "line_no": 221,
+      "key": "slimeblow_u2_category",
+      "category": "ui_or_other",
+      "en": "PDS",
+      "id": ""
+    },
+    {
+      "line_no": 222,
+      "key": "slimeblow_u2_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipDownButtonName@@, @@ItemMode1ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipDownButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 223,
+      "key": "slimeblow_u2_upgrade1",
+      "category": "ui_or_other",
+      "en": "Reduced Slime Consumption per Shot",
+      "id": ""
+    },
+    {
+      "line_no": 224,
+      "key": "slimeblow_u2_desc",
+      "category": "ui_or_other",
+      "en": "A more energetic ectoplasm growth medium has been developed. Initially discovered among Dr. Spengler's collection of spores, molds and fungus, the addition of this growth medium to the Proton Pack's plasm tank causes the ectoplasm to replicate more vigorously which greatly increases the slime's replication rate. This allows the Slime Blower to be fired for longer periods before emptying the tank and forcing a shutdown until ectoplasm again replicates to usable levels. It has been reported that this new growth medium does, on rare occasions, restore some of the slime's previous 'emotive' characteristics so it is highly encouraged to put the Slime Blower away when entering areas where punk, heavy metal or hip hop music is being played very loudly.",
+      "id": ""
+    },
+    {
+      "line_no": 227,
+      "key": "slimetether_b1_name",
+      "category": "ui_or_other",
+      "en": "Slime Tether",
+      "id": ""
+    },
+    {
+      "line_no": 228,
+      "key": "slimetether_b1_category",
+      "category": "ui_or_other",
+      "en": "PDS",
+      "id": ""
+    },
+    {
+      "line_no": 229,
+      "key": "slimetether_b1_desc",
+      "category": "ui_or_other",
+      "en": "Once your Neutrona Wand is equipped for Traction-Levitation, the Slime Tether allows for the discharge of plasmic slime strands between two points. These plasmic strands contract and pull on whatever is on the two ends. The Slime Tether works great for moving heavy objects and even making webs.",
+      "id": ""
+    },
+    {
+      "line_no": 230,
+      "key": "slimetether_b1_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipDownButtonName@@ to Select Slime Blower, @@ItemMode2ButtonName@@ to enter Tether Mode, @@ItemMode1ButtonName@@ to launch tether anchor points.",
+      "id": "",
+      "macros": [
+        "@@EquipDownButtonName@@",
+        "@@ItemMode2ButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 233,
+      "key": "slimetether_u1_name",
+      "category": "ui_or_other",
+      "en": "Slime Tether Duration Boost",
+      "id": ""
+    },
+    {
+      "line_no": 234,
+      "key": "slimetether_u1_category",
+      "category": "ui_or_other",
+      "en": "PDS",
+      "id": ""
+    },
+    {
+      "line_no": 235,
+      "key": "slimetether_u1_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipDownButtonName@@, @@ItemMode2ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipDownButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 236,
+      "key": "slimetether_u1_upgrade1",
+      "category": "ui_or_other",
+      "en": "Creates Longer Lasting Slime Tethers",
+      "id": ""
+    },
+    {
+      "line_no": 237,
+      "key": "slimetether_u1_desc",
+      "category": "ui_or_other",
+      "en": "Increasing the rotation speed of the Slime Tether's emitter 'spinnerets' substantially increases ectoplasm strand cohesion which results in longer lasting slime tethers. It should be noted that on rare occasions a mini-strand launched by a spinneret misfire has been known to suddenly (and inopportunely) tether a Ghostbuster's legs together. Stride accordingly.",
+      "id": ""
+    },
+    {
+      "line_no": 240,
+      "key": "slimetether_u2_name",
+      "category": "ui_or_other",
+      "en": "Slime Tether Cost Reduction",
+      "id": ""
+    },
+    {
+      "line_no": 241,
+      "key": "slimetether_u2_category",
+      "category": "ui_or_other",
+      "en": "PDS",
+      "id": ""
+    },
+    {
+      "line_no": 242,
+      "key": "slimetether_u2_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipDownButtonName@@, @@ItemMode2ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipDownButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 243,
+      "key": "slimetether_u2_upgrade1",
+      "category": "ui_or_other",
+      "en": "Tether Slime Cost Reduction",
+      "id": ""
+    },
+    {
+      "line_no": 244,
+      "key": "slimetether_u2_desc",
+      "category": "ui_or_other",
+      "en": "It has been discovered that flash heating ectoplasm immediately before it enters the Slime Tether's compression chamber results in a tether strand that requires fewer ectoplasm linkages. This reduces the amount of slime needed for each tether allowing the user to fire more slime tethers before a pack shutdown is triggered. It has also been reported that this flash heating substantially improves a tether strand's taste, though it is suggested you don't attempt to verify this for yourself.",
+      "id": ""
+    },
+    {
+      "line_no": 247,
+      "key": "shockblast_b1_name",
+      "category": "ui_or_other",
+      "en": "Shock Blast",
+      "id": ""
+    },
+    {
+      "line_no": 248,
+      "key": "shockblast_b1_category",
+      "category": "ui_or_other",
+      "en": "Dark Matter",
+      "id": ""
+    },
+    {
+      "line_no": 249,
+      "key": "shockblast_b1_desc",
+      "category": "ui_or_other",
+      "en": "The Shock Blast expels a conical pattern of stripped dark matter particles that diffuse quickly in atmosphere. It is very powerful at close range but less accurate and less potent the further you are from your target. It works well on inbound ghosts and vapor swarms or near-proximity entities.",
+      "id": ""
+    },
+    {
+      "line_no": 250,
+      "key": "shockblast_b1_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipLeftButtonName@@, @@ItemMode1ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipLeftButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 253,
+      "key": "shockblast_u1_name",
+      "category": "ui_or_other",
+      "en": "Shock Blast Rate Increase",
+      "id": ""
+    },
+    {
+      "line_no": 254,
+      "key": "shockblast_u1_category",
+      "category": "ui_or_other",
+      "en": "Dark Matter",
+      "id": ""
+    },
+    {
+      "line_no": 255,
+      "key": "shockblast_u1_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipLeftButtonName@@, @@ItemMode1ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipLeftButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 256,
+      "key": "shockblast_u1_upgrade1",
+      "category": "ui_or_other",
+      "en": "Rate of Fire Increase",
+      "id": ""
+    },
+    {
+      "line_no": 257,
+      "key": "shockblast_u1_desc",
+      "category": "ui_or_other",
+      "en": "Experimenting with the Shock Blast's baryon condenser ring has resulted in a substantial increase in the recharge rate of dark matter particles without a corresponding heating rate increase. This results in a dramatic increase in the Shock Blast's rate of fire. Condenser ring leakage has been known to affect the wearer's neuro-electric state resulting in an elevated intemperance and an increase in general wantonness. User discretion is advised.",
+      "id": ""
+    },
+    {
+      "line_no": 260,
+      "key": "shockblast_u2_name",
+      "category": "ui_or_other",
+      "en": "Shock Blast Heat Reduction",
+      "id": ""
+    },
+    {
+      "line_no": 261,
+      "key": "shockblast_u2_category",
+      "category": "ui_or_other",
+      "en": "DarkMatter",
+      "id": ""
+    },
+    {
+      "line_no": 262,
+      "key": "shockblast_u2_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipLeftButtonName@@, @@ItemMode1ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipLeftButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 263,
+      "key": "shockblast_u2_upgrade1",
+      "category": "ui_or_other",
+      "en": "Reduces Shock Blast Heat Cost",
+      "id": ""
+    },
+    {
+      "line_no": 264,
+      "key": "shockblast_u2_desc",
+      "category": "ui_or_other",
+      "en": "It has been found that adding a positive graviton filter to the Shock Blast's condenser ring decreases the heat cost for each generated pulse of high density, stripped dark matter particles. This reduces the heating cost of each blast allowing the device to be fired more before risking overheating. Because the glare from the graviton filter's vent array can cause temporary blindness, please refrain from looking directly down into the Neutrona Wand when a blast is triggered.",
+      "id": ""
+    },
+    {
+      "line_no": 267,
+      "key": "stasis_b1_name",
+      "category": "ui_or_other",
+      "en": "Stasis Stream",
+      "id": ""
+    },
+    {
+      "line_no": 268,
+      "key": "stasis_b1_category",
+      "category": "ui_or_other",
+      "en": "DarkMatter",
+      "id": ""
+    },
+    {
+      "line_no": 269,
+      "key": "stasis_b1_desc",
+      "category": "ui_or_other",
+      "en": "The Stasis Stream emits a high capacity stream of order-reversing particles that hypobond to extoplasmic matter, effectively immobilizing ghosts. The Stasis Stream has nothing to do with cold, but the end result is similar.",
+      "id": ""
+    },
+    {
+      "line_no": 270,
+      "key": "stasis_b1_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipLeftButtonName@@, @@ItemMode2ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipLeftButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 273,
+      "key": "stasis_u1_name",
+      "category": "ui_or_other",
+      "en": "Stasis Stream Amplifier",
+      "id": ""
+    },
+    {
+      "line_no": 274,
+      "key": "stasis_u1_category",
+      "category": "ui_or_other",
+      "en": "DarkMatter",
+      "id": ""
+    },
+    {
+      "line_no": 275,
+      "key": "stasis_u1_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipLeftButtonName@@, @@ItemMode2ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipLeftButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 276,
+      "key": "stasis_u1_upgrade1",
+      "category": "ui_or_other",
+      "en": "Immobilization Rate Increase",
+      "id": ""
+    },
+    {
+      "line_no": 277,
+      "key": "stasis_u1_desc",
+      "category": "ui_or_other",
+      "en": "Oscillating the Stasis Stream's particle flow at precisely 3.14159 GHz has substantially amplified the order-reversing particles' hypobonding capacity leading to an increased enemy immobilization speed. To pre-answer a commonly asked question: Being exposed to these order-reversing particles affects the user's gender in no discernable way.",
+      "id": ""
+    },
+    {
+      "line_no": 280,
+      "key": "stasis_u2_name",
+      "category": "ui_or_other",
+      "en": "Stasis Stream Heat Reduction",
+      "id": ""
+    },
+    {
+      "line_no": 281,
+      "key": "stasis_u2_category",
+      "category": "ui_or_other",
+      "en": "DarkMatter",
+      "id": ""
+    },
+    {
+      "line_no": 282,
+      "key": "stasis_u2_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipLeftButtonName@@, @@ItemMode2ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipLeftButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 283,
+      "key": "stasis_u2_upgrade1",
+      "category": "ui_or_other",
+      "en": "Reduces Stasis Stream Heat Cost",
+      "id": ""
+    },
+    {
+      "line_no": 284,
+      "key": "stasis_u2_desc",
+      "category": "ui_or_other",
+      "en": "Adding a secondary particle inhibitor to the device's accumulator core decreases the Stasis Stream's heat accumulation rate allowing the device to be fired for much longer periods before risking an automatic overheating shutdown. Please note that O-R particle back flow can result in numb fingers and hands. Also, avoid undue wand contact or risk experiencing fleeting feelings of ennui, angst and boredom-laced paranoia.",
+      "id": ""
+    },
+    {
+      "line_no": 287,
+      "key": "meson_b1_name",
+      "category": "ui_or_other",
+      "en": "Meson Collider",
+      "id": ""
+    },
+    {
+      "line_no": 288,
+      "key": "meson_b1_category",
+      "category": "ui_or_other",
+      "en": "Composite",
+      "id": ""
+    },
+    {
+      "line_no": 289,
+      "key": "meson_b1_desc",
+      "category": "ui_or_other",
+      "en": "The Meson Collider releases a hyper-collided, long-range stream of particles that will vaporize any ectoplasmic material in its trajectory. The spread is limited but intensely focused, making it great for long and medium distance creatures. When a target is hit with the Meson Collider a temporary targeting indicator is left behind. As long as it lasts, this indicator will serve as a homing target for projectiles launched using the Meson Collider's secondary fire mode, the Overload Pulse. @@newline@@ Please avoid tagging yourself with a homing target. Though it is funny when it happens to someone else, being the recipient of boomeranging Overload Pulse particles is not nearly as amusing when it happens to you.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 290,
+      "key": "meson_b1_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipRightButtonName@@, @@ItemMode1ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipRightButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 293,
+      "key": "meson_u1_name",
+      "category": "ui_or_other",
+      "en": "Meson Collider Penetration",
+      "id": ""
+    },
+    {
+      "line_no": 294,
+      "key": "meson_u1_category",
+      "category": "ui_or_other",
+      "en": "Composite",
+      "id": ""
+    },
+    {
+      "line_no": 295,
+      "key": "meson_u1_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipRightButtonName@@, @@ItemMode1ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipRightButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 296,
+      "key": "meson_u1_upgrade1",
+      "category": "ui_or_other",
+      "en": "Adds Shot Penetration",
+      "id": ""
+    },
+    {
+      "line_no": 297,
+      "key": "meson_u1_desc",
+      "category": "ui_or_other",
+      "en": "It's been determined possible to vent excess bosons from the pack's fermion absorption ring directly into the meson particle stream.  The resulting increase in the angular momentum of the stream's meson flow substantially increases the Meson Collider's shot penetration potential allowing the careful user to damage more than one target at a time. While extended proximity to this 'enriched' meson stream has resulted in the sterility of laboratory mice, its impact on humans remains debatable.",
+      "id": ""
+    },
+    {
+      "line_no": 300,
+      "key": "meson_u2_name",
+      "category": "ui_or_other",
+      "en": "Meson Collider Accelerator",
+      "id": ""
+    },
+    {
+      "line_no": 301,
+      "key": "meson_u2_category",
+      "category": "ui_or_other",
+      "en": "Composite",
+      "id": ""
+    },
+    {
+      "line_no": 302,
+      "key": "meson_u2_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipRightButtonName@@, @@ItemMode1ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipRightButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 303,
+      "key": "meson_u2_upgrade1",
+      "category": "ui_or_other",
+      "en": "Rate of Fire Increase",
+      "id": ""
+    },
+    {
+      "line_no": 304,
+      "key": "meson_u2_desc",
+      "category": "ui_or_other",
+      "en": "Extending the Proton Pack's ring accelerator helix increases the surface area of the collider's radiator. Though a secondary stabilizer is required to maintain quark/anti quark balance, the resulting meson stream recharge acceleration provides a noticeable rate of fire increase.",
+      "id": ""
+    },
+    {
+      "line_no": 307,
+      "key": "pulse_b1_name",
+      "category": "ui_or_other",
+      "en": "Overload Pulse",
+      "id": ""
+    },
+    {
+      "line_no": 308,
+      "key": "pulse_b1_category",
+      "category": "ui_or_other",
+      "en": "Composite",
+      "id": ""
+    },
+    {
+      "line_no": 309,
+      "key": "pulse_b1_desc",
+      "category": "ui_or_other",
+      "en": "An alternate release mode of the Neutrona Wand, the Overload Pulse launches a rapid-fire stream of projectiles that will home in on a target indicator left by the Meson Collider. If no target indicator exists the Overload Pulse's projectile stream will fire in a less contained, non-homing linear path.",
+      "id": ""
+    },
+    {
+      "line_no": 310,
+      "key": "pulse_b1_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipRightButtonName@@, Tap @@ItemMode2ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipRightButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 313,
+      "key": "pulse_u1_name",
+      "category": "ui_or_other",
+      "en": "Overload Pulse Accelerator",
+      "id": ""
+    },
+    {
+      "line_no": 314,
+      "key": "pulse_u1_category",
+      "category": "ui_or_other",
+      "en": "Composite",
+      "id": ""
+    },
+    {
+      "line_no": 315,
+      "key": "pulse_u1_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipRightButtonName@@, Tap @@ItemMode2ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipRightButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 316,
+      "key": "pulse_u1_upgrade1",
+      "category": "ui_or_other",
+      "en": "Rate of Fire Increase",
+      "id": ""
+    },
+    {
+      "line_no": 317,
+      "key": "pulse_u1_desc",
+      "category": "ui_or_other",
+      "en": "Pulsing the Meson Collider's primary field coil and shunting the generated overflow through the Boson Dart's boson absorption matrix dramatically decreases the recharge interval between the generation of each Overload Pulse projectile resulting in a substantially increased rate of fire.",
+      "id": ""
+    },
+    {
+      "line_no": 320,
+      "key": "pulse_u2_name",
+      "category": "ui_or_other",
+      "en": "Overload Pulse Enhancer",
+      "id": ""
+    },
+    {
+      "line_no": 321,
+      "key": "pulse_u2_category",
+      "category": "ui_or_other",
+      "en": "Composite",
+      "id": ""
+    },
+    {
+      "line_no": 322,
+      "key": "pulse_u2_control1",
+      "category": "ui_or_other",
+      "en": "@@EquipRightButtonName@@, Tap @@ItemMode2ButtonName@@ to Fire",
+      "id": "",
+      "macros": [
+        "@@EquipRightButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 323,
+      "key": "pulse_u2_upgrade1",
+      "category": "ui_or_other",
+      "en": "Damage Increase",
+      "id": ""
+    },
+    {
+      "line_no": 324,
+      "key": "pulse_u2_desc",
+      "category": "ui_or_other",
+      "en": "The addition of a bleeder line to the Proton Pack's neutron sump creates additional capacitor storage. This increases the maximum pressure load of each Overload Pulse projectile yielding a substantial damage increase. Note: though this damage increase is strong enough to penetrate the membrane that separates this reality from the next it has been proven unadvisable to use this dimensional rip for storage, spot cleaning or as a trash receptacle.",
+      "id": ""
+    },
+    {
+      "line_no": 327,
+      "key": "pke_b1_name",
+      "category": "pke_scan",
+      "en": "PKE Meter",
+      "id": ""
+    },
+    {
+      "line_no": 328,
+      "key": "pke_b1_category",
+      "category": "pke_scan",
+      "en": "Detection",
+      "id": ""
+    },
+    {
+      "line_no": 329,
+      "key": "pke_b1_control1",
+      "category": "pke_scan",
+      "en": "@@EquipMeterButtonName@@, Tap @@ItemMode1ButtonName@@ to Scan",
+      "id": "",
+      "macros": [
+        "@@EquipMeterButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 330,
+      "key": "pke_b1_desc",
+      "category": "pke_scan",
+      "en": "The PKE Meter measures electro-magnetic fluctuations like a divining rod: Point it at psychokinetic energy and it heats up.  Point it away and it goes cold. Just follow the signal to your target. Scan ghosts to add their paranormal information to your electronic Tobin's Spirit Guide.",
+      "id": ""
+    },
+    {
+      "line_no": 333,
+      "key": "pke_u1_name",
+      "category": "pke_scan",
+      "en": "PKE Meter Scan Improvement",
+      "id": ""
+    },
+    {
+      "line_no": 334,
+      "key": "pke_u1_category",
+      "category": "pke_scan",
+      "en": "Detection",
+      "id": ""
+    },
+    {
+      "line_no": 335,
+      "key": "pke_u1_control1",
+      "category": "pke_scan",
+      "en": "@@EquipMeterButtonName@@, Tap @@ItemMode1ButtonName@@ to Scan",
+      "id": "",
+      "macros": [
+        "@@EquipMeterButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 336,
+      "key": "pke_u1_upgrade1",
+      "category": "pke_scan",
+      "en": "Increase Scan Target Size",
+      "id": ""
+    },
+    {
+      "line_no": 337,
+      "key": "pke_u1_desc",
+      "category": "pke_scan",
+      "en": "Substituting the platinum core of the PKE Meter's detector assembly with a rhodium replacement increases the sensitivity of the PKE Meter's neutron flux level detectors. This expands the PKE Meter's active scan area making it easier to 'frame' good scans of erratically moving entities. Please be aware that rhodium strongly stains human skin so tampering with the PKE Meter's detector assembly in the hopes of liberating this highly valuable exotic metal core for personal use will be noticed and is grounds for a harshly-worded and very sarcastic verbal warning.",
+      "id": ""
+    },
+    {
+      "line_no": 340,
+      "key": "pke_u2_name",
+      "category": "pke_scan",
+      "en": "PKE Meter Recharge Booster",
+      "id": ""
+    },
+    {
+      "line_no": 341,
+      "key": "pke_u2_category",
+      "category": "pke_scan",
+      "en": "Detection",
+      "id": ""
+    },
+    {
+      "line_no": 342,
+      "key": "pke_u2_control1",
+      "category": "pke_scan",
+      "en": "@@EquipMeterButtonName@@, Tap @@ItemMode1ButtonName@@ to Scan",
+      "id": "",
+      "macros": [
+        "@@EquipMeterButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 343,
+      "key": "pke_u2_upgrade1",
+      "category": "pke_scan",
+      "en": "Decrease Scan Recharge Time",
+      "id": ""
+    },
+    {
+      "line_no": 344,
+      "key": "pke_u2_desc",
+      "category": "pke_scan",
+      "en": "Replacing the PKE Meter's magnetron with a miniaturized klystron amplifier not only improves the received scan signal strength but also reduces the intra-scan reset pause resulting in a substantial decrease in the scan recharge time. Also, scanning now releases the refreshing scent of lilacs.",
+      "id": ""
+    },
+    {
+      "line_no": 347,
+      "key": "paragoggles_b1_name",
+      "category": "ui_or_other",
+      "en": "ParaGoggles",
+      "id": ""
+    },
+    {
+      "line_no": 348,
+      "key": "paragoggles_b1_category",
+      "category": "ui_or_other",
+      "en": "Detection",
+      "id": ""
+    },
+    {
+      "line_no": 349,
+      "key": "paragoggles_b1_desc",
+      "category": "ui_or_other",
+      "en": "The ParaGoggles are enabled whenever you use your P.K.E. Meter. They allow you to view otherwise invisible ectoplasmic activity.",
+      "id": ""
+    },
+    {
+      "line_no": 352,
+      "key": "muontrap_b1_name",
+      "category": "ui_or_other",
+      "en": "Muon Containment Trap",
+      "id": ""
+    },
+    {
+      "line_no": 353,
+      "key": "muontrap_b1_category",
+      "category": "ui_or_other",
+      "en": "Trap",
+      "id": ""
+    },
+    {
+      "line_no": 354,
+      "key": "muontrap_b1_desc",
+      "category": "ui_or_other",
+      "en": "A portable containment unit used for the temporary storage of ghosts. Don't look directly into the trap!",
+      "id": ""
+    },
+    {
+      "line_no": 357,
+      "key": "muontrap_u1_name",
+      "category": "ui_or_other",
+      "en": "Slam Dunk Trapping",
+      "id": ""
+    },
+    {
+      "line_no": 358,
+      "key": "muontrap_u1_category",
+      "category": "ui_or_other",
+      "en": "Trap",
+      "id": ""
+    },
+    {
+      "line_no": 359,
+      "key": "muontrap_u1_control1",
+      "category": "ui_or_other",
+      "en": "A ghost slammed directly onto the Ghost Trap is automatically trapped.",
+      "id": ""
+    },
+    {
+      "line_no": 360,
+      "key": "muontrap_u1_upgrade1",
+      "category": "ui_or_other",
+      "en": "Enables Slam Dunking",
+      "id": ""
+    },
+    {
+      "line_no": 361,
+      "key": "muontrap_u1_desc",
+      "category": "ui_or_other",
+      "en": "Loosening the Ghost Trap's magnetic buffer plate allows a greater surplus charge accumulation in the secondary containment coils which greatly decreases the trap's close range triggering threshold. If a dazed ghost is slammed to the ground near a trap, it can be drawn down instantly, completely bypassing the trap's containment cone deployment phase. The occasional venting of plasma through the pack's primary intake vent is nothing to worry about (though minor carpet singeing has been reported).",
+      "id": ""
+    },
+    {
+      "line_no": 364,
+      "key": "muontrap_u2_name",
+      "category": "ui_or_other",
+      "en": "Fast Trap",
+      "id": ""
+    },
+    {
+      "line_no": 365,
+      "key": "muontrap_u2_category",
+      "category": "ui_or_other",
+      "en": "Trap",
+      "id": ""
+    },
+    {
+      "line_no": 366,
+      "key": "muontrap_u2_control1",
+      "category": "ui_or_other",
+      "en": "None (automatic).",
+      "id": ""
+    },
+    {
+      "line_no": 367,
+      "key": "muontrap_u2_upgrade1",
+      "category": "ui_or_other",
+      "en": "Increases Ghost Trap Draw Down Rate.",
+      "id": ""
+    },
+    {
+      "line_no": 368,
+      "key": "muontrap_u2_desc",
+      "category": "ui_or_other",
+      "en": "Extensive tinkering has revealed that removing the Ghost Trap's magnetic buffer plate and its attached shield panels maximizes charge accumulation and yields the maximum ghost draw down rate possible. Rest assured that the removal of this buffer plate and shield assembly probably doesn't compromise user safety in any way.",
+      "id": ""
+    },
+    {
+      "line_no": 371,
+      "key": "superslammer_b1_name",
+      "category": "ui_or_other",
+      "en": "Super Slammer Muon Trap",
+      "id": ""
+    },
+    {
+      "line_no": 372,
+      "key": "superslammer_b1_category",
+      "category": "ui_or_other",
+      "en": "Trap",
+      "id": ""
+    },
+    {
+      "line_no": 373,
+      "key": "superslammer_b1_desc",
+      "category": "ui_or_other",
+      "en": "Larger and faster than portable containment units, this vehicle-mounted, high-expansion, rapid-cycle trap is capable of containing multiple ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 380,
+      "key": "tutorial_pke_signals_name",
+      "category": "tutorial",
+      "en": "PKE Meter: Locating Signals",
+      "id": ""
+    },
+    {
+      "line_no": 381,
+      "key": "tutorial_pke_signals_desc",
+      "category": "tutorial",
+      "en": "The PKE Meter is the cornerstone of any supernatural investigation. It functions like a divining rod: just point it toward a PK energy source and it will heat up. Point it away, it goes cold. @@newline@@ Use the PKE Meter to 'follow' a PKE signal to your target. As you get closer the PKE Meter's 'wings' will rise higher and higher until you are within scanning range. @@newline@@ PKE Signals are divided into three types, each identified by its own PKE Meter screen color: @@newline@@ Red = Hidden ghosts and other entities @@newline@@ Green = Environmental Phenomena @@newline@@ Blue = Cursed Artifacts @@newline@@ Your Ecto-Goggles are linked to autofunction whenever you use your PKE Meter in order to provide additional feedback.",
+      "id": "",
+      "macros": [
+        "@@newline@@",
+        "@@newline@@",
+        "@@newline@@",
+        "@@newline@@",
+        "@@newline@@",
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 382,
+      "key": "tutorial_pke_signals_control",
+      "category": "tutorial",
+      "en": "Press @@EquipMeterButtonName@@ to equip PKE Meter. Use @@CameraPAxisName@@ and @@MoveAxisName@@ to turn and move toward the detected signal.",
+      "id": "",
+      "macros": [
+        "@@EquipMeterButtonName@@",
+        "@@CameraPAxisName@@",
+        "@@MoveAxisName@@"
+      ]
+    },
+    {
+      "line_no": 384,
+      "key": "tutorial_pke_scan_name",
+      "category": "tutorial",
+      "en": "PKE Meter: Scanning",
+      "id": ""
+    },
+    {
+      "line_no": 385,
+      "key": "tutorial_pke_scan_desc",
+      "category": "tutorial",
+      "en": "Using the PKE Meter for tracking is helpful but you can also use it to perform a full target scan on a variety of paranormally-tainted entities and objects. @@newline@@ At the center of the PKE Meter/paragoggles screen are three nested circles that act as a scanning target.  Ghosts scanned while within the outer ring receive a 25% scan.  Those scanned within the second ring receive a 50% scan and those scanned within the center ring receive a 100% scan. @@newline@@ Information on each creature is progressively unlocked based on its current scan level. Creatures can be scanned multiple times until a 100% scan rating has been reached. @@newline@@ A completed scan initiates a cross-referenced query to all digitally available material and instantly updates the appropriate entry in your onboard Ghostbuster Manual and Tobin's Spirit Guide.",
+      "id": "",
+      "macros": [
+        "@@newline@@",
+        "@@newline@@",
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 386,
+      "key": "tutorial_pke_scan_control",
+      "category": "tutorial",
+      "en": "Press @@EquipMeterButtonName@@ to Equip the PKE Meter, Press and hold @@ItemMode1ButtonName@@ to scan.",
+      "id": "",
+      "macros": [
+        "@@EquipMeterButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 388,
+      "key": "tutorial_trapping_name",
+      "category": "tutorial",
+      "en": "Ghost Trapping",
+      "id": ""
+    },
+    {
+      "line_no": 389,
+      "key": "tutorial_trapping_desc",
+      "category": "tutorial",
+      "en": "When a ghost is placed over a deployed trap, the trap will automatically open releasing a containment cone that will begin to drag the ghost down into the trap. Though some ghosts will be drawn quickly down into the trap, more powerful ghosts will notice the trap's opening and will do everything they can to escape.  @@newline@@ Use the capture stream to keep struggling ghosts in the center of the trap's capture cone until they have been drawn into the ghost trap. If a ghost leaves the cone it will be able to escape, and you will have to subdue them and restart the trapping sequence from the beginning. @@newline@@ Oh, and please remember to always gather your trap before leaving the area!",
+      "id": "",
+      "macros": [
+        "@@newline@@",
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 390,
+      "key": "tutorial_trapping_control",
+      "category": "tutorial",
+      "en": "Press @@DeployTrapButtonName@@ to deploy a ghost trap. Control the Capture Stream with @@CameraPAxisName@@ to bring the dazed ghost above a deployed Ghost Trap. When the trap opens, use @@CameraPAxisName@@ to keep the struggling ghost inside the trap's containment cone.",
+      "id": "",
+      "macros": [
+        "@@DeployTrapButtonName@@",
+        "@@CameraPAxisName@@",
+        "@@CameraPAxisName@@"
+      ]
+    },
+    {
+      "line_no": 392,
+      "key": "tutorial_revival_name",
+      "category": "tutorial",
+      "en": "Teammate Revival",
+      "id": ""
+    },
+    {
+      "line_no": 393,
+      "key": "tutorial_revival_desc",
+      "category": "tutorial",
+      "en": "The Portable Proton Field Emitter (or PFE) emits a low-level, Proton-saturated energy field that can immediately revive those incapacitated due to paranormal attacks. Simply get close to your downed teammate and activate the device and they'll be back into the fight in no time. @@newline@@ When a Ghostbuster goes down, his pack will trigger an emergency pack venting that acts as an eye-catching emergency beacon.  Downed Ghostbuster portraits will also appear on screen with an arrow that points toward their location.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 394,
+      "key": "tutorial_revival_control",
+      "category": "tutorial",
+      "en": "Get close to an incapacitated teammate. Press @@InteractButtonName@@ when prompted.",
+      "id": "",
+      "macros": [
+        "@@InteractButtonName@@"
+      ]
+    },
+    {
+      "line_no": 396,
+      "key": "tutorial_venting_name",
+      "category": "tutorial",
+      "en": "Pack Overheating & Venting",
+      "id": ""
+    },
+    {
+      "line_no": 397,
+      "key": "tutorial_venting_desc",
+      "category": "tutorial",
+      "en": "Containing and accelerating subatomic particles generates a lot of heat - heat that, if left unregulated, could lead to a particle containment failure. In order to prevent the... unpleasantness... that would result from a loss of containment, the Proton Pack has an automatic purge system that forcibly cools the pack when its heat levels get too high. This 'overheating' system prevents the pack from exploding with the force of several atomic bombs at the cost of interrupting normal pack operations for several seconds. @@newline@@ Because the Proton Pack's overheating system is automatic, the pack tends to shut down at inopportune moments. Fortunately, the pack's heat can be manually dumped allowing for more tactical flexibility. @@newline@@ Manually venting the Proton Pack cools it down more rapidly than the automatic overheating shutdown system so it is in the user's best interest to vent the pack manually whenever possible.",
+      "id": "",
+      "macros": [
+        "@@newline@@",
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 398,
+      "key": "tutorial_venting_control",
+      "category": "tutorial",
+      "en": "When the Proton Pack's heat level rises, press @@ManualVentButtonName@@ to manually vent the pack.",
+      "id": "",
+      "macros": [
+        "@@ManualVentButtonName@@"
+      ]
+    },
+    {
+      "line_no": 400,
+      "key": "tutorial_blast_stream_name",
+      "category": "tutorial",
+      "en": "Blast Stream Use",
+      "id": ""
+    },
+    {
+      "line_no": 401,
+      "key": "tutorial_blast_stream_desc",
+      "category": "tutorial",
+      "en": "The Blast Stream is a Ghosbuster's most fundamental piece of equipment. Its concentrated stream of protons is highly effective against most paranormal entities. Less fortunately, this 'blast' stream is also very effective against non paranormal objects as well. @@newline@@ Firing the Blast Stream is easy! Simply point at what you want to shoot and then fire away! The Blast Stream will fire as long as you let it or until the Proton Pack overheats resulting in an auto shutdown (don't worry - the pack will auto-cycle back on in a few seconds). Watch your aim or you will end up causing more damage to your surroundings than to any ghost. Be careful! It's very easy to get carried away!",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 402,
+      "key": "tutorial_blast_stream_control",
+      "category": "tutorial",
+      "en": "Use @@EquipUpButtonName@@ to equip Proton Equipment, aim at your target and press @@ItemMode1ButtonName@@ to fire.",
+      "id": "",
+      "macros": [
+        "@@EquipUpButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 404,
+      "key": "tutorial_boson_dart_name",
+      "category": "tutorial",
+      "en": "Boson Dart Use",
+      "id": ""
+    },
+    {
+      "line_no": 405,
+      "key": "tutorial_boson_dart_desc",
+      "category": "tutorial",
+      "en": "With the Proton Pack equipped you can launch a harder-hitting boson surge. A Boson Dart can be fired independently or while the Blast Stream is in use. @@newline@@ Caution! Firing a Boson Dart will quickly overheat your Proton Pack triggering an auto-shutdown.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 406,
+      "key": "tutorial_boson_dart_control",
+      "category": "tutorial",
+      "en": "Use @@EquipUpButtonName@@ to equip Proton Equipment, press @@ItemMode2ButtonName@@ to launch a Boson Dart.",
+      "id": "",
+      "macros": [
+        "@@EquipUpButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 408,
+      "key": "tutorial_capture_stream_name",
+      "category": "tutorial",
+      "en": "Capture Stream & Slamming",
+      "id": ""
+    },
+    {
+      "line_no": 409,
+      "key": "tutorial_capture_stream_desc",
+      "category": "tutorial",
+      "en": "In order to trap a ghost, you've got to first be able to grab him. When a ghost is blasted enough it becomes 'dazed' at which point your blast stream will automatically change into a capture stream which will quickly contain the ghost. You can also manually fire a capture stream to capture wounded ghosts, though this could take some practice to master. @@newline@@ Captured ghosts will struggle against the capture stream and must be 'wrangled' into submission. To successfully wrangle a captured ghost, direct your Capture Stream to pull or tug the ghost in the direction opposite of where it is trying to go. Each time you get a good wrangle-tug, your Capture Stream's slam meter will gain some slam.  The slam also trickles into the meter over time but successfully wrangling a ghost is the fastest way to accumulate it.  @@newline@@ Blasting a ghost is effective, but you can wear him out much faster by overloading your capture stream and slamming him around the room a bit. While a ghost is held in your capture stream, overload the stream and bash the little spook around the area. Note that each slam drains the slam meter a bit. If the meter is empty, your capture stream won't overload, and you won't be able to slam anything. @@newline@@ Once the ghost is wounded, use the capture stream to move him over a live ghost trap (see the Training Entry on Ghost Trapping for details). @@newline@@ Skilled Ghostbusters can even slam a ghost directly into a ghost trap! @@newline@@ Besides ghosts, some objects can be grabbed by the capture stream and moved around the environment to clear a path or to just engage in some 'active' redecoration.",
+      "id": "",
+      "macros": [
+        "@@newline@@",
+        "@@newline@@",
+        "@@newline@@",
+        "@@newline@@",
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 410,
+      "key": "tutorial_capture_stream_control",
+      "category": "tutorial",
+      "en": "Use @@EquipUpButtonName@@ to equip Proton Equipment. To auto-wrangle a ghost, use the Blast Stream to damage the ghost until it's wounded. The stream will automatically enter capture mode and contain the ghost. While blasting, press @@DeployCaptBeamButtonName@@ to manually capture wounded ghosts. When a ghost is caught in the capture stream, direct the stream with @@CameraPAxisName@@ to pull or tug the ghost. Press @@ItemMode2ButtonName@@ to initiate a slam.",
+      "id": "",
+      "macros": [
+        "@@EquipUpButtonName@@",
+        "@@DeployCaptBeamButtonName@@",
+        "@@CameraPAxisName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 412,
+      "key": "tutorial_slime_blower_name",
+      "category": "tutorial",
+      "en": "Slime Blower Use",
+      "id": ""
+    },
+    {
+      "line_no": 413,
+      "key": "tutorial_slime_blower_desc",
+      "category": "tutorial",
+      "en": "The Slime Blower launches a stream of modified, self-regulating ectoplasm that can severely damage paranormal entities, neutralize black slime, and even drive ghosts out of possessed people. @@newline@@ The Slime Blower will let loose a jet of slime as long as you fire it or until its temporary reservoir runs low. If your other weapons don't seem to be too effective, try using your Slime Blower. The slime in your tank will regenerate so what have you got to lose?",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 414,
+      "key": "tutorial_slime_blower_control",
+      "category": "tutorial",
+      "en": "Press @@EquipDownButtonName@@ to equip the Plasm Distribution System and then press and hold @@ItemMode1ButtonName@@ to fire.",
+      "id": "",
+      "macros": [
+        "@@EquipDownButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 416,
+      "key": "tutorial_slime_tether_name",
+      "category": "tutorial",
+      "en": "Slime Tether Use",
+      "id": ""
+    },
+    {
+      "line_no": 417,
+      "key": "tutorial_slime_tether_desc",
+      "category": "tutorial",
+      "en": "The Slime Blower can also be used to launch strands of ectoplasm called slime tethers that will contract and pull on whatever is connected to each end of the tether. Slime tethers can be used to lift or move heavy objects. The Slime Blower's tether launching feature is a new development so it is possible other tether uses remain to be discovered. @@newline@@ To create a Slime Tether you must first enter Slime Tether mode by equipping the Slime Blower. Fire the weapon to launch the tether's first anchor point then aim somewhere else and fire again to launch the tether's final anchor. Then just stand back and enjoy.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 418,
+      "key": "tutorial_slime_tether_control",
+      "category": "tutorial",
+      "en": "Press @@EquipDownButtonName@@ to equip the Plasm Distribution System. Press @@ItemMode2ButtonName@@ to launch two tether anchor points.",
+      "id": "",
+      "macros": [
+        "@@EquipDownButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 420,
+      "key": "tutorial_shock_blast_name",
+      "category": "tutorial",
+      "en": "Shock Blast Use",
+      "id": ""
+    },
+    {
+      "line_no": 421,
+      "key": "tutorial_shock_blast_desc",
+      "category": "tutorial",
+      "en": "The Shock Blast fires a high-powered, conical blast of stripped dark matter particles. It is a very powerful, close range device but becomes much less effective with distance. @@newline@@ The Shock Blast is definitely a close-range weapon and well-aimed shots can hit multiple targets at the same time.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 422,
+      "key": "tutorial_shock_blast_control",
+      "category": "tutorial",
+      "en": "Press @@EquipLeftButtonName@@ to equip the Dark Matter Generator, press @@ItemMode1ButtonName@@ to fire.",
+      "id": "",
+      "macros": [
+        "@@EquipLeftButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 424,
+      "key": "tutorial_stasis_stream_name",
+      "category": "tutorial",
+      "en": "Stasis Stream Use",
+      "id": ""
+    },
+    {
+      "line_no": 425,
+      "key": "tutorial_stasis_stream_desc",
+      "category": "tutorial",
+      "en": "The Stasis Stream emits a powerful stream of order-reversing particles that slows and ultimately immobilizes ghosts and other paranormal entities. @@newline@@ The Stasis Stream will fire as long as you want or until the Proton Pack overheats. Don't forget that dazed ghosts that have been completely immobilized by the stasis stream are especially susceptible to the ghost trap.  Also remember that entities are only temporarily immobilized by the Stasis Stream. You can't fire and forget with the Stasis Stream!.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 426,
+      "key": "tutorial_stasis_stream_control",
+      "category": "tutorial",
+      "en": "Press @@EquipLeftButtonName@@ to equip the Dark Matter Generator, press and hold @@ItemMode2ButtonName@@ to fire.",
+      "id": "",
+      "macros": [
+        "@@EquipLeftButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 428,
+      "key": "tutorial_meson_collider_name",
+      "category": "tutorial",
+      "en": "Meson Collider Use",
+      "id": ""
+    },
+    {
+      "line_no": 429,
+      "key": "tutorial_meson_collider_desc",
+      "category": "tutorial",
+      "en": "The Meson Collider launches a brief stream of hyper compacted particles creating a very effective, long-range particle stream. @@newline@@ The Meson Collider fires a very focused energy stream so careful aiming is required but it is very effective at medium to long ranges.  @@newline@@  The first target hit by Meson Collider fire is marked by a homing beacon that will draw the weapon's alternative fired, Overload Pulse projectiles resulting in a powerful combined fire homing system.",
+      "id": "",
+      "macros": [
+        "@@newline@@",
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 430,
+      "key": "tutorial_meson_collider_control",
+      "category": "tutorial",
+      "en": "Press @@EquipRightButtonName@@ to equip the Composite Particle System, press @@ItemMode1ButtonName@@ to fire.",
+      "id": "",
+      "macros": [
+        "@@EquipRightButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 432,
+      "key": "tutorial_overload_pulse_name",
+      "category": "tutorial",
+      "en": "Overload Pulse Use",
+      "id": ""
+    },
+    {
+      "line_no": 433,
+      "key": "tutorial_overload_pulse_desc",
+      "category": "tutorial",
+      "en": "Triggering the Overload Pulse releases a rapid-fire stream of highly unstable and potentially volatile particles. If a Meson Collider-tagged homing target is active these Overload Pulse projectiles will home in on it.  (See the Training Entry of the Meson Collider for more information.) @@newline@@ Overload Pulse projectiles that are launched without an active homing target fire in a straight, unguided and less accurate line.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 434,
+      "key": "tutorial_overload_pulse_control",
+      "category": "tutorial",
+      "en": "Press @@EquipRightButtonName@@ to equip the Composite Particle System, press @@ItemMode2ButtonName@@ to fire.",
+      "id": "",
+      "macros": [
+        "@@EquipRightButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    }
+  ]
+}

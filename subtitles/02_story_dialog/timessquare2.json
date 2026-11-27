@@ -1,0 +1,685 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\timessquare2.txt",
+  "includes": [
+    "#include \"timessquare2_diag.txt\""
+  ],
+  "count": 96,
+  "entries": [
+    {
+      "line_no": 9,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Searching for Something",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "objTextLong_FindStaypuft",
+      "category": "objective",
+      "en": "Stay Puft is definitely interested in something located in this building's highest floors. Explore the area and find it before that giant marshmallow man does!",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "objTextShort_FindStaypuft",
+      "category": "objective",
+      "en": "Explore the Building and See What Stay Puft is After.",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "objTextLong_StaypuftMinions",
+      "category": "objective",
+      "en": "Stay Puft has somehow generated a swarm of small, marshmallow minions. Destroy these undoubtedly delicious but dangerous creatures because they probably want to eat you as much as you want to eat them.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "objTextShort_StaypuftMinions",
+      "category": "objective",
+      "en": "Destroy Stay Puft's Marshmallow Minions.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "objTextLong_RescueIlyssa",
+      "category": "objective",
+      "en": "A Damsel in Distress! Rescue her from Stay Puft's unwanted advances!",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "objTextShort_RescueIlyssa",
+      "category": "objective",
+      "en": "Rescue the Damsel in Distress.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "objTextLong_IlyssaEscape",
+      "category": "objective",
+      "en": "Stay Puft was apparently looking for the girl and he is definitely not pleased you got to her first. There's got to be a way out of the building. Find it!",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "objTextShort_IlyssaEscape",
+      "category": "objective",
+      "en": "Escape the Building!",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "objTextLong_ExitRoof",
+      "category": "objective",
+      "en": "Looks like there's no other way out! Explore the rooftop, and see if you can find some sort of exit.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "objTextShort_ExitRoof",
+      "category": "objective",
+      "en": "Find a way off the rooftop.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "objTextLong_RooftopGhosts",
+      "category": "objective",
+      "en": "More ghosts seem to have been drawn to Stay Puft's location. If it flies and you can more or less see through it then show it the business end of your Neutrona Wand and Ghost Trap.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "objTextShort_RooftopGhosts",
+      "category": "objective",
+      "en": "Fight and Capture All of the Rooftop Ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "objTextLong_Staypuft",
+      "category": "objective",
+      "en": "Stay Puft is still trying to get at that woman. Use your Proton Stream to knock him off the building.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "objTextShort_Staypuft",
+      "category": "objective",
+      "en": "Knock Stay Puft Off of the Building.",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "wrangle_tutorial",
+      "category": "tutorial",
+      "en": "Press @@DeployCaptBeamButtonName@@ to deploy your Capture Stream",
+      "id": "",
+      "macros": [
+        "@@DeployCaptBeamButtonName@@"
+      ]
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Ray_GEN_E_495",
+      "category": "subtitle",
+      "en": "Wrangle it away!",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Ray_GEN_E_671_b",
+      "category": "subtitle",
+      "en": "Ow!",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Ray_GEN_E_681",
+      "category": "subtitle",
+      "en": "Yow!",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Ray_GEN_E_686",
+      "category": "subtitle",
+      "en": "Oh man!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Ray_GEN_E_694",
+      "category": "subtitle",
+      "en": "Jeez!",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Ray_GEN_E_023",
+      "category": "subtitle",
+      "en": "Good deal!",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Ray_GEN_E_026",
+      "category": "subtitle",
+      "en": "Job well done!",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Ray_GEN_E_028",
+      "category": "subtitle",
+      "en": "Nice work!",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Ray_GEN_E_029",
+      "category": "subtitle",
+      "en": "Like a pro!",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Ray_GEN_E_205",
+      "category": "subtitle",
+      "en": "Not bad, slick.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Ray_GEN_E_206",
+      "category": "subtitle",
+      "en": "You're a natural.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Ray_GEN_E_133",
+      "category": "subtitle",
+      "en": "Don't give up!",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Ray_GEN_E_296",
+      "category": "subtitle",
+      "en": "Not much longer, cadet!",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Ray_GEN_E_462",
+      "category": "subtitle",
+      "en": "Yeah, that's using your head junior!",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Ray_GEN_E_500",
+      "category": "subtitle",
+      "en": "Get its attention!",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Ray_GEN_E_545",
+      "category": "subtitle",
+      "en": "Hit him with Boson Darts!",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Ray_GEN_E_546",
+      "category": "subtitle",
+      "en": "Soften him up with your Boson Darts!",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Ray_GEN_E_547",
+      "category": "subtitle",
+      "en": "Pepper him with Boson Darts!",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Ray_GEN_E_633",
+      "category": "subtitle",
+      "en": "Keep an eye out.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Ray_GEN_E_639",
+      "category": "subtitle",
+      "en": "Gives you the creeps, huh?",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Ray_GEN_E_660",
+      "category": "subtitle",
+      "en": "That way!",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Ray_GEN_E_760_a",
+      "category": "subtitle",
+      "en": "Ilyssa!",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Ray_SPLIT_022",
+      "category": "subtitle",
+      "en": "Speed it up there, tiger.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Ray_SPLIT_024",
+      "category": "subtitle",
+      "en": "Let's go.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Ray_SPLIT_027",
+      "category": "subtitle",
+      "en": "Come on, let's go!",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Ray_GEN_E_224",
+      "category": "subtitle",
+      "en": "Stay after him.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Ray_GEN_E_614",
+      "category": "subtitle",
+      "en": "Ghostbusters to the rescue!",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Ray_GEN_E_238",
+      "category": "subtitle",
+      "en": "Aww, I missed him.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Ray_GEN_E_704_b",
+      "category": "subtitle",
+      "en": "Huh?",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Ray_SPLIT_029",
+      "category": "subtitle",
+      "en": "Alright. Showtime!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Ray_GEN_E_080_b",
+      "category": "subtitle",
+      "en": "Could be trouble.",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Ray_GEN_E_083",
+      "category": "subtitle",
+      "en": "We've stirred up a hornet's nest, kid.",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Ray_GEN_E_086",
+      "category": "subtitle",
+      "en": "They're running in a pack!",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Ray_GEN_E_734",
+      "category": "subtitle",
+      "en": "Safe and sound.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Ray_GEN_E_231",
+      "category": "subtitle",
+      "en": "You're not going to leave them all for me, are ya?",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Ray_SPLIT_012",
+      "category": "subtitle",
+      "en": "Hey! Here! Come on!",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Ray_GEN_E_160",
+      "category": "subtitle",
+      "en": "Wrong way!",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Ray_GEN_E_286",
+      "category": "subtitle",
+      "en": "Need some help here!",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Ray_GEN_E_611",
+      "category": "subtitle",
+      "en": "Ready to be a hero?",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Ray_GEN_E_612",
+      "category": "subtitle",
+      "en": "Someone needs a Ghostbuster!",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Ray_GEN_E_615",
+      "category": "subtitle",
+      "en": "Knight in shining proton pack time!",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Ray_GEN_E_369",
+      "category": "subtitle",
+      "en": "Watch yourself.",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Ray_GEN_E_371",
+      "category": "subtitle",
+      "en": "Get out of the way!",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Ray_GEN_E_372",
+      "category": "subtitle",
+      "en": "Move, junior.",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Peter_GEN_C_011_a",
+      "category": "subtitle",
+      "en": "Well, hello there.",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Peter_GEN_C_062_b",
+      "category": "subtitle",
+      "en": "Well, that's some relief.",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_OfficeWorkF2_GEN_E_022",
+      "category": "subtitle",
+      "en": "Thank you for coming!",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Peter_SPLIT_081",
+      "category": "subtitle",
+      "en": "Nothing to worry about, folks.",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Peter_GEN_C_178_a",
+      "category": "subtitle",
+      "en": "Scooter? We need to go, let's roll.",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Peter_GEN_C_268_b",
+      "category": "subtitle",
+      "en": "Well. You're just lucky to have met someone as special as me. 'kay?",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Ray_GEN_E_665",
+      "category": "subtitle",
+      "en": "Your PKE is going off.",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Ray_GEN_E_666",
+      "category": "subtitle",
+      "en": "Didn't you hear the alert?",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Ray_GEN_E_662",
+      "category": "subtitle",
+      "en": "Strictly speaking, you're supposed to respond to those.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Ray_GEN_E_664",
+      "category": "subtitle",
+      "en": "No way to get that promotion, rookie.",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Ray_GEN_E_659",
+      "category": "subtitle",
+      "en": "Strong signal!",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Ray_GEN_E_641",
+      "category": "subtitle",
+      "en": "There's a new one!",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Ilyssa_GEN_C_062",
+      "category": "subtitle",
+      "en": "(short breath)",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Ilyssa_GEN_C_070",
+      "category": "subtitle",
+      "en": "Oh my god!",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Ilyssa_GEN_C_009",
+      "category": "subtitle",
+      "en": "Great job!",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Ilyssa_GEN_C_010",
+      "category": "subtitle",
+      "en": "Well done!",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Ilyssa_GEN_C_018",
+      "category": "subtitle",
+      "en": "Stay back!",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Ilyssa_GEN_C_069",
+      "category": "subtitle",
+      "en": "Oh no!",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Ray_TSQ_PU_029",
+      "category": "subtitle",
+      "en": "Okay...it sure got quiet all of a sudden...",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_Ray_TSQ_PU_030",
+      "category": "subtitle",
+      "en": "Track 'em with your PKE Meter, cadet.",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Ray_TSQ_PU_031",
+      "category": "subtitle",
+      "en": "They're in the vents! They're in the vents!",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Ray_TSQ_PU_032",
+      "category": "subtitle",
+      "en": "Watch out! They're smart!",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Ray_TSQ_PU_033",
+      "category": "subtitle",
+      "en": "Don't let them circle behind you!",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Ray_TSQ_PU_034",
+      "category": "subtitle",
+      "en": "Yuck! I'm covered in marshmallow minion goo!",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Ray_TSQ_PU_035",
+      "category": "subtitle",
+      "en": "Stay Puft is working overtime generating these little creeps.",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Ray_TSQ_PU_036",
+      "category": "subtitle",
+      "en": "Whew! The janitors are gonna have to break out the BIG brooms tomorrow morning.",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Ray_TSQ_PU_037",
+      "category": "subtitle",
+      "en": "Man, this place is chewed up!",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Ray_TSQ_PU_038",
+      "category": "subtitle",
+      "en": "Anyway, guess that takes care of all of Stay Puft's little critters.",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Ray_TSQ_PU_039",
+      "category": "subtitle",
+      "en": "Good shooting... Ahh!!!",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Ray_TSQ_PU_040",
+      "category": "subtitle",
+      "en": "We're not getting out of here that way!",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Ray_TSQ_PU_041",
+      "category": "subtitle",
+      "en": "Cadet! Clear the way!",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Ray_TSQ_PU_042",
+      "category": "subtitle",
+      "en": "Give me a hand with this! We don't have much time!",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Ray_TSQ_PU_043",
+      "category": "subtitle",
+      "en": "Stay Puft spotted us! Move! Move!",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Ray_TSQ_PU_044",
+      "category": "subtitle",
+      "en": "Remember us, Tubby?!",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Ray_TSQ_PU_045",
+      "category": "subtitle",
+      "en": "That's how you do it! Great job, you guys!",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_Ray_TSQ_PU_046",
+      "category": "subtitle",
+      "en": "Ha! Free s'mores for everybody, from 54th street to 5th Avenue! Happy Thanksgiving!",
+      "id": ""
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\npc_interactions.txt",
+  "includes": [],
+  "count": 74,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "MissionDescription",
+      "category": "subtitle",
+      "en": "NPC Interactions Test",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Bellhop_GEN_E_001",
+      "category": "subtitle",
+      "en": "Which room?",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Bellhop_GEN_E_003",
+      "category": "subtitle",
+      "en": "Can I give you a hand?",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Bellhop_GEN_E_005",
+      "category": "subtitle",
+      "en": "May I get that for you?",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Bellhop_GEN_E_021",
+      "category": "subtitle",
+      "en": "Hey, Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Bellhop_GEN_E_023",
+      "category": "subtitle",
+      "en": "Wow!",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Doorman_GEN_E_001",
+      "category": "subtitle",
+      "en": "Can I call you a cab?",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Doorman_GEN_E_002",
+      "category": "subtitle",
+      "en": "Good evening.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Doorman_GEN_E_003",
+      "category": "subtitle",
+      "en": "How are you this evening?",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Doorman_GEN_E_004",
+      "category": "subtitle",
+      "en": "Welcome to the Hotel Sedgewick.",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Doorman_GEN_E_005",
+      "category": "subtitle",
+      "en": "Where are you heading?",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Doorman_GEN_E_020",
+      "category": "subtitle",
+      "en": "Cool, Ghostbusters.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_CemCrowdM_GEN_E_024_a",
+      "category": "subtitle",
+      "en": "Yeah! Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_CemCrowdM_GEN_E_024_b",
+      "category": "subtitle",
+      "en": "Yeah! Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_CemCrowdM_GEN_E_026",
+      "category": "subtitle",
+      "en": "You guys are the best, man!",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_CrowdF2_GEN_E_011",
+      "category": "subtitle",
+      "en": "I love those guys!",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_CrowdF2_GEN_E_013",
+      "category": "subtitle",
+      "en": "Looking good, GBs!",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_CrowdF2_GEN_E_026",
+      "category": "subtitle",
+      "en": "Uh, how long is this going to take?",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_CrowdF3_GEN_E_022",
+      "category": "subtitle",
+      "en": "What are you going to trash today, Ghostbusters?",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_CrowdF3_GEN_E_016",
+      "category": "subtitle",
+      "en": "We still believe in you, Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_CrowdM2_GEN_E_023",
+      "category": "subtitle",
+      "en": "Oh no, not again!",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_CrowdM2_GEN_E_024",
+      "category": "subtitle",
+      "en": "What's going on?!",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Firefighter_GEN_E_033",
+      "category": "subtitle",
+      "en": "Go Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_FormalF_GEN_E_010",
+      "category": "subtitle",
+      "en": "Ghosts and monsters- it's all very thrilling isn't it?",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_GuestF_GEN_E_019",
+      "category": "subtitle",
+      "en": "Where's Winston? Oh, he's my favorite!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_GuestF_GEN_E_020",
+      "category": "subtitle",
+      "en": "(gasp) Look, it's them!",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_HotelGuestM_GEN_E_008_a",
+      "category": "subtitle",
+      "en": "What are you? Some kind of exterminator?",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_HotelGuestM_GEN_E_008_b",
+      "category": "subtitle",
+      "en": "What are you supposed to be? Some kind of cosmonaut?",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_HotelGuestM_GEN_E_008_c",
+      "category": "subtitle",
+      "en": "What are you supposed to be? Some kind of cosmonaut?",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_OfficeWorkM_GEN_E_018",
+      "category": "subtitle",
+      "en": "Ghostbusters! Awesome!",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_OfficeWorkM_GEN_E_020",
+      "category": "subtitle",
+      "en": "Ghostbusters are too cool!",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_PCrowdM_GEN_E_012",
+      "category": "subtitle",
+      "en": "Hello Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_PCrowdM_GEN_E_013",
+      "category": "subtitle",
+      "en": "Ghostbusters rock!!!",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Photog_GEN_E_002",
+      "category": "subtitle",
+      "en": "Would you look at that!",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Photog_GEN_E_003",
+      "category": "subtitle",
+      "en": "WOW!",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Photog_GEN_E_017",
+      "category": "subtitle",
+      "en": "This is my lucky day!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Photog_GEN_E_031",
+      "category": "subtitle",
+      "en": "Fellas!  Do something spectacular!",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_ReporterF_GEN_E_035",
+      "category": "subtitle",
+      "en": "Look who showed up!",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_ReporterM_GEN_E_018",
+      "category": "subtitle",
+      "en": "Look who showed up!",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_ReporterM_GEN_E_020",
+      "category": "subtitle",
+      "en": "Yeah! Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Tourist_GEN_E_036",
+      "category": "subtitle",
+      "en": "Can I have an autograph?",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_FormalF_GEN_E_002",
+      "category": "subtitle",
+      "en": "And then she stepped on the ball.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Tourist_GEN_E_013",
+      "category": "subtitle",
+      "en": "Hahaha!",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Photog_GEN_E_010",
+      "category": "subtitle",
+      "en": "Perfect!",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_FormalF_GEN_E_003",
+      "category": "subtitle",
+      "en": "Such a sense of history.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_FormalF_GEN_E_004",
+      "category": "subtitle",
+      "en": "It's quite impressive.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_FormalM_GEN_E_001",
+      "category": "subtitle",
+      "en": "Just one more. I'm driving.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_FormalM_GEN_E_004",
+      "category": "subtitle",
+      "en": "Oh, don't mind if I do.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_GuestF_GEN_E_001",
+      "category": "subtitle",
+      "en": "I love these old hotels.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_GuestF_GEN_E_002",
+      "category": "subtitle",
+      "en": "Just a few cocktails, I have an early meeting.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_GuestF_GEN_E_003",
+      "category": "subtitle",
+      "en": "We've got tickets to \"Hindenburg\"",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Tourist_GEN_E_014",
+      "category": "subtitle",
+      "en": "What is that?",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_GuestF_GEN_E_004",
+      "category": "subtitle",
+      "en": "We're early for the Bar Mitzvah.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_GuestF_GEN_E_005",
+      "category": "subtitle",
+      "en": "Well, they upgraded us to a corner suite.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_GuestF_GEN_E_007",
+      "category": "subtitle",
+      "en": "The reception begins soon.",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_GuestF_GEN_E_008",
+      "category": "subtitle",
+      "en": "It was the strangest smell, though.",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_GuestF_GEN_E_018",
+      "category": "subtitle",
+      "en": "Oh my kids love the Stay Puft cartoon!",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_HotelGuestM_GEN_E_001",
+      "category": "subtitle",
+      "en": "Just in town for a little business.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_HotelGuestM_GEN_E_002",
+      "category": "subtitle",
+      "en": "We stay here whenever we're in the city.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_HotelGuestM_GEN_E_003",
+      "category": "subtitle",
+      "en": "We have reservations for 8:30.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_HotelGuestM_GEN_E_004",
+      "category": "subtitle",
+      "en": "Ah, have you been? It's hard to get in.",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_HotelGuestM_GEN_E_005",
+      "category": "subtitle",
+      "en": "Couldn't sleep a wink. Weird noises.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_HotelGuestM_GEN_E_006",
+      "category": "subtitle",
+      "en": "I have a car coming in a half hour.",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_HotelGuestM_GEN_E_007",
+      "category": "subtitle",
+      "en": "I must be jet-lagged. I thought I saw something.",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_HotelGuestM_GEN_E_021",
+      "category": "subtitle",
+      "en": "Are those the Ghostbusters?",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_PCrowdM_GEN_E_011",
+      "category": "subtitle",
+      "en": "What's with those clowns?",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_HotelGuestM_GEN_E_022",
+      "category": "subtitle",
+      "en": "I read about those guys.",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_PCrowdM_GEN_E_008",
+      "category": "subtitle",
+      "en": "That band sucks!",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Photog_GEN_E_016",
+      "category": "subtitle",
+      "en": "Evil clowns sell huge right now!",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Tourist_GEN_E_015",
+      "category": "subtitle",
+      "en": "Broccoli is totally great!",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Tourist_GEN_E_017",
+      "category": "subtitle",
+      "en": "Uh-oh, it's getting weird again!",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_TouristF_GEN_E_010",
+      "category": "subtitle",
+      "en": "Oh, wow!",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_TouristF_GEN_E_012",
+      "category": "subtitle",
+      "en": "No, I'm not even from here.",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_TouristF_GEN_E_014",
+      "category": "subtitle",
+      "en": "That sound is awful!",
+      "id": ""
+    }
+  ]
+}

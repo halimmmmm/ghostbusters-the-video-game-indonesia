@@ -1,0 +1,1296 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\stats.txt",
+  "includes": [],
+  "count": 184,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "StatName0",
+      "category": "ui_or_other",
+      "en": "Total Play Time",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "StatName1",
+      "category": "ui_or_other",
+      "en": "Steps Taken",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "StatName2",
+      "category": "ui_or_other",
+      "en": "Total Damage Taken",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "StatName3",
+      "category": "ui_or_other",
+      "en": "Total Damage Claim",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "StatName4",
+      "category": "ui_or_other",
+      "en": "Number of Incapacitations",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "StatName5",
+      "category": "ui_or_other",
+      "en": "Total Teammate Incapacitations",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "StatName6",
+      "category": "ui_or_other",
+      "en": "Ray Incapacitated",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "StatName7",
+      "category": "ui_or_other",
+      "en": "Egon Incapacitated",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "StatName8",
+      "category": "ui_or_other",
+      "en": "Peter Incapacitated",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "StatName9",
+      "category": "ui_or_other",
+      "en": "Winston Incapacitated",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "StatName10",
+      "category": "ui_or_other",
+      "en": "Revived Teammates",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "StatName11",
+      "category": "ui_or_other",
+      "en": "Favorite Weapon",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "StatName12",
+      "category": "ui_or_other",
+      "en": "Total Ghosts Trapped",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "StatName13",
+      "category": "ui_or_other",
+      "en": "Damage Firehouse",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "StatName14",
+      "category": "ui_or_other",
+      "en": "Damage Hotel",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "StatName15",
+      "category": "ui_or_other",
+      "en": "Damage TimesSquare",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "StatName16",
+      "category": "ui_or_other",
+      "en": "Damage Library",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "StatName17",
+      "category": "ui_or_other",
+      "en": "Damage Museum",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "StatName18",
+      "category": "ui_or_other",
+      "en": "Damage HotelReturn",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "StatName19",
+      "category": "ui_or_other",
+      "en": "Damage LostIsland",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "StatName20",
+      "category": "ui_or_other",
+      "en": "Damage Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "StatName21",
+      "category": "ui_or_other",
+      "en": "Proton Beam Damage",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "StatName22",
+      "category": "ui_or_other",
+      "en": "Proton Torpedo Damage",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "StatName23",
+      "category": "ui_or_other",
+      "en": "Slime Blaster Damage",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "StatName24",
+      "category": "ui_or_other",
+      "en": "Shock Blast Damage",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "StatName25",
+      "category": "ui_or_other",
+      "en": "Ice Stream Damage",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "StatName26",
+      "category": "ui_or_other",
+      "en": "Rail Gun Damage",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "StatName27",
+      "category": "ui_or_other",
+      "en": "Launcher Damage",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "StatName28",
+      "category": "ui_or_other",
+      "en": "Proton Beam Eliminations",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "StatName29",
+      "category": "ui_or_other",
+      "en": "Boson Dart Eliminations",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "StatName30",
+      "category": "ui_or_other",
+      "en": "Slime Blower Eliminations",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "StatName31",
+      "category": "ui_or_other",
+      "en": "Shock Blast Eliminations",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "StatName32",
+      "category": "ui_or_other",
+      "en": "Stasis Stream Eliminations",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "StatName33",
+      "category": "ui_or_other",
+      "en": "Meson Collider Eliminations",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "StatName34",
+      "category": "ui_or_other",
+      "en": "Overload Pulse Eliminations",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "StatName35",
+      "category": "ui_or_other",
+      "en": "Total Money Earned",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "StatName36",
+      "category": "ui_or_other",
+      "en": "Money Earned Firehouse",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "StatName37",
+      "category": "ui_or_other",
+      "en": "Money Earned Hotel",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "StatName38",
+      "category": "ui_or_other",
+      "en": "Money Earned TimesSquare",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "StatName39",
+      "category": "ui_or_other",
+      "en": "Money Earned Library",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "StatName40",
+      "category": "ui_or_other",
+      "en": "Money Earned Museum",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "StatName41",
+      "category": "ui_or_other",
+      "en": "Money Earned HotelReturn",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "StatName42",
+      "category": "ui_or_other",
+      "en": "Money Earned LostIsland",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "StatName43",
+      "category": "ui_or_other",
+      "en": "Money Earned Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "StatName44",
+      "category": "ui_or_other",
+      "en": "Total Scanned Enemies",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "StatName45",
+      "category": "ui_or_other",
+      "en": "Shots Fired: Boson Dart",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "StatName46",
+      "category": "ui_or_other",
+      "en": "Shots Fired: Slime Blower",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "StatName47",
+      "category": "ui_or_other",
+      "en": "Shots Fired: Tether Gun",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "StatName48",
+      "category": "ui_or_other",
+      "en": "Shots Fired: Shock Blast",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "StatName49",
+      "category": "ui_or_other",
+      "en": "Shots Fired: Meson Collider",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "StatName50",
+      "category": "ui_or_other",
+      "en": "Shots Fired: Overload Pulse",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "StatName51",
+      "category": "ui_or_other",
+      "en": "Trophy Hotel 0",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "StatName52",
+      "category": "ui_or_other",
+      "en": "Trophy Hotel 1",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "StatName53",
+      "category": "ui_or_other",
+      "en": "Trophy Hotel 2",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "StatName54",
+      "category": "ui_or_other",
+      "en": "Trophy Hotel 3",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "StatName55",
+      "category": "ui_or_other",
+      "en": "Trophy Hotel 4",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "StatName56",
+      "category": "ui_or_other",
+      "en": "Trophy Hotel 5",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "StatName57",
+      "category": "ui_or_other",
+      "en": "Trophy Times Square 0",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "StatName58",
+      "category": "ui_or_other",
+      "en": "Trophy Times Square 1",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "StatName59",
+      "category": "ui_or_other",
+      "en": "Trophy Times Square 2",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "StatName60",
+      "category": "ui_or_other",
+      "en": "Trophy Times Square 3",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "StatName61",
+      "category": "ui_or_other",
+      "en": "Trophy Times Square 4",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "StatName62",
+      "category": "ui_or_other",
+      "en": "Trophy Times Square 5",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "StatName63",
+      "category": "ui_or_other",
+      "en": "Trophy Library 0",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "StatName64",
+      "category": "ui_or_other",
+      "en": "Trophy Library 1",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "StatName65",
+      "category": "ui_or_other",
+      "en": "Trophy Library 2",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "StatName66",
+      "category": "ui_or_other",
+      "en": "Trophy Library 3",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "StatName67",
+      "category": "ui_or_other",
+      "en": "Trophy Library 4",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "StatName68",
+      "category": "ui_or_other",
+      "en": "Trophy Library 5",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "StatName69",
+      "category": "ui_or_other",
+      "en": "Trophy Museum 0",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "StatName70",
+      "category": "ui_or_other",
+      "en": "Trophy Museum 1",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "StatName71",
+      "category": "ui_or_other",
+      "en": "Trophy Museum 2",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "StatName72",
+      "category": "ui_or_other",
+      "en": "Trophy Museum 3",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "StatName73",
+      "category": "ui_or_other",
+      "en": "Trophy Museum 4",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "StatName74",
+      "category": "ui_or_other",
+      "en": "Trophy Museum 5",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "StatName75",
+      "category": "ui_or_other",
+      "en": "Trophy Hotel Return 0",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "StatName76",
+      "category": "ui_or_other",
+      "en": "Trophy Hotel Return 1",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "StatName77",
+      "category": "ui_or_other",
+      "en": "Trophy Hotel Return 2",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "StatName78",
+      "category": "ui_or_other",
+      "en": "Trophy Hotel Return 3",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "StatName79",
+      "category": "ui_or_other",
+      "en": "Trophy Hotel Return 4",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "StatName80",
+      "category": "ui_or_other",
+      "en": "Trophy Hotel Return 5",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "StatName81",
+      "category": "ui_or_other",
+      "en": "Trophy Lost Island 0",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "StatName82",
+      "category": "ui_or_other",
+      "en": "Trophy Lost Island 1",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "StatName83",
+      "category": "ui_or_other",
+      "en": "Trophy Lost Island 2",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "StatName84",
+      "category": "ui_or_other",
+      "en": "Trophy Lost Island 3",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "StatName85",
+      "category": "ui_or_other",
+      "en": "Trophy Lost Island 4",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "StatName86",
+      "category": "ui_or_other",
+      "en": "Trophy Lost Island 5",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "StatName87",
+      "category": "ui_or_other",
+      "en": "Trophy Cemetery 0",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "StatName88",
+      "category": "ui_or_other",
+      "en": "Trophy Cemetery 1",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "StatName89",
+      "category": "ui_or_other",
+      "en": "Trophy Cemetery 2",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "StatName90",
+      "category": "ui_or_other",
+      "en": "Trophy Cemetery 3",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "StatName91",
+      "category": "ui_or_other",
+      "en": "Trophy Cemetery 4",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "StatName92",
+      "category": "ui_or_other",
+      "en": "Trophy Cemetery 5",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "StatName93",
+      "category": "ui_or_other",
+      "en": "Ghostbusters",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "StatName94",
+      "category": "ui_or_other",
+      "en": "Stay Puft Intro",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "StatName95",
+      "category": "ui_or_other",
+      "en": "Stay Puft In Times Square",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "StatName96",
+      "category": "ui_or_other",
+      "en": "Librarian Lair",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "StatName97",
+      "category": "ui_or_other",
+      "en": "Museum Party",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "StatName98",
+      "category": "ui_or_other",
+      "en": "Black Slime Chairman",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "StatName99",
+      "category": "ui_or_other",
+      "en": "Travel to Lost Island",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "StatName100",
+      "category": "ui_or_other",
+      "en": "Escape from Lost Island",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "StatName101",
+      "category": "ui_or_other",
+      "en": "Central Park Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "StatName102",
+      "category": "ui_or_other",
+      "en": "Mayor Revealed",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "StatName103",
+      "category": "ui_or_other",
+      "en": "The End",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "StatName104",
+      "category": "ui_or_other",
+      "en": "Behind the Scenes Video",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "StatName105",
+      "category": "ui_or_other",
+      "en": "Making of Ecto-1 Video",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "StatName106",
+      "category": "ui_or_other",
+      "en": "Promotional Video",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "StatName107",
+      "category": "ui_or_other",
+      "en": "Trailer Video",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "StatName108",
+      "category": "ui_or_other",
+      "en": "Bonus Commercial Footage",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "StatName109",
+      "category": "ui_or_other",
+      "en": "\"Year One\" Trailer",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "StatName110",
+      "category": "ui_or_other",
+      "en": "\"Year One\" Trailer #2",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "StatName111",
+      "category": "ui_or_other",
+      "en": "Current Money",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "StatName112",
+      "category": "ui_or_other",
+      "en": "Diffculty Flag",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "StatName113",
+      "category": "ui_or_other",
+      "en": "Fountain1",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "StatName114",
+      "category": "ui_or_other",
+      "en": "Fountain2",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "StatName115",
+      "category": "ui_or_other",
+      "en": "Fountain3",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "StatName116",
+      "category": "ui_or_other",
+      "en": "Fountain4",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "StatName117",
+      "category": "ui_or_other",
+      "en": "Fountain5",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "StatName118",
+      "category": "ui_or_other",
+      "en": "Fountain6",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "StatName119",
+      "category": "ui_or_other",
+      "en": "Fountain7",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "StatName120",
+      "category": "ui_or_other",
+      "en": "Fountain8",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "StatName121",
+      "category": "ui_or_other",
+      "en": "Fountain9",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "StatName122",
+      "category": "ui_or_other",
+      "en": "Slime Tethered Ghosts",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "StatName123",
+      "category": "ui_or_other",
+      "en": "Recovered Full Traps",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "StatName1000",
+      "category": "ui_or_other",
+      "en": "Trace Evidence",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "StatName1001",
+      "category": "ui_or_other",
+      "en": "Ectoplasm",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "StatName1002",
+      "category": "ui_or_other",
+      "en": "Black Slime Pool",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "StatName1003",
+      "category": "ui_or_other",
+      "en": "Pappy Sargassi",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "StatName1004",
+      "category": "ui_or_other",
+      "en": "Viking Lady",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "StatName1005",
+      "category": "ui_or_other",
+      "en": "Civil War Swordsman",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "StatName1006",
+      "category": "ui_or_other",
+      "en": "Sloth Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "StatName1007",
+      "category": "ui_or_other",
+      "en": "Black Slime",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "StatName1008",
+      "category": "ui_or_other",
+      "en": "Ranged Cultist",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "StatName1009",
+      "category": "ui_or_other",
+      "en": "Hobo",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "StatName1010",
+      "category": "ui_or_other",
+      "en": "Civil War Rifleman",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "StatName1011",
+      "category": "ui_or_other",
+      "en": "Cook",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "StatName1012",
+      "category": "ui_or_other",
+      "en": "Construction Worker",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "StatName1013",
+      "category": "ui_or_other",
+      "en": "Bellhop",
+      "id": ""
+    },
+    {
+      "line_no": 151,
+      "key": "StatName1014",
+      "category": "ui_or_other",
+      "en": "Chef De Massi",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "StatName1015",
+      "category": "ui_or_other",
+      "en": "Summoner Cultist",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "StatName1016",
+      "category": "ui_or_other",
+      "en": "Female Possessor",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "StatName1017",
+      "category": "ui_or_other",
+      "en": "Parade Queens",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "StatName1018",
+      "category": "ui_or_other",
+      "en": "Cruster",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "StatName1019",
+      "category": "ui_or_other",
+      "en": "Crusto",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "StatName1020",
+      "category": "ui_or_other",
+      "en": "Dead Fish",
+      "id": ""
+    },
+    {
+      "line_no": 158,
+      "key": "StatName1021",
+      "category": "ui_or_other",
+      "en": "Kitchen Utensils",
+      "id": ""
+    },
+    {
+      "line_no": 159,
+      "key": "StatName1022",
+      "category": "ui_or_other",
+      "en": "Book Bat",
+      "id": ""
+    },
+    {
+      "line_no": 160,
+      "key": "StatName1023",
+      "category": "ui_or_other",
+      "en": "Stone Gargoyles",
+      "id": ""
+    },
+    {
+      "line_no": 161,
+      "key": "StatName1024",
+      "category": "ui_or_other",
+      "en": "Stone Angels",
+      "id": ""
+    },
+    {
+      "line_no": 162,
+      "key": "StatName1025",
+      "category": "ui_or_other",
+      "en": "Paper Constructs",
+      "id": ""
+    },
+    {
+      "line_no": 163,
+      "key": "StatName1026",
+      "category": "ui_or_other",
+      "en": "Webbed Fiend",
+      "id": ""
+    },
+    {
+      "line_no": 164,
+      "key": "StatName1027",
+      "category": "ui_or_other",
+      "en": "Grave Fiend",
+      "id": ""
+    },
+    {
+      "line_no": 165,
+      "key": "StatName1028",
+      "category": "ui_or_other",
+      "en": "Possessed Mannequin",
+      "id": ""
+    },
+    {
+      "line_no": 166,
+      "key": "StatName1029",
+      "category": "ui_or_other",
+      "en": "Centurion Construct",
+      "id": ""
+    },
+    {
+      "line_no": 167,
+      "key": "StatName1030",
+      "category": "ui_or_other",
+      "en": "Possessed Human",
+      "id": ""
+    },
+    {
+      "line_no": 168,
+      "key": "StatName1031",
+      "category": "ui_or_other",
+      "en": "Grave Monster",
+      "id": ""
+    },
+    {
+      "line_no": 169,
+      "key": "StatName1032",
+      "category": "ui_or_other",
+      "en": "Key Head Monster",
+      "id": ""
+    },
+    {
+      "line_no": 170,
+      "key": "StatName1033",
+      "category": "ui_or_other",
+      "en": "CoalGolem",
+      "id": ""
+    },
+    {
+      "line_no": 171,
+      "key": "StatName1034",
+      "category": "ui_or_other",
+      "en": "Book Golem",
+      "id": ""
+    },
+    {
+      "line_no": 172,
+      "key": "StatName1035",
+      "category": "ui_or_other",
+      "en": "Insectoid",
+      "id": ""
+    },
+    {
+      "line_no": 173,
+      "key": "StatName1036",
+      "category": "ui_or_other",
+      "en": "Spider Scuttler",
+      "id": ""
+    },
+    {
+      "line_no": 174,
+      "key": "StatName1037",
+      "category": "ui_or_other",
+      "en": "Candelabra",
+      "id": ""
+    },
+    {
+      "line_no": 175,
+      "key": "StatName1038",
+      "category": "ui_or_other",
+      "en": "Cemetery Crawler",
+      "id": ""
+    },
+    {
+      "line_no": 176,
+      "key": "StatName1039",
+      "category": "ui_or_other",
+      "en": "Marshmallow Mini",
+      "id": ""
+    },
+    {
+      "line_no": 177,
+      "key": "StatName1040",
+      "category": "ui_or_other",
+      "en": "Slimer",
+      "id": ""
+    },
+    {
+      "line_no": 178,
+      "key": "StatName1041",
+      "category": "ui_or_other",
+      "en": "Librarian",
+      "id": ""
+    },
+    {
+      "line_no": 179,
+      "key": "StatName1042",
+      "category": "ui_or_other",
+      "en": "Flying Skull",
+      "id": ""
+    },
+    {
+      "line_no": 180,
+      "key": "StatName1043",
+      "category": "ui_or_other",
+      "en": "Black Slime Monster",
+      "id": ""
+    },
+    {
+      "line_no": 181,
+      "key": "StatName1044",
+      "category": "ui_or_other",
+      "en": "Kitchen Golem",
+      "id": ""
+    },
+    {
+      "line_no": 182,
+      "key": "StatName1045",
+      "category": "ui_or_other",
+      "en": "Black Slime Fiend",
+      "id": ""
+    },
+    {
+      "line_no": 183,
+      "key": "StatName1046",
+      "category": "ui_or_other",
+      "en": "Stay Puft",
+      "id": ""
+    },
+    {
+      "line_no": 184,
+      "key": "StatName1047",
+      "category": "ui_or_other",
+      "en": "Azetlor",
+      "id": ""
+    },
+    {
+      "line_no": 185,
+      "key": "StatName1048",
+      "category": "ui_or_other",
+      "en": "Chairman",
+      "id": ""
+    },
+    {
+      "line_no": 186,
+      "key": "StatName1049",
+      "category": "ui_or_other",
+      "en": "Spiderwitch",
+      "id": ""
+    },
+    {
+      "line_no": 187,
+      "key": "StatName1050",
+      "category": "ui_or_other",
+      "en": "Black Slime Boss",
+      "id": ""
+    },
+    {
+      "line_no": 188,
+      "key": "StatName1051",
+      "category": "ui_or_other",
+      "en": "Shandor",
+      "id": ""
+    },
+    {
+      "line_no": 189,
+      "key": "StatName1052",
+      "category": "ui_or_other",
+      "en": "Black Slime Portal",
+      "id": ""
+    },
+    {
+      "line_no": 192,
+      "key": "KillWeaponProton",
+      "category": "ui_or_other",
+      "en": "Blast Stream",
+      "id": ""
+    },
+    {
+      "line_no": 193,
+      "key": "KillWeaponProtonTorpedo",
+      "category": "ui_or_other",
+      "en": "Boson Dart",
+      "id": ""
+    },
+    {
+      "line_no": 194,
+      "key": "KillWeaponShotgun",
+      "category": "ui_or_other",
+      "en": "Shock Blast",
+      "id": ""
+    },
+    {
+      "line_no": 195,
+      "key": "KillWeaponRailgun",
+      "category": "ui_or_other",
+      "en": "Meson Collider",
+      "id": ""
+    },
+    {
+      "line_no": 196,
+      "key": "KillWeaponLauncher",
+      "category": "ui_or_other",
+      "en": "Overload Pulse",
+      "id": ""
+    },
+    {
+      "line_no": 197,
+      "key": "KillWeaponSlimeBlaster",
+      "category": "ui_or_other",
+      "en": "Slime Blower",
+      "id": ""
+    },
+    {
+      "line_no": 198,
+      "key": "KillWeaponNone",
+      "category": "ui_or_other",
+      "en": "None",
+      "id": ""
+    }
+  ]
+}

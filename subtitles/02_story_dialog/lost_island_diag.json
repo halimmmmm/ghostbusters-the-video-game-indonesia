@@ -1,0 +1,316 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\lost_island_diag.txt",
+  "includes": [],
+  "count": 44,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Winston_LOS_S_001",
+      "category": "subtitle",
+      "en": "What's the story behind this place, Egon?",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Egon_LOS_S_002",
+      "category": "subtitle",
+      "en": "The Shandors owned this island for generations. The castle was built in the 1860s. Ivo Shandor used it as a refuge, a lab, and a temple for he and other cult members to worship Gozer.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Winston_LOS_S_004",
+      "category": "subtitle",
+      "en": "Okay, that's all well and good. But can someone explain to me how an entire island sinks?",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Egon_LOS_S_005",
+      "category": "subtitle",
+      "en": "The night the last Shandor died, there was a huge tidal surge and the river just swallowed the island whole. Shandor consecrated the island to Gozer, and the Ghostworld reclaimed it.",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Winston_LOS_S_008",
+      "category": "subtitle",
+      "en": "City's lucky it's in the middle of the river instead of Rockefeller Center.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Egon_LOS_S_010",
+      "category": "subtitle",
+      "en": "We're lucky now. But soon the Ghostworld will continue to assert itself into ours, and the damage will be incalculable.",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Egon_LOS_S_011",
+      "category": "subtitle",
+      "en": "It appears that we need to take that staircase to get inside.",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Winston_LOS_S_012",
+      "category": "subtitle",
+      "en": "That's a big hole, guys. And I am not swimming in the East River in November. So, how do you want to get across?",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Egon_LOS_S_013",
+      "category": "subtitle",
+      "en": "Maybe that crane still works.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Egon_LOS_S_015",
+      "category": "subtitle",
+      "en": "No Peter, this crane was manufactured in 1954.",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Winston_LOS_S_017",
+      "category": "subtitle",
+      "en": "Swimming ghosts? That's a first.",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Egon_LOS_S_020",
+      "category": "subtitle",
+      "en": "Let's keep moving. We'll find a place where Ray can put in to get us later.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Winston_LOS_S_021",
+      "category": "subtitle",
+      "en": "Ahhh!",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Winston_LOS_S_022",
+      "category": "subtitle",
+      "en": "(whistles) Check this joint out!",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Winston_LOS_S_024",
+      "category": "subtitle",
+      "en": "Oh, now I see what they mean by early demonic.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Egon_LOS_S_025",
+      "category": "subtitle",
+      "en": "Shandor's public architectural style ranged from Federal to Art Deco. His personal tastes, however, obviously leaned toward the Gozerian.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Winston_LOS_S_026",
+      "category": "subtitle",
+      "en": "Hey! We know those guys.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Egon_LOS_S_027",
+      "category": "subtitle",
+      "en": "That explains why they attacked us in Times Square: they're gargoyles from Shandor buildings.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Winston_LOS_S_029",
+      "category": "subtitle",
+      "en": "Guess Ivo would be tickled pink to know his old security system still works so long after he died.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Egon_LOS_S_031",
+      "category": "subtitle",
+      "en": "Posthumous Black Mass.",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Winston_LOS_S_032",
+      "category": "subtitle",
+      "en": "What? People still worshipping? Even after they're dead? That's a powerful church, man.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Winston_LOS_F_035",
+      "category": "subtitle",
+      "en": "Ilyssa. I see her.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Peter_LOS_F_036",
+      "category": "subtitle",
+      "en": "You and me both. She's wearing just a simple terrycloth robe. And she's brought me coffee.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Winston_LOS_F_037",
+      "category": "subtitle",
+      "en": "My eyes are open, Peter.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Winston_LOS_F_038",
+      "category": "subtitle",
+      "en": "That's her, all right. Spitting image.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Egon_LOS_F_039",
+      "category": "subtitle",
+      "en": "The resemblance is uncanny.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Egon_LOS_F_040",
+      "category": "subtitle",
+      "en": "This is Ivo Shandor's mother, painted in 1885.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Winston_LOS_F_041",
+      "category": "subtitle",
+      "en": "Wait. What? Ilyssa is a Shandor?",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Peter_LOS_F_042",
+      "category": "subtitle",
+      "en": "Why does this always happen to me? I meet a girl. She's crazy about me. But she always turns out be some kind of unbelievable fixer upper!",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Egon_LOS_F_043",
+      "category": "subtitle",
+      "en": "This is all making sense. Ilyssa must have inadvertently triggered the Mandala because she has Shandor blood.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Peter_LOS_F_044",
+      "category": "subtitle",
+      "en": "She doesn't know it. When I did her profile, she told me she was adopted.",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Winston_LOS_F_045",
+      "category": "subtitle",
+      "en": "Some coincidence, huh?",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Peter_LOS_F_046",
+      "category": "subtitle",
+      "en": "You don't really believe this happened by accident?",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Winston_LOS_F_047",
+      "category": "subtitle",
+      "en": "No. Someone must have known and set this up.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Egon_LOS_F_048",
+      "category": "subtitle",
+      "en": "The Mayor did say that Peck personally recommended Ilyssa to be the guest curator of the Gozer Exhibit.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Winston_LOS_F_049",
+      "category": "subtitle",
+      "en": "Once a Peck, always a Peck.",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Peter_LOS_F_050",
+      "category": "subtitle",
+      "en": "Hey, where'd the caddy go? Yo! Cool-breeze! Come on out!",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Egon_LOS_F_051",
+      "category": "subtitle",
+      "en": "Peter! Behind you!",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Winston_LOS_F_052",
+      "category": "subtitle",
+      "en": "Venkman! They got Venkman! I'm going after him!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Egon_LOS_F_053",
+      "category": "subtitle",
+      "en": "No! There's too many of them!",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Winston_LOS_F_054",
+      "category": "subtitle",
+      "en": "Stock options! I definitely need more options! NOOOOO!!!",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Winston_LOS_PU_030",
+      "category": "subtitle",
+      "en": "No! Get back! Take your imaginary hands off me, man!",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Winston_LOS_PU_029_b",
+      "category": "subtitle",
+      "en": "Egon! They got Egon bring him back here!",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Winston_LOS_PU_033",
+      "category": "subtitle",
+      "en": "Kid! Help us!",
+      "id": ""
+    }
+  ]
+}

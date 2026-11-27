@@ -1,0 +1,71 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\boss_sp_roof.txt",
+  "includes": [],
+  "count": 9,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "LevelDescription",
+      "category": "ui_or_other",
+      "en": "Big Boss Battle with Stay-Puft on the rooftop.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Ray_hint1",
+      "category": "ui_or_other",
+      "en": "Ray: We've gotta cross the beams to hurt him!",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Ray_SPRise_Front",
+      "category": "ui_or_other",
+      "en": "Ray: Stay Puft is coming back up!",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Ray_SPRise_Right",
+      "category": "ui_or_other",
+      "en": "Ray: Watch your right! Stay Puft!",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Ray_SPRise_Left",
+      "category": "ui_or_other",
+      "en": "Ray: He's coming up on your left!",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Ray_SPRise_Back",
+      "category": "ui_or_other",
+      "en": "Ray: Behind you! Stay Puft is back!",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Ray_warning_Mortars",
+      "category": "ui_or_other",
+      "en": "Ray: Marshmallow mortars! Watch out!",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Egon_warning_fist",
+      "category": "ui_or_other",
+      "en": "Egon: Run for it!",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Egon_Warning_asteroid",
+      "category": "ui_or_other",
+      "en": "Egon: He's throwing a chunk of the building!",
+      "id": ""
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\cornfield.txt",
+  "includes": [],
+  "count": 3,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "checkpoint_start_descr",
+      "category": "ui_or_other",
+      "en": "Staying Alive",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "one_long",
+      "category": "ui_or_other",
+      "en": "Kill as many enemies as you can and stay alive as long as possible.",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "one_short",
+      "category": "ui_or_other",
+      "en": "Kill em' all!",
+      "id": ""
+    }
+  ]
+}

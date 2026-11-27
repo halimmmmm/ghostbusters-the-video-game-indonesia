@@ -1,0 +1,800 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\library1b.txt",
+  "includes": [
+    "#include \"library1b_diag.txt\""
+  ],
+  "count": 112,
+  "entries": [
+    {
+      "line_no": 9,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Checking Out the Library",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "pke_Unknown",
+      "category": "pke_scan",
+      "en": "Unknown Entity",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "tutorial_equipSlimeGun",
+      "category": "tutorial",
+      "en": "Press @@EquipDownButtonName@@ to equip the Slime Blower.",
+      "id": "",
+      "macros": [
+        "@@EquipDownButtonName@@"
+      ]
+    },
+    {
+      "line_no": 15,
+      "key": "tutorial_slimeBlower",
+      "category": "tutorial",
+      "en": "Press @@ItemMode1ButtonName@@ to use the Slime Blower.",
+      "id": "",
+      "macros": [
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 18,
+      "key": "objShort_followLibrarian",
+      "category": "objective",
+      "en": "Follow the Librarian Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "objLong_followLibrarian",
+      "category": "objective",
+      "en": "The Librarian ghost is carrying the Gozerian Codex. Follow her!",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "objShort_findSecretPass",
+      "category": "objective",
+      "en": "Examine the Area with Your PKE Meter",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "objLong_findSecretPass",
+      "category": "objective",
+      "en": "There must be a clue around here somewhere. Examine the area with your PKE Meter.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "objShort_Sublevels",
+      "category": "objective",
+      "en": "Explore the Library's Sub-Levels",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "objLong_Sublevels",
+      "category": "objective",
+      "en": "Explore the library's sub-levels for any sign of the Librarian ghost or the Gozerian Codex.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "objShort_wrangleBeams",
+      "category": "objective",
+      "en": "Wrangle the beams with your capture stream",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "PKE_caveEntrance_Rollover",
+      "category": "pke_scan",
+      "en": "Weakened Wall",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "PKE_caveEntrance_Scan",
+      "category": "pke_scan",
+      "en": "The wall appears weakened by the black slime.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "PKE_standTrap_Rollover",
+      "category": "pke_scan",
+      "en": "Book Stand",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "PKE_standTrap_Scan",
+      "category": "pke_scan",
+      "en": "A curious ancient text. Caution! Tomes like these are often used as traps.",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "PKE_movingBookshelf_Rollover",
+      "category": "pke_scan",
+      "en": "Bookshelf",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "PKE_movingBookshelf_Scan",
+      "category": "pke_scan",
+      "en": "One of the books on this shelf is producing paranormal readings.",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Ray_LIB_S_056",
+      "category": "subtitle",
+      "en": "Tell us more about this Collector, Winston.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Winston_LIB_S_060",
+      "category": "subtitle",
+      "en": "And here's the last on the Collector. Seconds before he was hanged, he said he would return as Azetlor, some sort of god, to keep watch over the library and every rare book in its collection.",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Ray_LIB_S_061",
+      "category": "subtitle",
+      "en": "Sounds like quite the bookworm.",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Winston_LIB_S_062",
+      "category": "subtitle",
+      "en": "Sounds like the kind we run into all the time.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Ray_LIB_S_133",
+      "category": "subtitle",
+      "en": "Uh Winston, where the heck are you?",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Winston_LIB_S_134",
+      "category": "subtitle",
+      "en": "In the periodical section ... checking the box score from the Knicks game last night. Why?",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Egon_FH3_S_004",
+      "category": "subtitle",
+      "en": "I added something new to the pack.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Egon_FH3_S_005",
+      "category": "subtitle",
+      "en": "This is the PDS: Plasm Distribution System. Basically, it's slime blower, Mark II, heavily modified from the earlier version.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Egon_FH3_S_006",
+      "category": "subtitle",
+      "en": "Your plasm banks are now integrated into the Proton pack. It uses a base culture of ectoplasm that can impair entities, cause caustic Black Slime to go inert, and reveal otherwise invisible ethereal structures that reside on this plane.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Egon_FH3_S_007",
+      "category": "subtitle",
+      "en": "The proto-culture is cross-strained with the original material and samples from various other ectoplasmic entities we've collected.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Egon_FH3_S_008",
+      "category": "subtitle",
+      "en": "Well, this lends optimal properties to the final product: a self-regenerating strain of ectoplasm that can impair entities, cause caustic Black Slime to go inert, and reveal otherwise invisible, ethereal structures that reside on this plane. You may wanna take notes, you will be tested.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Ray_MUS_S_015",
+      "category": "subtitle",
+      "en": "Whoa, wait! Don't touch that!",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Ray_MUS_S_016",
+      "category": "subtitle",
+      "en": "That's what I thought. Black slime.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Winston_MUS_S_017",
+      "category": "subtitle",
+      "en": "Oh, man! Do we hate black slime!",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Ray_MUS_S_018",
+      "category": "subtitle",
+      "en": "Black slime is a hazardous form of ectoplasmic residue. Toxic to both body and soul. Very dangerous. Egon and I haven't developed clothes and boots sufficient enough to insulate against the negative psychokinetic effects of this stuff yet, so be careful.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Winston_MUS_S_019",
+      "category": "subtitle",
+      "en": "In other words, the stains don't ever come out.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Ray_MUS_S_020",
+      "category": "subtitle",
+      "en": "However, after some painstaking research by Dr. Spengler and myself, we have devised a solution.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Winston_MUS_S_021",
+      "category": "subtitle",
+      "en": "Whoah! Re-modified Slime Blowers!",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Ray_MUS_S_022",
+      "category": "subtitle",
+      "en": "Yep. Switch out the nozzles and hose down the goo. The positively charged slime from your pack reacts with black slime, negating it's emanations. Give it a try.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Ray_MUS_S_023",
+      "category": "subtitle",
+      "en": "See! Neutronized Slime.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Winston_MUS_S_024",
+      "category": "subtitle",
+      "en": "My tank's on bingo. Empty.",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Ray_MUS_S_025",
+      "category": "subtitle",
+      "en": "No worries, man. The ectoplasmic culture will regenerate itself. Just give it a little time. Believe me it took Egon more than a few late nights to get that working right.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Ray_GEN_E_538",
+      "category": "subtitle",
+      "en": "Blast it!",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Egon_GEN_C_361",
+      "category": "subtitle",
+      "en": "Where's your blast stream?",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Ray_GEN_E_105_a",
+      "category": "subtitle",
+      "en": "Jeez!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Ray_GEN_E_134",
+      "category": "subtitle",
+      "en": "That'll only hurt for a minute.",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Ray_GEN_E_406_b",
+      "category": "subtitle",
+      "en": "Interesting.",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Ray_GEN_E_407",
+      "category": "subtitle",
+      "en": "You hear that?",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Ray_GEN_E_397_a",
+      "category": "subtitle",
+      "en": "It's around here someplace.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Ray_GEN_E_636",
+      "category": "subtitle",
+      "en": "Come out, come out, wherever you are.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Ray_GEN_E_400",
+      "category": "subtitle",
+      "en": "Getting warm.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Ray_GEN_E_402",
+      "category": "subtitle",
+      "en": "Sounds important.",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Ray_GEN_E_401",
+      "category": "subtitle",
+      "en": "Let's check it out.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Ray_GEN_E_413",
+      "category": "subtitle",
+      "en": "Uh-huh, somebody's in here.",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Ray_GEN_E_417",
+      "category": "subtitle",
+      "en": "Ghost in here somewhere.",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Ray_GEN_E_411",
+      "category": "subtitle",
+      "en": "Oh boy, we're not alone.",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Ray_GEN_E_103_b",
+      "category": "subtitle",
+      "en": "Oof!",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Ray_GEN_E_139",
+      "category": "subtitle",
+      "en": "Ugh, I gotta be more careful!",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Ray_GEN_E_111_b",
+      "category": "subtitle",
+      "en": "You alright?",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Ray_SPLIT_002",
+      "category": "subtitle",
+      "en": "Let's go.",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_RescueF2_GEN_E_005",
+      "category": "subtitle",
+      "en": "My hero!",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Rescue_GEN_E_002",
+      "category": "subtitle",
+      "en": "Thank you, young Ghostbuster. Those damn ghosts are ruining this town!",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Egon_GEN_C_122",
+      "category": "subtitle",
+      "en": "Spectacular!",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Ray_RTK_S_023",
+      "category": "subtitle",
+      "en": "Pulled the same trick, twice!",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Ray_RTK_S_012",
+      "category": "subtitle",
+      "en": "Uh-oh! We've got big company!",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Ray_GEN_E_521_b",
+      "category": "subtitle",
+      "en": "Over to the left!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Ray_GEN_E_059",
+      "category": "subtitle",
+      "en": "Over there.",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Egon_GEN_C_034",
+      "category": "subtitle",
+      "en": "It's moving again!",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Ray_GEN_E_033",
+      "category": "subtitle",
+      "en": "Moving!",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Ray_LIB_PU_015",
+      "category": "subtitle",
+      "en": "Okay. I'm not saying that's a bad sign: but it sure isn't a good one.",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Ray_LIB_PU_016",
+      "category": "subtitle",
+      "en": "It's...children!",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Ray_LIB_PU_017",
+      "category": "subtitle",
+      "en": "What are they saying?",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Ray_LIB_PU_018",
+      "category": "subtitle",
+      "en": "I think they're trying to tell us something.",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Ray_LIB_PU_019",
+      "category": "subtitle",
+      "en": "What else did Hoover Collect?",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Ray_LIB_PU_023",
+      "category": "subtitle",
+      "en": "You got that right, scooter.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Ray_GEN_PU_074",
+      "category": "subtitle",
+      "en": "My eyes are playing tricks on me.",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Ray_LIB_PU_020",
+      "category": "subtitle",
+      "en": "We're picking up some sort of interdimensional transmission. It's faint, but...",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Ray_LIB_PU_021",
+      "category": "subtitle",
+      "en": "The Black Slime also serves as some sort of transmitter!",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Ray_LIB_PU_022",
+      "category": "subtitle",
+      "en": "Listen!",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Ray_LIB_PU_024",
+      "category": "subtitle",
+      "en": "Here's the place. Special Collections. These rooms are packed with rare & valuable volumes!",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Ray_LIB_PU_025",
+      "category": "subtitle",
+      "en": "The shields are deflecting everything we send at them!",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Ray_LIB_PU_026",
+      "category": "subtitle",
+      "en": "Can't blast through the shields!!",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Ray_LIB_PU_027",
+      "category": "subtitle",
+      "en": "Wrangle their shields!",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Egon_LIB_PU_007",
+      "category": "subtitle",
+      "en": "Let's be careful what we wish for down here. Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Ray_LIB_PU_028",
+      "category": "subtitle",
+      "en": "We should tell Winston to get down here. We could probably use his help.",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Egon_LIB_PU_008",
+      "category": "subtitle",
+      "en": "I've been trying to raise him. There's too much interference.",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Ray_LIB_PU_029",
+      "category": "subtitle",
+      "en": "Hey! I'll bet this is a trap!",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Ray_LIB_PU_030",
+      "category": "subtitle",
+      "en": "Our lobe-probe experiment is working! You're clairvoyant!",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Ray_LIB_PU_032",
+      "category": "subtitle",
+      "en": "This door is sealed tight!",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Egon_LIB_PU_009",
+      "category": "subtitle",
+      "en": "Those beams are wedged solid.",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Ray_LIB_PU_033",
+      "category": "subtitle",
+      "en": "Good place for the capture stream.",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Egon_GEN_C_492_a",
+      "category": "subtitle",
+      "en": "Alright, wrangle that out of the way!",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Ray_GEN_E_541",
+      "category": "subtitle",
+      "en": "Yank it out of there.",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Ray_GEN_PU_010",
+      "category": "subtitle",
+      "en": "That's excellent!",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Ray_LIB_PU_034",
+      "category": "subtitle",
+      "en": "Wonder what's down there?",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Egon_LIB_PU_010",
+      "category": "subtitle",
+      "en": "Something big. And, more than likely, terrifying.",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Ray_LIB_PU_035",
+      "category": "subtitle",
+      "en": "It's really dark down there!",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Ray_LIB_PU_036",
+      "category": "subtitle",
+      "en": "Damp, too.",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "Diag_Ray_LIB_PU_037",
+      "category": "subtitle",
+      "en": "That's an electric lock on the door.",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "Diag_Egon_LIB_PU_011",
+      "category": "subtitle",
+      "en": "See if you can find the power.",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_Ray_LIB_PU_038",
+      "category": "subtitle",
+      "en": "Great! The Recruit found it!",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_Ray_LIB_PU_039",
+      "category": "subtitle",
+      "en": "Uh. I wonder if it's a good idea to be standing in a foot and a half of water...",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "Diag_Egon_LIB_PU_012",
+      "category": "subtitle",
+      "en": "That didn't last long.",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "Diag_Egon_LIB_PU_013",
+      "category": "subtitle",
+      "en": "I can't say I'm a big fan of the Level 6 Bi-Dimensional Attractor.",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Ray_LIB_PU_040",
+      "category": "subtitle",
+      "en": "I'm with you on that. We're lucky there were only some old books for it to manifest with.",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_Ray_LIB_PU_041",
+      "category": "subtitle",
+      "en": "Um...",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_Egon_LIB_PU_014",
+      "category": "subtitle",
+      "en": "Nice place. Nothing bad could ever happen in here.",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "Diag_Egon_LIB_PU_015",
+      "category": "subtitle",
+      "en": "This is cheery.",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "Diag_Ray_LIB_PU_042",
+      "category": "subtitle",
+      "en": "Oh boy. Burning coal. Two of them this time!",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "Diag_Egon_LIB_PU_016",
+      "category": "subtitle",
+      "en": "Yeah nice Ray! Tell us again how lucky we are?",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "Diag_Ray_LIB_PU_043",
+      "category": "subtitle",
+      "en": "Phew. We've got to bag the Gray Lady before this gets really dangerous.",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "Diag_Egon_LIB_PU_017",
+      "category": "subtitle",
+      "en": "We may have missed that window, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "Diag_Ray_LIB_PU_044",
+      "category": "subtitle",
+      "en": "Well, we can't follow her through that grate. Is there another way?",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "Diag_Egon_LIB_PU_018",
+      "category": "subtitle",
+      "en": "Our own private shortcut to hell. That's convenient.",
+      "id": ""
+    },
+    {
+      "line_no": 158,
+      "key": "Diag_Ray_LIB_PU_045",
+      "category": "subtitle",
+      "en": "To use the Slime Blower, just point and squirt. It'll help neutralize any active patches of Black Slime. It'll close any portals they're opening, too.",
+      "id": ""
+    }
+  ]
+}

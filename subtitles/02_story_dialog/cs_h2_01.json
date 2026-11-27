@@ -1,0 +1,815 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\cs_h2_01.txt",
+  "includes": [
+    "#include \"hotel2_diag.txt\""
+  ],
+  "count": 115,
+  "entries": [
+    {
+      "line_no": 9,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Under New Management",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "checkpointHotel2c1_Checkpoint0",
+      "category": "ui_or_other",
+      "en": "Access Denied",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "checkpointHotel2c1_Checkpoint1",
+      "category": "ui_or_other",
+      "en": "Endless Party",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "checkpointHotel2c1_Checkpoint2",
+      "category": "ui_or_other",
+      "en": "Enter the Spiderwitch",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "checkpointHotel2c1_Checkpoint3",
+      "category": "ui_or_other",
+      "en": "The Kitchen",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "checkpointHotel2c1_Checkpoint4",
+      "category": "ui_or_other",
+      "en": "Emergency Generator",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "checkpointHotel2c1_Checkpoint5",
+      "category": "ui_or_other",
+      "en": "Clean Kitchen",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "checkpointHotel2c1_Checkpoint6",
+      "category": "ui_or_other",
+      "en": "Splitting Up",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "checkpointHotel2c1_Checkpoint7",
+      "category": "ui_or_other",
+      "en": "Up to the 12th",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "checkpointHotel2c1_Checkpoint8",
+      "category": "ui_or_other",
+      "en": "Ghostworld Again",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "checkpointHotel2c1_Checkpoint9",
+      "category": "ui_or_other",
+      "en": "The 13th Floor",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "PKE_CivRescue0_RollTxt",
+      "category": "pke_scan",
+      "en": "Black Slime",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "PKE_CivRescue0_ScanTxt",
+      "category": "pke_scan",
+      "en": "Strong secretions of black slime ooze from beneath this door, preventing it from being opened.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "PKE_CivRescue1_RollTxt",
+      "category": "pke_scan",
+      "en": "Psycho-Directional Slime",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "PKE_CivRescue1_ScanTxt",
+      "category": "pke_scan",
+      "en": "The slime on this wall points to something behind these crates.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "PKE_CivRescue2_RollTxt",
+      "category": "pke_scan",
+      "en": "Ectoplasmic Goo",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "PKE_CivRescue2_ScanTxt",
+      "category": "pke_scan",
+      "en": "Ectoplasm seeps from this doorframe, holding the door firmly in place.",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "PKESource_KitchenScare_RollTxt",
+      "category": "ui_or_other",
+      "en": "Foul Odors",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "PKESource_KitchenScare_ScanTxt",
+      "category": "ui_or_other",
+      "en": "A hideous odor permeates from this fridge; it can't be just spoiled food.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "PKE_Room3_RollTxt",
+      "category": "pke_scan",
+      "en": "Ghastly Moans",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "PKE_Room3_ScanTxt",
+      "category": "pke_scan",
+      "en": "Very soft moaning sounds come from behind this door.",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "PKE_Activity0_RollTxt",
+      "category": "pke_scan",
+      "en": "Paranormal Activity",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "PKE_Activity0_ScanTxt",
+      "category": "pke_scan",
+      "en": "These elevator doors have no power but they seem to move at the whims of some unseen paranormal forces.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "PKE_Activity1_RollTxt",
+      "category": "pke_scan",
+      "en": "Ectoplasmic Residue",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "PKE_Activity1_ScanTxt",
+      "category": "pke_scan",
+      "en": "Trace evidence shows that a ghost of some sort has just been here.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "PKE_Activity2_RollTxt",
+      "category": "pke_scan",
+      "en": "Paranormal Activity",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "PKE_Activity2_ScanTxt",
+      "category": "pke_scan",
+      "en": "Readings indicate a strong other-worldly barrier beyond this door.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "PKE_ClueBrokenWall_RollTxt",
+      "category": "pke_scan",
+      "en": "Spider Web Strands",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "PKE_ClueBrokenWall_ScanTxt",
+      "category": "pke_scan",
+      "en": "These strands of spider webs appear to be brittle and might break with enough force.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "PKE_ClueInvisWall_RollTxt",
+      "category": "pke_scan",
+      "en": "Paranormal Activity",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "PKE_ClueInvisWall_ScanTxt",
+      "category": "pke_scan",
+      "en": "Readings indicate a strong other-worldly barrier beyond this door.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "PKE_1221_RollTxt",
+      "category": "pke_scan",
+      "en": "Spider Web Strands",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "PKE_1221_ScanTxt",
+      "category": "pke_scan",
+      "en": "These web strands are brittle; a little bit of force should clear them away.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "PKE_HallsAmb0_RollTxt",
+      "category": "pke_scan",
+      "en": "Slime Stain",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "PKE_HallsAmb0_ScanTxt",
+      "category": "pke_scan",
+      "en": "A streak of slime is left on the wall.",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "PKE_HallsAmb1_RollTxt",
+      "category": "pke_scan",
+      "en": "Slime Blot",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "PKE_HallsAmb1_ScanTxt",
+      "category": "pke_scan",
+      "en": "A blot of slime oozes through the wall.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "PKE_HallsAmb2_RollTxt",
+      "category": "pke_scan",
+      "en": "Tainted Painting",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "PKE_HallsAmb2_ScanTxt",
+      "category": "pke_scan",
+      "en": "The eyes of this painting follow you as you move.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "PKE_HallsAmb3_RollTxt",
+      "category": "pke_scan",
+      "en": "Tainted Painting",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "PKE_HallsAmb3_ScanTxt",
+      "category": "pke_scan",
+      "en": "The canvas of this painting seems to be breathing.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "PKE_HallsAmb4_RollTxt",
+      "category": "pke_scan",
+      "en": "Slime Stains",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "PKE_HallsAmb4_ScanTxt",
+      "category": "pke_scan",
+      "en": "There are streaks of slime oozing down the walls.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "PKE_HallsSlime0_RollTxt",
+      "category": "pke_scan",
+      "en": "Slime Stain",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "PKE_HallsSlime0_ScanTxt",
+      "category": "pke_scan",
+      "en": "This spot of slime looks like a footprint.",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "PKE_HallsSlime5_RollTxt",
+      "category": "pke_scan",
+      "en": "Slime Pool",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "PKE_HallsSlime5_ScanTxt",
+      "category": "pke_scan",
+      "en": "A pool of slime that oozes out from under the door.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "PKE_HallsBlkSlime0_RollTxt",
+      "category": "pke_scan",
+      "en": "Black Slime Pool",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "PKE_HallsBlkSlime0_ScanTxt",
+      "category": "pke_scan",
+      "en": "An acrid stench assaults your senses.  This stuff is bad.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "PKE_HallsBlkSlime1_RollTxt",
+      "category": "pke_scan",
+      "en": "Black Slime Pool",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "PKE_HallsBlkSlime1_ScanTxt",
+      "category": "pke_scan",
+      "en": "Deadly to the touch.",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "PKE_HallsBlkSlime2_RollTxt",
+      "category": "pke_scan",
+      "en": "Black Slime Pool",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "PKE_HallsBlkSlime2_ScanTxt",
+      "category": "pke_scan",
+      "en": "Putrid and dangerous to the touch.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "PKE_HallsObj0_RollTxt",
+      "category": "pke_scan",
+      "en": "Psycho-Kinetic Energy",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "PKE_HallsObj0_ScanTxt",
+      "category": "pke_scan",
+      "en": "Paranormal activity is off the charts, the meter cannot return a confirmed source for that energy.",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "PKE_HallsObj1_RollTxt",
+      "category": "pke_scan",
+      "en": "Psycho-Kinetic Energy",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "PKE_HallsObj1_ScanTxt",
+      "category": "pke_scan",
+      "en": "There is extreme paranormal activity in this area, no confirmed source.",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "PKE_HallsObj2_RollTxt",
+      "category": "pke_scan",
+      "en": "Psycho-Kinetic Energy",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "PKE_HallsObj2_ScanTxt",
+      "category": "pke_scan",
+      "en": "The strange energies flowing through these halls seem to be most concentrated down this passage.",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Ray_GEN_E_412",
+      "category": "subtitle",
+      "en": "We've got company.",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Egon_GEN_C_432",
+      "category": "subtitle",
+      "en": "We're not alone in here.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Ray_GEN_E_417",
+      "category": "subtitle",
+      "en": "Ghost in here somewhere.",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Winston_MUS_S_027",
+      "category": "subtitle",
+      "en": "Everybody, hold up!",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Egon_LIB_S_019",
+      "category": "subtitle",
+      "en": "Hmm...interesting. Ray, take a look at this.",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Ray_LIB_S_114",
+      "category": "subtitle",
+      "en": "Phew. Good work. That took some doin'.",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_OfficeWorkF2_GEN_E_015",
+      "category": "subtitle",
+      "en": "Aaaaah!",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_GuestF2_GEN_E_014",
+      "category": "subtitle",
+      "en": "Help!",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Ray_LIB_S_232",
+      "category": "subtitle",
+      "en": "Keep movin, Sport. We sure don't wanna be trapped in here.",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Winston_GEN_C_031",
+      "category": "subtitle",
+      "en": "Keep your eyes peeled!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Doorman_GEN_E_020",
+      "category": "subtitle",
+      "en": "Cool, Ghostbusters.",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Bellhop_GEN_E_014",
+      "category": "subtitle",
+      "en": "I quit!",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Rescue_GEN_E_011",
+      "category": "subtitle",
+      "en": "Yeah, I can't wait to tell my wife I missed our anniversary dinner because a ghost suckerpunched me. Yeah, that's gonna go over well.",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Hotel2_Short_Obj0",
+      "category": "ui_or_other",
+      "en": "Locate the Hotel's Mandala Node.",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Hotel2_Long_Obj0",
+      "category": "ui_or_other",
+      "en": "Explore the Sedgewick Hotel and find its Mandala node.  Eliminate all paranormal entities.",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Hotel2_Short_Obj1",
+      "category": "ui_or_other",
+      "en": "Go to the Hotel's 12th floor.",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Hotel2_Long_Obj1",
+      "category": "ui_or_other",
+      "en": "Go back to the elevator and take it up to the 12th floor.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Hotel2_Short_Obj2",
+      "category": "ui_or_other",
+      "en": "Investigate New Ghost.",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Hotel2_Long_Obj2",
+      "category": "ui_or_other",
+      "en": "A powerful new ghost has appeared.  Track it down.",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Hotel2_Short_Obj3",
+      "category": "ui_or_other",
+      "en": "Escort the Manager from the Hotel.",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Hotel2_Long_Obj3",
+      "category": "ui_or_other",
+      "en": "It looks like the hotel manager has seen enough paranormal activity.  Help him get out of the hotel.",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Hotel2_Short_Obj4",
+      "category": "ui_or_other",
+      "en": "Find the Backup Generator.",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Hotel2_Long_Obj4",
+      "category": "ui_or_other",
+      "en": "Explore the kitchen area and locate the backup generator.  Get the power back on so you can use the elevator.",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Hotel2_Short_Obj5",
+      "category": "ui_or_other",
+      "en": "Go to the Hotel's 12th floor.",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Hotel2_Long_Obj5",
+      "category": "ui_or_other",
+      "en": "Go back to the elevator and take it up to the 12th floor.",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Hotel2_Short_Obj6",
+      "category": "ui_or_other",
+      "en": "Eliminate All Paranormal Entities.",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Hotel2_Long_Obj6",
+      "category": "ui_or_other",
+      "en": "Fight your way out of the kitchen.  Defeat Chef DeMassi and his cooks.",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Hotel2_Short_Obj7",
+      "category": "ui_or_other",
+      "en": "Destroy the Kitchen Golem.",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "Hotel2_Long_Obj7",
+      "category": "ui_or_other",
+      "en": "Use your Blast and Capture Streams to destroy the Kitchen Golem.",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Hotel2_Short_Obj8",
+      "category": "ui_or_other",
+      "en": "Search for the Mandala Node.",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Hotel2_Long_Obj8",
+      "category": "ui_or_other",
+      "en": "Help Egon search the 12th floor for the hotel's Mandala node.",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Hotel2_Short_Obj9",
+      "category": "ui_or_other",
+      "en": "Find room 1221.",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Hotel2_Long_Obj9",
+      "category": "ui_or_other",
+      "en": "Room 1221 appears to be a paranormal focal point.  Investigate that room for signs of the Hotel's Mandala node.",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Hotel2_ObjLongTxt0",
+      "category": "ui_or_other",
+      "en": "Investigate the Sedgewick Hotel for the next Mandala Node.",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Lobby_ObjShortTxt0",
+      "category": "ui_or_other",
+      "en": "Follow Ray, Egon and Winston to the elevators.",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Lobby_ObjShortTxt1",
+      "category": "ui_or_other",
+      "en": "Discover the source of the noise at the check-in desk.",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Lobby_ObjShortTxt2",
+      "category": "ui_or_other",
+      "en": "Chase down the strange ghost going into the stairwell.",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Hotel2_ObjLongTxt1",
+      "category": "ui_or_other",
+      "en": "Find the generator room.",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Lobby_ObjShortTxt3",
+      "category": "ui_or_other",
+      "en": "Follow the manager to the kitchen entrance.",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "Kitchen_ObjShortTxt0",
+      "category": "ui_or_other",
+      "en": "Follow Ray, Egon and Winston through the kitchen.",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "Kitchen_ObjShortTxt1",
+      "category": "ui_or_other",
+      "en": "Find source of strange PKE signal.",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "Kitchen_ObjShortTxt2",
+      "category": "ui_or_other",
+      "en": "Locate the generator room.",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "Kitchen_ObjShortTxt3",
+      "category": "ui_or_other",
+      "en": "Find the switch and activate the backup generator.",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "Kitchen_ObjShortTxt4",
+      "category": "ui_or_other",
+      "en": "Avoid the electricity and find a way out of the generator room!",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "Hotel2_ObjLongTxt2",
+      "category": "ui_or_other",
+      "en": "Return to the lobby elevators.",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "Kitchen_ObjShortTxt5",
+      "category": "ui_or_other",
+      "en": "Capture all of the kitchen chef ghosts!",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Kitchen_ObjShortTxt6",
+      "category": "ui_or_other",
+      "en": "Follow Ray, Egon and Winston to find a way out of the kitchen.",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "Kitchen_ObjShortTxt7",
+      "category": "ui_or_other",
+      "en": "Escape the kitchen golem!",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Lobby_ObjShortTxt4",
+      "category": "ui_or_other",
+      "en": "Go with Egon to explore the 12th floor.",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "Hotel2_ObjLongTxt3",
+      "category": "ui_or_other",
+      "en": "Search for clues leading to the Spider Witch.",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "Hall_ObjShortTxt0",
+      "category": "ui_or_other",
+      "en": "Track PKE sources.",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "Hall_ObjShortTxt1",
+      "category": "ui_or_other",
+      "en": "Avoid ambushes and find the PKE source!",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "Hotel2_ObjLongTxt4",
+      "category": "ui_or_other",
+      "en": "Follow Spider Witch apparition through the rooms on the 12th floor.",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "Hall_ObjShortTxt3",
+      "category": "ui_or_other",
+      "en": "Find a path through the hotel rooms.",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "Hall_ObjShortTxt4",
+      "category": "ui_or_other",
+      "en": "Locate room 1221.",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "Hall_ObjShortTxt5",
+      "category": "ui_or_other",
+      "en": "Find the Spider Witch.",
+      "id": ""
+    }
+  ]
+}

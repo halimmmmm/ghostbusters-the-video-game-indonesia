@@ -1,0 +1,106 @@
+{
+  "version": 3,
+  "guid_hex": "f68d8274b1b2ea7db496d282505ceb34",
+  "flags": 0,
+  "count": 4,
+  "entries": [
+    {
+      "index": 0,
+      "start_sec": 0.0,
+      "end_sec": 4.738,
+      "start_hex": "00000000",
+      "end_hex": "b29d9740",
+      "en": "He's through! Now de-activate your pulse and we'll cross the streams with the blast function!",
+      "id": "Dia sudah menembus masuk! Sekarang nonaktifkan Overload Pulse kalian, lalu kita menyilangkan aliran dengan fungsi Blast Stream!",
+      "_orig_langs": [
+        "He's through! Now de-activate your pulse and we'll cross the streams with the blast function!",
+        "C'est bon ! Maintenant il faut couper le flux, on va croiser les effluves en mode Rafale !",
+        "È passato! Ora disattivate l'impulso e incroceremo i flussi con la funzione Cono d'urto!",
+        "¡Ya ha cruzado! ¡Desactivad el impulso y cruzaremos los rayos con la función de descarga!",
+        "Er ist durch! Und jetzt deaktiviert den Impuls, und wir kreuzen die Ströme mit der Sprengfunktion!",
+        "He's through! Now de-activate your pulse and we'll cross the streams with the blast function!",
+        "He's through! Now de-activate your pulse and we'll cross the streams with the blast function!",
+        "Hij is erdoorheen! Zet je puls uit en kruis de stralen!",
+        "He's through! Now de-activate your pulse and we'll cross the streams with the blast function!",
+        "He's through! Now de-activate your pulse and we'll cross the streams with the blast function!",
+        "He's through! Now de-activate your pulse and we'll cross the streams with the blast function!",
+        "He's through! Now de-activate your pulse and we'll cross the streams with the blast function!",
+        "He's through! Now de-activate your pulse and we'll cross the streams with the blast function!"
+      ]
+    },
+    {
+      "index": 1,
+      "start_sec": 4.872,
+      "end_sec": 6.139,
+      "start_hex": "6de79b40",
+      "end_hex": "b072c440",
+      "en": "I can't shut down mine, Ray!",
+      "id": "Punyaku tidak bisa dimatikan, Ray!",
+      "_orig_langs": [
+        "I can't shut down mine, Ray!",
+        "Ray, je n'arrive pas à l'éteindre !",
+        "Il mio non si spegne, Ray!",
+        "¡No puedo apagar el mío, Ray!",
+        "Ich kann meinen nicht abschalten!",
+        "I can't shut down mine, Ray!",
+        "I can't shut down mine, Ray!",
+        "Ik krijg de mijne niet uit, Ray!",
+        "I can't shut down mine, Ray!",
+        "I can't shut down mine, Ray!",
+        "I can't shut down mine, Ray!",
+        "I can't shut down mine, Ray!",
+        "I can't shut down mine, Ray!"
+      ]
+    },
+    {
+      "index": 2,
+      "start_sec": 6.273,
+      "end_sec": 8.108,
+      "start_hex": "6abcc840",
+      "end_hex": "5eba0141",
+      "en": "Me too! Me neither, I mean!",
+      "id": "Aku juga! Maksudku, punyaku juga tidak bisa!",
+      "_orig_langs": [
+        "Me too! Me neither, I mean!",
+        "Moi aussi ! Moi non plus, je veux dire !",
+        "Anch'io! Neanch'io, cioè!",
+        "¡Yo también! O sea, ¡yo tampoco!",
+        "Ich auch! Ich meine, ich auch nicht!",
+        "Me too! Me neither, I mean!",
+        "Me too! Me neither, I mean!",
+        "Ik ook! Ik de mijne ook niet, bedoel ik!",
+        "Me too! Me neither, I mean!",
+        "Me too! Me neither, I mean!",
+        "Me too! Me neither, I mean!",
+        "Me too! Me neither, I mean!",
+        "Me too! Me neither, I mean!"
+      ]
+    },
+    {
+      "index": 3,
+      "start_sec": 8.208,
+      "end_sec": 12.613,
+      "start_hex": "f8530341",
+      "end_hex": "d9ce4941",
+      "en": "Who decided to reinforce these shoulder straps?! Yaaaahhhh!!",
+      "id": "Siapa yang memutuskan untuk memperkuat tali bahu ini?! Yaaaahhhh!!",
+      "_orig_langs": [
+        "Who decided to reinforce these shoulder straps?! Yaaaahhhh!!",
+        "Qui a décidé de renforcer ces sangles ?! Yaaaahhhh !!",
+        "Di chi è stata la decisione di rinforzare gli spallacci?! Yaaaahhhh!!",
+        "¡¿Quién decidió reforzar estas correas?! ¡¡¡Aaaah!!!",
+        "Wer hat entschieden, die Schulterträger zu verstärken?! Jaaahhh!!!",
+        "Who decided to reinforce these shoulder straps?! Yaaaahhhh!!",
+        "Who decided to reinforce these shoulder straps?! Yaaaahhhh!!",
+        "Van wie moesten die schouderbanden ook alweer?",
+        "Who decided to reinforce these shoulder straps?! Yaaaahhhh!!",
+        "Who decided to reinforce these shoulder straps?! Yaaaahhhh!!",
+        "Who decided to reinforce these shoulder straps?! Yaaaahhhh!!",
+        "Who decided to reinforce these shoulder straps?! Yaaaahhhh!!",
+        "Who decided to reinforce these shoulder straps?! Yaaaahhhh!!"
+      ]
+    }
+  ],
+  "source_pod": "COMMON.POD",
+  "internal_path": "data\\subtitle\\cs_cem_06.subb"
+}

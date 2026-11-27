@@ -1,0 +1,157 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\boss_sp_side.txt",
+  "includes": [
+    "#include \"boss_sp_side_diag.txt\""
+  ],
+  "count": 21,
+  "entries": [
+    {
+      "line_no": 2,
+      "key": "Diag_Ray_GEN_E_470",
+      "category": "subtitle",
+      "en": "Drop it on him!",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Ray_GEN_E_476",
+      "category": "subtitle",
+      "en": "Throw it back at him!",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Ray_GEN_E_494",
+      "category": "subtitle",
+      "en": "Sling it back at him!",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Ray_GEN_E_477_a",
+      "category": "subtitle",
+      "en": "Here it comes!",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Ray_GEN_E_462",
+      "category": "subtitle",
+      "en": "Yeah, that's using your head junior!",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Ray_GEN_E_460",
+      "category": "subtitle",
+      "en": "Good initiative, but it's the wrong plan.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Ray_GEN_E_467",
+      "category": "subtitle",
+      "en": "We need to try something else.",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Ray_GEN_E_548",
+      "category": "subtitle",
+      "en": "Boson Darts should do the trick.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Ray_GEN_E_545",
+      "category": "subtitle",
+      "en": "Hit him with Boson Darts!",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Ray_GEN_E_546",
+      "category": "subtitle",
+      "en": "Soften him up with your Boson Darts!",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Ray_GEN_E_547",
+      "category": "subtitle",
+      "en": "Pepper him with Boson Darts!",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Ray_GEN_E_549",
+      "category": "subtitle",
+      "en": "Boson will loosen him up.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Ray_GEN_E_550",
+      "category": "subtitle",
+      "en": "Boson Darts!",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Ray_TSQ_S_228",
+      "category": "subtitle",
+      "en": "Woah boy! Melt him, chief! Give him full stream.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "objTextShort_Puft",
+      "category": "objective",
+      "en": "Defeat Stay Puft.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Peter_TSQ_S_205_b",
+      "category": "subtitle",
+      "en": "Uh huh. Okay, and throw in a sugar high, too.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Peter_TSQ_S_212",
+      "category": "subtitle",
+      "en": "Hey, did somebody tell you it was break time?",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Peter_TSQ_S_030_b",
+      "category": "subtitle",
+      "en": "So far, just another screwed up day at the office.",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Peter_TSQ_F_255",
+      "category": "subtitle",
+      "en": "You know, I never forget a face attached to all the rest of that. I think we met earlier at the Sedgewick Hotel. You gave me the sideshow chickendrop.",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Peter_TSQ_F_258",
+      "category": "subtitle",
+      "en": "I am DR. Peter Venkman. And that's uh Egon, Ray, Winston and uh you met him.",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Peter_TSQ_F_269",
+      "category": "subtitle",
+      "en": "Here's an easy one: would you like to go out for Thai, Mexican, Japanese?",
+      "id": ""
+    }
+  ]
+}

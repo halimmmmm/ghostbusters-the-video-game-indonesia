@@ -1,0 +1,3974 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\global.txt",
+  "includes": [],
+  "count": 553,
+  "entries": [
+    {
+      "line_no": 10,
+      "key": "squadUI_DeployTrap",
+      "category": "ui_or_other",
+      "en": "Deploy Trap",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "squadUI_HelpCapture",
+      "category": "ui_or_other",
+      "en": "Help Capture",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "squadUI_CancelCapture",
+      "category": "ui_or_other",
+      "en": "Cancel Capture",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "squadUI_Revive",
+      "category": "ui_or_other",
+      "en": "Revive",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "squadUI_Investigate",
+      "category": "ui_or_other",
+      "en": "Investigate",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "squadUI_OpenDoor",
+      "category": "ui_or_other",
+      "en": "Check Door",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "checkpointFH_Basement",
+      "category": "ui_or_other",
+      "en": "Get Back Here Slimer",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "checkpointFH_From_Intro",
+      "category": "ui_or_other",
+      "en": "You're Hired",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "checkpointFH_From_Times_Square",
+      "category": "ui_or_other",
+      "en": "The Man from P.C.O.C.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "checkpointFH_From_Library",
+      "category": "ui_or_other",
+      "en": "The Shandor Legacy",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "checkpointFH_From_Parade",
+      "category": "ui_or_other",
+      "en": "Mandala Revealed",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "checkpointFH_From_Lost_Island",
+      "category": "ui_or_other",
+      "en": "Hero's Welcome",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "checkpointFH_From_Abyss",
+      "category": "ui_or_other",
+      "en": "A Job Well Done",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "checkpoint_hot1a_Lobby1_descr",
+      "category": "ui_or_other",
+      "en": "Extended Service Agreement",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "checkpoint_hot1a_12thFloorA_descr",
+      "category": "ui_or_other",
+      "en": "On-The-Job-Training",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "checkpoint_hot1a_12thFloorB_descr",
+      "category": "ui_or_other",
+      "en": "Slime Trail",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "checkpoint_hot1a_Lobby2a_descr",
+      "category": "ui_or_other",
+      "en": "Rough Descent",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "checkpoint_hot1a_Lobby2b_descr",
+      "category": "ui_or_other",
+      "en": "Bad Service",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "checkpoint_hot1a_Kitchen_descr",
+      "category": "ui_or_other",
+      "en": "Air in the Lines",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "checkpoint_hot1a_Ballroom_descr",
+      "category": "ui_or_other",
+      "en": "Rodriguez Bar Mitzvah",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "checkpoint_hot1a_Lobby3a_descr",
+      "category": "ui_or_other",
+      "en": "The Bellhops Are Restless",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "checkpoint_hot1a_Lobby3b_descr",
+      "category": "ui_or_other",
+      "en": "Fishing & Trapping",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "checkpoint_hot1b_3rdFloor_descr",
+      "category": "ui_or_other",
+      "en": "Charge of the Light Brigade",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "checkpoint_hot1b_Lounge_descr",
+      "category": "ui_or_other",
+      "en": "Sargassi's by the Sea",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "checkpoint_hot1b_Boss_descr",
+      "category": "ui_or_other",
+      "en": "And the Kitchen Sink, Too",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "checkpoint_TimesSqaure1StartCheck",
+      "category": "ui_or_other",
+      "en": "Mass Panic",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "checkpoint_laundromatFightCheck",
+      "category": "ui_or_other",
+      "en": "Ghosts & Gargoyles",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "checkpoint_laundromatCheck",
+      "category": "ui_or_other",
+      "en": "Spin Cycle",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "checkpoint_operaHouseCheck",
+      "category": "ui_or_other",
+      "en": "Hindenburg: The Musical",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "checkpoint_TimesSquare1bStartCheck",
+      "category": "ui_or_other",
+      "en": "Shadow of the Stay Puft",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "checkpoint_enterLobby",
+      "category": "ui_or_other",
+      "en": "Marshmallow Minis",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "checkpointText_BeginTS2",
+      "category": "ui_or_other",
+      "en": "Race to the Roof",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "checkpointText_StaypuftSighting",
+      "category": "ui_or_other",
+      "en": "Puffy White Menace",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "checkpointText_MeetIlyssa",
+      "category": "ui_or_other",
+      "en": "Damsel, Distressed",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "checkpointText_Rooftops",
+      "category": "ui_or_other",
+      "en": "Ghosts at Work",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "checkpointText_MeetStaypuft",
+      "category": "ui_or_other",
+      "en": "The Rise and Fall of Stay Puft",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "checkpoint_Meet_StayPuft",
+      "category": "ui_or_other",
+      "en": "The Rise and Fall of Stay Puft",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "checkpointText_BeginLibrary1a",
+      "category": "ui_or_other",
+      "en": "One of Our Lions is Missing",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "checkpointText_StartLobby",
+      "category": "ui_or_other",
+      "en": "Cruster & Crusto",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "checkpointText_LargeReadingRoom",
+      "category": "ui_or_other",
+      "en": "Dangerous Books",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "checkpointText_AfterGolemFight",
+      "category": "ui_or_other",
+      "en": "There She Is!",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "checkpointText_ReadingStacks",
+      "category": "ui_or_other",
+      "en": "Ssshhed Again",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "checkpointText_Stacks",
+      "category": "ui_or_other",
+      "en": "Scary Stories",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "checkpointText_SortingRoom",
+      "category": "ui_or_other",
+      "en": "Sorted Out",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "checkpointText_LargeMicroficheArea",
+      "category": "ui_or_other",
+      "en": "Slippery",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "checkpointText_FinalBookBatFight",
+      "category": "ui_or_other",
+      "en": "Hey! Look Behind You!",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "checkpointLib1b_KidsRoom",
+      "category": "ui_or_other",
+      "en": "Story Hour",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "checkpointLib1b_SpecCol",
+      "category": "ui_or_other",
+      "en": "Special Collections",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "checkpointLib1b_OldStacks",
+      "category": "ui_or_other",
+      "en": "Old Secret Places",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "checkpointLib1b_Basement",
+      "category": "ui_or_other",
+      "en": "Dark & Damp",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "checkpointLib1b_BoilerRoom",
+      "category": "ui_or_other",
+      "en": "The Trouble with Golems",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "checkpointLib2_Start",
+      "category": "ui_or_other",
+      "en": "The Gozerian Codex",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "checkpointLib2_LairExplosion",
+      "category": "ui_or_other",
+      "en": "Eleanor's Plan",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "checkpointLib2_Stacks1",
+      "category": "ui_or_other",
+      "en": "The Other Side",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "checkpointLib2_Drawbridge",
+      "category": "ui_or_other",
+      "en": "Across the Bridge",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "checkpointLib2_HoM",
+      "category": "ui_or_other",
+      "en": "Hall of Mirrors",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "checkpointLib2_BridgeToNowhere",
+      "category": "ui_or_other",
+      "en": "Curioser & Curioser",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "checkpointLib2_Stacks2",
+      "category": "ui_or_other",
+      "en": "Ghostworld Library",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "checkpointLib2_Stacks3",
+      "category": "ui_or_other",
+      "en": "Topsy Turvy",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "checkpointLib2_Stacks4",
+      "category": "ui_or_other",
+      "en": "The Long Staircase",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "checkpointLib2_Azetlor",
+      "category": "ui_or_other",
+      "en": "Wrath of the Collector",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "checkpointText_MuseumStart",
+      "category": "ui_or_other",
+      "en": "Dr. Rutherford, I Presume?",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "checkpointText_Shandor",
+      "category": "ui_or_other",
+      "en": "Opening Night",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "checkpointText_Mayan",
+      "category": "ui_or_other",
+      "en": "Ilyssa Lost",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "checkpointText_Temple",
+      "category": "ui_or_other",
+      "en": "Chairman Chase",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "checkpointText_brokenHall",
+      "category": "ui_or_other",
+      "en": "Ruined Hallway",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "checkpointText_1800s",
+      "category": "ui_or_other",
+      "en": "American History",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "checkpointText_CivilWarFight",
+      "category": "ui_or_other",
+      "en": "Ghost War",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "checkpoint_EgyptStart_desc",
+      "category": "ui_or_other",
+      "en": "Little Egypt",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "checkpoint_Before_Mumification_desc",
+      "category": "ui_or_other",
+      "en": "Unexpected Guests",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "checkpoint_Mumification_desc",
+      "category": "ui_or_other",
+      "en": "The Ossuary",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "checkpoint_Diarama1_desc",
+      "category": "ui_or_other",
+      "en": "Board of Trustees",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "checkpoint_Rotunda_desc",
+      "category": "ui_or_other",
+      "en": "Ilyssa Found",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "checkpointM3_start_descr",
+      "category": "ui_or_other",
+      "en": "Deep, Dark & Spooky",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "checkpointM3_boss_descr",
+      "category": "ui_or_other",
+      "en": "It's the Chairman",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "checkpointHotel2_Checkpoint0",
+      "category": "ui_or_other",
+      "en": "Access Denied",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "checkpointHotel2_Checkpoint1",
+      "category": "ui_or_other",
+      "en": "Endless Party",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "checkpointHotel2_Checkpoint2",
+      "category": "ui_or_other",
+      "en": "Enter the Spiderwitch",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "checkpointHotel2_Checkpoint3",
+      "category": "ui_or_other",
+      "en": "The Kitchen",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "checkpointHotel2_Checkpoint4",
+      "category": "ui_or_other",
+      "en": "Emergency Generator",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "checkpointHotel2_Checkpoint5",
+      "category": "ui_or_other",
+      "en": "Power Restored",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "checkpointHotel2_Checkpoint7",
+      "category": "ui_or_other",
+      "en": "Splitting Up",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "checkpointHotel2_Checkpoint8",
+      "category": "ui_or_other",
+      "en": "Up to the 12th",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "checkpointHotel2_Checkpoint9",
+      "category": "ui_or_other",
+      "en": "The 12th Floor?",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "checkpointHotel2_Checkpoint10",
+      "category": "ui_or_other",
+      "en": "Ghostworld Again",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "checkpointHotel2_Checkpoint11",
+      "category": "ui_or_other",
+      "en": "The 13th Floor",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "checkpoint_SpiderWitch_Intro",
+      "category": "ui_or_other",
+      "en": "Lair of the Spiderwitch",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "checkpoint_SpiderWitch_Fight",
+      "category": "ui_or_other",
+      "en": "The Spiderwitch's Wrath",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "checkpointLI_Start_descr",
+      "category": "ui_or_other",
+      "en": "The Old Docks",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "checkpointLI_Past_Hole",
+      "category": "ui_or_other",
+      "en": "Long Climb",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "checkpointLI_Overlook",
+      "category": "ui_or_other",
+      "en": "Million-Dollar View",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "checkpointLI_Rampart_Top",
+      "category": "ui_or_other",
+      "en": "On the Ramparts",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "checkpointLI_Hedge_Maze",
+      "category": "ui_or_other",
+      "en": "The Hedge Maze",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "checkpointLI_Crank",
+      "category": "ui_or_other",
+      "en": "Gaining Entrance",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "checkpointLI_Black_Mass",
+      "category": "ui_or_other",
+      "en": "Black Mass",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "checkpointLI_Orrery",
+      "category": "ui_or_other",
+      "en": "Gozer Worshippers",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "checkpointText_LostIsland2Start",
+      "category": "ui_or_other",
+      "en": "Rescue Mission",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "checkpointText_cataCombs",
+      "category": "ui_or_other",
+      "en": "Rivers of Slime",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "checkpointText_cataCombsFight",
+      "category": "ui_or_other",
+      "en": "Black Slime What!?",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "checkpointText_sewerMaze",
+      "category": "ui_or_other",
+      "en": "Sewer Maze",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "checkpointText_slimeLabs",
+      "category": "ui_or_other",
+      "en": "The Slime Labs",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "checkpointText_RescueEgon",
+      "category": "ui_or_other",
+      "en": "Rescue Egon",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "checkpointText_orrery",
+      "category": "ui_or_other",
+      "en": "Black Slime Beast",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "checkpointText_EscapeSection",
+      "category": "ui_or_other",
+      "en": "Sinking Fast",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "checkpoint_CemStart_descr",
+      "category": "ui_or_other",
+      "en": "Outside the Gates",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "checkpoint_entryPlots_descr",
+      "category": "ui_or_other",
+      "en": "Stone Gardens",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "checkpoint_gateControl_descr",
+      "category": "ui_or_other",
+      "en": "The Elusive Key",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "checkpoint_summoner_descr",
+      "category": "ui_or_other",
+      "en": "Battle in the Boneyard",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "checkpoint_cryptAlley_descr",
+      "category": "ui_or_other",
+      "en": "Crypt Alley",
+      "id": ""
+    },
+    {
+      "line_no": 160,
+      "key": "checkpointText_BeginCemetery2",
+      "category": "ui_or_other",
+      "en": "Chance for Rain",
+      "id": ""
+    },
+    {
+      "line_no": 161,
+      "key": "checkpointText_PlotsFight",
+      "category": "ui_or_other",
+      "en": "Airstrike",
+      "id": ""
+    },
+    {
+      "line_no": 162,
+      "key": "checkpointText_AfterGate",
+      "category": "ui_or_other",
+      "en": "Full Assault",
+      "id": ""
+    },
+    {
+      "line_no": 163,
+      "key": "checkpointText_MeetGhostbusters",
+      "category": "ui_or_other",
+      "en": "Together Again",
+      "id": ""
+    },
+    {
+      "line_no": 164,
+      "key": "checkpointText_Underground",
+      "category": "ui_or_other",
+      "en": "Underground",
+      "id": ""
+    },
+    {
+      "line_no": 165,
+      "key": "checkpointText_UndergroundEnd",
+      "category": "ui_or_other",
+      "en": "Surfacing",
+      "id": ""
+    },
+    {
+      "line_no": 166,
+      "key": "checkpointText_StoneAngels",
+      "category": "ui_or_other",
+      "en": "Attack of the Stone Angels",
+      "id": ""
+    },
+    {
+      "line_no": 167,
+      "key": "checkpointText_DestroyedGate",
+      "category": "ui_or_other",
+      "en": "The Final Gate",
+      "id": ""
+    },
+    {
+      "line_no": 168,
+      "key": "checkpointText_Mausoleum",
+      "category": "ui_or_other",
+      "en": "Shandor Mausoleum",
+      "id": ""
+    },
+    {
+      "line_no": 169,
+      "key": "checkpointText_KeyGolems",
+      "category": "ui_or_other",
+      "en": "Headstones",
+      "id": ""
+    },
+    {
+      "line_no": 172,
+      "key": "checkpointText_BeginAbyss",
+      "category": "ui_or_other",
+      "en": "Destructor Form",
+      "id": ""
+    },
+    {
+      "line_no": 173,
+      "key": "checkpointText_Architect",
+      "category": "ui_or_other",
+      "en": "Cross the Streams!",
+      "id": ""
+    },
+    {
+      "line_no": 187,
+      "key": "BlackSlimePool_Rollover",
+      "category": "ui_or_other",
+      "en": "Black Slime",
+      "id": ""
+    },
+    {
+      "line_no": 188,
+      "key": "Ectoplasm_Rollover",
+      "category": "ui_or_other",
+      "en": "Ectoplasm",
+      "id": ""
+    },
+    {
+      "line_no": 189,
+      "key": "TraceEvidence_Rollover",
+      "category": "ui_or_other",
+      "en": "Ectoplasmic Residue",
+      "id": ""
+    },
+    {
+      "line_no": 191,
+      "key": "TraceEvidence_name",
+      "category": "ui_or_other",
+      "en": "Ectoplasmic Residue",
+      "id": ""
+    },
+    {
+      "line_no": 192,
+      "key": "TraceEvidence_class",
+      "category": "ui_or_other",
+      "en": "Class I Supernatural Secretion",
+      "id": ""
+    },
+    {
+      "line_no": 193,
+      "key": "TraceEvidence_scan",
+      "category": "ui_or_other",
+      "en": "Paranormal Substance",
+      "id": ""
+    },
+    {
+      "line_no": 194,
+      "key": "TraceEvidence_desc",
+      "category": "ui_or_other",
+      "en": "Ectoplasmic residue identifies areas of paranormal contact or interaction. While some ectoplasm can be seen with the naked eye, ectoplasmic residue can only be seen while using the PKE Meter-enhanced Paragoggles.",
+      "id": ""
+    },
+    {
+      "line_no": 196,
+      "key": "Ectoplasm_name",
+      "category": "ui_or_other",
+      "en": "Ectoplasm",
+      "id": ""
+    },
+    {
+      "line_no": 197,
+      "key": "Ectoplasm_class",
+      "category": "ui_or_other",
+      "en": "Class I Supernatural Secretion",
+      "id": ""
+    },
+    {
+      "line_no": 198,
+      "key": "Ectoplasm_scan",
+      "category": "ui_or_other",
+      "en": "Paranormal Substance",
+      "id": ""
+    },
+    {
+      "line_no": 199,
+      "key": "Ectoplasm_desc",
+      "category": "ui_or_other",
+      "en": "A thick, slimy substance, ectoplasm is formed when ghosts interact with the physical world. Usually seen as a viscous, mucus-like slime, ectoplasm has also been encountered in mist-like and even crystalline forms.",
+      "id": ""
+    },
+    {
+      "line_no": 201,
+      "key": "BlackSlimePool_name",
+      "category": "ui_or_other",
+      "en": "Black Slime",
+      "id": ""
+    },
+    {
+      "line_no": 202,
+      "key": "BlackSlimePool_class",
+      "category": "ui_or_other",
+      "en": "Class I Caustic Seep",
+      "id": ""
+    },
+    {
+      "line_no": 203,
+      "key": "BlackSlimePool_scan",
+      "category": "ui_or_other",
+      "en": "Paranormal Substance",
+      "id": ""
+    },
+    {
+      "line_no": 204,
+      "key": "BlackSlimePool_desc",
+      "category": "ui_or_other",
+      "en": "Black slime is encountered in locations of intersection between the real and the ghost worlds. It is a dangerous substance formed of ectoplasm super-saturated with negative energy. Black slime is incredibly caustic and will cause severe damage to anyone heedless enough to come into contact with it.  @@newline@@  Based on its spectral resonance echo, Black Slime also appears to function as a conduit for PKE energy and could, if saturated with enough spiritual energy, conceivably act as a ghost portal.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 206,
+      "key": "BlackSlimePortal_name",
+      "category": "ui_or_other",
+      "en": "Black Slime Portal",
+      "id": ""
+    },
+    {
+      "line_no": 207,
+      "key": "BlackSlimePortal_class",
+      "category": "ui_or_other",
+      "en": "Class I Transdimensional Conduit",
+      "id": ""
+    },
+    {
+      "line_no": 208,
+      "key": "BlackSlimePortal_scan",
+      "category": "ui_or_other",
+      "en": "Bi-Dimensional Conduit",
+      "id": ""
+    },
+    {
+      "line_no": 209,
+      "key": "BlackSlimePortal_desc",
+      "category": "ui_or_other",
+      "en": "These conduits or dimensional rips provide temporary and highly unstable portals between our world and the ghostworld. It is not known if these portals are formed in especially dense pockets of black slime or if the portal forms first and the black slime follows through the resulting weakened dimensional intersection. Either way, these conduits are inextricably tied to black slime and the neutralization of surrounding black slime has been known to close the black slime portal as well.",
+      "id": ""
+    },
+    {
+      "line_no": 211,
+      "key": "PappySargassi_name",
+      "category": "ui_or_other",
+      "en": "Pappy Sargassi",
+      "id": ""
+    },
+    {
+      "line_no": 212,
+      "key": "PappySargassi_class",
+      "category": "ui_or_other",
+      "en": "Class III Roaming Animator",
+      "id": ""
+    },
+    {
+      "line_no": 213,
+      "key": "PappySargassi_scan",
+      "category": "ui_or_other",
+      "en": "Class III Full-Roaming Animator",
+      "id": ""
+    },
+    {
+      "line_no": 214,
+      "key": "PappySargassi_desc",
+      "category": "ui_or_other",
+      "en": "Descending from a long, proud line of seafarers and fishermen, Pappy Sargassi attempted to avoid the notoriously unlucky early deaths on the water that plagued his family by pursuing a more landlocked career. In 1950 he opened a restaurant, Sargassi's, and attempted to turn his back on the sea. In later years, he overcame his fear of the water and took up fishing.  @@newline@@ His family's curse caught up with him or he was the unluckiest fisherman who ever lived and he died choking on a fish stick while being eaten by a great white shark.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 216,
+      "key": "VikingLady_name",
+      "category": "ui_or_other",
+      "en": "Opera Diva Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 217,
+      "key": "VikingLady_class",
+      "category": "ui_or_other",
+      "en": "Class IV Full-Roaming Phantom",
+      "id": ""
+    },
+    {
+      "line_no": 218,
+      "key": "VikingLady_desc",
+      "category": "ui_or_other",
+      "en": "In the popular and long-running Broadway adaptation of Wagner's epic opera cycle: 'RING!' Brunhilde was sung by world-renowned soprano Carlotta Caprizzi in her most famous role. The entire cast was killed when, in a burst of thunderous applause near the end of Carlotta's aria, the old and structurally questionable stage collapsed underneath them. @@newline@@ These fat ladies never finished singing.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 220,
+      "key": "CivilWarSwordsman_name",
+      "category": "ui_or_other",
+      "en": "Confederate Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 221,
+      "key": "CivilWarSwordsman_class",
+      "category": "ui_or_other",
+      "en": "Class IV Full-Torsoed Specter",
+      "id": ""
+    },
+    {
+      "line_no": 222,
+      "key": "CivilWarSwordsman_desc",
+      "category": "ui_or_other",
+      "en": "These ghosts, fighting for Poindexter's Partisan Rangers, were so dedicated and focused during their battle that when it ended - with their deaths - they failed to realize it. Trained to unerringly follow their regimental banner, when that tattered battle flag made its way into the museum's collection so did they. Unfortunately, there they encountered other ghosts loyal to the Union, and the resulting fight has raged ever since.  @@newline@@ Poindexter's Partisan Rangers evidently believe that the South will rise again - even if it takes more than a lifetime.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 224,
+      "key": "SlothGhost_name",
+      "category": "ui_or_other",
+      "en": "Sloth Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 225,
+      "key": "SlothGhost_class",
+      "category": "ui_or_other",
+      "en": "Class V Full-Roaming Cardinal",
+      "id": ""
+    },
+    {
+      "line_no": 226,
+      "key": "SlothGhost_desc",
+      "category": "ui_or_other",
+      "en": "The Sedgewick Hotel traditionally auctioned off a family Thanksgiving feast and donated the proceeds to charity (usually the St. Nicholas Rehabilitation Mission for Wayward Angels). @@newline@@ In 1937, Arbison Morguncher, a wealthy but lonely epicurean, bid upon and won the feast. On Thanksgiving Day, he arrived to dine alone. The Sedgewick's manager protested that the feast was intended for more than 12 people, but Morguncher insisted that he be fed the entire meal. The Manager shrugged, and finally relented. @@newline@@ Morguncher sat down and ate the entire meal, leaving not a crumb. \"My compliments to the Chef\" he said, 7 hours later. Swallowing the last bite, he died from a gastric rupture due to massive overeating. @@newline@@ Authorities later found a suicide note at Morguncher's home, outlining that he intended to die while indulging his greatest fantasy.",
+      "id": "",
+      "macros": [
+        "@@newline@@",
+        "@@newline@@",
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 228,
+      "key": "BlackSlime_name",
+      "category": "ui_or_other",
+      "en": "Black Slime Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 229,
+      "key": "BlackSlime_class",
+      "category": "ui_or_other",
+      "en": "Class V Black Slime Floater",
+      "id": ""
+    },
+    {
+      "line_no": 230,
+      "key": "BlackSlime_desc",
+      "category": "ui_or_other",
+      "en": "These entities are unique among Class V ghosts. Unlike other phantoms, the ectoplasm that creates the form of these creatures is infused with black slime.  The resulting hybrid is an exceptionally dangerous enemy that can be difficult to overcome. @@newline@@ Recent developments have indicated that Black Slime Floaters may not be a naturally occurring denizen of the ghost world.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 232,
+      "key": "RangedCultist_name",
+      "category": "ui_or_other",
+      "en": "Cultist",
+      "id": ""
+    },
+    {
+      "line_no": 233,
+      "key": "RangedCultist_class",
+      "category": "ui_or_other",
+      "en": "Class III Elevated Remnant",
+      "id": ""
+    },
+    {
+      "line_no": 234,
+      "key": "RangedCultist_desc",
+      "category": "ui_or_other",
+      "en": "Shandor's horde of Gozer worshippers are drawn from around the world. Shandor cultivated his minions carefully, drawing followers both from the world's most affluent quarters and from the halls of intelligentsia. He promised them all stations of power and glory in the new post-Gozer millennia, while secretly binding them to his own service in life and afterwards. Though fairly powerful entities, these cultists seem to be subservient to other, more powerful creatures.",
+      "id": ""
+    },
+    {
+      "line_no": 236,
+      "key": "Hobo_name",
+      "category": "ui_or_other",
+      "en": "Hobo Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 237,
+      "key": "Hobo_class",
+      "category": "ui_or_other",
+      "en": "Class V Free Roaming Vapor",
+      "id": ""
+    },
+    {
+      "line_no": 238,
+      "key": "Hobo_desc",
+      "category": "ui_or_other",
+      "en": "The big city can take a toll on people, especially those on the fringes of society, and New York is no exception. Many of its wanderers and outcasts have met unfortunate ends and some of those still remain, attempting to extend those unfortunate ends to others.",
+      "id": ""
+    },
+    {
+      "line_no": 240,
+      "key": "CivilWarRifleman_name",
+      "category": "ui_or_other",
+      "en": "Union Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 241,
+      "key": "CivilWarRifleman_class",
+      "category": "ui_or_other",
+      "en": "Class IV Full-Torsoed Floater",
+      "id": ""
+    },
+    {
+      "line_no": 242,
+      "key": "CivilWarRifleman_desc",
+      "category": "ui_or_other",
+      "en": "A local Civil War unit, The New York 87th: \"Thurbold's Wrongways,\" got lost on the way to battle, wandered in circles in the coldest winter in East Coast history, and eventually died of exposure only thirty miles from home. They now haunt the city, looking for battle. In the museum, it seems, they've found it.",
+      "id": ""
+    },
+    {
+      "line_no": 244,
+      "key": "Cook_name",
+      "category": "ui_or_other",
+      "en": "Cook Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 245,
+      "key": "Cook_class",
+      "category": "ui_or_other",
+      "en": "Class III Animating Specter",
+      "id": ""
+    },
+    {
+      "line_no": 246,
+      "key": "Cook_desc",
+      "category": "ui_or_other",
+      "en": "To avoid a scathing review, the famous French chef DeForrest poisoned a food critic's dessert course. Unfortunately he did a poor job of hiding the poison and the next night it accidentally found its way into his staff's dinner, causing them all horrible and painful deaths.  @@newline@@ When the state-of-the-art kitchen equipment was bought and imported to NY by the Sedgewick Hotel, the ghosts of the chef and his now post-mortal staff unfortunately came with it.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 248,
+      "key": "ConstructionWorker_name",
+      "category": "ui_or_other",
+      "en": "Construction Worker Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 249,
+      "key": "ConstructionWorker_class",
+      "category": "ui_or_other",
+      "en": "Class III Animating Specter",
+      "id": ""
+    },
+    {
+      "line_no": 250,
+      "key": "ConstructionWorker_desc",
+      "category": "ui_or_other",
+      "en": "Skyscraper and bridge construction crews: brave souls that, since the evolution of the Manhattan skyline, have met their fates in terrible accidents. They've fallen from great heights, been crushed by swinging steel, drowned in vats of setting concrete and scalded by hot pitch. @@newline@@ The city is built on the bones of these victims of on-the-job construction accidents. Now they've all found new careers in deconstruction.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 252,
+      "key": "Bellhop_name",
+      "category": "ui_or_other",
+      "en": "Bellhop Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 253,
+      "key": "Bellhop_class",
+      "category": "ui_or_other",
+      "en": "Class III Animating Specter",
+      "id": ""
+    },
+    {
+      "line_no": 254,
+      "key": "Bellhop_desc",
+      "category": "ui_or_other",
+      "en": "While all grand old hotels have their dark secrets, the elegant Sedgewick Hotel has them all trumped. Ever since it opened in 1897, the Sedgewick has exuded an eerie atmosphere. An inordinate number of guests and staff have met untimely ends due to strange accidents and sometimes foul play.  Most of them stay forever, drawn to an inexorable force that traps them in the Sedgewick's many corridors, suites, ballrooms, and service areas. @@newline@@ The spectral staff takes great care of the Hotel, and don't appreciate disturbances other than the ones they create themselves.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 256,
+      "key": "ChefDeMassi_name",
+      "category": "ui_or_other",
+      "en": "Chef DeForrest",
+      "id": ""
+    },
+    {
+      "line_no": 257,
+      "key": "ChefDeMassi_class",
+      "category": "ui_or_other",
+      "en": "Class IV Anchored Phantom",
+      "id": ""
+    },
+    {
+      "line_no": 258,
+      "key": "ChefDeMassi_special",
+      "category": "ui_or_other",
+      "en": "Summons Minions",
+      "id": ""
+    },
+    {
+      "line_no": 259,
+      "key": "ChefDeMassi_desc",
+      "category": "ui_or_other",
+      "en": "Chef DeForrest was a talented chef on the verge of becoming world-famous. The night the restaurant critic came to his restaurant, however, things went poorly. In order to avoid a bad review, the intensely paranoid Chef poisoned the critic's dessert course. He hid the poison poorly, though, and it accidentally found its way into the staff's dinner the following evening. The entire staff, including Chef DeForest himself, died horrible and painful deaths. @@newline@@  Like the rest of his staff, Chef DeForrest was imported to NYC and the Sedgewick hotel with his kitchen equipment.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 261,
+      "key": "SummonerCultist_name",
+      "category": "ui_or_other",
+      "en": "Cultist Summoner",
+      "id": ""
+    },
+    {
+      "line_no": 262,
+      "key": "SummonerCultist_class",
+      "category": "ui_or_other",
+      "en": "Class III Mortal Remnant",
+      "id": ""
+    },
+    {
+      "line_no": 263,
+      "key": "SummonerCultist_special",
+      "category": "ui_or_other",
+      "en": "Summoning Ability",
+      "id": ""
+    },
+    {
+      "line_no": 264,
+      "key": "SummonerCultist_desc",
+      "category": "ui_or_other",
+      "en": "Once lesser leaders in Shandor's cult, these 'elevated' cultist are now part of his paranormal horde of minions. Though they seem to possess elevated positions of power over the lesser cultists, these 'Elevated' Cultists are all still utterly subservient to Shandor's will.",
+      "id": ""
+    },
+    {
+      "line_no": 266,
+      "key": "FemalePossessor_name",
+      "category": "ui_or_other",
+      "en": "Possessor Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 267,
+      "key": "FemalePossessor_class",
+      "category": "ui_or_other",
+      "en": "Class VII Wandering Possessor",
+      "id": ""
+    },
+    {
+      "line_no": 268,
+      "key": "FemalePossessor_special",
+      "category": "ui_or_other",
+      "en": "Possess Bystanders",
+      "id": ""
+    },
+    {
+      "line_no": 269,
+      "key": "FemalePossessor_desc",
+      "category": "ui_or_other",
+      "en": "Mrs. Myrnick, a pragmatist with a vision, opened the St. Nicholas Rehabilitation Mission for Wayward Angels. The mission took 'fallen' and destitute women off the mean streets and cleaned them up, gave them hope, and trained them for 'new' careers.  St Nick's provided its desirable charges to the many gentleman's club events, fraternity parties, and business conventions that occurred around the City on a regular basis, in return for considerable donations. @@newline@@ Shrewd Mrs. Myrnick could always spot an opportunity and knew that her 'customers' could not afford to let word of its excesses get around: these were highly respected and upstanding men in the community, after all. She told them she was willing to remain discreet, for a sizeable donation. @@newline@@ Unfortunately, Mrs. Myrnick failed to realize the lengths some would go to preserve their reputation and one night, a gang of Pinkertons paid a visit to St. Nick's. Now Mrs. Myrnick's ghost, and those of her charges, has appeared in many fine establishments and hotels since 1923, but they tend to favor the Museum of Natural History.",
+      "id": "",
+      "macros": [
+        "@@newline@@",
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 271,
+      "key": "ParadeQueens_name",
+      "category": "ui_or_other",
+      "en": "Beauty Queen Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 272,
+      "key": "ParadeQueens_class",
+      "category": "ui_or_other",
+      "en": "Class IV Wandering Possessor",
+      "id": ""
+    },
+    {
+      "line_no": 273,
+      "key": "ParadeQueens_special",
+      "category": "ui_or_other",
+      "en": "Possess Bystanders",
+      "id": ""
+    },
+    {
+      "line_no": 274,
+      "key": "ParadeQueens_desc",
+      "category": "ui_or_other",
+      "en": "Beauty pageants and parades of all sorts have always been a big part of the culture of NYC, and Beauty Queens have been among the city's crowning jewels.  Beauty Queens hate to be replaced, though, and for some, perching atop thrones and waving to the masses is the high point in life. In death, they remain desperate for attention, and return to reign and be adored all over again in spectral splendor.",
+      "id": ""
+    },
+    {
+      "line_no": 276,
+      "key": "Cruster_name",
+      "category": "ui_or_other",
+      "en": "Cruster",
+      "id": ""
+    },
+    {
+      "line_no": 277,
+      "key": "Cruster_class",
+      "category": "ui_or_other",
+      "en": "Class V Telekinetic Animator",
+      "id": ""
+    },
+    {
+      "line_no": 278,
+      "key": "Cruster_desc",
+      "category": "ui_or_other",
+      "en": "These animator ghosts never walked the Earth as humans. They are ectoplasmic entities that came through inter-dimensional tears to our world. These creatures seem to personify sloth and, unlike most ghosts, these Class V entities don't seem to operate alone - they almost always seem to be accompanied by another of their kind.",
+      "id": ""
+    },
+    {
+      "line_no": 280,
+      "key": "Crusto_name",
+      "category": "ui_or_other",
+      "en": "Crusto",
+      "id": ""
+    },
+    {
+      "line_no": 281,
+      "key": "Crusto_class",
+      "category": "ui_or_other",
+      "en": "Class V Telekinetic Animator",
+      "id": ""
+    },
+    {
+      "line_no": 282,
+      "key": "Crusto_desc",
+      "category": "ui_or_other",
+      "en": "These animator ghosts never walked the Earth as humans. They are ectoplasmic entities that came through inter-dimensional tears to our world. These creatures seem to personify sloth and, unlike most ghosts, these Class V entities don't seem to operate alone - they almost always seem to be accompanied by another of their kind.",
+      "id": ""
+    },
+    {
+      "line_no": 284,
+      "key": "DeadFish_name",
+      "category": "ui_or_other",
+      "en": "Dead Fish Flier",
+      "id": ""
+    },
+    {
+      "line_no": 285,
+      "key": "DeadFish_class",
+      "category": "ui_or_other",
+      "en": "Class I Inhabiting Swarmer",
+      "id": ""
+    },
+    {
+      "line_no": 286,
+      "key": "DeadFish_desc",
+      "category": "ui_or_other",
+      "en": "These minor spirits seem to be subservient to a greater entity's will and have been driven to protect it by possessing and controlling a variety of fish market castoffs. Like other Class I swarmers, Dead Fish Fliers are quick moving but fairly weak creatures that, once disrupted, quickly fade back into the depths of the ghost world.",
+      "id": ""
+    },
+    {
+      "line_no": 288,
+      "key": "KitchenUtensils_name",
+      "category": "ui_or_other",
+      "en": "Kitchen Flier",
+      "id": ""
+    },
+    {
+      "line_no": 289,
+      "key": "KitchenUtensils_class",
+      "category": "ui_or_other",
+      "en": "Class I Inhabiting Swarmer",
+      "id": ""
+    },
+    {
+      "line_no": 290,
+      "key": "KitchenUtensils_desc",
+      "category": "ui_or_other",
+      "en": "These restless spirits have been driven to inhabit and control small kitchen utensils. Quick moving but fairly weak, these swarmers' insubstantial forms quickly fade back into the depths of the ghost world when dislodged from the objects they possess. @@newline@@ Statistically kitchens are the location of a large number of injuries, especially when filled with swarms of attacking utensils.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 292,
+      "key": "BookBat_name",
+      "category": "ui_or_other",
+      "en": "Book Bat",
+      "id": ""
+    },
+    {
+      "line_no": 293,
+      "key": "BookBat_class",
+      "category": "ui_or_other",
+      "en": "Class I Inhabiting Swarmer",
+      "id": ""
+    },
+    {
+      "line_no": 294,
+      "key": "BookBat_desc",
+      "category": "ui_or_other",
+      "en": "It's a book... but it acts like a bat! They can be very dangerous when flocking in swarms. These bat-like minion spirits have been forced into the mortal plane where they animate books and tomes. Book Bats often travel in swarms and are very territorial, attacking when disturbed. Under some circumstances these Class I entities can be coerced or controlled by more powerful entities.",
+      "id": ""
+    },
+    {
+      "line_no": 296,
+      "key": "FlyingSkull_name",
+      "category": "ui_or_other",
+      "en": "Flying Skull",
+      "id": ""
+    },
+    {
+      "line_no": 297,
+      "key": "FlyingSkull_class",
+      "category": "ui_or_other",
+      "en": "Class I Osteo-Focused Swarmer",
+      "id": ""
+    },
+    {
+      "line_no": 298,
+      "key": "FlyingSkull_desc",
+      "category": "ui_or_other",
+      "en": "Skulls are scary, especially when they fly around with glowing eyes and try to kill you. These Class I swarmers are drawn strangely but exclusively to skulls, real or imitation. @@newline@@ Like other swarmers, Flying Skulls defend their territory with exceptional vigor. It's best not to trespass unless accompanied by a fully-charged Proton Pack.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 300,
+      "key": "StoneGargoyles_name",
+      "category": "ui_or_other",
+      "en": "Stone Gargoyle",
+      "id": ""
+    },
+    {
+      "line_no": 301,
+      "key": "StoneGargoyles_class",
+      "category": "ui_or_other",
+      "en": "Class VI Kinetic Animator",
+      "id": ""
+    },
+    {
+      "line_no": 302,
+      "key": "StoneGargoyles_desc",
+      "category": "ui_or_other",
+      "en": "Created when normal, stone gargoyles are inhabited by powerful, ghostworld entities, these Class VI Kinetic Animators possess all the inherent strength of their original stone fortified by a large dose of PK energy. Stone Gargoyles are strong and dangerous but also susceptible to taking impact damage. All Class VI creatures are openly hostile to humanity and great care must be made when dealing with them to minimize the risk of innocent lives.",
+      "id": ""
+    },
+    {
+      "line_no": 304,
+      "key": "StoneAngels_name",
+      "category": "ui_or_other",
+      "en": "Stone Angel",
+      "id": ""
+    },
+    {
+      "line_no": 305,
+      "key": "StoneAngels_class",
+      "category": "ui_or_other",
+      "en": "Class V Minor Kinetic Animator",
+      "id": ""
+    },
+    {
+      "line_no": 306,
+      "key": "StoneAngels_desc",
+      "category": "ui_or_other",
+      "en": "Weaker entities possibly related to those at the heart of each Stone Gargoyle, these Kinetic Animators make up for their individual weakness by attacking in greater numbers.",
+      "id": ""
+    },
+    {
+      "line_no": 308,
+      "key": "PaperConstructs_name",
+      "category": "ui_or_other",
+      "en": "Paper Construct",
+      "id": ""
+    },
+    {
+      "line_no": 309,
+      "key": "PaperConstructs_class",
+      "category": "ui_or_other",
+      "en": "Class VI Transformed Composite",
+      "id": ""
+    },
+    {
+      "line_no": 310,
+      "key": "PaperConstructs_special",
+      "category": "ui_or_other",
+      "en": "Can Teleport",
+      "id": ""
+    },
+    {
+      "line_no": 311,
+      "key": "PaperConstructs_desc",
+      "category": "ui_or_other",
+      "en": "Drawn inexplicably to old libraries and archives, these malicious apparitions have been known to clothe their insubstantial forms with paper, books, tomes, parchments and even ancient scrolls in order to manifest in and interact with the mortal world. Paper Constructs seem to be lesser manifestations that are controlled by more powerful entities. @@newline@@ If only print was dead!",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 313,
+      "key": "AmbusherFiend_name",
+      "category": "ui_or_other",
+      "en": "Webbed Fiend",
+      "id": ""
+    },
+    {
+      "line_no": 314,
+      "key": "AmbusherFiend_class",
+      "category": "ui_or_other",
+      "en": "Class V Webbed Fiend",
+      "id": ""
+    },
+    {
+      "line_no": 315,
+      "key": "AmbusherFiend_special",
+      "category": "ui_or_other",
+      "en": "Ambusher",
+      "id": ""
+    },
+    {
+      "line_no": 316,
+      "key": "AmbusherFiend_desc",
+      "category": "ui_or_other",
+      "en": "Outwardly humanoid in appearance, Webbed Fiends can draw upon PKE energy to alter their appearance in order to present a terrifying visage that can cause those with weaker wills to flee. As though they are trapped between two worlds, Webbed Fiends quickly transition between the ghost world and the physical world. @@newline@@ Just don't be there when they do!",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 318,
+      "key": "BlackSlimeFiend_name",
+      "category": "ui_or_other",
+      "en": "Black Slime Fiend",
+      "id": ""
+    },
+    {
+      "line_no": 319,
+      "key": "BlackSlimeFiend_class",
+      "category": "ui_or_other",
+      "en": "Class V Black Slime Fiend",
+      "id": ""
+    },
+    {
+      "line_no": 320,
+      "key": "BlackSlimeFiend_special",
+      "category": "ui_or_other",
+      "en": "Ambusher",
+      "id": ""
+    },
+    {
+      "line_no": 321,
+      "key": "BlackSlimeFiend_desc",
+      "category": "ui_or_other",
+      "en": "These humanoid fiends are composed entirely of PKE-saturated black slime. Motivated by a seething anger and caustic to the touch, Black Slime Fiends are dangerous, if straightforward and unimaginative fighters. But don't be lulled by their apparent simplicity! Black Slime Fiends are seldom encountered alone.",
+      "id": ""
+    },
+    {
+      "line_no": 323,
+      "key": "GraveFiend_name",
+      "category": "ui_or_other",
+      "en": "Grave Fiend",
+      "id": ""
+    },
+    {
+      "line_no": 324,
+      "key": "GraveFiend_class",
+      "category": "ui_or_other",
+      "en": "Class VI Reanimator",
+      "id": ""
+    },
+    {
+      "line_no": 325,
+      "key": "GraveFiend_desc",
+      "category": "ui_or_other",
+      "en": "Known to haunt cemeteries and other, less official bone yards, Grave Fiends are semi-sentient, self aware entities whose hatred and anger in life now fuels their malicious and highly anti-social behavior in death. Not a terribly imaginative or cunning fighter, your average Grave Fiend makes up for its simple nature by sheer volume, inhabiting as many interred skeletons and bodies as possible. @@newline@@ These dangerous entities prove that the living dead are not entirely the products of a fevered mind or a tired genre.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 327,
+      "key": "PossessedMannequin_name",
+      "category": "ui_or_other",
+      "en": "Possessed Statue",
+      "id": ""
+    },
+    {
+      "line_no": 328,
+      "key": "PossessedMannequin_class",
+      "category": "ui_or_other",
+      "en": "Class III Possessor Host",
+      "id": ""
+    },
+    {
+      "line_no": 329,
+      "key": "PossessedMannequin_desc",
+      "category": "ui_or_other",
+      "en": "Possessor ghosts can also possess and take control of some statuary and mannequins and are thus often encountered in a wide variety of museums as well as in far more clothing stores than one would reasonably expect. @@newline@@ Fortunately, possessing an inanimate, nonliving object like a mannequin or a statue binds the possessing spirit to that object. Not only is the ghost unable to leave, but it is also disrupted when the possessed object is destroyed.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 331,
+      "key": "CenturionConstruct_name",
+      "category": "ui_or_other",
+      "en": "Book Centurion",
+      "id": ""
+    },
+    {
+      "line_no": 332,
+      "key": "CenturionConstruct_class",
+      "category": "ui_or_other",
+      "en": "Class VI Armored Composite",
+      "id": ""
+    },
+    {
+      "line_no": 333,
+      "key": "CenturionConstruct_special",
+      "category": "ui_or_other",
+      "en": "Damage Blocking Shield",
+      "id": ""
+    },
+    {
+      "line_no": 334,
+      "key": "CenturionConstruct_desc",
+      "category": "ui_or_other",
+      "en": "It's not known if the attraction is the books or the actual stored knowledge, but these Class VI entities favor the same book and scroll-filled locations that Paper Constructs are drawn to. Book Centurions are composed of PKE-bonded books and papers, but with a higher book concentration. Most notably, however, Book Centurions carry a distinctive shield, a concentrated PKE barrier that blocks most directed energy attacks. Fortunately, the Capture Stream can still indirectly attack and can be used to tear the shield from the Centurion's hand.",
+      "id": ""
+    },
+    {
+      "line_no": 336,
+      "key": "PossessedHuman_name",
+      "category": "ui_or_other",
+      "en": "Possessed Human",
+      "id": ""
+    },
+    {
+      "line_no": 337,
+      "key": "PossessedHuman_class",
+      "category": "ui_or_other",
+      "en": "Class III Possessor Host",
+      "id": ""
+    },
+    {
+      "line_no": 338,
+      "key": "PossessedHuman_desc",
+      "category": "ui_or_other",
+      "en": "Possessed Humans are innocent bystanders possessed and controlled by Class III Possessor ghosts. Slime Blower use will drive Possessor Ghosts out of their human victims but beware, its lingering PK resonance is not enough to prevent Possessors from re-possessing anyone already slimed.",
+      "id": ""
+    },
+    {
+      "line_no": 340,
+      "key": "GraveMonster_name",
+      "category": "ui_or_other",
+      "en": "Grave Monster",
+      "id": ""
+    },
+    {
+      "line_no": 341,
+      "key": "GraveMonster_class",
+      "category": "ui_or_other",
+      "en": "Class VI Focused Animator",
+      "id": ""
+    },
+    {
+      "line_no": 342,
+      "key": "GraveMonster_desc",
+      "category": "ui_or_other",
+      "en": "Grave Monsters are creatures composed of animated cemetery debris, possessed by hellfire and driven by hatred of all things living. These are slower moving, but exceptionally powerful creatures. @@newline@@ Defeating a Grave Monster is not easy. Their accumulated cemetery rubble gives them an additional layer of defense, allowing them to soak up a lot more damage than commonly expected.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 344,
+      "key": "KeyHeadMonster_name",
+      "category": "ui_or_other",
+      "en": "Keyhead Monster",
+      "id": ""
+    },
+    {
+      "line_no": 345,
+      "key": "KeyHeadMonster_class",
+      "category": "ui_or_other",
+      "en": "Class VI Semi-Merged Attractor",
+      "id": ""
+    },
+    {
+      "line_no": 346,
+      "key": "KeyHeadMonster_desc",
+      "category": "ui_or_other",
+      "en": "Closely related to other bi-dimensional attractors, these golems have been bound to a will greater than theirs to serve as sentries tasked to eternally guard otherworldly portals and gates.",
+      "id": ""
+    },
+    {
+      "line_no": 348,
+      "key": "BlackSlimeMonster_name",
+      "category": "ui_or_other",
+      "en": "Black Slime Monster",
+      "id": ""
+    },
+    {
+      "line_no": 349,
+      "key": "BlackSlimeMonster_class",
+      "category": "ui_or_other",
+      "en": "Class VI Slime Shambler",
+      "id": ""
+    },
+    {
+      "line_no": 350,
+      "key": "BlackSlimeMonster_desc",
+      "category": "ui_or_other",
+      "en": "These power brokers hailed from and dominated their respective industries in the late 1800's through the mid 1900's. Shandor used his dark abilities to help each of them in some state of their careers, and they were indebted to him. They came together publicly as trustees of the Natural History Museum, and privately misused their influence to help Shandor implement and maintain his Mandala throughout the city. @@newline@@ When each of them died, they returned as guardians to the Mandala. Their closeness to Shandor's evil regenerated them as entities made of Black Slime.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 352,
+      "key": "CoalGolem_name",
+      "category": "ui_or_other",
+      "en": "Coal Golem",
+      "id": ""
+    },
+    {
+      "line_no": 353,
+      "key": "CoalGolem_class",
+      "category": "ui_or_other",
+      "en": "Class VI Bi-Dimensional Attractor",
+      "id": ""
+    },
+    {
+      "line_no": 354,
+      "key": "CoalGolem_desc",
+      "category": "ui_or_other",
+      "en": "Golems can bend objects to their will, manipulating them to form portions of their own physically manifested form. PK Energy greatly grants the golem the ability to reconstitute damaged or destroyed portions of its 'body'. This golem was formed from PKE charged coal in the NYC Public Library's furnace room. @@newline@@ What's so scary about a pile of coal?  Nothing until it balls up a massive fist and smacks you with it.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 356,
+      "key": "BookGolem_name",
+      "category": "ui_or_other",
+      "en": "Book Golem",
+      "id": ""
+    },
+    {
+      "line_no": 357,
+      "key": "BookGolem_class",
+      "category": "ui_or_other",
+      "en": "Class VI Bi-Dimensional Attractor",
+      "id": ""
+    },
+    {
+      "line_no": 358,
+      "key": "BookGolem_desc",
+      "category": "ui_or_other",
+      "en": "Golems can bend objects to their will, manipulating them to form portions of their own physically manifested form. PK Energy greatly enhances the golem's ability to reconstitute damaged or destroyed portions of its 'body'. This golem was formed from overly energetic PKE charged books in the Public Library.",
+      "id": ""
+    },
+    {
+      "line_no": 360,
+      "key": "KitchenGolem_name",
+      "category": "ui_or_other",
+      "en": "Kitchen Golem",
+      "id": ""
+    },
+    {
+      "line_no": 361,
+      "key": "KitchenGolem_class",
+      "category": "ui_or_other",
+      "en": "Class VI Bi-Dimensional Attractor",
+      "id": ""
+    },
+    {
+      "line_no": 362,
+      "key": "KitchenGolem_desc",
+      "category": "ui_or_other",
+      "en": "Golems can bend objects to their will, manipulating them to form portions of their own physically manifested form. PK Energy greatly grants the golem the ability to reconstitute damaged or destroyed portions of its 'body.' This golem was formed from paranormally compromised items from the kitchen of a restaurant located in the Hotel Sedgewick.",
+      "id": ""
+    },
+    {
+      "line_no": 364,
+      "key": "Insectoid_name",
+      "category": "ui_or_other",
+      "en": "Venom Crawler",
+      "id": ""
+    },
+    {
+      "line_no": 365,
+      "key": "Insectoid_class",
+      "category": "ui_or_other",
+      "en": "Class VI Vermin Dominant",
+      "id": ""
+    },
+    {
+      "line_no": 366,
+      "key": "Insectoid_desc",
+      "category": "ui_or_other",
+      "en": "Venom Crawlers are physical manifestations of the vermin spirits that power Candelabrum Crawlers, having managed to breach the planar barriers and cross over to our world. @@newline@@ Being actual physical entities, Venom Crawlers are much more powerful - and dangerous - than their lesser forms and should be treated with caution.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 368,
+      "key": "SpiderScuttler_name",
+      "category": "ui_or_other",
+      "en": "Spider Crawler",
+      "id": ""
+    },
+    {
+      "line_no": 369,
+      "key": "SpiderScuttler_class",
+      "category": "ui_or_other",
+      "en": "Class VI Vermin Entity",
+      "id": ""
+    },
+    {
+      "line_no": 370,
+      "key": "SpiderScuttler_desc",
+      "category": "ui_or_other",
+      "en": "A close relative of the Venom Crawler, Spider Crawlers are also physical manifestations of the vermin spirits though of a different order. Encounters with these creatures have only been reported on the ghost plane where they are usually the heralds of other, more dangerous powers.",
+      "id": ""
+    },
+    {
+      "line_no": 372,
+      "key": "Candelabra_name",
+      "category": "ui_or_other",
+      "en": "Candelabrum Crawler",
+      "id": ""
+    },
+    {
+      "line_no": 373,
+      "key": "Candelabra_class",
+      "category": "ui_or_other",
+      "en": "Class II Vermin Imprinter",
+      "id": ""
+    },
+    {
+      "line_no": 374,
+      "key": "Candelabra_desc",
+      "category": "ui_or_other",
+      "en": "Candelabrum Crawlers are powered by swarming little vermin spirits who animate seemingly innocent light fixtures and turn them to sinister purpose. These spirits, primarily the imprint of an animal life-force that once existed in our physical world, take over simple objects and then force them into a rough copy of their original physical form.",
+      "id": ""
+    },
+    {
+      "line_no": 376,
+      "key": "CemeteryCrawler_name",
+      "category": "ui_or_other",
+      "en": "Cemetery Crawler",
+      "id": ""
+    },
+    {
+      "line_no": 377,
+      "key": "CemeteryCrawler_class",
+      "category": "ui_or_other",
+      "en": "Class II Vermin Mimic",
+      "id": ""
+    },
+    {
+      "line_no": 378,
+      "key": "CemeteryCrawler_desc",
+      "category": "ui_or_other",
+      "en": "Cemetery Closely related to Imprinting Vermin Spirits (aka 'Candelabrum Crawlers'), like other scuttlers, these class II Vermin Mimics are powered by swarming minor spirits that animate gravestones and other funerary monuments. @@newline@@ Because Cemetery Crawlers are composed primarily of stone, they are more resistant to damage than is typical for class II entities and is another reason why it is probably best to spend as little time in haunted cemeteries as possible.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 380,
+      "key": "MarshmallowMini_name",
+      "category": "ui_or_other",
+      "en": "Marshmallow Mini",
+      "id": ""
+    },
+    {
+      "line_no": 381,
+      "key": "MarshmallowMini_class",
+      "category": "ui_or_other",
+      "en": "Class V Manifesting Outworlder",
+      "id": ""
+    },
+    {
+      "line_no": 382,
+      "key": "MarshmallowMini_special",
+      "category": "ui_or_other",
+      "en": "Spawn of Stay Puft",
+      "id": ""
+    },
+    {
+      "line_no": 383,
+      "key": "MarshmallowMini_desc",
+      "category": "ui_or_other",
+      "en": "These class V entities are the mischievous spawn of the Stay-Puft Marshmallow Man, a not-so-tasty blend of corn syrup, water, gelatin, tetrasodium pyrophosphate, and evil.",
+      "id": ""
+    },
+    {
+      "line_no": 385,
+      "key": "Slimer_name",
+      "category": "ui_or_other",
+      "en": "Slimer",
+      "id": ""
+    },
+    {
+      "line_no": 386,
+      "key": "Slimer_class",
+      "category": "ui_or_other",
+      "en": "Class V Full-Roaming Vapor",
+      "id": ""
+    },
+    {
+      "line_no": 387,
+      "key": "Slimer_desc",
+      "category": "ui_or_other",
+      "en": "Sometimes called \"Onionhead\" or simply \"the Mean Green Ghost,\" Ray purportedly named this creature \"Slimer\" specifically to annoy Peter (who still carries a long-standing distrust of the creature). Regardless of what he's called, this focused, non-terminal repeating phantasm personifies gluttony and is drawn to anything edible. While this Class V, Full Roaming Vapor isn't especially malicious, you don't want to be between him and a snack. @@newline@@ Use caution when he's hungry, which is all the time.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 389,
+      "key": "Librarian_name",
+      "category": "ui_or_other",
+      "en": "Librarian Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 390,
+      "key": "Librarian_class",
+      "category": "ui_or_other",
+      "en": "Class IV Semi-Anchored Entity",
+      "id": ""
+    },
+    {
+      "line_no": 391,
+      "key": "Librarian_special",
+      "category": "ui_or_other",
+      "en": "Summons Bookbats",
+      "id": ""
+    },
+    {
+      "line_no": 392,
+      "key": "Librarian_desc",
+      "category": "ui_or_other",
+      "en": "Dr. Eleanor Twitty was the head librarian of the New York Public Library and overseer of its collection of ancient artifacts, stone tablets, and thought-forgotten parchments. In March, 1924, Dr. Twitty went missing. The New York Police Department made every effort to find her, including repeated room-to-room searches of the underground library stacks where she was last seen, but she was never found.  Alive, that is.  @@newline@@ Now she wanders the stacks of the New York City Public Library still organizing books and keeping louder library patrons shushed with a bony finger to the lips. By most appearances she is still the same quaint and genteel-looking woman she was in life.  Aggravate her, however, and she will transform into a rage-filled horror and heaven help you if you have any overdue books.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 394,
+      "key": "StayPuft_name",
+      "category": "ui_or_other",
+      "en": "Stay Puft",
+      "id": ""
+    },
+    {
+      "line_no": 395,
+      "key": "StayPuft_class",
+      "category": "ui_or_other",
+      "en": "Class VII Outsider Avatar",
+      "id": ""
+    },
+    {
+      "line_no": 396,
+      "key": "StayPuft_special",
+      "category": "ui_or_other",
+      "en": "Spawns Marshmallow Minis",
+      "id": ""
+    },
+    {
+      "line_no": 397,
+      "key": "StayPuft_desc",
+      "category": "ui_or_other",
+      "en": "Once only the cartoon mascot of the Stay Puft Marshmallow Corporation, Stay Puft became a giant marshmallow menace when Gozer, the powerful Sumerian god, forced the Ghostbusters to choose the form of his physical manifestation. Though they all tried to clear their minds, Ray couldn't help but think of his favorite childhood icon.  \"It just popped in there,\" he said. Stay Puft was initially defeated when the Ghostbusters crossed their streams at Gozer's portal, resulting in total protonic reversal. @@newline@@ It's not certain why or how Stay Puft has returned but, without a portal to the ghostworld handy, crossing the streams to defeat it again is probably not an option.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 399,
+      "key": "Azetlor_name",
+      "category": "ui_or_other",
+      "en": "Azetlor the Destroyer",
+      "id": ""
+    },
+    {
+      "line_no": 400,
+      "key": "Azetlor_class",
+      "category": "ui_or_other",
+      "en": "Class VI Elevated Remnant",
+      "id": ""
+    },
+    {
+      "line_no": 401,
+      "key": "Azetlor_special",
+      "category": "ui_or_other",
+      "en": "Limited Weak Points",
+      "id": ""
+    },
+    {
+      "line_no": 402,
+      "key": "Azetlor_desc",
+      "category": "ui_or_other",
+      "en": "Azetlor, Keeper of Knowledge, was once a powerful leader in Shandor's 'Cult of Gozer' and, as a reward for a lifetime of service, was given eternal life as a transformed demi-god in the twisted ghostworld plane. Now, Golem-like, he clothes himself in a dense 'skin' of environmental debris, that, with the addition of his massive reserves of PK energy, makes him a devastating and dangerous opponent.",
+      "id": ""
+    },
+    {
+      "line_no": 404,
+      "key": "Chairman_name",
+      "category": "ui_or_other",
+      "en": "The Chairman",
+      "id": ""
+    },
+    {
+      "line_no": 405,
+      "key": "Chairman_class",
+      "category": "ui_or_other",
+      "en": "Class VII Ectoplasmic Entity",
+      "id": ""
+    },
+    {
+      "line_no": 406,
+      "key": "Chairman_desc",
+      "category": "ui_or_other",
+      "en": "Shandor and his cult made many powerful connections, perhaps none more so than NYC's most powerful business leaders and power brokers.  Shandor used his dark abilities to help each of them in some state of their careers, and they were indebted to him. They came together publicly as trustees of the Natural History Museum, and privately misused their influence to help Shandor implement and maintain his Mandala throughout the city. @@newline@@ When they died, each of them returned as guardians to the Mandala, and the Natural History Museum in particular. Their closeness to Shandor's evil regenerated them as ectoplasmic entities. The Chairman (formerly Cornelius Wellesly, Chairman of International Steel), wielded the most power when alive, and likewise is the most powerful in death, becoming one of Shandor's mightiest servants.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 408,
+      "key": "Spiderwitch_name",
+      "category": "ui_or_other",
+      "en": "Spiderwitch",
+      "id": ""
+    },
+    {
+      "line_no": 409,
+      "key": "Spiderwitch_class",
+      "category": "ui_or_other",
+      "en": "Class VI Elevated Remnant",
+      "id": ""
+    },
+    {
+      "line_no": 410,
+      "key": "Spiderwitch_desc",
+      "category": "ui_or_other",
+      "en": "This anonymous woman (the authorities never discovered her identity) spent several years in the '20's living in the Hotel Sedgewick. There, for purposes only known to herself and to her master, Ivo Shandor, she lured men into her rooms and then murdered them (though it's uncertain if they were killed before or after they were hung from the ceiling and drained of their blood). @@newline@@ As a reward for her efforts as a member of his inner circle, after her death, Shandor used his substantial powers to 'elevate' her, creating the Spiderwitch. Now a terrifying spider-human fusion, she and her insect-like minions protect Shandor's interests in the strange, twisted plane that exists immediately between our world and the ghostworld.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 412,
+      "key": "BlackSlimeBoss_name",
+      "category": "ui_or_other",
+      "en": "Imprisoned Juvenile Slor",
+      "id": ""
+    },
+    {
+      "line_no": 413,
+      "key": "BlackSlimeBoss_class",
+      "category": "ui_or_other",
+      "en": "Class VII Ectoplasmic Outsider",
+      "id": ""
+    },
+    {
+      "line_no": 414,
+      "key": "BlackSlimeBoss_desc",
+      "category": "ui_or_other",
+      "en": "Somehow Shandor's cult, guided by Ivo himself, discovered a way to lure a young Slor from its home hell dimension into our world.  More impressively they also managed to imprison that Slor within a ghostworld pocket at the heart of Shandor's island mansion. Fueled by hatred, bile and anger and assisted by mechanical monstrosities of Shandor's own design, this captive Slor serves as the powerful guardian of the Lost Island's dimension-aligning orrery machinery.",
+      "id": ""
+    },
+    {
+      "line_no": 416,
+      "key": "Shandor_name",
+      "category": "ui_or_other",
+      "en": "Shandor the Architect",
+      "id": ""
+    },
+    {
+      "line_no": 417,
+      "key": "Shandor_class",
+      "category": "ui_or_other",
+      "en": "Class VII Transformed Mortal Remnant",
+      "id": ""
+    },
+    {
+      "line_no": 418,
+      "key": "Shandor_special",
+      "category": "ui_or_other",
+      "en": "Protected by Mystical Barriers",
+      "id": ""
+    },
+    {
+      "line_no": 419,
+      "key": "Shandor_desc",
+      "category": "ui_or_other",
+      "en": "Though his early history is problematic and open to debate, it is known that Ivo Shandor was a medical doctor who performed a lot of unnecessary surgery as well as an architect of some renown. After World War I, Shandor decided that society was too sick to survive. On June 6th, 1920, he started a secret society of Gozer Worshipers, numbering nearly 1,000, dedicated to bringing about the end of the world. @@newline@@ It is now known that Shandor and his followers researched heavily into the paranormal, especially in the areas of pre-apocalism and ectoplasmic hybridology. @@newline@@ During the same time, Shandor apparently also made some serious connections within the Gozarian pantheon because, following his death, he has undergone a complete transformation and has become a major Gozerian power himself.",
+      "id": "",
+      "macros": [
+        "@@newline@@",
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 437,
+      "key": "envCollect_10_name",
+      "category": "ui_or_other",
+      "en": "Voyaging Case International",
+      "id": ""
+    },
+    {
+      "line_no": 438,
+      "key": "envCollect_10_menuname",
+      "category": "ui_or_other",
+      "en": "Voyaging Case International",
+      "id": ""
+    },
+    {
+      "line_no": 439,
+      "key": "envCollect_10_preName",
+      "category": "ui_or_other",
+      "en": "Old suitcase",
+      "id": ""
+    },
+    {
+      "line_no": 440,
+      "key": "envCollect_10_scan",
+      "category": "ui_or_other",
+      "en": "Old-fashioned suitcase plastered with travel stickers from around the world.",
+      "id": ""
+    },
+    {
+      "line_no": 441,
+      "key": "envCollect_10_level",
+      "category": "ui_or_other",
+      "en": "Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 442,
+      "key": "envCollect_10_desc",
+      "category": "ui_or_other",
+      "en": "c.1865 The Voyaging Case Internationale has been appearing at train stations, loading docks, and airports since the mid 1800's. Porters and baggage handlers around the globe whisper its legend. Generally regarded as friendly.",
+      "id": ""
+    },
+    {
+      "line_no": 444,
+      "key": "envCollect_11_name",
+      "category": "ui_or_other",
+      "en": "The Summoner Bell",
+      "id": ""
+    },
+    {
+      "line_no": 445,
+      "key": "envCollect_11_menuname",
+      "category": "ui_or_other",
+      "en": "The Summoner Bell",
+      "id": ""
+    },
+    {
+      "line_no": 446,
+      "key": "envCollect_11_preName",
+      "category": "ui_or_other",
+      "en": "Antique service bell",
+      "id": ""
+    },
+    {
+      "line_no": 447,
+      "key": "envCollect_11_scan",
+      "category": "ui_or_other",
+      "en": "An antique brass service bell.",
+      "id": ""
+    },
+    {
+      "line_no": 448,
+      "key": "envCollect_11_level",
+      "category": "ui_or_other",
+      "en": "Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 449,
+      "key": "envCollect_11_desc",
+      "category": "ui_or_other",
+      "en": "Origin unknown, but reportedly seen in the Hotel de Jardin Printanier just before its disappearance (the hotel, not the bell). How this paranormally significant artifact ended up in the Hotel Sedgewick is anyone's guess, though its impact on customer service cannot be underestimated.",
+      "id": ""
+    },
+    {
+      "line_no": 451,
+      "key": "envCollect_12_name",
+      "category": "ui_or_other",
+      "en": "Gustav Self-Service Tray",
+      "id": ""
+    },
+    {
+      "line_no": 452,
+      "key": "envCollect_12_menuname",
+      "category": "ui_or_other",
+      "en": "Gustav Self-Service Tray",
+      "id": ""
+    },
+    {
+      "line_no": 453,
+      "key": "envCollect_12_preName",
+      "category": "ui_or_other",
+      "en": "Room service tray",
+      "id": ""
+    },
+    {
+      "line_no": 454,
+      "key": "envCollect_12_scan",
+      "category": "ui_or_other",
+      "en": "A very old silver, smoke-stained room service tray.",
+      "id": ""
+    },
+    {
+      "line_no": 455,
+      "key": "envCollect_12_level",
+      "category": "ui_or_other",
+      "en": "Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 456,
+      "key": "envCollect_12_desc",
+      "category": "ui_or_other",
+      "en": "c.1893 Fine silver service set purchased as a lot from the famed Austrian Hotel de Gustav after it mysteriously burned down. This is the only piece from the set known to appear at the Sedgewick rooms unbidden and unaccompanied. Frightened guests are often unsure as to the proper gratuity for this service.",
+      "id": ""
+    },
+    {
+      "line_no": 458,
+      "key": "envCollect_13_name",
+      "category": "ui_or_other",
+      "en": "Portrait of G. Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 459,
+      "key": "envCollect_13_menuname",
+      "category": "ui_or_other",
+      "en": "Portrait of G. Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 460,
+      "key": "envCollect_13_preName",
+      "category": "ui_or_other",
+      "en": "Old painting",
+      "id": ""
+    },
+    {
+      "line_no": 461,
+      "key": "envCollect_13_scan",
+      "category": "ui_or_other",
+      "en": "A portrait of G. M. Sedgewick, misanthrope turned hotelier.",
+      "id": ""
+    },
+    {
+      "line_no": 462,
+      "key": "envCollect_13_level",
+      "category": "ui_or_other",
+      "en": "Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 463,
+      "key": "envCollect_13_desc",
+      "category": "ui_or_other",
+      "en": "c.1910 When Godfrey McCallister Sedgewick opened his grand hotel, many thought it strange that someone who detested people so thoroughly would open a business where so many were invited to come.",
+      "id": ""
+    },
+    {
+      "line_no": 465,
+      "key": "envCollect_14_name",
+      "category": "ui_or_other",
+      "en": "Toaster of Sights Unseen",
+      "id": ""
+    },
+    {
+      "line_no": 466,
+      "key": "envCollect_14_menuname",
+      "category": "ui_or_other",
+      "en": "Toaster of Sights Unseen",
+      "id": ""
+    },
+    {
+      "line_no": 467,
+      "key": "envCollect_14_preName",
+      "category": "ui_or_other",
+      "en": "Stainless steel toaster",
+      "id": ""
+    },
+    {
+      "line_no": 468,
+      "key": "envCollect_14_scan",
+      "category": "ui_or_other",
+      "en": "This two slice toaster resonates with PK energy.",
+      "id": ""
+    },
+    {
+      "line_no": 469,
+      "key": "envCollect_14_level",
+      "category": "ui_or_other",
+      "en": "Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 470,
+      "key": "envCollect_14_desc",
+      "category": "ui_or_other",
+      "en": "c.1968 Madame Dee, a powerful but dying medium, cast her estimable power for prophecy into the object nearest to her as she drew her final breath. The Toaster of Sights Unseen can answer any questions posed about the future.",
+      "id": ""
+    },
+    {
+      "line_no": 472,
+      "key": "envCollect_15_name",
+      "category": "ui_or_other",
+      "en": "Stay Puft Figure",
+      "id": ""
+    },
+    {
+      "line_no": 473,
+      "key": "envCollect_15_menuname",
+      "category": "ui_or_other",
+      "en": "Stay Puft Figure",
+      "id": ""
+    },
+    {
+      "line_no": 474,
+      "key": "envCollect_15_preName",
+      "category": "ui_or_other",
+      "en": "A familiar-looking doll",
+      "id": ""
+    },
+    {
+      "line_no": 475,
+      "key": "envCollect_15_scan",
+      "category": "ui_or_other",
+      "en": "This model of Stay Puft just can't seem to stay in one place.",
+      "id": ""
+    },
+    {
+      "line_no": 476,
+      "key": "envCollect_15_level",
+      "category": "ui_or_other",
+      "en": "Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 477,
+      "key": "envCollect_15_desc",
+      "category": "ui_or_other",
+      "en": "c.1989 A Ghostbusters craze broke throughout NYC following the Vigo Incident of '89. Souvenir street vendors moved literal tons of unlicensed clothing and cheap knockoff novelties. It's estimated that Stay Puft figures outsold the usually bestselling Statue of Liberty by more than two to one that year (even the new windup walking version of Libby). The trend faded almost as quickly as it began, and sales of Ghostbusters merchandise dwindled. Some remainders can still be found on the streets of Manhattan and the Boroughs, and may even be imbued with supernatural elements.",
+      "id": ""
+    },
+    {
+      "line_no": 480,
+      "key": "envCollect_20_name",
+      "category": "ui_or_other",
+      "en": "3-Toed Jenkin's Midnight Goose",
+      "id": ""
+    },
+    {
+      "line_no": 481,
+      "key": "envCollect_20_menuname",
+      "category": "ui_or_other",
+      "en": "3-Toed Jenkin's Midnight Goose",
+      "id": ""
+    },
+    {
+      "line_no": 482,
+      "key": "envCollect_20_preName",
+      "category": "ui_or_other",
+      "en": "Bottle wrapped in a brown paper bag",
+      "id": ""
+    },
+    {
+      "line_no": 483,
+      "key": "envCollect_20_scan",
+      "category": "ui_or_other",
+      "en": "This bottle of cough syrup never runs dry.",
+      "id": ""
+    },
+    {
+      "line_no": 484,
+      "key": "envCollect_20_level",
+      "category": "ui_or_other",
+      "en": "Times Square",
+      "id": ""
+    },
+    {
+      "line_no": 485,
+      "key": "envCollect_20_desc",
+      "category": "ui_or_other",
+      "en": "c.1944 The fabled Bottomless Bottle of 3-Toed Jenkins, a notoriously unrepentant tramp that rode the rails in the 30's and 40's. The legend goes that he was called \"Speedy Jenkins\" before he exchanged something dear to him for a bottle of cough syrup that never runs dry.",
+      "id": ""
+    },
+    {
+      "line_no": 487,
+      "key": "envCollect_21_name",
+      "category": "ui_or_other",
+      "en": "\"The Ravishing Red Prince\"",
+      "id": ""
+    },
+    {
+      "line_no": 488,
+      "key": "envCollect_21_menuname",
+      "category": "ui_or_other",
+      "en": "\"The Ravishing Red Prince\"",
+      "id": ""
+    },
+    {
+      "line_no": 489,
+      "key": "envCollect_21_preName",
+      "category": "ui_or_other",
+      "en": "A large, abstract painting",
+      "id": ""
+    },
+    {
+      "line_no": 490,
+      "key": "envCollect_21_scan",
+      "category": "ui_or_other",
+      "en": "This painting's image shifts unnaturally.",
+      "id": ""
+    },
+    {
+      "line_no": 491,
+      "key": "envCollect_21_level",
+      "category": "ui_or_other",
+      "en": "Times Square",
+      "id": ""
+    },
+    {
+      "line_no": 492,
+      "key": "envCollect_21_desc",
+      "category": "ui_or_other",
+      "en": "c.1954 Painted by the famed \"Madman of the Hague,\" Remco de Groot. De Groot was infamous for supposedly using his own blood, and the blood of others, to construct his modernist masterpieces. This was later proven just a wild rumor, however.",
+      "id": ""
+    },
+    {
+      "line_no": 494,
+      "key": "envCollect_22_name",
+      "category": "ui_or_other",
+      "en": "Patrelli's Mischievous Cone",
+      "id": ""
+    },
+    {
+      "line_no": 495,
+      "key": "envCollect_22_menuname",
+      "category": "ui_or_other",
+      "en": "Patrelli's Mischievous Cone",
+      "id": ""
+    },
+    {
+      "line_no": 496,
+      "key": "envCollect_22_preName",
+      "category": "ui_or_other",
+      "en": "Bright orange traffic cone",
+      "id": ""
+    },
+    {
+      "line_no": 497,
+      "key": "envCollect_22_scan",
+      "category": "ui_or_other",
+      "en": "Ordinary looking traffic cone that just won't keep still.",
+      "id": ""
+    },
+    {
+      "line_no": 498,
+      "key": "envCollect_22_level",
+      "category": "ui_or_other",
+      "en": "Times Square",
+      "id": ""
+    },
+    {
+      "line_no": 499,
+      "key": "envCollect_22_desc",
+      "category": "ui_or_other",
+      "en": "c.1979 Charged with a high level of PK energy as well as a strange sense of mischievousness, this ordinary looking traffic cone has been known to maliciously change position - confusing drivers and racking up an impressive string of bizarre traffic accidents.",
+      "id": ""
+    },
+    {
+      "line_no": 501,
+      "key": "envCollect_23_name",
+      "category": "ui_or_other",
+      "en": "Hohman's Black Low-Rise",
+      "id": ""
+    },
+    {
+      "line_no": 502,
+      "key": "envCollect_23_menuname",
+      "category": "ui_or_other",
+      "en": "Hohman's Black Low-Rise",
+      "id": ""
+    },
+    {
+      "line_no": 503,
+      "key": "envCollect_23_preName",
+      "category": "ui_or_other",
+      "en": "Scale Model of a Building",
+      "id": ""
+    },
+    {
+      "line_no": 504,
+      "key": "envCollect_23_scan",
+      "category": "ui_or_other",
+      "en": "This model building emits a disturbing glow.",
+      "id": ""
+    },
+    {
+      "line_no": 505,
+      "key": "envCollect_23_level",
+      "category": "ui_or_other",
+      "en": "Times Square",
+      "id": ""
+    },
+    {
+      "line_no": 506,
+      "key": "envCollect_23_desc",
+      "category": "ui_or_other",
+      "en": "c.1926 American occultist John George Hohman commissioned a scale model for a domestic center of evil, \"Black Low-Rise of Tri\" from the Shandor architectural firm. The model was completed, but Hohman never returned to claim, or pay for it.",
+      "id": ""
+    },
+    {
+      "line_no": 508,
+      "key": "envCollect_24_name",
+      "category": "ui_or_other",
+      "en": "Asmodeus' Hotline",
+      "id": ""
+    },
+    {
+      "line_no": 509,
+      "key": "envCollect_24_menuname",
+      "category": "ui_or_other",
+      "en": "Asmodeus' Hotline",
+      "id": ""
+    },
+    {
+      "line_no": 510,
+      "key": "envCollect_24_preName",
+      "category": "ui_or_other",
+      "en": "Desk Phone",
+      "id": ""
+    },
+    {
+      "line_no": 511,
+      "key": "envCollect_24_scan",
+      "category": "ui_or_other",
+      "en": "A gleaming red desk phone.",
+      "id": ""
+    },
+    {
+      "line_no": 512,
+      "key": "envCollect_24_level",
+      "category": "ui_or_other",
+      "en": "Times Square",
+      "id": ""
+    },
+    {
+      "line_no": 513,
+      "key": "envCollect_24_desc",
+      "category": "ui_or_other",
+      "en": "c.1965 There were only five production models of TeleCo's \"Red Phone\" ever made. It's rumored that the phone only completed calls for those about to die.",
+      "id": ""
+    },
+    {
+      "line_no": 515,
+      "key": "envCollect_25_name",
+      "category": "ui_or_other",
+      "en": "Gaillano's Enchanted Pail",
+      "id": ""
+    },
+    {
+      "line_no": 516,
+      "key": "envCollect_25_menuname",
+      "category": "ui_or_other",
+      "en": "Gaillano's Enchanted Pail",
+      "id": ""
+    },
+    {
+      "line_no": 517,
+      "key": "envCollect_25_preName",
+      "category": "ui_or_other",
+      "en": "A large lunchbox",
+      "id": ""
+    },
+    {
+      "line_no": 518,
+      "key": "envCollect_25_scan",
+      "category": "ui_or_other",
+      "en": "A suspiciously lively lunchbox.",
+      "id": ""
+    },
+    {
+      "line_no": 519,
+      "key": "envCollect_25_level",
+      "category": "ui_or_other",
+      "en": "Times Square",
+      "id": ""
+    },
+    {
+      "line_no": 520,
+      "key": "envCollect_25_desc",
+      "category": "ui_or_other",
+      "en": "c.1940 World-famous magician Angelo Gaillano had an older brother, Ronald, who was said to be an even more talented magician than Angelo. Ronald wasn't good with audiences, though, so took up construction work when he couldn't get regular stage work.",
+      "id": ""
+    },
+    {
+      "line_no": 523,
+      "key": "envCollect_30_name",
+      "category": "ui_or_other",
+      "en": "Seat of Vapors Foul",
+      "id": ""
+    },
+    {
+      "line_no": 524,
+      "key": "envCollect_30_menuname",
+      "category": "ui_or_other",
+      "en": "Seat of Vapors Foul",
+      "id": ""
+    },
+    {
+      "line_no": 525,
+      "key": "envCollect_30_preName",
+      "category": "ui_or_other",
+      "en": "Chair",
+      "id": ""
+    },
+    {
+      "line_no": 526,
+      "key": "envCollect_30_scan",
+      "category": "ui_or_other",
+      "en": "This chair hisses unnervingly.",
+      "id": ""
+    },
+    {
+      "line_no": 527,
+      "key": "envCollect_30_level",
+      "category": "ui_or_other",
+      "en": "Public Library",
+      "id": ""
+    },
+    {
+      "line_no": 528,
+      "key": "envCollect_30_desc",
+      "category": "ui_or_other",
+      "en": "c.1957 Originally owned by self-proclaimed wizard and prankster, Franklin \"Laffy\" Wurst. Wurst felt that the famous whoopee cushion gag, while amusing, needed an update. He supposedly summoned a sub-demon and bound it to the chair, then invited obnoxious dinner guests to have a seat, to their eventual horror and embarrassment. Wurst was shot and killed by a particularly temperamental victim.",
+      "id": ""
+    },
+    {
+      "line_no": 530,
+      "key": "envCollect_31_name",
+      "category": "ui_or_other",
+      "en": "Portrait of Eleanor Twitty",
+      "id": ""
+    },
+    {
+      "line_no": 531,
+      "key": "envCollect_31_menuname",
+      "category": "ui_or_other",
+      "en": "Portrait of Eleanor Twitty",
+      "id": ""
+    },
+    {
+      "line_no": 532,
+      "key": "envCollect_31_preName",
+      "category": "ui_or_other",
+      "en": "Painting of an old woman",
+      "id": ""
+    },
+    {
+      "line_no": 533,
+      "key": "envCollect_31_scan",
+      "category": "ui_or_other",
+      "en": "This portrait of the Librarian is strangely... dynamic.",
+      "id": ""
+    },
+    {
+      "line_no": 534,
+      "key": "envCollect_31_level",
+      "category": "ui_or_other",
+      "en": "Public Library",
+      "id": ""
+    },
+    {
+      "line_no": 535,
+      "key": "envCollect_31_desc",
+      "category": "ui_or_other",
+      "en": "c.1923 Eleanor Twitty, head of the New York Public Library's Special Collections, was murdered by her lover, philologist Edmund Hoover, when she denied him further access to Special Collections. Hoover was later revealed as an incorrigible serial killer and was executed by the state. Twitty is memorialized as a dedicated Librarian that gave her life protecting the books she so dearly loved.",
+      "id": ""
+    },
+    {
+      "line_no": 537,
+      "key": "envCollect_32_name",
+      "category": "ui_or_other",
+      "en": "Reluctant Reading Lamp",
+      "id": ""
+    },
+    {
+      "line_no": 538,
+      "key": "envCollect_32_menuname",
+      "category": "ui_or_other",
+      "en": "Reluctant Reading Lamp",
+      "id": ""
+    },
+    {
+      "line_no": 539,
+      "key": "envCollect_32_preName",
+      "category": "ui_or_other",
+      "en": "Reading Lamp",
+      "id": ""
+    },
+    {
+      "line_no": 540,
+      "key": "envCollect_32_scan",
+      "category": "ui_or_other",
+      "en": "Green-shaded brass reading lamp that turns itself on and off.",
+      "id": ""
+    },
+    {
+      "line_no": 541,
+      "key": "envCollect_32_level",
+      "category": "ui_or_other",
+      "en": "Public Library",
+      "id": ""
+    },
+    {
+      "line_no": 542,
+      "key": "envCollect_32_desc",
+      "category": "ui_or_other",
+      "en": "c.1959 Celebrated novelist Arthur Houston conceived and conducted research for his new books at this library table, under this lamp, for over thirty years. Severe writer's block gripped him in his sixties and wouldn't let go. Houston's psychic frustration channeled to the lamp and resides there now, refusing to let anyone read under its light.",
+      "id": ""
+    },
+    {
+      "line_no": 544,
+      "key": "envCollect_33_name",
+      "category": "ui_or_other",
+      "en": "Ali El-Baluu's Irksome Rug",
+      "id": ""
+    },
+    {
+      "line_no": 545,
+      "key": "envCollect_33_menuname",
+      "category": "ui_or_other",
+      "en": "Ali El-Baluu's Irksome Rug",
+      "id": ""
+    },
+    {
+      "line_no": 546,
+      "key": "envCollect_33_preName",
+      "category": "ui_or_other",
+      "en": "Persian Rug",
+      "id": ""
+    },
+    {
+      "line_no": 547,
+      "key": "envCollect_33_scan",
+      "category": "ui_or_other",
+      "en": "A strangely buoyant Persian Rug",
+      "id": ""
+    },
+    {
+      "line_no": 548,
+      "key": "envCollect_33_level",
+      "category": "ui_or_other",
+      "en": "Public Library",
+      "id": ""
+    },
+    {
+      "line_no": 549,
+      "key": "envCollect_33_desc",
+      "category": "ui_or_other",
+      "en": "c.1256 Antique carpet imbued with the power of flight by minor Persian magus Ali El-Baluu. On its maiden flight around his palace, the rug dipped erratically, and the corpulent El-Baluu tumbled off while more than 90 feet in the air. He died instantly on impact.",
+      "id": ""
+    },
+    {
+      "line_no": 551,
+      "key": "envCollect_34_name",
+      "category": "ui_or_other",
+      "en": "Featherwell's Stalking Chair",
+      "id": ""
+    },
+    {
+      "line_no": 552,
+      "key": "envCollect_34_menuname",
+      "category": "ui_or_other",
+      "en": "Featherwell's Stalking Chair",
+      "id": ""
+    },
+    {
+      "line_no": 553,
+      "key": "envCollect_34_preName",
+      "category": "ui_or_other",
+      "en": "Chair",
+      "id": ""
+    },
+    {
+      "line_no": 554,
+      "key": "envCollect_34_scan",
+      "category": "ui_or_other",
+      "en": "This chair apparently has trouble staying in the same place.",
+      "id": ""
+    },
+    {
+      "line_no": 555,
+      "key": "envCollect_34_level",
+      "category": "ui_or_other",
+      "en": "Public Library",
+      "id": ""
+    },
+    {
+      "line_no": 556,
+      "key": "envCollect_34_desc",
+      "category": "ui_or_other",
+      "en": "c.1976 Nate Featherwell, aspiring ventriloquist, had big dreams but not much talent. He spent his life savings on a charm from a voodoo priestess. When used correctly the spell would bring wood to life. Nate hoped to use it to charm his dummy, Smuggy, but accidentally worked his spell on the chair he sat on instead. The chair, alive but ignored, grew jealous of the attention Featherwell lavished on the inanimate Smuggy, and did away with them both in a rage-fueled wood-chipper \"accident.\" The chair slipped away unnoticed and remains at large to this day.",
+      "id": ""
+    },
+    {
+      "line_no": 558,
+      "key": "envCollect_35_name",
+      "category": "ui_or_other",
+      "en": "Pin-up Calendar of DOOM!",
+      "id": ""
+    },
+    {
+      "line_no": 559,
+      "key": "envCollect_35_menuname",
+      "category": "ui_or_other",
+      "en": "Pin-up Calendar of DOOM!",
+      "id": ""
+    },
+    {
+      "line_no": 560,
+      "key": "envCollect_35_preName",
+      "category": "ui_or_other",
+      "en": "Wall calendar",
+      "id": ""
+    },
+    {
+      "line_no": 561,
+      "key": "envCollect_35_scan",
+      "category": "ui_or_other",
+      "en": "The calendar's vegetable-themed pin-up girl seems to change.",
+      "id": ""
+    },
+    {
+      "line_no": 562,
+      "key": "envCollect_35_level",
+      "category": "ui_or_other",
+      "en": "Public Library",
+      "id": ""
+    },
+    {
+      "line_no": 563,
+      "key": "envCollect_35_desc",
+      "category": "ui_or_other",
+      "en": "c.1975, While surveying the contents of seventeen crates of old stock photographs he'd bought as a lot at an auction, calendar publisher Werner Gischman came across a treasure-trove of photos: a twenty-year collection of ravishing pin-ups of Parade Queens from New York Thanksgiving Parade. Gischman recognized the goldmine he'd stumbled upon, a nostalgic pin-up craze was sweeping the nation in '75, and he rushed to print the collection as a sixteen-month calendar. @@newline@@ What Gischman didn't know was that the photos, when arranged in a certain order, deciphered a code that points toward the true origin of the Devil (an origin that, as it turns out, is far less impressive than most people think). @@newline@@ Foresworn to protect this secret for untold generations, dark cultist sect, The Vigilant Legion of the Black Pit, realized the calendar had reached store shelves too late to stop it. In a last-ditch effort to keep the code secure, the Vigilant Legion cast a spell over all the crates of calendars, so that the pages would flip and switch constantly. As it turned out, nobody was really interested in Parade Queens from the 50's and 60's, and the calendar sold less than a dozen copies. The Vigilant Legion bought up most of them, and Gischman gave the rest to friends and family at Christmas. Embarrassed by their alacrity, the Vigilant Legion of the Black Pit murdered them all anyway, just to be thorough.",
+      "id": "",
+      "macros": [
+        "@@newline@@",
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 566,
+      "key": "envCollect_40_name",
+      "category": "ui_or_other",
+      "en": "Ritual Mask of Bad Advice",
+      "id": ""
+    },
+    {
+      "line_no": 567,
+      "key": "envCollect_40_menuname",
+      "category": "ui_or_other",
+      "en": "Ritual Mask of Bad Advice",
+      "id": ""
+    },
+    {
+      "line_no": 568,
+      "key": "envCollect_40_preName",
+      "category": "ui_or_other",
+      "en": "Pre-Columbian Mask",
+      "id": ""
+    },
+    {
+      "line_no": 569,
+      "key": "envCollect_40_scan",
+      "category": "ui_or_other",
+      "en": "A faint whispering rises from this ritual mask.",
+      "id": ""
+    },
+    {
+      "line_no": 570,
+      "key": "envCollect_40_level",
+      "category": "ui_or_other",
+      "en": "History Museum",
+      "id": ""
+    },
+    {
+      "line_no": 571,
+      "key": "envCollect_40_desc",
+      "category": "ui_or_other",
+      "en": "c.1915 Leslie Campbell, niece of archaeologist Professor Gordon Campbell, received the Huxatli Ritual Mask of Bad Advice in a package from her uncle. It was the last anyone ever heard from him. In the package was a cryptic note: \"Don't listen.\" But, eventually, she did.",
+      "id": ""
+    },
+    {
+      "line_no": 573,
+      "key": "envCollect_41_name",
+      "category": "ui_or_other",
+      "en": "Cursed Musket of C. Starkey",
+      "id": ""
+    },
+    {
+      "line_no": 574,
+      "key": "envCollect_41_menuname",
+      "category": "ui_or_other",
+      "en": "Cursed Musket of C. Starkey",
+      "id": ""
+    },
+    {
+      "line_no": 575,
+      "key": "envCollect_41_preName",
+      "category": "ui_or_other",
+      "en": "Civil War rifle",
+      "id": ""
+    },
+    {
+      "line_no": 576,
+      "key": "envCollect_41_scan",
+      "category": "ui_or_other",
+      "en": "This plaque-mounted Civil War rifle suffused with PK energy.",
+      "id": ""
+    },
+    {
+      "line_no": 577,
+      "key": "envCollect_41_level",
+      "category": "ui_or_other",
+      "en": "History Museum",
+      "id": ""
+    },
+    {
+      "line_no": 578,
+      "key": "envCollect_41_desc",
+      "category": "ui_or_other",
+      "en": "c.1868 Confederate artillery gunner Cecil Starkey deserted his post in the midst of a bloody battle that wiped out his platoon. The last surviving man in his platoon cursed Starkey with his dying breath, \"The cannon you desecrated will yet find ye.\" Starkey was killed years later in a hunting accident, where witnesses claim he somehow fired a 12-pounder cannon shot from his rifle. The shot allegedly bounced from tree to tree until returning to its terrified owner, Cecil Starkey.",
+      "id": ""
+    },
+    {
+      "line_no": 580,
+      "key": "envCollect_42_name",
+      "category": "ui_or_other",
+      "en": "Bagged Head of Azathotep",
+      "id": ""
+    },
+    {
+      "line_no": 581,
+      "key": "envCollect_42_menuname",
+      "category": "ui_or_other",
+      "en": "Bagged Head of Azathotep",
+      "id": ""
+    },
+    {
+      "line_no": 582,
+      "key": "envCollect_42_preName",
+      "category": "ui_or_other",
+      "en": "Bagged stone head",
+      "id": ""
+    },
+    {
+      "line_no": 583,
+      "key": "envCollect_42_scan",
+      "category": "ui_or_other",
+      "en": "Is this giant stone head... breathing?",
+      "id": ""
+    },
+    {
+      "line_no": 584,
+      "key": "envCollect_42_level",
+      "category": "ui_or_other",
+      "en": "History Museum",
+      "id": ""
+    },
+    {
+      "line_no": 585,
+      "key": "envCollect_42_desc",
+      "category": "ui_or_other",
+      "en": "c.1967 BC Once part of a mammoth statue of the evil Egyptian god/warrior Azathotep, this stone head has never been able to keep its mouth shut.  Normally it just breathes heavily and mumbles but occasionally it will whisper a maddening, sanity-dissolving riddle that has sent more than one unlucky listener into the asylum.",
+      "id": ""
+    },
+    {
+      "line_no": 587,
+      "key": "envCollect_43_name",
+      "category": "ui_or_other",
+      "en": "Phoenician Plague Vase",
+      "id": ""
+    },
+    {
+      "line_no": 588,
+      "key": "envCollect_43_menuname",
+      "category": "ui_or_other",
+      "en": "Phoenician Plague Vase",
+      "id": ""
+    },
+    {
+      "line_no": 589,
+      "key": "envCollect_43_preName",
+      "category": "ui_or_other",
+      "en": "Red clay vase",
+      "id": ""
+    },
+    {
+      "line_no": 590,
+      "key": "envCollect_43_scan",
+      "category": "ui_or_other",
+      "en": "Faint scurrying sounds drift from this ancient red clay pot.",
+      "id": ""
+    },
+    {
+      "line_no": 591,
+      "key": "envCollect_43_level",
+      "category": "ui_or_other",
+      "en": "History Museum",
+      "id": ""
+    },
+    {
+      "line_no": 592,
+      "key": "envCollect_43_desc",
+      "category": "ui_or_other",
+      "en": "c.1700 BC Worshipers of Resheph surreptitiously placed these vessels among goods shipments to enemies. When activated, the vessels produced hordes of various plagues to overwhelm and terrorize enemies. The writing on this particular specimen translates as \"sacred rat jar.\"",
+      "id": ""
+    },
+    {
+      "line_no": 594,
+      "key": "envCollect_44_name",
+      "category": "ui_or_other",
+      "en": "Painting of the Trustees",
+      "id": ""
+    },
+    {
+      "line_no": 595,
+      "key": "envCollect_44_menuname",
+      "category": "ui_or_other",
+      "en": "Painting of the Trustees",
+      "id": ""
+    },
+    {
+      "line_no": 596,
+      "key": "envCollect_44_preName",
+      "category": "ui_or_other",
+      "en": "Large painting of gathered businessmen.",
+      "id": ""
+    },
+    {
+      "line_no": 597,
+      "key": "envCollect_44_scan",
+      "category": "ui_or_other",
+      "en": "An unusually dynamic painting",
+      "id": ""
+    },
+    {
+      "line_no": 598,
+      "key": "envCollect_44_level",
+      "category": "ui_or_other",
+      "en": "History Museum",
+      "id": ""
+    },
+    {
+      "line_no": 599,
+      "key": "envCollect_44_desc",
+      "category": "ui_or_other",
+      "en": "c.1936 Painter Ambrose Whitman captured the city's most powerful captains of industry in a moment of solemn reflection in a painting entitled, \"The Chairman and the Board of Trustees\".",
+      "id": ""
+    },
+    {
+      "line_no": 601,
+      "key": "envCollect_45_name",
+      "category": "ui_or_other",
+      "en": "Remote Controlled Ecto-1",
+      "id": ""
+    },
+    {
+      "line_no": 602,
+      "key": "envCollect_45_menuname",
+      "category": "ui_or_other",
+      "en": "Remote Controlled Ecto-1",
+      "id": ""
+    },
+    {
+      "line_no": 603,
+      "key": "envCollect_45_preName",
+      "category": "ui_or_other",
+      "en": "Toy Car",
+      "id": ""
+    },
+    {
+      "line_no": 604,
+      "key": "envCollect_45_scan",
+      "category": "ui_or_other",
+      "en": "A remote controlled Ecto-1 that twitches and whirs on its own.",
+      "id": ""
+    },
+    {
+      "line_no": 605,
+      "key": "envCollect_45_level",
+      "category": "ui_or_other",
+      "en": "History Museum",
+      "id": ""
+    },
+    {
+      "line_no": 606,
+      "key": "envCollect_45_desc",
+      "category": "ui_or_other",
+      "en": "c.1987 Created as part of the merchandising flood that followed the Ghostbuster's initial success, this remote controlled Ecto-1 was a favorite among the fans. Judging from its occasional twitching and wheel spinning this particular car seems to have had a run-in with a low level possessing sprite who has somewhere else to be.",
+      "id": ""
+    },
+    {
+      "line_no": 609,
+      "key": "envCollect_50_name",
+      "category": "ui_or_other",
+      "en": "Phantom Flush Toilet",
+      "id": ""
+    },
+    {
+      "line_no": 610,
+      "key": "envCollect_50_menuname",
+      "category": "ui_or_other",
+      "en": "Phantom Flush Toilet",
+      "id": ""
+    },
+    {
+      "line_no": 611,
+      "key": "envCollect_50_preName",
+      "category": "ui_or_other",
+      "en": "Strange-looking toilet",
+      "id": ""
+    },
+    {
+      "line_no": 612,
+      "key": "envCollect_50_scan",
+      "category": "ui_or_other",
+      "en": "This scary toilet emits frightening sounds... is someone drowning?",
+      "id": ""
+    },
+    {
+      "line_no": 613,
+      "key": "envCollect_50_level",
+      "category": "ui_or_other",
+      "en": "Return to Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 614,
+      "key": "envCollect_50_desc",
+      "category": "ui_or_other",
+      "en": "c.1906, Presented to His Majesty Edward VII as a diplomatic gift from the Moroccan ambassador, this stunning specimen of engineering and craftsmanship has been a harbinger of disaster and death since its initial casting. Unbeknownst to the ambassador, a Turkish drowning demon was bound to the magnificent throne as a fiendish assassination ploy. @@newline@@ An insolent underbutler became the seat's first British victim, when said servant tried to use it before Edward had a chance. The underbutler was dragged to his horrible watery doom, and the toilet was quickly removed from the Royal Palace and thrown in the rubbish. It has since passed through many hands and households, spawning terror and tragedy in each. Even in this day and age, it is difficult to imagine that such a work of beauty is so incredibly deadly.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 616,
+      "key": "envCollect_51_name",
+      "category": "ui_or_other",
+      "en": "Cruel Oven",
+      "id": ""
+    },
+    {
+      "line_no": 617,
+      "key": "envCollect_51_menuname",
+      "category": "ui_or_other",
+      "en": "Cruel Oven",
+      "id": ""
+    },
+    {
+      "line_no": 618,
+      "key": "envCollect_51_preName",
+      "category": "ui_or_other",
+      "en": "A microwave oven",
+      "id": ""
+    },
+    {
+      "line_no": 619,
+      "key": "envCollect_51_scan",
+      "category": "ui_or_other",
+      "en": "Alarming banging and cries for help drift from this microwave.",
+      "id": ""
+    },
+    {
+      "line_no": 620,
+      "key": "envCollect_51_level",
+      "category": "ui_or_other",
+      "en": "Return to Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 621,
+      "key": "envCollect_51_desc",
+      "category": "ui_or_other",
+      "en": "The origins of this evil cooking device are unclear. What is known, however, is that demons and devils apparently love a home-cooked meal.",
+      "id": ""
+    },
+    {
+      "line_no": 623,
+      "key": "envCollect_52_name",
+      "category": "ui_or_other",
+      "en": "The Unruly Beard of V. Belascu",
+      "id": ""
+    },
+    {
+      "line_no": 624,
+      "key": "envCollect_52_menuname",
+      "category": "ui_or_other",
+      "en": "The Unruly Beard of V. Belascu",
+      "id": ""
+    },
+    {
+      "line_no": 625,
+      "key": "envCollect_52_preName",
+      "category": "ui_or_other",
+      "en": "A tangled beard",
+      "id": ""
+    },
+    {
+      "line_no": 626,
+      "key": "envCollect_52_scan",
+      "category": "ui_or_other",
+      "en": "This disgusting, tangled mass of hair twitches and squirms.",
+      "id": ""
+    },
+    {
+      "line_no": 627,
+      "key": "envCollect_52_level",
+      "category": "ui_or_other",
+      "en": "Return to Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 628,
+      "key": "envCollect_52_desc",
+      "category": "ui_or_other",
+      "en": "c.1933 Russian demonologist Vladmir Belascu, performed exorcisms throughout Central Russia in the twenties and early thirties. He never noticed that one of the very minor subdemons he cast out had escaped into his beard, a massive and wild nest that stirred envy in most men. Upon his death, the possessed beard left Belascu's face and stowed aboard a freighter to the Americas. The beard has a tendency to affix itself to the chins of unknowing victims while they speak to mock them, but rarely does any real harm.",
+      "id": ""
+    },
+    {
+      "line_no": 630,
+      "key": "envCollect_53_name",
+      "category": "ui_or_other",
+      "en": "Possessed Bell-Bottom Jeans",
+      "id": ""
+    },
+    {
+      "line_no": 631,
+      "key": "envCollect_53_menuname",
+      "category": "ui_or_other",
+      "en": "Possessed Bell-Bottom Jeans",
+      "id": ""
+    },
+    {
+      "line_no": 632,
+      "key": "envCollect_53_preName",
+      "category": "ui_or_other",
+      "en": "Old blue jeans",
+      "id": ""
+    },
+    {
+      "line_no": 633,
+      "key": "envCollect_53_scan",
+      "category": "ui_or_other",
+      "en": "These pants just keep on truckin'... WITH NOBODY INSIDE!",
+      "id": ""
+    },
+    {
+      "line_no": 634,
+      "key": "envCollect_53_level",
+      "category": "ui_or_other",
+      "en": "Return to Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 635,
+      "key": "envCollect_53_desc",
+      "category": "ui_or_other",
+      "en": "c.1970, Rumored to have first been haunted during a seance on the Merry Prankster's tour bus, these jeans have long been a staple of the psychedelic supernatural underground. Spotted backstage at Woodstock, caught on grainy 16mm film in the candlelit background of a Haight-Ashbury love-in, photographed riding behind a member of a notorious biker gang fleeing Altamont, the 'Walking Pants' have been around whenever weirdness or tragedy strikes the hipster scene. The 'Walking Pants' are the hippie equivalent to the 'Girl on the Road' ghost story. Prior to their resurfacing this year, they haven't been seen since 1981.",
+      "id": ""
+    },
+    {
+      "line_no": 637,
+      "key": "envCollect_54_name",
+      "category": "ui_or_other",
+      "en": "Swiss Death Clock",
+      "id": ""
+    },
+    {
+      "line_no": 638,
+      "key": "envCollect_54_menuname",
+      "category": "ui_or_other",
+      "en": "Swiss Death Clock",
+      "id": ""
+    },
+    {
+      "line_no": 639,
+      "key": "envCollect_54_preName",
+      "category": "ui_or_other",
+      "en": "An antique clock",
+      "id": ""
+    },
+    {
+      "line_no": 640,
+      "key": "envCollect_54_scan",
+      "category": "ui_or_other",
+      "en": "This clock displays the time of death of anyone that sees it.",
+      "id": ""
+    },
+    {
+      "line_no": 641,
+      "key": "envCollect_54_level",
+      "category": "ui_or_other",
+      "en": "Return to Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 642,
+      "key": "envCollect_54_desc",
+      "category": "ui_or_other",
+      "en": "c.1821 The Infamous Swiss Death Clock was constructed by Herschel Glueke, genius but demented watchmaker. It is intended to show the exact time of death of anyone that comes near it. When placed in the Firehouse in close proximity to so many past-life entities, the clock's hands spins out of control. Peter uses it as a desk fan.",
+      "id": ""
+    },
+    {
+      "line_no": 644,
+      "key": "envCollect_55_name",
+      "category": "ui_or_other",
+      "en": "Broccoli Queen Autobiography",
+      "id": ""
+    },
+    {
+      "line_no": 645,
+      "key": "envCollect_55_menuname",
+      "category": "ui_or_other",
+      "en": "Broccoli Queen Autobiography",
+      "id": ""
+    },
+    {
+      "line_no": 646,
+      "key": "envCollect_55_preName",
+      "category": "ui_or_other",
+      "en": "A book",
+      "id": ""
+    },
+    {
+      "line_no": 647,
+      "key": "envCollect_55_scan",
+      "category": "ui_or_other",
+      "en": "Sounds of music, clinking champagne glasses waft up from this book.",
+      "id": ""
+    },
+    {
+      "line_no": 648,
+      "key": "envCollect_55_level",
+      "category": "ui_or_other",
+      "en": "Return to Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 649,
+      "key": "envCollect_55_desc",
+      "category": "ui_or_other",
+      "en": "c.1973 As related in her book, \"Confessions of a Broccoli Queen\", the beautiful Sydney Chalmers came to the big city with big dreams and a modeling contract, and was selected Broccoli Queen of the Thanksgiving Day parade in 1967. Little did she know that would be the pinnacle of her career. She went to Hollywood to make movies, but only appeared in a string of low grade exploitation films. A life of ongoing wild parties and desperation led her to pen a sexy and scathing tell-all of the beauty industry. Sydney died in a tragic and somewhat suspect hot tub accident the day the book hit the stands. She never knew that she'd finally found the success she craved, as the book entered bestseller lists and remained there for over two years. Not really cursed, but it's a really good airplane read.",
+      "id": ""
+    },
+    {
+      "line_no": 652,
+      "key": "envCollect_60_name",
+      "category": "ui_or_other",
+      "en": "Church of Gozer Songbook",
+      "id": ""
+    },
+    {
+      "line_no": 653,
+      "key": "envCollect_60_menuname",
+      "category": "ui_or_other",
+      "en": "Church of Gozer Songbook",
+      "id": ""
+    },
+    {
+      "line_no": 654,
+      "key": "envCollect_60_preName",
+      "category": "ui_or_other",
+      "en": "Strange book",
+      "id": ""
+    },
+    {
+      "line_no": 655,
+      "key": "envCollect_60_scan",
+      "category": "ui_or_other",
+      "en": "A dirge-like chanting rises quietly from this dark book.",
+      "id": ""
+    },
+    {
+      "line_no": 656,
+      "key": "envCollect_60_level",
+      "category": "ui_or_other",
+      "en": "Lost Island",
+      "id": ""
+    },
+    {
+      "line_no": 657,
+      "key": "envCollect_60_desc",
+      "category": "ui_or_other",
+      "en": "c.1919 Having resuscitated the Dark Church of Gozer and wanting to increase its popular appeal, Ivo Shandor made attempts at updating ancient Sumerian droning rituals to modern-day worship songs. The practice of singing in the Dark Church was abandoned soon afterward.",
+      "id": ""
+    },
+    {
+      "line_no": 659,
+      "key": "envCollect_61_name",
+      "category": "ui_or_other",
+      "en": "\"Fox Hunt on Tiamat Island\"",
+      "id": ""
+    },
+    {
+      "line_no": 660,
+      "key": "envCollect_61_menuname",
+      "category": "ui_or_other",
+      "en": "\"Fox Hunt on Tiamat Island\"",
+      "id": ""
+    },
+    {
+      "line_no": 661,
+      "key": "envCollect_61_preName",
+      "category": "ui_or_other",
+      "en": "Large painting",
+      "id": ""
+    },
+    {
+      "line_no": 662,
+      "key": "envCollect_61_scan",
+      "category": "ui_or_other",
+      "en": "A strange, transforming painting.",
+      "id": ""
+    },
+    {
+      "line_no": 663,
+      "key": "envCollect_61_level",
+      "category": "ui_or_other",
+      "en": "Lost Island",
+      "id": ""
+    },
+    {
+      "line_no": 664,
+      "key": "envCollect_61_desc",
+      "category": "ui_or_other",
+      "en": "c.1910 Artist and Shandor devotee Vikram Veedam painted this fanciful scene after attending a prestigious foxhunt on Tiamat Island.",
+      "id": ""
+    },
+    {
+      "line_no": 666,
+      "key": "envCollect_62_name",
+      "category": "ui_or_other",
+      "en": "Ghostbusters DVD",
+      "id": ""
+    },
+    {
+      "line_no": 667,
+      "key": "envCollect_62_menuname",
+      "category": "ui_or_other",
+      "en": "Ghostbusters DVD",
+      "id": ""
+    },
+    {
+      "line_no": 668,
+      "key": "envCollect_62_preName",
+      "category": "ui_or_other",
+      "en": "A thin, plastic box",
+      "id": ""
+    },
+    {
+      "line_no": 669,
+      "key": "envCollect_62_scan",
+      "category": "ui_or_other",
+      "en": "An artifact from the future!",
+      "id": ""
+    },
+    {
+      "line_no": 670,
+      "key": "envCollect_62_level",
+      "category": "ui_or_other",
+      "en": "Lost Island",
+      "id": ""
+    },
+    {
+      "line_no": 671,
+      "key": "envCollect_62_desc",
+      "category": "ui_or_other",
+      "en": "c.2008 Shandor cultists, searching for artifacts from the future that would reveal the outcome of their plan for world destruction, retrieved only this sad, transparent attempt at cross-marketing. It's an awesome movie, though. Available now, only on DVD!",
+      "id": ""
+    },
+    {
+      "line_no": 673,
+      "key": "envCollect_63_name",
+      "category": "ui_or_other",
+      "en": "Wheel of the Alabaster Wretch",
+      "id": ""
+    },
+    {
+      "line_no": 674,
+      "key": "envCollect_63_menuname",
+      "category": "ui_or_other",
+      "en": "Wheel of the Alabaster Wretch",
+      "id": ""
+    },
+    {
+      "line_no": 675,
+      "key": "envCollect_63_preName",
+      "category": "ui_or_other",
+      "en": "An old captain's wheel",
+      "id": ""
+    },
+    {
+      "line_no": 676,
+      "key": "envCollect_63_scan",
+      "category": "ui_or_other",
+      "en": "This ancient ship wheel creaks, groans and occasionally thunders.",
+      "id": ""
+    },
+    {
+      "line_no": 677,
+      "key": "envCollect_63_level",
+      "category": "ui_or_other",
+      "en": "Lost Island",
+      "id": ""
+    },
+    {
+      "line_no": 678,
+      "key": "envCollect_63_desc",
+      "category": "ui_or_other",
+      "en": "c.1796 The Alabaster Wretch was lost with all hands while carrying unspecified cargo from Zanzibar. The ship's manifest records the uneasy misgivings of Captain Alfred Ghaster: \"Crew is on edge. We hear the blasted singing from below decks both night and day now. But there's no one down there! I have resolved to pitch that cursed Albanian's strange-shaped crates overboard tonight, and if he protests he'll go too.\"",
+      "id": ""
+    },
+    {
+      "line_no": 680,
+      "key": "envCollect_64_name",
+      "category": "ui_or_other",
+      "en": "Singing Slime",
+      "id": ""
+    },
+    {
+      "line_no": 681,
+      "key": "envCollect_64_menuname",
+      "category": "ui_or_other",
+      "en": "Singing Slime",
+      "id": ""
+    },
+    {
+      "line_no": 682,
+      "key": "envCollect_64_preName",
+      "category": "ui_or_other",
+      "en": "Weird Colored Jars",
+      "id": ""
+    },
+    {
+      "line_no": 683,
+      "key": "envCollect_64_scan",
+      "category": "ui_or_other",
+      "en": "These jars of slime sing a wordless, barbershop-style, harmony.",
+      "id": ""
+    },
+    {
+      "line_no": 684,
+      "key": "envCollect_64_level",
+      "category": "ui_or_other",
+      "en": "Lost Island",
+      "id": ""
+    },
+    {
+      "line_no": 685,
+      "key": "envCollect_64_desc",
+      "category": "ui_or_other",
+      "en": "The origin of these colorful jars of slime is not known but it can't be all bad. I mean they're singing barbershop, right?",
+      "id": ""
+    },
+    {
+      "line_no": 687,
+      "key": "envCollect_65_name",
+      "category": "ui_or_other",
+      "en": "Anguished Stuffed Bear",
+      "id": ""
+    },
+    {
+      "line_no": 688,
+      "key": "envCollect_65_menuname",
+      "category": "ui_or_other",
+      "en": "Anguished Stuffed Bear",
+      "id": ""
+    },
+    {
+      "line_no": 689,
+      "key": "envCollect_65_preName",
+      "category": "ui_or_other",
+      "en": "Old stuffed animal",
+      "id": ""
+    },
+    {
+      "line_no": 690,
+      "key": "envCollect_65_scan",
+      "category": "ui_or_other",
+      "en": "This decrepit stuffed bear sometimes sounds as bad as it looks.",
+      "id": ""
+    },
+    {
+      "line_no": 691,
+      "key": "envCollect_65_level",
+      "category": "ui_or_other",
+      "en": "Lost Island",
+      "id": ""
+    },
+    {
+      "line_no": 692,
+      "key": "envCollect_65_desc",
+      "category": "ui_or_other",
+      "en": "The origin of this ratty old stuffed bear is not known but its paranormal behavior, the emitting of an off-putting (though strangely compelling) cry of anguish, has been periodically heard since the day it was removed from \"Clough's Museum of Taxidermic Curiosities\" in December, 1867.",
+      "id": ""
+    },
+    {
+      "line_no": 694,
+      "key": "envCollect_70_name",
+      "category": "ui_or_other",
+      "en": "Whistling Bust of Mausch",
+      "id": ""
+    },
+    {
+      "line_no": 695,
+      "key": "envCollect_70_menuname",
+      "category": "ui_or_other",
+      "en": "Whistling Bust of Mausch",
+      "id": ""
+    },
+    {
+      "line_no": 696,
+      "key": "envCollect_70_preName",
+      "category": "ui_or_other",
+      "en": "Marble funerary bust",
+      "id": ""
+    },
+    {
+      "line_no": 697,
+      "key": "envCollect_70_scan",
+      "category": "ui_or_other",
+      "en": "This stone bust just won't meet your eye, no matter how hard you try.",
+      "id": ""
+    },
+    {
+      "line_no": 698,
+      "key": "envCollect_70_level",
+      "category": "ui_or_other",
+      "en": "Central Park Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 699,
+      "key": "envCollect_70_desc",
+      "category": "ui_or_other",
+      "en": "c.1734 Friedrich der Mausch was a damned sneak, and was always up to something. His bust, carved by the Italian genius Marscapone, is the exact same way.",
+      "id": ""
+    },
+    {
+      "line_no": 701,
+      "key": "envCollect_71_name",
+      "category": "ui_or_other",
+      "en": "Ghostbuster's Mug & Balloon",
+      "id": ""
+    },
+    {
+      "line_no": 702,
+      "key": "envCollect_71_menuname",
+      "category": "ui_or_other",
+      "en": "Ghostbuster's Mug & Balloon",
+      "id": ""
+    },
+    {
+      "line_no": 703,
+      "key": "envCollect_71_preName",
+      "category": "ui_or_other",
+      "en": "A mug and balloon",
+      "id": ""
+    },
+    {
+      "line_no": 704,
+      "key": "envCollect_71_scan",
+      "category": "ui_or_other",
+      "en": "A classy souvenir Ghostbuster's Mug and Balloon",
+      "id": ""
+    },
+    {
+      "line_no": 705,
+      "key": "envCollect_71_level",
+      "category": "ui_or_other",
+      "en": "Central Park Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 706,
+      "key": "envCollect_71_desc",
+      "category": "ui_or_other",
+      "en": "c.1989 The Ghostbusters offered this souvenir mug and balloon as a service premium during the 'comeback' phase of their career. It's assumed that one of the escapee ghosts from the containment unit snatched these and carried them to the Central Park Cemetery: even ghosts like to pick up a souvenir occasionally.",
+      "id": ""
+    },
+    {
+      "line_no": 708,
+      "key": "envCollect_72_name",
+      "category": "ui_or_other",
+      "en": "Stone Angel Head",
+      "id": ""
+    },
+    {
+      "line_no": 709,
+      "key": "envCollect_72_menuname",
+      "category": "ui_or_other",
+      "en": "Stone Angel Head",
+      "id": ""
+    },
+    {
+      "line_no": 710,
+      "key": "envCollect_72_preName",
+      "category": "ui_or_other",
+      "en": "Cracked head of a Stone Angel",
+      "id": ""
+    },
+    {
+      "line_no": 711,
+      "key": "envCollect_72_scan",
+      "category": "ui_or_other",
+      "en": "This marble head cries, sobs and wails.",
+      "id": ""
+    },
+    {
+      "line_no": 712,
+      "key": "envCollect_72_level",
+      "category": "ui_or_other",
+      "en": "Central Park Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 713,
+      "key": "envCollect_72_desc",
+      "category": "ui_or_other",
+      "en": "c.1943, This statue originally resided with many others in a fountain in a quiet piazza near the Ponte Vecchio. Stories have it that, during World War II, a squad of Blackshirts was brutalizing a woman and her small children. When one of the children fell, his head struck the rim of the fountain, and he died instantly. The fountain's cherubs stirred to life at that moment, wailing and crying, beseeching \"Perche, Il Duce? Perche?\" Indeed, the stone cherubs never stopped, and made such an awful and pain-filled sound that the fountain had to be demolished by explosives. A single stone angel head was gathered up by villagers and hidden in a deep well until Mussolini was overthrown, which is the exact moment the head stopped crying.",
+      "id": ""
+    },
+    {
+      "line_no": 715,
+      "key": "envCollect_73_name",
+      "category": "ui_or_other",
+      "en": "Ghostfruit Tree",
+      "id": ""
+    },
+    {
+      "line_no": 716,
+      "key": "envCollect_73_menuname",
+      "category": "ui_or_other",
+      "en": "Ghostfruit Tree",
+      "id": ""
+    },
+    {
+      "line_no": 717,
+      "key": "envCollect_73_preName",
+      "category": "ui_or_other",
+      "en": "A strange, black-fruited tree",
+      "id": ""
+    },
+    {
+      "line_no": 718,
+      "key": "envCollect_73_scan",
+      "category": "ui_or_other",
+      "en": "This tree's fruit matures and then is gone in a burst of smoke.",
+      "id": ""
+    },
+    {
+      "line_no": 719,
+      "key": "envCollect_73_level",
+      "category": "ui_or_other",
+      "en": "Central Park Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 720,
+      "key": "envCollect_73_desc",
+      "category": "ui_or_other",
+      "en": "c.1983 The extremely rare and delicate ghostfruit tree was imported from the deepest swamps of Louisiana by horticulturist Fran Abernathy. Abernathy hybridized the plant with other strains that she never revealed to make it hardier and easier to grow in slightly less satanic climates.",
+      "id": ""
+    },
+    {
+      "line_no": 722,
+      "key": "envCollect_74_name",
+      "category": "ui_or_other",
+      "en": "The Skull of Ivo Shandor",
+      "id": ""
+    },
+    {
+      "line_no": 723,
+      "key": "envCollect_74_menuname",
+      "category": "ui_or_other",
+      "en": "The Skull of Ivo Shandor",
+      "id": ""
+    },
+    {
+      "line_no": 724,
+      "key": "envCollect_74_preName",
+      "category": "ui_or_other",
+      "en": "A leering skull",
+      "id": ""
+    },
+    {
+      "line_no": 725,
+      "key": "envCollect_74_scan",
+      "category": "ui_or_other",
+      "en": "This skull is overflowing with PK energy.",
+      "id": ""
+    },
+    {
+      "line_no": 726,
+      "key": "envCollect_74_level",
+      "category": "ui_or_other",
+      "en": "Central Park Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 727,
+      "key": "envCollect_74_desc",
+      "category": "ui_or_other",
+      "en": "Convinced that society was too sick to survive, Ivo Shandor created a cult dedicated to bringing about the end of the world.  He had more than 1,000 followers when he died and they made sure he was interred in dramatic fashion; following hours of Gozerian rituals his body was carefully placed in a dramatic, if unnerving mausoleum.  In the end, however, time and decay did to him what they do for all - with one exception:  though he rests in pieces, Shandor doesn't rest in peace and his skull occasionally lapses into ranting fits and the odd soliloquies on disappointment and faded glory.",
+      "id": ""
+    },
+    {
+      "line_no": 729,
+      "key": "envCollect_75_name",
+      "category": "ui_or_other",
+      "en": "Archangel's Gallbladder",
+      "id": ""
+    },
+    {
+      "line_no": 730,
+      "key": "envCollect_75_menuname",
+      "category": "ui_or_other",
+      "en": "Archangel's Gallbladder",
+      "id": ""
+    },
+    {
+      "line_no": 731,
+      "key": "envCollect_75_preName",
+      "category": "ui_or_other",
+      "en": "A jar containing... something.",
+      "id": ""
+    },
+    {
+      "line_no": 732,
+      "key": "envCollect_75_scan",
+      "category": "ui_or_other",
+      "en": "A jar of formaldehyde containing an unidentifiable, golden organ.",
+      "id": ""
+    },
+    {
+      "line_no": 733,
+      "key": "envCollect_75_level",
+      "category": "ui_or_other",
+      "en": "Central Park Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 734,
+      "key": "envCollect_75_desc",
+      "category": "ui_or_other",
+      "en": "c.mid-1300s An unknown Turkish merchant found this curiosity lying in a field. It has changed hands countless times since then. It has no known purpose or use, but instills a sense of wellbeing, and has therefore been treasured by each of its subsequent owners.",
+      "id": ""
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\lost_island2_diag.txt",
+  "includes": [],
+  "count": 78,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Winston_LOS_S_063",
+      "category": "subtitle",
+      "en": "How about some more lifestyle benefits?",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Winston_LOS_S_065",
+      "category": "subtitle",
+      "en": "How 'bout a size 13 boot for Uncle Peter? Where would he like it?",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Winston_LOS_S_068",
+      "category": "subtitle",
+      "en": "Ugh...they aren't any too pretty, either.",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Winston_LOS_S_069",
+      "category": "subtitle",
+      "en": "This is all looking a little familiar. Ray would be giggling right now.",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Winston_LOS_S_071",
+      "category": "subtitle",
+      "en": "This must be where all the mood slime came from. Look! They must've pumped it straight into the sewers from here.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Egon_LOS_S_073",
+      "category": "subtitle",
+      "en": "Get me out of this thing. I don't want to be eaten by black slime.",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Egon_LOS_S_077",
+      "category": "subtitle",
+      "en": "We don't hug in my family. The transference of viral bodies through physical contact is extremely likely.",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Egon_LOS_S_078",
+      "category": "subtitle",
+      "en": "I'd rather not, Venkman. Giving hugs in the equipment is quite awkward.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Winston_LOS_S_081",
+      "category": "subtitle",
+      "en": "What are they doing?",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Egon_LOS_S_082",
+      "category": "subtitle",
+      "en": "The readings are as big as those at the library when we crossed over. I think it's safe to assume that the machine they're working on was not built for a benign purpose.",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Winston_LOS_S_083",
+      "category": "subtitle",
+      "en": "How do we shut that thing down?",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Egon_LOS_S_084",
+      "category": "subtitle",
+      "en": "The signal source is...up there.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Winston_LOS_S_086",
+      "category": "subtitle",
+      "en": "Way to go, champ. Looks like you found the way up.",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Egon_LOS_S_087",
+      "category": "subtitle",
+      "en": "Wait. Those planets are aligning. I'm not so sure this is the safest course of action.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Winston_LOS_S_088",
+      "category": "subtitle",
+      "en": "Well, this is the only way up so let's try not dwell on it.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Winston_LOS_S_092",
+      "category": "subtitle",
+      "en": "Tear that slimeball up, tough stuff!",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Egon_LOS_S_093",
+      "category": "subtitle",
+      "en": "Somewhere there's a control point which triggers this part of the machinery.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Egon_LOS_S_095",
+      "category": "subtitle",
+      "en": "This is not looking good. The crossrip indicators go through the roof every time we align more of the planets.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Winston_LOS_S_096",
+      "category": "subtitle",
+      "en": "But they keep trying to stop us, so we must be doing something right.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Winston_LOS_S_099",
+      "category": "subtitle",
+      "en": "Bob and weave! Bob and weave!",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Winston_LOS_S_101",
+      "category": "subtitle",
+      "en": "I find it kind of find refreshing!",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Egon_LOS_S_102",
+      "category": "subtitle",
+      "en": "We knew Shandor had a huge following but this is...",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Winston_LOS_S_104",
+      "category": "subtitle",
+      "en": "Yes! You did it!",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Egon_LOS_S_106",
+      "category": "subtitle",
+      "en": "Alright, gentlemen. It's official: this was a bad idea.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Peter_LOS_S_109",
+      "category": "subtitle",
+      "en": "Shh! Here comes the big finale.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Winston_LOS_S_110",
+      "category": "subtitle",
+      "en": "Ugh! The stench is horrible!",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Peter_LOS_S_111",
+      "category": "subtitle",
+      "en": "Smells like the Fulton fish market when they've got fish.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Peter_LOS_S_112",
+      "category": "subtitle",
+      "en": "Wait. I know that dumpster.",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Egon_LOS_S_113",
+      "category": "subtitle",
+      "en": "A putrid mass of hatred, bile, and anger.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Winston_LOS_S_114",
+      "category": "subtitle",
+      "en": "Not exactly Mr. Sunshine is he?",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Winston_LOS_S_115",
+      "category": "subtitle",
+      "en": "Yow!",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Egon_LOS_S_116_a",
+      "category": "subtitle",
+      "en": "Get him in the eyes!",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Winston_LOS_S_117",
+      "category": "subtitle",
+      "en": "Hit his eyes, rookie!",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Egon_LOS_S_116_b",
+      "category": "subtitle",
+      "en": "Go for his eyes!",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Egon_LOS_S_118",
+      "category": "subtitle",
+      "en": "Your streams are too weak for this! Use your slime!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Winston_LOS_S_119",
+      "category": "subtitle",
+      "en": "Hose down those eyeballs!",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Winston_LOS_S_120",
+      "category": "subtitle",
+      "en": "You stunned it! Now what?!",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Peter_LOS_S_121",
+      "category": "subtitle",
+      "en": "This is the part where we do what we do! Blow it back to the cradle.",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Winston_LOS_S_122",
+      "category": "subtitle",
+      "en": "Tether Stream? Good idea, kid!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Peter_LOS_S_124_a",
+      "category": "subtitle",
+      "en": "Hey. You lookin' at me?",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Winston_LOS_S_125",
+      "category": "subtitle",
+      "en": "Giving me the evil eye, huh?",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Egon_LOS_S_126",
+      "category": "subtitle",
+      "en": "It's too fast! I can't keep up!",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Peter_LOS_S_124_b",
+      "category": "subtitle",
+      "en": "You lookin' at me?",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Peter_LOS_S_124_c",
+      "category": "subtitle",
+      "en": "We've got to cut off his Visine.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Peter_LOS_S_124_d",
+      "category": "subtitle",
+      "en": "Somebody chop some onions!",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Peter_LOS_S_127_a",
+      "category": "subtitle",
+      "en": "When'd he get vomit bombs?",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Egon_LOS_S_128_a",
+      "category": "subtitle",
+      "en": "Tether those vomit bombs back to it!",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Egon_LOS_S_128_b",
+      "category": "subtitle",
+      "en": "Tether those bombs back to it!",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Peter_LOS_S_127_b",
+      "category": "subtitle",
+      "en": "How come we don't have vomit bombs?",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Peter_LOS_S_127_c",
+      "category": "subtitle",
+      "en": "Yeah. Take that vomit bomb!",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Peter_LOS_S_129_a",
+      "category": "subtitle",
+      "en": "great. Bulimic to boot.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Peter_LOS_S_129_b",
+      "category": "subtitle",
+      "en": "Would you like a ginger ale?",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Winston_LOS_S_131",
+      "category": "subtitle",
+      "en": "Venkman, if that isn't really ugly, I don't know what is!",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Peter_LOS_S_132",
+      "category": "subtitle",
+      "en": "Another one that is not beautiful on the inside.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Egon_LOS_S_133",
+      "category": "subtitle",
+      "en": "Hit the eye with everything you've got! Now!",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Egon_LOS_S_134",
+      "category": "subtitle",
+      "en": "Hit it before it gets up again!",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Winston_LOS_S_135",
+      "category": "subtitle",
+      "en": "Now! Blast it! This is our chance!",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Peter_LOS_F_136",
+      "category": "subtitle",
+      "en": "And that is all she wrote.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Egon_LOS_F_137",
+      "category": "subtitle",
+      "en": "All the nodes are closed. The ghosts are trapped in the Mandala.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Winston_LOS_F_138",
+      "category": "subtitle",
+      "en": "Right where they belong! Our boy Ivo Shandor didn't factor in that he was messin' with the Ghostbusters! Ha ha HA!",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Peter_LOS_F_139",
+      "category": "subtitle",
+      "en": "Yeah. Peck made the same mistake. We're gonna have a long talk with him.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Egon_LOS_F_140",
+      "category": "subtitle",
+      "en": "Don't forget that Peter's girlfriend is a Shandor.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Peter_LOS_F_141",
+      "category": "subtitle",
+      "en": "I'm gonna have a...a very long talk with her.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Egon_LOS_F_142",
+      "category": "subtitle",
+      "en": "Uh, remember, we are on a ghost island.",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Winston_LOS_F_143",
+      "category": "subtitle",
+      "en": "With no ghosts!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Peter_LOS_F_144",
+      "category": "subtitle",
+      "en": "Let's relocate!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Ray_LOS_F_145",
+      "category": "subtitle",
+      "en": "You guys need to get down to the shore, and fast! I don't know how much longer I can hold her - the whole island's sinking!",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Peter_LOS_F_146",
+      "category": "subtitle",
+      "en": "Well, won't the shore sink first?",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Egon_LOS_F_147",
+      "category": "subtitle",
+      "en": "Not a bad first day.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Peter_LOS_F_148",
+      "category": "subtitle",
+      "en": "Ray, take us home. Quietly please.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Ray_LOS_F_149",
+      "category": "subtitle",
+      "en": "Yeah right! How was it!? Was it cool!? What did it look like!? Did you get any samples?! Did it have multiple eyes!?",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Peter_LOS_F_150",
+      "category": "subtitle",
+      "en": "Shut it!",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Egon_LOS_F_151",
+      "category": "subtitle",
+      "en": "SHUT UP!",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Winston_LOS_F_152",
+      "category": "subtitle",
+      "en": "SHUT UP!",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Winston_LOS_NewLine_001",
+      "category": "subtitle",
+      "en": "We heard that, Ray!",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Winston_LOS_NewLine_002",
+      "category": "subtitle",
+      "en": "What is that thing? An orrery?",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Winston_LOS_NewLine_003",
+      "category": "subtitle",
+      "en": "Stop its moving parts, I guess.",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Winston_LOS_NewLine_004",
+      "category": "subtitle",
+      "en": "So that's how you break an orrery.",
+      "id": ""
+    }
+  ]
+}

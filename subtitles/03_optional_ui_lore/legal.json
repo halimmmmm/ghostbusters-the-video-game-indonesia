@@ -1,0 +1,50 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\legal.txt",
+  "includes": [],
+  "count": 6,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "LegalGB_PC",
+      "category": "ui_or_other",
+      "en": "\"GHOSTBUSTERS\" The Video Game: TM & © 2009 Columbia Pictures Industries, Inc.  \"GHOSTBUSTERS\" with the \"GHOST DESIGN\" is a registered trademark of Columbia Pictures Industries, Inc. \"GHOSTBUSTERS\" and \"GHOSTBUSTERS 2\" movies: © 1984, © 1989 Columbia Pictures Industries, Inc. All rights reserved.  Game Software excluding Columbia Pictures Elements: © 2009 Atari Interactive, Inc. All rights reserved.\\n\\nDeveloped by Terminal Reality, Inc.\\n\\nAtari and the Atari logo are trademarks owned by Atari Interactive, Inc.\\n\\nWindows and DirectX are either registered trademarks or trademarks of Microsoft Corporation in the United States and/or other countries.\\n\\nPentium is a trademark or registered trademark of Intel Corporation or its subsidiaries in the United States and other countries.\\n\\nSoftware platform logo (TM and ©) EMA 2006.  All other trademarks are the property of their respective owners.\\n\\nCopyright (C) 2002-2008 Xiph.Org Foundation and contributors.",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "LegalGB_Xbox",
+      "category": "ui_or_other",
+      "en": "\"GHOSTBUSTERS\" The Video Game: TM & © 2009 Columbia Pictures Industries, Inc.  \"GHOSTBUSTERS\" with the \"GHOST DESIGN\" is a registered trademark of Columbia Pictures Industries, Inc. \"GHOSTBUSTERS\" and \"GHOSTBUSTERS 2\" movies: © 1984, © 1989 Columbia Pictures Industries, Inc. All rights reserved.  Game Software excluding Columbia Pictures Elements: © 2009 Atari Interactive, Inc. All rights reserved.\\n\\nDeveloped by Terminal Reality, Inc.  Multi-player portion of game developed by Threewave Interactive, Inc.\\n\\nFacial Animation software provided by FaceFX. © 2002-2007, OC3 Entertainment, Inc. and its licensors.  All rights reserved.\\n\\nThis product contains copyrighted material owned or distributed under authority by Quazal Technologies, Inc.  Copyright 1998-2006, Quazal Technologies Inc.  All rights reserved.  Multiplayer Connectivity by Quazal.\\n\\nAtari and the Atari logo are trademarks owned by Atari Interactive, Inc.  All other trademarks are the property of their respective owners.\\n\\nCopyright (C) 2002-2008 Xiph.Org Foundation and contributors.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "LegalGB_PS3",
+      "category": "ui_or_other",
+      "en": "\"GHOSTBUSTERS\" The Video Game: TM & © 2009 Columbia Pictures Industries, Inc.  \"GHOSTBUSTERS\" with the \"GHOST DESIGN\" is a registered trademark of Columbia Pictures Industries, Inc. \"GHOSTBUSTERS\" and \"GHOSTBUSTERS 2\" movies: © 1984, © 1989 Columbia Pictures Industries, Inc. All rights reserved.  Game Software excluding Columbia Pictures Elements: © 2009 Atari Interactive, Inc. All rights reserved.\\n\\nDeveloped by Terminal Reality, Inc.  Multi-player portion of game developed by Threewave Interactive, Inc.\\n\\nFacial Animation software provided by FaceFX. © 2002-2007, OC3 Entertainment, Inc. and its licensors.  All rights reserved.\\n\\nThis product contains copyrighted material owned or distributed under authority by Quazal Technologies, Inc.  Copyright 1998-2006, Quazal Technologies Inc.  All rights reserved.  Multiplayer Connectivity by Quazal.\\n\\nAtari and the Atari logo are trademarks owned by Atari Interactive, Inc. All rights reserved.  All other trademarks are the property of their respective owners.\\n\\nCopyright (C) 2002-2008 Xiph.Org Foundation and contributors.",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "LegalTRI",
+      "category": "ui_or_other",
+      "en": "Developed by Terminal Reality, Inc. All other trademarks are property of their respective owners.",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "LegalATARI",
+      "category": "ui_or_other",
+      "en": "Marketed and distributed by Atari, Inc. New York, NY.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "LegalESRB",
+      "category": "ui_or_other",
+      "en": "ESRB Notice: Online Interactions Not Rated by the ESRB",
+      "id": ""
+    }
+  ]
+}

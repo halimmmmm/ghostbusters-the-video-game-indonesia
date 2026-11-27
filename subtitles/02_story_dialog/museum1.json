@@ -1,0 +1,1014 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\museum1.txt",
+  "includes": [
+    "#include \"museum1_diag.txt\""
+  ],
+  "count": 142,
+  "entries": [
+    {
+      "line_no": 9,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Museum of (Super)Natural History",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "railgun_tutorial_01",
+      "category": "tutorial",
+      "en": "The Meson Collider fires a blast of concentrated energy across long distances. Press @@EquipRightButtonName@@ to equip it, and fire with @@ItemMode1ButtonName@@.",
+      "id": "",
+      "macros": [
+        "@@EquipRightButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 21,
+      "key": "railgun_tutorial_02",
+      "category": "tutorial",
+      "en": "You can also use the device's Overload Pulse mode to fire a slower, more devestating ball of energy by pressing @@ItemMode2ButtonName@@.",
+      "id": "",
+      "macros": [
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 22,
+      "key": "railgun_tutorial_03",
+      "category": "tutorial",
+      "en": "Once a ghost has sustained sufficient damage and is ready for containment, switch back to the Proton Stream by pressing @@EquipUpButtonName@@, and proceed to contain and trap as normal.",
+      "id": "",
+      "macros": [
+        "@@EquipUpButtonName@@"
+      ]
+    },
+    {
+      "line_no": 25,
+      "key": "objShort_exploreDocks",
+      "category": "objective",
+      "en": "Explore the Museum for Paranormal Disturbances",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "objLong_exploreDocks",
+      "category": "objective",
+      "en": "Search the museum for any paranormal activity. Defeat all encountered entities.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "objShort_clearBox",
+      "category": "objective",
+      "en": "Free the Trapped Civilian",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "objLong_clearBox",
+      "category": "objective",
+      "en": "Someone is trapped inside that crate. Get him out of there!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "objShort_clearRay",
+      "category": "objective",
+      "en": "Free Ray from Possession",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "objLong_clearRay",
+      "category": "objective",
+      "en": "Use your Slime Blower to 'de-possess' Ray and then capture the possessor ghost before it can strike again.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "objShort_docksPossessor",
+      "category": "objective",
+      "en": "Capture the Possessor Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "objLong_docksPossessor",
+      "category": "objective",
+      "en": "You can't let that Possessor escape to threaten others. Capture it!",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "objShort_exploreMuseum",
+      "category": "objective",
+      "en": "Continue to Explore the Museum",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "objLong_exploreMuseum",
+      "category": "objective",
+      "en": "Continue your search for paranormal activity in the museum. Defeat all encountered paranormal entities.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "objShort_shandorFight",
+      "category": "objective",
+      "en": "Capture the Possessor Ghosts",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "objLong_shandorFight",
+      "category": "objective",
+      "en": "Trap all of the possessor ghosts that haunt the area.",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "objShort_rescueIlyssa",
+      "category": "objective",
+      "en": "Help Peter Rescue Ilyssa",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "objLong_rescueIlyssa",
+      "category": "objective",
+      "en": "Ilyssa's been kidnapped! Help Peter chase her down and rescue her. Eliminate all encountered paranormal disturbances.",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "objShort_tetherGate",
+      "category": "objective",
+      "en": "Tether the Gate Open",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "objLong_tetherGate",
+      "category": "objective",
+      "en": "Use your Slime Tether to force this broken gate up.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "objShort_rescueIlyssa2",
+      "category": "objective",
+      "en": "Continue to Search the Museum for Ilyssa",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "objLong_rescueIlyssa2",
+      "category": "objective",
+      "en": "Ilyssa has to be around here somewhere! Continue to search museum's halls and galleries until she's found. Eliminate all paranormal entities.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Ray_GEN_E_716_a",
+      "category": "subtitle",
+      "en": "Watch out. Black slime.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Peter_SPLIT_014",
+      "category": "subtitle",
+      "en": "That's our cue.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Ray_SPLIT_028",
+      "category": "subtitle",
+      "en": "Call the elevator, junior.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Peter_SPLIT_164",
+      "category": "subtitle",
+      "en": "Huh.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Peter_GEN_C_011_a",
+      "category": "subtitle",
+      "en": "Well, hello there.",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Peter_SPLIT_101",
+      "category": "subtitle",
+      "en": "Alright, check this out.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Peter_SPLIT_106",
+      "category": "subtitle",
+      "en": "Ye-ah! Ah, perfect-ah!",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Peter_SPLIT_143",
+      "category": "subtitle",
+      "en": "Here's an easy one.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Peter_SPLIT_123",
+      "category": "subtitle",
+      "en": "What can I say?",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Peter_GEN_C_039_b",
+      "category": "subtitle",
+      "en": "Heads up!",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Peter_SPLIT_124",
+      "category": "subtitle",
+      "en": "Ilyssa!",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Peter_SPLIT_118",
+      "category": "subtitle",
+      "en": "And that's that.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Peter_SPLIT_100",
+      "category": "subtitle",
+      "en": "Yep. They took some casualties.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Peter_SPLIT_039",
+      "category": "subtitle",
+      "en": "Ok. I'll take one for the team.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Peter_SPLIT_056",
+      "category": "subtitle",
+      "en": "Let's make some noise.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Peter_SPLIT_070",
+      "category": "subtitle",
+      "en": "That was nowhere near fatal.",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Peter_SPLIT_090",
+      "category": "subtitle",
+      "en": "Tear 'em up, slick!",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Peter_SPLIT_149",
+      "category": "subtitle",
+      "en": "Just another screwed up day at the office.",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Ray_Split_009",
+      "category": "subtitle",
+      "en": "Come on, kid.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Ray_Split_014",
+      "category": "subtitle",
+      "en": "Let's go!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Ray_MUS_PU_002",
+      "category": "subtitle",
+      "en": "Door's sealed shut. Somebody find the power!",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Ray_MUS_PU_003",
+      "category": "subtitle",
+      "en": "Oh no. If this place is possessed by, uh, possessors, we'd better get to Peter fast.",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Ray_MUS_PU_004",
+      "category": "subtitle",
+      "en": "Venkman! We found the curator! We're on our way to the Gozer exhibit now!",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Ray_MUS_PU_006",
+      "category": "subtitle",
+      "en": "All right, you guys go after Ilyssa! Be careful. I'll get to Security.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Ray_MUS_PU_007",
+      "category": "subtitle",
+      "en": "I'll man the security cameras to triangulate them on the monitors and talk you through.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Ray_MUS_PU_008",
+      "category": "subtitle",
+      "en": "Did Winston just say, 'Take it to the bridge'? What are you guys doing down there?",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Ray_MUS_PU_009",
+      "category": "subtitle",
+      "en": "See you soon, guys. Dr Rutherford? If you'll show me to security?",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Ray_MUS_PU_010",
+      "category": "subtitle",
+      "en": "We haven't reached the security office yet! This place is really hopping!",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Ray_MUS_PU_011",
+      "category": "subtitle",
+      "en": "Men, we've reached the security office. This one is in shambles! It's been sabotaged. Black slime all over the place. Only a few of the cameras are still working.",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Ray_MUS_PU_012",
+      "category": "subtitle",
+      "en": "Give me a minute.",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Ray_MUS_PU_013",
+      "category": "subtitle",
+      "en": "Okay, I shook off that possessor. Found a different security room. Can't find Dr. Rutherford, though. I must've scared him off.",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Ray_MUS_PU_014",
+      "category": "subtitle",
+      "en": "I've got you on the cameras. You should be coming to the Civil War exhibit.",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Ray_MUS_PU_015",
+      "category": "subtitle",
+      "en": "Ilyssa just passed through there.",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Ray_MUS_PU_016",
+      "category": "subtitle",
+      "en": "I'm getting heavy interference on the monitors. Are you guys in trouble?",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Ray_EXT_S_042",
+      "category": "subtitle",
+      "en": "Unchecked it can eventually open a full inter-dimensional portal, an open doorway...and anything that wants to can come through.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Ray_EXT_S_045",
+      "category": "subtitle",
+      "en": "If a full portal has been opened, it has to be sealed using your Slime Blower. That's the key reason we developed that tech.",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Ilyssa_GEN_C_031",
+      "category": "subtitle",
+      "en": "Hey! Take it easy!",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Ilyssa_GEN_C_033",
+      "category": "subtitle",
+      "en": "At the ghost, Poindexter!",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Ilyssa_GEN_C_034",
+      "category": "subtitle",
+      "en": "Hey, watch it!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Ilyssa_GEN_C_035",
+      "category": "subtitle",
+      "en": "Hit them, not me!",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Ilyssa_GEN_C_070",
+      "category": "subtitle",
+      "en": "Oh my god!",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Ilyssa_GEN_C_085",
+      "category": "subtitle",
+      "en": "Peter!",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Ilyssa_GEN_C_088",
+      "category": "subtitle",
+      "en": "Winston!",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Winston_GEN_C_563",
+      "category": "subtitle",
+      "en": "Coat him in slime!.",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Winston_MUS_PU_003",
+      "category": "subtitle",
+      "en": "Hose him down, Youngblood!",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Winston_MUS_PU_006",
+      "category": "subtitle",
+      "en": "That's true. If you think possessed Ray is scary, you most definitely don't want to contend with possessed Venkman.",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Winston_MUS_PU_007",
+      "category": "subtitle",
+      "en": "'You'll have to go through me first': that's exactly what he said!",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Winston_MUS_PU_009",
+      "category": "subtitle",
+      "en": "See you soon, Ray. Let's go, guys.",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Winston_MUS_PU_013",
+      "category": "subtitle",
+      "en": "Hurry up! Before they get away!",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Winston_MUS_PU_014",
+      "category": "subtitle",
+      "en": "I don't think that guy is planning to be nice to her!",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Winston_MUS_PU_016",
+      "category": "subtitle",
+      "en": "It's a mannequin ambush!",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Winston_MUS_PU_017",
+      "category": "subtitle",
+      "en": "Don't bother trying to capture them! Just blast 'em down to nothing!",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Winston_MUS_PU_018",
+      "category": "subtitle",
+      "en": "Catch up to them!",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Winston_MUS_PU_021",
+      "category": "subtitle",
+      "en": "Take it to the bridge!",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Winston_MUS_PU_022",
+      "category": "subtitle",
+      "en": "Fewer funny jokes, more getting to the security cameras, please, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Winston_MUS_PU_023",
+      "category": "subtitle",
+      "en": "Get to the Temple! The glowing one!",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Winston_MUS_PU_025",
+      "category": "subtitle",
+      "en": "Aw, he got away!",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Winston_MUS_PU_026",
+      "category": "subtitle",
+      "en": "Ray, can you see where they went?",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Winston_MUS_PU_027",
+      "category": "subtitle",
+      "en": "Yeah, that's a big 10-4.",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Winston_MUS_PU_028",
+      "category": "subtitle",
+      "en": "Mesopotamian.",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Winston_MUS_PU_029",
+      "category": "subtitle",
+      "en": "Ahh, he's making it all up.",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Winston_MUS_PU_030",
+      "category": "subtitle",
+      "en": "Venkman? Come on, man! Seriously!",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Winston_MUS_PU_033",
+      "category": "subtitle",
+      "en": "Ray, stay away from any possess...",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Winston_MUS_PU_034",
+      "category": "subtitle",
+      "en": "Um, Dr. Rutherford? If you're still there, can you go catch Dr. Stantz, please?",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Winston_MUS_PU_035",
+      "category": "subtitle",
+      "en": "Thank you.",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_Winston_MUS_PU_037",
+      "category": "subtitle",
+      "en": "You're not pretty when you're possessed, Ray. Seriously.",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Winston_MUS_PU_038",
+      "category": "subtitle",
+      "en": "Okay, we're on it. Thanks.",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Winston_MUS_PU_039",
+      "category": "subtitle",
+      "en": "You know the difference between this exhibit and the other ones?",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Winston_MUS_PU_040",
+      "category": "subtitle",
+      "en": "The soldiers in this one have guns.",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Winston_MUS_PU_041",
+      "category": "subtitle",
+      "en": "Let's just pass through here as quick as we can, and...",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Winston_MUS_PU_042",
+      "category": "subtitle",
+      "en": "Yeah. I didn't really think we could do it, either. I was just thinking happy thoughts, is all.",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Winston_MUS_PU_043",
+      "category": "subtitle",
+      "en": "Couldn't have been the American Revolutionary War, could it? Or the War of the Roses. Even the War on Drugs. It just had to be this one.",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Winston_MUS_PU_044",
+      "category": "subtitle",
+      "en": "Maybe they're just props, but those barrels are marked 'explosive'!",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Winston_MUS_PU_045",
+      "category": "subtitle",
+      "en": "I have not yet begun to fight! Different war, but same idea!",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Winston_MUS_PU_046",
+      "category": "subtitle",
+      "en": "In the box General! You know, I'm kind of enjoying this one!",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Winston_MUS_PU_047",
+      "category": "subtitle",
+      "en": "Let's see you guys fight it out inside that tiny little trap.",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Winston_MUS_PU_048",
+      "category": "subtitle",
+      "en": "Wish this trap had a window; it'd be just like a little Vicksburg snow globe.",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Winston_MUS_PU_049",
+      "category": "subtitle",
+      "en": "Let it go, man! It's over already!",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Winston_MUS_S_070",
+      "category": "subtitle",
+      "en": "You'll have to go through me first.",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_Peck_GEN_C_116_b",
+      "category": "subtitle",
+      "en": "Wut jugga jeeza wog! Ennng! Enng! Wuzjugbut!",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_Peter_HT1_S_134",
+      "category": "subtitle",
+      "en": "Mashed potatos now. Your cadet had to straighten him out.",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "Diag_Peter_CEM_S_198",
+      "category": "subtitle",
+      "en": "Whoa take a break! Do you ever shut up?",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Peter_HT1_S_067",
+      "category": "subtitle",
+      "en": "Honestly, I'm sensing some hostililty here. Perhaps we should just leave the ghosts here if that's what you would prefer, sir.",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_Peter_SPLIT_050",
+      "category": "subtitle",
+      "en": "I love this plan!",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "Diag_Peter_SPLIT_087",
+      "category": "subtitle",
+      "en": "Oh, come on, Ray!",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "Diag_RescueF2_GEN_E_005",
+      "category": "subtitle",
+      "en": "My hero!",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "Diag_Curator_GEN_E_003",
+      "category": "subtitle",
+      "en": "Things have been very strange since they started setting up that exhibit.",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "Diag_Curator_GEN_E_005",
+      "category": "subtitle",
+      "en": "I almost feel like the Gozer exhibtion is waiting for something. Is that strange?",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "Diag_Curator_GEN_E_008",
+      "category": "subtitle",
+      "en": "Oh, there's so much to show you. Where to start?",
+      "id": ""
+    },
+    {
+      "line_no": 160,
+      "key": "Diag_FormalF_GEN_E_018",
+      "category": "subtitle",
+      "en": "Oh, I don't like this at all.",
+      "id": ""
+    },
+    {
+      "line_no": 161,
+      "key": "Diag_FormalF_GEN_E_019",
+      "category": "subtitle",
+      "en": "Hey!",
+      "id": ""
+    },
+    {
+      "line_no": 162,
+      "key": "Diag_FormalF_GEN_E_020",
+      "category": "subtitle",
+      "en": "Don't!",
+      "id": ""
+    },
+    {
+      "line_no": 163,
+      "key": "Diag_FormalF_GEN_E_021",
+      "category": "subtitle",
+      "en": "Stop it!",
+      "id": ""
+    },
+    {
+      "line_no": 164,
+      "key": "Diag_FormalF_GEN_E_022",
+      "category": "subtitle",
+      "en": "That hurts!",
+      "id": ""
+    },
+    {
+      "line_no": 165,
+      "key": "Diag_FormalF_GEN_E_023",
+      "category": "subtitle",
+      "en": "Please!",
+      "id": ""
+    },
+    {
+      "line_no": 166,
+      "key": "Diag_FormalF_GEN_E_024",
+      "category": "subtitle",
+      "en": "I'm leaving!",
+      "id": ""
+    },
+    {
+      "line_no": 167,
+      "key": "Diag_FormalF_GEN_E_025",
+      "category": "subtitle",
+      "en": "Run!",
+      "id": ""
+    },
+    {
+      "line_no": 168,
+      "key": "Diag_FormalF_GEN_E_026",
+      "category": "subtitle",
+      "en": "Keep away!",
+      "id": ""
+    },
+    {
+      "line_no": 169,
+      "key": "Diag_FormalF_GEN_E_027",
+      "category": "subtitle",
+      "en": "No!",
+      "id": ""
+    },
+    {
+      "line_no": 170,
+      "key": "Diag_FormalF_GEN_E_028",
+      "category": "subtitle",
+      "en": "(heavy breathing)",
+      "id": ""
+    },
+    {
+      "line_no": 171,
+      "key": "Diag_FormalF_GEN_E_029",
+      "category": "subtitle",
+      "en": "Oh!",
+      "id": ""
+    },
+    {
+      "line_no": 172,
+      "key": "Diag_FormalF_GEN_E_030",
+      "category": "subtitle",
+      "en": "Help!",
+      "id": ""
+    },
+    {
+      "line_no": 174,
+      "key": "Diag_FormalM_GEN_E_015",
+      "category": "subtitle",
+      "en": "Uh oh. This doesn't look good.",
+      "id": ""
+    },
+    {
+      "line_no": 175,
+      "key": "Diag_FormalM_GEN_E_016",
+      "category": "subtitle",
+      "en": "Oh my god!",
+      "id": ""
+    },
+    {
+      "line_no": 176,
+      "key": "Diag_FormalM_GEN_E_017",
+      "category": "subtitle",
+      "en": "Dear, get your coat. Quickly!",
+      "id": ""
+    },
+    {
+      "line_no": 177,
+      "key": "Diag_FormalM_GEN_E_018",
+      "category": "subtitle",
+      "en": "Say there!",
+      "id": ""
+    },
+    {
+      "line_no": 178,
+      "key": "Diag_FormalM_GEN_E_019",
+      "category": "subtitle",
+      "en": "Hold on now!",
+      "id": ""
+    },
+    {
+      "line_no": 179,
+      "key": "Diag_FormalM_GEN_E_020",
+      "category": "subtitle",
+      "en": "You can't do this!",
+      "id": ""
+    },
+    {
+      "line_no": 180,
+      "key": "Diag_FormalM_GEN_E_021",
+      "category": "subtitle",
+      "en": "Do you know who I am?",
+      "id": ""
+    },
+    {
+      "line_no": 181,
+      "key": "Diag_FormalM_GEN_E_022",
+      "category": "subtitle",
+      "en": "Ow!",
+      "id": ""
+    },
+    {
+      "line_no": 182,
+      "key": "Diag_FormalM_GEN_E_023",
+      "category": "subtitle",
+      "en": "Aiee!",
+      "id": ""
+    },
+    {
+      "line_no": 183,
+      "key": "Diag_FormalM_GEN_E_024",
+      "category": "subtitle",
+      "en": "Desist!",
+      "id": ""
+    },
+    {
+      "line_no": 184,
+      "key": "Diag_FormalM_GEN_E_025",
+      "category": "subtitle",
+      "en": "Don't let it get me!",
+      "id": ""
+    },
+    {
+      "line_no": 185,
+      "key": "Diag_FormalM_GEN_E_026",
+      "category": "subtitle",
+      "en": "Keep away!",
+      "id": ""
+    },
+    {
+      "line_no": 186,
+      "key": "Diag_FormalM_GEN_E_027",
+      "category": "subtitle",
+      "en": "(heavy breathing)",
+      "id": ""
+    },
+    {
+      "line_no": 187,
+      "key": "Diag_FormalM_GEN_E_028",
+      "category": "subtitle",
+      "en": "Guugh!",
+      "id": ""
+    },
+    {
+      "line_no": 188,
+      "key": "Diag_FormalM_GEN_E_029",
+      "category": "subtitle",
+      "en": "Hey! Can someone lend me a hand?",
+      "id": ""
+    },
+    {
+      "line_no": 191,
+      "key": "Diag_Reporter_MUS_F_003",
+      "category": "subtitle",
+      "en": "That's despite, and in some cases, because of, last night's terrifying Stay Puft attack and today's disturbance at the Public Library, both of which were contained by our own heroic Ghostbusters.",
+      "id": ""
+    },
+    {
+      "line_no": 192,
+      "key": "Diag_Reporter_MUS_F_001",
+      "category": "subtitle",
+      "en": "...and the stars are out tonight!",
+      "id": ""
+    },
+    {
+      "line_no": 193,
+      "key": "Diag_Reporter_MUS_F_002",
+      "category": "subtitle",
+      "en": "Curiosity and bravery are pulling the City's glitterati to attend the gala and exclusive opening of the new Gozerian Exhibit at the Museum of Natural History.",
+      "id": ""
+    }
+  ]
+}

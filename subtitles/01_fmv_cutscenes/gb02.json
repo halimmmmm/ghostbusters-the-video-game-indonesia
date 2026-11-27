@@ -1,0 +1,34 @@
+{
+  "version": 3,
+  "guid_hex": "ef6b704132815e8c6846cbdbba8bd8af",
+  "flags": 0,
+  "count": 1,
+  "entries": [
+    {
+      "index": 0,
+      "start_sec": 21.989,
+      "end_sec": 23.891,
+      "start_hex": "79e9af41",
+      "end_hex": "c520bf41",
+      "en": "Wasn't me this time, I swear it.",
+      "id": "Kali ini bukan ulahku, aku berani sumpah.",
+      "_orig_langs": [
+        "Wasn't me this time, I swear it.",
+        "Ce n'était pas moi, cette fois. Juré.",
+        "Non sono stato io, stavolta.",
+        "Esta vez no he sido yo, lo juro.",
+        "Diesmal war ich's nicht, ich schwör's.",
+        "Wasn't me this time, I swear it.",
+        "Wasn't me this time, I swear it.",
+        "Dit keer was ik het niet, echt niet.",
+        "Wasn't me this time, I swear it.",
+        "Wasn't me this time, I swear it.",
+        "Wasn't me this time, I swear it.",
+        "Wasn't me this time, I swear it.",
+        "Wasn't me this time, I swear it."
+      ]
+    }
+  ],
+  "source_pod": "COMMON.POD",
+  "internal_path": "data\\subtitle\\gb02.subb"
+}

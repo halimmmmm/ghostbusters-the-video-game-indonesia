@@ -1,0 +1,505 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\abyss_diag.txt",
+  "includes": [],
+  "count": 71,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Shandor_CEM_S_188",
+      "category": "subtitle",
+      "en": "I have chosen! I am the destructor. I am the Architect!",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Ray_CEM_S_189",
+      "category": "subtitle",
+      "en": "Oh, no.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Egon_CEM_S_190",
+      "category": "subtitle",
+      "en": "That's very bad.",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Ray_CEM_S_192",
+      "category": "subtitle",
+      "en": "Peter... you don't understand. He's the Architect, and he controls Ghostworld!",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Egon_CEM_S_193",
+      "category": "subtitle",
+      "en": "And he can come into our world. And what do architects do?",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Ray_CEM_S_195",
+      "category": "subtitle",
+      "en": "And build OVER things!!",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Shandor_CEM_S_196",
+      "category": "subtitle",
+      "en": "I will pave over your fields to start anew!",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Shandor_CEM_S_197",
+      "category": "subtitle",
+      "en": "I will fill your seas with concrete and stone!",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Shandor_CEM_S_199",
+      "category": "subtitle",
+      "en": "I will pierce your world with girders of steel and panes of glass!",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Ray_CEM_S_200",
+      "category": "subtitle",
+      "en": "Yeah...No! Listen!",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Shandor_CEM_S_201",
+      "category": "subtitle",
+      "en": "I will crush your world under the weight of my cities!",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Winston_CEM_S_202_a",
+      "category": "subtitle",
+      "en": "That's just mean super villain threats, Ray. All those guys talk like that.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Shandor_CEM_S_203",
+      "category": "subtitle",
+      "en": "I will smother your creation under my own!",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Egon_CEM_S_204_a",
+      "category": "subtitle",
+      "en": "But what he's saying...he's telling us how to beat him!",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Egon_CEM_S_204_b",
+      "category": "subtitle",
+      "en": "Send it back to him!",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Egon_CEM_S_204_c",
+      "category": "subtitle",
+      "en": "It's time! Cross the streams!",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Shandor_CEM_F_205",
+      "category": "subtitle",
+      "en": "I am a god!",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Egon_CEM_F_206",
+      "category": "subtitle",
+      "en": "We eat gods for breakfast!",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Shandor_CEM_F_207",
+      "category": "subtitle",
+      "en": "Noooooooo!!!!",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Ray_CEM_F_208",
+      "category": "subtitle",
+      "en": "We eat gods for breakfast?",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Egon_CEM_F_209",
+      "category": "subtitle",
+      "en": "Too much, you think?",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Ray_CEM_F_210",
+      "category": "subtitle",
+      "en": "No, I liked it.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Ilyssa_CEM_F_212",
+      "category": "subtitle",
+      "en": "I'm fine! Really.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Ilyssa_CEM_F_212a",
+      "category": "subtitle",
+      "en": "I did. I asked you nicely twice, then you guys went to the Netherworld or something so I just did it myself.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Ilyssa_CEM_F_214",
+      "category": "subtitle",
+      "en": "This is either the worst, or the best, pick-up line of all time.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Ilyssa_CEM_F_216",
+      "category": "subtitle",
+      "en": "Later.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Ilyssa_CEM_F_218",
+      "category": "subtitle",
+      "en": "Yeah...I kinda got that.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Mayor_CEM_F_219",
+      "category": "subtitle",
+      "en": "Ha, ha! The Ghostbusters! Hey, fellas! What are you doing here? Uh...what am I doing here? Uh... where is here?",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Ray_CEM_F_220",
+      "category": "subtitle",
+      "en": "You were the victim of a trans-dimensional possession, your Honor.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Mayor_CEM_F_221",
+      "category": "subtitle",
+      "en": "Uh...what's that mean?",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Winston_CEM_F_222",
+      "category": "subtitle",
+      "en": "An evil ghost was walking around in your body for a few months.",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Mayor_CEM_F_223",
+      "category": "subtitle",
+      "en": "Oh. Did anyone notice? How's my approval rating?",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Egon_CEM_F_224",
+      "category": "subtitle",
+      "en": "Well, you were re-elected.",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Peck_CEM_F_225",
+      "category": "subtitle",
+      "en": "Get me down from here!",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Winston_CEM_F_226",
+      "category": "subtitle",
+      "en": "That's our cue. It is officially time for us to go.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Peck_CEM_F_227",
+      "category": "subtitle",
+      "en": "I'm asking you to get me down.",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Egon_CEM_F_228",
+      "category": "subtitle",
+      "en": "You hear something?",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Ray_CEM_F_230",
+      "category": "subtitle",
+      "en": "Nothing.",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Peck_CEM_F_231",
+      "category": "subtitle",
+      "en": "This is not the last you'll see of me!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Ray_CEM_F_232",
+      "category": "subtitle",
+      "en": "Whaddya think?",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Mayor_CEM_F_233",
+      "category": "subtitle",
+      "en": "You can't leave him there...can you?",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Peck_CEM_F_235",
+      "category": "subtitle",
+      "en": "Thank you.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Egon_CEM_F_237_a",
+      "category": "subtitle",
+      "en": "Oh, I'm getting slow.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Ray_CEM_F_238",
+      "category": "subtitle",
+      "en": "Looks like things are gonna be a little slow around here for a while.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Winston_CEM_F_239",
+      "category": "subtitle",
+      "en": "Which means we might be heavy by one too many Ghostbusters in New York.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Ilyssa_CEM_F_240",
+      "category": "subtitle",
+      "en": "Wait. You're not going to fire him after everything he's done!",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Egon_CEM_F_242",
+      "category": "subtitle",
+      "en": "So...are you ready to expand the Ghostbusters family on a semi-equitable basis and be your own boss?",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Winston_CEM_F_243",
+      "category": "subtitle",
+      "en": "Financing is available.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Ray_CEM_F_244",
+      "category": "subtitle",
+      "en": "So cadet, whaddya say?",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Peter_CEM_S_187",
+      "category": "subtitle",
+      "en": "Hey, Shandor! Where's your Destructor Form now? Leave it in your other suit?",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Peter_CEM_S_191",
+      "category": "subtitle",
+      "en": "The architect? Haha...that's not so scary. The contractor. That's who kills you!",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Peter_CEM_S_194_a",
+      "category": "subtitle",
+      "en": "Ah..uh...they have automatic pencils. I dunno.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Peter_CEM_S_194_b",
+      "category": "subtitle",
+      "en": "They...they dream?",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Peter_CEM_S_194_c",
+      "category": "subtitle",
+      "en": "Well, they dream and they have mechanical pencils and they forget to put in linen closets.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Peter_CEM_S_198",
+      "category": "subtitle",
+      "en": "Whoa take a break! Do you ever shut up?",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Peter_CEM_F_211",
+      "category": "subtitle",
+      "en": "I've got you.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Peter_CEM_F_213",
+      "category": "subtitle",
+      "en": "Make a path. Coming through.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Peter_CEM_F_215",
+      "category": "subtitle",
+      "en": "How soon will I know?",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Peter_CEM_F_217",
+      "category": "subtitle",
+      "en": "By the way, you're a descendant of Shandor.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Peter_CEM_F_226",
+      "category": "subtitle",
+      "en": "That's our cue. It is officially time to go.",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Peter_CEM_F_229",
+      "category": "subtitle",
+      "en": "Nope. Nada. Not a thing.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Peter_CEM_F_234",
+      "category": "subtitle",
+      "en": "New Guy. Your call.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Peter_CEM_F_236",
+      "category": "subtitle",
+      "en": "I got shotgun!",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Peter_CEM_F_241",
+      "category": "subtitle",
+      "en": "No. Of course not. Louis has been scouting locations. And I think we're prepared to offer a potentially lucrative Ghostbusters franchise in either Chicago, Los Angeles, or Cinncinati. I'll pick.",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Peter_CEM_F_243",
+      "category": "subtitle",
+      "en": "And: wear a very cool uniform.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Egon_CEM_PU_015",
+      "category": "subtitle",
+      "en": "I'm deactivating the cross-stream governor!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Egon_CEM_PU_016_a",
+      "category": "subtitle",
+      "en": "I never thought I'd say this again! Cross the streams!",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Peck_CEM_F_227_a",
+      "category": "subtitle",
+      "en": "Please I'm begging you let me down!",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Egon_CEM_F_224_d",
+      "category": "subtitle",
+      "en": "Well, you got re-elected.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Ilyssa_GEN_C_061",
+      "category": "subtitle",
+      "en": "What?",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Ilyssa_MUS_F_222_a",
+      "category": "subtitle",
+      "en": "Venkman!",
+      "id": ""
+    }
+  ]
+}

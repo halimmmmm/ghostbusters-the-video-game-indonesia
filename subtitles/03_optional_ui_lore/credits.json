@@ -1,0 +1,2472 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\credits.txt",
+  "includes": [],
+  "count": 352,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "GhostbustersTheVideoGame",
+      "category": "ui_or_other",
+      "en": "GHOSTBUSTERS - THE VIDEO GAME",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "VoiceTalent",
+      "category": "ui_or_other",
+      "en": "Voice Talent",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Starring",
+      "category": "ui_or_other",
+      "en": "Starring",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "DevelopedBy",
+      "category": "ui_or_other",
+      "en": "Developed by",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "PresidentandChiefTechnicalOfficer",
+      "category": "ui_or_other",
+      "en": "President & CTO",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "StudioDirector",
+      "category": "ui_or_other",
+      "en": "Studio Director",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "CreativeDirector",
+      "category": "ui_or_other",
+      "en": "Creative Director",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "TechnicalDirector",
+      "category": "ui_or_other",
+      "en": "Technical Director",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "ArtDirector",
+      "category": "ui_or_other",
+      "en": "Art Director",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "AudioDirector",
+      "category": "ui_or_other",
+      "en": "Audio Director",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "TechnicalSupportSpecialist",
+      "category": "ui_or_other",
+      "en": "Technical Support Specialist",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Production",
+      "category": "ui_or_other",
+      "en": "PRODUCTION",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "ExecutiveProducer",
+      "category": "ui_or_other",
+      "en": "Executive Producer",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "LeadProducer",
+      "category": "ui_or_other",
+      "en": "Lead Producer",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "ProjectManager",
+      "category": "ui_or_other",
+      "en": "Project Manager",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "ProductionAssistant",
+      "category": "ui_or_other",
+      "en": "Production Assistant",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Producer",
+      "category": "ui_or_other",
+      "en": "Producer",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "AssociateProducer",
+      "category": "ui_or_other",
+      "en": "Associate Producer",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "ProductionInterface",
+      "category": "ui_or_other",
+      "en": "USER INTERFACE",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Programming",
+      "category": "ui_or_other",
+      "en": "PROGRAMMING",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "PrincipalAndLeadProgrammer",
+      "category": "ui_or_other",
+      "en": "Principal & Lead Programmer",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "PrincipalProgrammer",
+      "category": "ui_or_other",
+      "en": "Principal Programmer",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Programmers",
+      "category": "ui_or_other",
+      "en": "Programmers",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Programmer",
+      "category": "ui_or_other",
+      "en": "Programmer",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "AIProgrammer",
+      "category": "ui_or_other",
+      "en": "AI Programmer",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Art",
+      "category": "ui_or_other",
+      "en": "ART",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "PrincipalArtist",
+      "category": "ui_or_other",
+      "en": "Principal Artist",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "LeadTechnicalArtist",
+      "category": "ui_or_other",
+      "en": "Lead Technical Artist",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "LeadConceptArtist",
+      "category": "ui_or_other",
+      "en": "Lead Concept Artist",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "ConceptArtists",
+      "category": "ui_or_other",
+      "en": "Concept Artists",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "UIArtist",
+      "category": "ui_or_other",
+      "en": "UI Artist",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "LeadEnvironmentArtist",
+      "category": "ui_or_other",
+      "en": "Lead Environment Artist",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "SeniorEnvironmentandFXArtist",
+      "category": "ui_or_other",
+      "en": "Senior Environment & FX Artist",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "EnvironmentArtists",
+      "category": "ui_or_other",
+      "en": "Environment Artists",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "LeadCharacterArtist",
+      "category": "ui_or_other",
+      "en": "Lead Character Artist",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "CharacterArtists",
+      "category": "ui_or_other",
+      "en": "Character Artists",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "LeadAnimator",
+      "category": "ui_or_other",
+      "en": "Lead Animator",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Animators",
+      "category": "ui_or_other",
+      "en": "Animators",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "CharacterRigging",
+      "category": "ui_or_other",
+      "en": "Character Rigging",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "ArtIntern",
+      "category": "ui_or_other",
+      "en": "Art Intern",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "CGSupervisor",
+      "category": "ui_or_other",
+      "en": "CG Supervisor",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "CompositorSupervisor",
+      "category": "ui_or_other",
+      "en": "Compositor Supervisor",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Compositor",
+      "category": "ui_or_other",
+      "en": "Compositor",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "FX",
+      "category": "ui_or_other",
+      "en": "FX",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "LightingSupervisor",
+      "category": "ui_or_other",
+      "en": "Lighting Supervisor",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Lighting",
+      "category": "ui_or_other",
+      "en": "Lighting",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "ArtOutsourcingManager",
+      "category": "ui_or_other",
+      "en": "Art Outsourcing Manager",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Design",
+      "category": "ui_or_other",
+      "en": "DESIGN",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "LeadGameDesigner",
+      "category": "ui_or_other",
+      "en": "Lead Game Designer",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "GameDesigners",
+      "category": "ui_or_other",
+      "en": "Game Designers",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "LeadDesigner",
+      "category": "ui_or_other",
+      "en": "Lead Designer",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "LeadLevelDesigner",
+      "category": "ui_or_other",
+      "en": "Lead Level Designer",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "LevelDesigners",
+      "category": "ui_or_other",
+      "en": "Level Designers",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Audio",
+      "category": "ui_or_other",
+      "en": "AUDIO",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "OriginalMusic",
+      "category": "ui_or_other",
+      "en": "Original Music",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "SoundDesigners",
+      "category": "ui_or_other",
+      "en": "Sound Designers",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "LeadSoundDesigner",
+      "category": "ui_or_other",
+      "en": "Lead Sound Designer",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "DialogEditor",
+      "category": "ui_or_other",
+      "en": "Dialog Editor",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "AdditionalMPSoundDesign",
+      "category": "ui_or_other",
+      "en": "Additional MP Sound Design",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "QualityAssurance",
+      "category": "ui_or_other",
+      "en": "QUALITY ASSURANCE",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "QAManager",
+      "category": "ui_or_other",
+      "en": "QA Manager",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "QALeads",
+      "category": "ui_or_other",
+      "en": "QA Leads",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "LeadQA",
+      "category": "ui_or_other",
+      "en": "Lead QA",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "QATesters",
+      "category": "ui_or_other",
+      "en": "QA Testers",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "InfernalEngineLicensing",
+      "category": "ui_or_other",
+      "en": "INFERNAL ENGINE LICENSING",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "VPSalesandMarketing",
+      "category": "ui_or_other",
+      "en": "Vice President Sales & Marketing",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Administration",
+      "category": "ui_or_other",
+      "en": "ADMINISTRATION",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "HumanResourcesDirector",
+      "category": "ui_or_other",
+      "en": "Human Resources Director",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "OfficeManager",
+      "category": "ui_or_other",
+      "en": "Office Manager",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Controller",
+      "category": "ui_or_other",
+      "en": "Controller",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "SystemsandNetworkAdministrator",
+      "category": "ui_or_other",
+      "en": "Systems & Network Administrator",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "BusinessSystemsTechnician",
+      "category": "ui_or_other",
+      "en": "Business Systems Technician",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "AdditionalSupportGroup",
+      "category": "ui_or_other",
+      "en": "ADDITIONAL SUPPORT",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "AdditionalProgramming",
+      "category": "ui_or_other",
+      "en": "Additional Programming",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "AdditionalArt",
+      "category": "ui_or_other",
+      "en": "Additional Art",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "AdditionalDesign",
+      "category": "ui_or_other",
+      "en": "Additional Design",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "AdditionalProduction",
+      "category": "ui_or_other",
+      "en": "Additional Production",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "AdditionalSupportCAPS",
+      "category": "ui_or_other",
+      "en": "ADDITIONAL SUPPORT",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "AdditionalSupport",
+      "category": "ui_or_other",
+      "en": "Additional Support",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "TalentWranglerEP",
+      "category": "ui_or_other",
+      "en": "Talent Wrangler & Executive Producer",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "SpecialThanks",
+      "category": "ui_or_other",
+      "en": "Special Thanks",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "AdditionalDialogueandStory",
+      "category": "ui_or_other",
+      "en": "Additional Dialogue & Story",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "AdditionalThanks",
+      "category": "ui_or_other",
+      "en": "ADDITIONAL THANKS",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "AdditionalNote1",
+      "category": "ui_or_other",
+      "en": "Dedicated to all of the Wives, Husbands,",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "AdditionalNote2",
+      "category": "ui_or_other",
+      "en": "Boyfriends, Girlfriends, Moms, Dads,",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "AdditionalNote3",
+      "category": "ui_or_other",
+      "en": "Sons, Daughters, Grandparents, Babies,",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "AdditionalNote4",
+      "category": "ui_or_other",
+      "en": "and Pets who stayed up late and got up",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "AdditionalNote5",
+      "category": "ui_or_other",
+      "en": "early to help support our development",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "AdditionalNote6",
+      "category": "ui_or_other",
+      "en": "and to hold our ectoplasm covered hands.",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "AdditionalNote7",
+      "category": "ui_or_other",
+      "en": "We couldn't have \"busted\" without you...",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "DESIGN",
+      "category": "ui_or_other",
+      "en": "DESIGN",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "LeadDesigner",
+      "category": "ui_or_other",
+      "en": "Lead Designer",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Designers",
+      "category": "ui_or_other",
+      "en": "Designers",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "AdditionalLevelDesign",
+      "category": "ui_or_other",
+      "en": "Additional Level Design",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "ART",
+      "category": "ui_or_other",
+      "en": "ART",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "LeadArtist",
+      "category": "ui_or_other",
+      "en": "Lead Artist",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Artists",
+      "category": "ui_or_other",
+      "en": "Artists",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Animator",
+      "category": "ui_or_other",
+      "en": "Animator",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "LeadProgrammer",
+      "category": "ui_or_other",
+      "en": "Lead Programmer",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "LeadNetworkProgrammer",
+      "category": "ui_or_other",
+      "en": "Lead Network Programmer",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "AdditionalProgrammingSupport",
+      "category": "ui_or_other",
+      "en": "Additional Programming Support",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "PRODUCTION",
+      "category": "ui_or_other",
+      "en": "PRODUCTION",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "AssistantProducer",
+      "category": "ui_or_other",
+      "en": "Assistant Producer",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "QUALITYASSURANCE2",
+      "category": "ui_or_other",
+      "en": "QUALITY ASSURANCE",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "QATesters",
+      "category": "ui_or_other",
+      "en": "QA Testers",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "ADMINISTRATION",
+      "category": "ui_or_other",
+      "en": "ADMINISTRATION",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "CEO",
+      "category": "ui_or_other",
+      "en": "CEO",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "DirectorofProductDevelopment",
+      "category": "ui_or_other",
+      "en": "Director of Product Development",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "DesignDirector",
+      "category": "ui_or_other",
+      "en": "Design Director",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "DirectorofHumanResources",
+      "category": "ui_or_other",
+      "en": "Director of Human Resources",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "HumanResourcesAdvisor",
+      "category": "ui_or_other",
+      "en": "Human Resources Advisor",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "HumanResourcesAdministrator",
+      "category": "ui_or_other",
+      "en": "Human Resources Administrator",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "FinanceManager",
+      "category": "ui_or_other",
+      "en": "Finance Manager",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "FinanceCoordinator",
+      "category": "ui_or_other",
+      "en": "Finance Coordinator",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "ITManager",
+      "category": "ui_or_other",
+      "en": "IT Manager",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "SPECIALTHANKS2",
+      "category": "ui_or_other",
+      "en": "SPECIAL THANKS",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "Loc_Team",
+      "category": "ui_or_other",
+      "en": "Localization Team",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "Loc_TranslationAudio1",
+      "category": "ui_or_other",
+      "en": "LOCALIZATION TRANSLATION",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Loc_TranslationAudio2",
+      "category": "ui_or_other",
+      "en": "AND AUDIO RECORDING",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "Loc_Netherlands",
+      "category": "ui_or_other",
+      "en": "NETHERLANDS",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "Loc_GlobalTeams",
+      "category": "ui_or_other",
+      "en": "GLOBAL TEAMS",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Loc_ExecVPGeneralManagerEU",
+      "category": "ui_or_other",
+      "en": "Executive VP & GM Europe",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "Loc_SupplyChainProdManager",
+      "category": "ui_or_other",
+      "en": "Supply Chain Product Manager",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "Loc_PublishingDirector",
+      "category": "ui_or_other",
+      "en": "Publishing Director",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "Loc_EuropeanPublishingManager",
+      "category": "ui_or_other",
+      "en": "European Publishing Manager",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "Loc_OperationsDeputyDirector",
+      "category": "ui_or_other",
+      "en": "Operations Deputy Director",
+      "id": ""
+    },
+    {
+      "line_no": 151,
+      "key": "Loc_LegalManager",
+      "category": "ui_or_other",
+      "en": "Legal Manager",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "Loc_MarketIntelligence",
+      "category": "ui_or_other",
+      "en": "Market Intelligence",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "Loc_Australia",
+      "category": "ui_or_other",
+      "en": "AUSTRALIA",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "Loc_AU_GeneralManager",
+      "category": "ui_or_other",
+      "en": "General Manager",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "Loc_AU_ProductManager",
+      "category": "ui_or_other",
+      "en": "Product Manager",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "Loc_Italy",
+      "category": "ui_or_other",
+      "en": "ITALY",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "Loc_IT_GeneralManager",
+      "category": "ui_or_other",
+      "en": "General Manager",
+      "id": ""
+    },
+    {
+      "line_no": 158,
+      "key": "Loc_IT_MarketingManager",
+      "category": "ui_or_other",
+      "en": "Marketing Manager",
+      "id": ""
+    },
+    {
+      "line_no": 159,
+      "key": "Loc_IT_ProductManager",
+      "category": "ui_or_other",
+      "en": "Product Manager",
+      "id": ""
+    },
+    {
+      "line_no": 160,
+      "key": "Loc_IT_PRManager",
+      "category": "ui_or_other",
+      "en": "P.R. Manager",
+      "id": ""
+    },
+    {
+      "line_no": 161,
+      "key": "Loc_Spain",
+      "category": "ui_or_other",
+      "en": "SPAIN",
+      "id": ""
+    },
+    {
+      "line_no": 162,
+      "key": "Loc_ES_GeneralManager",
+      "category": "ui_or_other",
+      "en": "General Manager",
+      "id": ""
+    },
+    {
+      "line_no": 163,
+      "key": "Loc_ES_MarketingManager",
+      "category": "ui_or_other",
+      "en": "Marketing Manager",
+      "id": ""
+    },
+    {
+      "line_no": 164,
+      "key": "Loc_ES_ProductManager",
+      "category": "ui_or_other",
+      "en": "Product Manager",
+      "id": ""
+    },
+    {
+      "line_no": 165,
+      "key": "Loc_ES_PRManager",
+      "category": "ui_or_other",
+      "en": "P.R. Manager",
+      "id": ""
+    },
+    {
+      "line_no": 166,
+      "key": "Loc_Benelux",
+      "category": "ui_or_other",
+      "en": "BENELUX",
+      "id": ""
+    },
+    {
+      "line_no": 167,
+      "key": "Loc_Benelux_GeneralManager",
+      "category": "ui_or_other",
+      "en": "General Manager",
+      "id": ""
+    },
+    {
+      "line_no": 168,
+      "key": "Loc_Benelux_MarketingManager",
+      "category": "ui_or_other",
+      "en": "Marketing Manager",
+      "id": ""
+    },
+    {
+      "line_no": 169,
+      "key": "Loc_UnitedKingdom",
+      "category": "ui_or_other",
+      "en": "UNITED KINGDOM",
+      "id": ""
+    },
+    {
+      "line_no": 170,
+      "key": "Loc_UK_ManagingDirector",
+      "category": "ui_or_other",
+      "en": "Managing Director",
+      "id": ""
+    },
+    {
+      "line_no": 171,
+      "key": "Loc_UK_MarketingManager",
+      "category": "ui_or_other",
+      "en": "Marketing Manager",
+      "id": ""
+    },
+    {
+      "line_no": 172,
+      "key": "Loc_UK_ProductManager",
+      "category": "ui_or_other",
+      "en": "Product Manager",
+      "id": ""
+    },
+    {
+      "line_no": 173,
+      "key": "Loc_UK_HeadOfPR",
+      "category": "ui_or_other",
+      "en": "Head of P.R.",
+      "id": ""
+    },
+    {
+      "line_no": 174,
+      "key": "Loc_UK_PRManager",
+      "category": "ui_or_other",
+      "en": "P.R. Manager",
+      "id": ""
+    },
+    {
+      "line_no": 175,
+      "key": "Loc_France",
+      "category": "ui_or_other",
+      "en": "FRANCE",
+      "id": ""
+    },
+    {
+      "line_no": 176,
+      "key": "Loc_FR_GeneralManager",
+      "category": "ui_or_other",
+      "en": "General Manager",
+      "id": ""
+    },
+    {
+      "line_no": 177,
+      "key": "Loc_FR_MarketingManager",
+      "category": "ui_or_other",
+      "en": "Marketing Manager",
+      "id": ""
+    },
+    {
+      "line_no": 178,
+      "key": "Loc_FR_ProductManager",
+      "category": "ui_or_other",
+      "en": "Product Manager",
+      "id": ""
+    },
+    {
+      "line_no": 179,
+      "key": "Loc_FR_PRManager",
+      "category": "ui_or_other",
+      "en": "P.R. Manager",
+      "id": ""
+    },
+    {
+      "line_no": 180,
+      "key": "Loc_Germany",
+      "category": "ui_or_other",
+      "en": "GERMANY",
+      "id": ""
+    },
+    {
+      "line_no": 181,
+      "key": "Loc_DE_ExecVPGeneralManagerEU",
+      "category": "ui_or_other",
+      "en": "Executive VP & GM Europe",
+      "id": ""
+    },
+    {
+      "line_no": 182,
+      "key": "Loc_DE_MarketingManager",
+      "category": "ui_or_other",
+      "en": "Marketing Manager",
+      "id": ""
+    },
+    {
+      "line_no": 183,
+      "key": "Loc_DE_ProductManager",
+      "category": "ui_or_other",
+      "en": "Product Manager",
+      "id": ""
+    },
+    {
+      "line_no": 184,
+      "key": "Loc_DE_PRManager",
+      "category": "ui_or_other",
+      "en": "P.R. Manager",
+      "id": ""
+    },
+    {
+      "line_no": 185,
+      "key": "Loc_Greece",
+      "category": "ui_or_other",
+      "en": "GREECE",
+      "id": ""
+    },
+    {
+      "line_no": 186,
+      "key": "Loc_Nordic",
+      "category": "ui_or_other",
+      "en": "NORDIC",
+      "id": ""
+    },
+    {
+      "line_no": 187,
+      "key": "Loc_NO_GeneralManager",
+      "category": "ui_or_other",
+      "en": "General Manager",
+      "id": ""
+    },
+    {
+      "line_no": 188,
+      "key": "Loc_NO_MarketingManager",
+      "category": "ui_or_other",
+      "en": "Marketing Manager",
+      "id": ""
+    },
+    {
+      "line_no": 189,
+      "key": "Loc_NO_ProductManager",
+      "category": "ui_or_other",
+      "en": "Product Manager",
+      "id": ""
+    },
+    {
+      "line_no": 190,
+      "key": "Loc_NO_PRManager",
+      "category": "ui_or_other",
+      "en": "P.R. Manager",
+      "id": ""
+    },
+    {
+      "line_no": 191,
+      "key": "Loc_USA",
+      "category": "ui_or_other",
+      "en": "USA",
+      "id": ""
+    },
+    {
+      "line_no": 192,
+      "key": "SharedDevelopmentServices",
+      "category": "ui_or_other",
+      "en": "Shared Development Services",
+      "id": ""
+    },
+    {
+      "line_no": 193,
+      "key": "SeniorDirector",
+      "category": "ui_or_other",
+      "en": "Senior Director",
+      "id": ""
+    },
+    {
+      "line_no": 194,
+      "key": "StudioSupportServices",
+      "category": "ui_or_other",
+      "en": "Studio Support Services",
+      "id": ""
+    },
+    {
+      "line_no": 195,
+      "key": "QACoordinator",
+      "category": "ui_or_other",
+      "en": "QA Coordinator",
+      "id": ""
+    },
+    {
+      "line_no": 196,
+      "key": "SeniorQAOperationsManager",
+      "category": "ui_or_other",
+      "en": "Senior QA Operations Manager",
+      "id": ""
+    },
+    {
+      "line_no": 197,
+      "key": "ProjectLeads",
+      "category": "ui_or_other",
+      "en": "Project Leads",
+      "id": ""
+    },
+    {
+      "line_no": 198,
+      "key": "TechnicalRequirementsGroup",
+      "category": "ui_or_other",
+      "en": "Technical Requirements Group",
+      "id": ""
+    },
+    {
+      "line_no": 199,
+      "key": "Manager",
+      "category": "ui_or_other",
+      "en": "Manager",
+      "id": ""
+    },
+    {
+      "line_no": 200,
+      "key": "SeniorSupervisor",
+      "category": "ui_or_other",
+      "en": "Senior Supervisor",
+      "id": ""
+    },
+    {
+      "line_no": 201,
+      "key": "Supervisors",
+      "category": "ui_or_other",
+      "en": "Supervisors",
+      "id": ""
+    },
+    {
+      "line_no": 202,
+      "key": "Leads",
+      "category": "ui_or_other",
+      "en": "Leads",
+      "id": ""
+    },
+    {
+      "line_no": 203,
+      "key": "Testers",
+      "category": "ui_or_other",
+      "en": "Testers",
+      "id": ""
+    },
+    {
+      "line_no": 204,
+      "key": "CompatibilityRequirementsGroup",
+      "category": "ui_or_other",
+      "en": "Compatibility Requirements Group",
+      "id": ""
+    },
+    {
+      "line_no": 205,
+      "key": "Engineers",
+      "category": "ui_or_other",
+      "en": "Engineers",
+      "id": ""
+    },
+    {
+      "line_no": 206,
+      "key": "ManagerOfStaffingAndTraining",
+      "category": "ui_or_other",
+      "en": "Manager Of Staffing & Training",
+      "id": ""
+    },
+    {
+      "line_no": 207,
+      "key": "RecruitingAndStaffingCoordinators",
+      "category": "ui_or_other",
+      "en": "Recruiting & Staffing Coordinators",
+      "id": ""
+    },
+    {
+      "line_no": 208,
+      "key": "AssetCoordinator",
+      "category": "ui_or_other",
+      "en": "Asset Coordinator",
+      "id": ""
+    },
+    {
+      "line_no": 209,
+      "key": "MasteringLab",
+      "category": "ui_or_other",
+      "en": "Mastering Lab",
+      "id": ""
+    },
+    {
+      "line_no": 210,
+      "key": "ConfigurationEngineers",
+      "category": "ui_or_other",
+      "en": "Configuration Engineers",
+      "id": ""
+    },
+    {
+      "line_no": 211,
+      "key": "EndUserSupportTechnicians",
+      "category": "ui_or_other",
+      "en": "End User Support Technicians",
+      "id": ""
+    },
+    {
+      "line_no": 212,
+      "key": "VGPCGroup",
+      "category": "ui_or_other",
+      "en": "VGPC Group",
+      "id": ""
+    },
+    {
+      "line_no": 213,
+      "key": "SeniorEngineer",
+      "category": "ui_or_other",
+      "en": "Senior Engineer",
+      "id": ""
+    },
+    {
+      "line_no": 214,
+      "key": "AdditionalVoiceTalent",
+      "category": "ui_or_other",
+      "en": "Additional Voice Talent",
+      "id": ""
+    },
+    {
+      "line_no": 215,
+      "key": "Writers",
+      "category": "ui_or_other",
+      "en": "WRITERS",
+      "id": ""
+    },
+    {
+      "line_no": 216,
+      "key": "WrittenBy",
+      "category": "ui_or_other",
+      "en": "Written by",
+      "id": ""
+    },
+    {
+      "line_no": 217,
+      "key": "Music",
+      "category": "ui_or_other",
+      "en": "MUSIC",
+      "id": ""
+    },
+    {
+      "line_no": 218,
+      "key": "VicePresidentLicensing",
+      "category": "ui_or_other",
+      "en": "Vice President - Licensing",
+      "id": ""
+    },
+    {
+      "line_no": 219,
+      "key": "ExecutiveProducerAndDirectorOfLicensing",
+      "category": "ui_or_other",
+      "en": "Director & Executive Producer - Licensing",
+      "id": ""
+    },
+    {
+      "line_no": 220,
+      "key": "SeniorVPProduction",
+      "category": "ui_or_other",
+      "en": "Senior Vice President, Production",
+      "id": ""
+    },
+    {
+      "line_no": 221,
+      "key": "TechGroup",
+      "category": "ui_or_other",
+      "en": "Tech Group",
+      "id": ""
+    },
+    {
+      "line_no": 222,
+      "key": "CreativeGroup",
+      "category": "ui_or_other",
+      "en": "Creative Group",
+      "id": ""
+    },
+    {
+      "line_no": 223,
+      "key": "GlobalBrandMarketing",
+      "category": "ui_or_other",
+      "en": "Global Brand Marketing",
+      "id": ""
+    },
+    {
+      "line_no": 224,
+      "key": "GlobalPR",
+      "category": "ui_or_other",
+      "en": "Global Public Relations",
+      "id": ""
+    },
+    {
+      "line_no": 225,
+      "key": "GlobalIntegratedMarketing",
+      "category": "ui_or_other",
+      "en": "Global Integrated Marketing",
+      "id": ""
+    },
+    {
+      "line_no": 226,
+      "key": "InteractiveMarketing",
+      "category": "ui_or_other",
+      "en": "Interactive Marketing",
+      "id": ""
+    },
+    {
+      "line_no": 227,
+      "key": "ChannelMarketing",
+      "category": "ui_or_other",
+      "en": "Channel Marketing",
+      "id": ""
+    },
+    {
+      "line_no": 228,
+      "key": "PromotionsAndInGameMarketing",
+      "category": "ui_or_other",
+      "en": "Promotions & In-game Marketing",
+      "id": ""
+    },
+    {
+      "line_no": 229,
+      "key": "LegalAffairs",
+      "category": "ui_or_other",
+      "en": "Legal Affairs",
+      "id": ""
+    },
+    {
+      "line_no": 230,
+      "key": "ConsolePublishing",
+      "category": "ui_or_other",
+      "en": "Console Publishing",
+      "id": ""
+    },
+    {
+      "line_no": 231,
+      "key": "CreativeServices",
+      "category": "ui_or_other",
+      "en": "Creative Services",
+      "id": ""
+    },
+    {
+      "line_no": 232,
+      "key": "MediaProductions",
+      "category": "ui_or_other",
+      "en": "Media Productions",
+      "id": ""
+    },
+    {
+      "line_no": 233,
+      "key": "ConsumerResearch",
+      "category": "ui_or_other",
+      "en": "Consumer Research",
+      "id": ""
+    },
+    {
+      "line_no": 234,
+      "key": "Director",
+      "category": "ui_or_other",
+      "en": "Director",
+      "id": ""
+    },
+    {
+      "line_no": 235,
+      "key": "Co-Director",
+      "category": "ui_or_other",
+      "en": "Co-Director",
+      "id": ""
+    },
+    {
+      "line_no": 236,
+      "key": "Editor",
+      "category": "ui_or_other",
+      "en": "Editor",
+      "id": ""
+    },
+    {
+      "line_no": 237,
+      "key": "AdditionalEditor",
+      "category": "ui_or_other",
+      "en": "Additional Editor",
+      "id": ""
+    },
+    {
+      "line_no": 238,
+      "key": "OnlineEditor",
+      "category": "ui_or_other",
+      "en": "Online Editor",
+      "id": ""
+    },
+    {
+      "line_no": 239,
+      "key": "ProductionManager",
+      "category": "ui_or_other",
+      "en": "Production Manager",
+      "id": ""
+    },
+    {
+      "line_no": 240,
+      "key": "ProductionCoordinator",
+      "category": "ui_or_other",
+      "en": "Production Coordinator",
+      "id": ""
+    },
+    {
+      "line_no": 241,
+      "key": "StoryBoardArtist",
+      "category": "ui_or_other",
+      "en": "Story Board Artist",
+      "id": ""
+    },
+    {
+      "line_no": 242,
+      "key": "StoryBoardArtists",
+      "category": "ui_or_other",
+      "en": "Story Board Artists",
+      "id": ""
+    },
+    {
+      "line_no": 243,
+      "key": "ModelingSupervisor",
+      "category": "ui_or_other",
+      "en": "Modeling Supervisor",
+      "id": ""
+    },
+    {
+      "line_no": 244,
+      "key": "Modeler",
+      "category": "ui_or_other",
+      "en": "Modeler",
+      "id": ""
+    },
+    {
+      "line_no": 245,
+      "key": "Modelers",
+      "category": "ui_or_other",
+      "en": "Modelers",
+      "id": ""
+    },
+    {
+      "line_no": 246,
+      "key": "AnimationSupervisor",
+      "category": "ui_or_other",
+      "en": "Animation Supervisor",
+      "id": ""
+    },
+    {
+      "line_no": 247,
+      "key": "PreVisCinematographer",
+      "category": "ui_or_other",
+      "en": "Pre-Vis Cinematographer",
+      "id": ""
+    },
+    {
+      "line_no": 248,
+      "key": "SeniorAnimator",
+      "category": "ui_or_other",
+      "en": "Senior Animator",
+      "id": ""
+    },
+    {
+      "line_no": 249,
+      "key": "MotionCapturePerformers",
+      "category": "ui_or_other",
+      "en": "Motion Capture Performers",
+      "id": ""
+    },
+    {
+      "line_no": 250,
+      "key": "LiveActionCameraOperator",
+      "category": "ui_or_other",
+      "en": "Live Action Camera Operator",
+      "id": ""
+    },
+    {
+      "line_no": 251,
+      "key": "MotionCaptureTechnicalDirector",
+      "category": "ui_or_other",
+      "en": "Motion Capture Technical Director",
+      "id": ""
+    },
+    {
+      "line_no": 252,
+      "key": "MotionCaptureEditor",
+      "category": "ui_or_other",
+      "en": "Motion Capture Editor",
+      "id": ""
+    },
+    {
+      "line_no": 253,
+      "key": "MotionCaptureEditors",
+      "category": "ui_or_other",
+      "en": "Motion Capture Editors",
+      "id": ""
+    },
+    {
+      "line_no": 254,
+      "key": "JuniorMotionCaptureEditors",
+      "category": "ui_or_other",
+      "en": "Junior Motion Capture Editors",
+      "id": ""
+    },
+    {
+      "line_no": 255,
+      "key": "HeadofMotionCapture",
+      "category": "ui_or_other",
+      "en": "Head of Motion Capture",
+      "id": ""
+    },
+    {
+      "line_no": 256,
+      "key": "MotionCaptureAssistantDirector",
+      "category": "ui_or_other",
+      "en": "Motion Capture Assistant Director",
+      "id": ""
+    },
+    {
+      "line_no": 257,
+      "key": "SeniorTD",
+      "category": "ui_or_other",
+      "en": "Senior TD",
+      "id": ""
+    },
+    {
+      "line_no": 258,
+      "key": "TDScriptwriter",
+      "category": "ui_or_other",
+      "en": "TD Scriptwriter",
+      "id": ""
+    },
+    {
+      "line_no": 259,
+      "key": "SoftwareDeveloper",
+      "category": "ui_or_other",
+      "en": "Software Developer",
+      "id": ""
+    },
+    {
+      "line_no": 260,
+      "key": "JuniorDeveloper",
+      "category": "ui_or_other",
+      "en": "Junior Developer",
+      "id": ""
+    },
+    {
+      "line_no": 261,
+      "key": "LeadCreatureTD",
+      "category": "ui_or_other",
+      "en": "Lead Creature TD",
+      "id": ""
+    },
+    {
+      "line_no": 262,
+      "key": "Grip",
+      "category": "ui_or_other",
+      "en": "Grip",
+      "id": ""
+    },
+    {
+      "line_no": 263,
+      "key": "MotionCaptureandFacialAnimation",
+      "category": "ui_or_other",
+      "en": "Motion Capture and Facial Animation",
+      "id": ""
+    },
+    {
+      "line_no": 264,
+      "key": "andCinematicAssembly",
+      "category": "ui_or_other",
+      "en": "and Cinematic Assembly",
+      "id": ""
+    },
+    {
+      "line_no": 265,
+      "key": "ExecutiveProducerDirector",
+      "category": "ui_or_other",
+      "en": "Executive Producer & Director",
+      "id": ""
+    },
+    {
+      "line_no": 266,
+      "key": "VisualEffectsSupervisorLightingDirector",
+      "category": "ui_or_other",
+      "en": "Visual Effects Supervisor & Lighting Director",
+      "id": ""
+    },
+    {
+      "line_no": 267,
+      "key": "ProducerEditor",
+      "category": "ui_or_other",
+      "en": "Producer & Editor",
+      "id": ""
+    },
+    {
+      "line_no": 268,
+      "key": "LightingEffectsTechnicalDirector",
+      "category": "ui_or_other",
+      "en": "Lighting & Effects Technical Director",
+      "id": ""
+    },
+    {
+      "line_no": 269,
+      "key": "CGGeneralistandCompositor",
+      "category": "ui_or_other",
+      "en": "CG Generalist & Compositor",
+      "id": ""
+    },
+    {
+      "line_no": 270,
+      "key": "EffectsArtistMotionGraphics",
+      "category": "ui_or_other",
+      "en": "Effects Artist & Motion Graphics",
+      "id": ""
+    },
+    {
+      "line_no": 271,
+      "key": "EnvironmentTechnicalDirector",
+      "category": "ui_or_other",
+      "en": "Environment Technical Director",
+      "id": ""
+    },
+    {
+      "line_no": 272,
+      "key": "ToolsProgrammer",
+      "category": "ui_or_other",
+      "en": "Tools Programmer",
+      "id": ""
+    },
+    {
+      "line_no": 273,
+      "key": "MattePainters",
+      "category": "ui_or_other",
+      "en": "Matte Painters",
+      "id": ""
+    },
+    {
+      "line_no": 274,
+      "key": "GraphicDesign",
+      "category": "ui_or_other",
+      "en": "Graphic Design",
+      "id": ""
+    },
+    {
+      "line_no": 275,
+      "key": "AssistantEditor",
+      "category": "ui_or_other",
+      "en": "Assistant Editor",
+      "id": ""
+    },
+    {
+      "line_no": 276,
+      "key": "PostProductionSound",
+      "category": "ui_or_other",
+      "en": "Post Production Sound",
+      "id": ""
+    },
+    {
+      "line_no": 277,
+      "key": "SoundDesign",
+      "category": "ui_or_other",
+      "en": "Sound Design",
+      "id": ""
+    },
+    {
+      "line_no": 278,
+      "key": "SoundEditors",
+      "category": "ui_or_other",
+      "en": "Sound Editors",
+      "id": ""
+    },
+    {
+      "line_no": 279,
+      "key": "FoleyArtists",
+      "category": "ui_or_other",
+      "en": "Foley Artists",
+      "id": ""
+    },
+    {
+      "line_no": 280,
+      "key": "ReRecordingMixer",
+      "category": "ui_or_other",
+      "en": "Re-Recording Mixer",
+      "id": ""
+    },
+    {
+      "line_no": 281,
+      "key": "SeniorGroupProductManager",
+      "category": "ui_or_other",
+      "en": "Senior Group Product Manager",
+      "id": ""
+    },
+    {
+      "line_no": 282,
+      "key": "VPofProductDevelopment",
+      "category": "ui_or_other",
+      "en": "VP of Product Development",
+      "id": ""
+    },
+    {
+      "line_no": 283,
+      "key": "VPofBusinessDevelopmentWorldwidePublishing",
+      "category": "ui_or_other",
+      "en": "VP Business Development & Worldwide Publishing",
+      "id": ""
+    },
+    {
+      "line_no": 284,
+      "key": "VPBrandManagementWorldwidePublishing",
+      "category": "ui_or_other",
+      "en": "VP Brand Management Worldwide Publishing",
+      "id": ""
+    },
+    {
+      "line_no": 285,
+      "key": "VPProductDev",
+      "category": "ui_or_other",
+      "en": "VP of Product Development",
+      "id": ""
+    },
+    {
+      "line_no": 286,
+      "key": "VPBusinessDevWPublishing",
+      "category": "ui_or_other",
+      "en": "VP of Business Development & Worldwide Publishing",
+      "id": ""
+    },
+    {
+      "line_no": 287,
+      "key": "VPBrandManagementWP",
+      "category": "ui_or_other",
+      "en": "VP & Management Worldwide Publishing",
+      "id": ""
+    },
+    {
+      "line_no": 288,
+      "key": "DirectorStrategicPlanning",
+      "category": "ui_or_other",
+      "en": "Director Strategic Planning",
+      "id": ""
+    },
+    {
+      "line_no": 289,
+      "key": "VPInteractiveProperties",
+      "category": "ui_or_other",
+      "en": "VP of Interactive Properties",
+      "id": ""
+    },
+    {
+      "line_no": 290,
+      "key": "DirectorProductionSupport",
+      "category": "ui_or_other",
+      "en": "Director of Production Support",
+      "id": ""
+    },
+    {
+      "line_no": 291,
+      "key": "WCommunicationsDirector",
+      "category": "ui_or_other",
+      "en": "Worldwide Communications Director",
+      "id": ""
+    },
+    {
+      "line_no": 292,
+      "key": "WCommunicationsExecutive",
+      "category": "ui_or_other",
+      "en": "Worldwide Communications Executive",
+      "id": ""
+    },
+    {
+      "line_no": 293,
+      "key": "SeniorFinanceDirector",
+      "category": "ui_or_other",
+      "en": "Senior Finance Director",
+      "id": ""
+    },
+    {
+      "line_no": 294,
+      "key": "FinanceDirector",
+      "category": "ui_or_other",
+      "en": "Finance Director",
+      "id": ""
+    },
+    {
+      "line_no": 295,
+      "key": "SeniorManagerCertNA",
+      "category": "ui_or_other",
+      "en": "Senior Manager Certification - North America",
+      "id": ""
+    },
+    {
+      "line_no": 296,
+      "key": "GameplayPositioningProductManager",
+      "category": "ui_or_other",
+      "en": "Gameplay & Positioning Product Manager",
+      "id": ""
+    },
+    {
+      "line_no": 297,
+      "key": "MarketResearchAnalyst",
+      "category": "ui_or_other",
+      "en": "Market Research Analyst",
+      "id": ""
+    },
+    {
+      "line_no": 298,
+      "key": "BusinessDevelopmentCoordination",
+      "category": "ui_or_other",
+      "en": "Business Development Coordination",
+      "id": ""
+    },
+    {
+      "line_no": 299,
+      "key": "GameEvaluationServiceManager",
+      "category": "ui_or_other",
+      "en": "Game Evaluation Service Manager",
+      "id": ""
+    },
+    {
+      "line_no": 300,
+      "key": "GameAnalysts",
+      "category": "ui_or_other",
+      "en": "Game Analysts",
+      "id": ""
+    },
+    {
+      "line_no": 301,
+      "key": "QualityControlManager",
+      "category": "ui_or_other",
+      "en": "Quality Control Manager",
+      "id": ""
+    },
+    {
+      "line_no": 302,
+      "key": "ProductionSupportManager",
+      "category": "ui_or_other",
+      "en": "Production Support Manager",
+      "id": ""
+    },
+    {
+      "line_no": 303,
+      "key": "LocalizationManager",
+      "category": "ui_or_other",
+      "en": "Localization Manager",
+      "id": ""
+    },
+    {
+      "line_no": 304,
+      "key": "LocalizationProjectManager",
+      "category": "ui_or_other",
+      "en": "Localization Project Manager",
+      "id": ""
+    },
+    {
+      "line_no": 305,
+      "key": "LocalizationProjectManagers",
+      "category": "ui_or_other",
+      "en": "Localization Project Managers",
+      "id": ""
+    },
+    {
+      "line_no": 306,
+      "key": "LocalizationTechnicalConsultant",
+      "category": "ui_or_other",
+      "en": "Localization Technical Consultant",
+      "id": ""
+    },
+    {
+      "line_no": 307,
+      "key": "FrenchLocalization",
+      "category": "ui_or_other",
+      "en": "French Localization",
+      "id": ""
+    },
+    {
+      "line_no": 308,
+      "key": "GermanLocalization",
+      "category": "ui_or_other",
+      "en": "German Localization",
+      "id": ""
+    },
+    {
+      "line_no": 309,
+      "key": "ItalianLocalization",
+      "category": "ui_or_other",
+      "en": "Italian Localization",
+      "id": ""
+    },
+    {
+      "line_no": 310,
+      "key": "SpanishLocalization",
+      "category": "ui_or_other",
+      "en": "Spanish Localization",
+      "id": ""
+    },
+    {
+      "line_no": 311,
+      "key": "DutchLocalization",
+      "category": "ui_or_other",
+      "en": "Dutch Localization",
+      "id": ""
+    },
+    {
+      "line_no": 312,
+      "key": "LocalizationLeadTesters",
+      "category": "ui_or_other",
+      "en": "Localization Lead Testers",
+      "id": ""
+    },
+    {
+      "line_no": 313,
+      "key": "LocalizationTestersEnglish",
+      "category": "ui_or_other",
+      "en": "Localization Testers - English",
+      "id": ""
+    },
+    {
+      "line_no": 314,
+      "key": "LocalizationTestersFrench",
+      "category": "ui_or_other",
+      "en": "Localization Testers - French",
+      "id": ""
+    },
+    {
+      "line_no": 315,
+      "key": "LocalizationTestersItalian",
+      "category": "ui_or_other",
+      "en": "Localization Testers - Italian",
+      "id": ""
+    },
+    {
+      "line_no": 316,
+      "key": "LocalizationTestersGerman",
+      "category": "ui_or_other",
+      "en": "Localization Testers - German",
+      "id": ""
+    },
+    {
+      "line_no": 317,
+      "key": "LocalizationTestersDutch",
+      "category": "ui_or_other",
+      "en": "Localization Testers - Dutch",
+      "id": ""
+    },
+    {
+      "line_no": 318,
+      "key": "LocalizationTestersSpanish",
+      "category": "ui_or_other",
+      "en": "Localization Testers - Spanish",
+      "id": ""
+    },
+    {
+      "line_no": 319,
+      "key": "ManagerCompatibilityEngineeringServices",
+      "category": "ui_or_other",
+      "en": "Manager, Compatibility & Engineering Services",
+      "id": ""
+    },
+    {
+      "line_no": 320,
+      "key": "CompatibilityAnalyst",
+      "category": "ui_or_other",
+      "en": "Compatibility Analyst",
+      "id": ""
+    },
+    {
+      "line_no": 321,
+      "key": "WorldwideProductionDirector",
+      "category": "ui_or_other",
+      "en": "Worldwide Production Director",
+      "id": ""
+    },
+    {
+      "line_no": 322,
+      "key": "SrCompatibilityAnalyst",
+      "category": "ui_or_other",
+      "en": "Sr. Compatibility Analyst",
+      "id": ""
+    },
+    {
+      "line_no": 323,
+      "key": "EngineeringProjectManager",
+      "category": "ui_or_other",
+      "en": "Engineering Project Manager",
+      "id": ""
+    },
+    {
+      "line_no": 324,
+      "key": "EngineeringServicesExpert",
+      "category": "ui_or_other",
+      "en": "Engineering Services Expert",
+      "id": ""
+    },
+    {
+      "line_no": 325,
+      "key": "QAProjectLead",
+      "category": "ui_or_other",
+      "en": "QA Project Lead",
+      "id": ""
+    },
+    {
+      "line_no": 326,
+      "key": "QAProjectLeads",
+      "category": "ui_or_other",
+      "en": "QA Project Leads",
+      "id": ""
+    },
+    {
+      "line_no": 327,
+      "key": "TestLeadPC",
+      "category": "ui_or_other",
+      "en": "Test Lead PC",
+      "id": ""
+    },
+    {
+      "line_no": 328,
+      "key": "ProductSpecialist",
+      "category": "ui_or_other",
+      "en": "Product Specialist",
+      "id": ""
+    },
+    {
+      "line_no": 329,
+      "key": "President",
+      "category": "ui_or_other",
+      "en": "President",
+      "id": ""
+    },
+    {
+      "line_no": 330,
+      "key": "CEOandChairman",
+      "category": "ui_or_other",
+      "en": "CEO & Chairman",
+      "id": ""
+    },
+    {
+      "line_no": 331,
+      "key": "WorldwidePublishingandProductionGlobal",
+      "category": "ui_or_other",
+      "en": "Worldwide Publishing & Production - Global",
+      "id": ""
+    },
+    {
+      "line_no": 332,
+      "key": "MarketingSalesOperationsEurope",
+      "category": "ui_or_other",
+      "en": "Marketing, Sales & Operations - Europe",
+      "id": ""
+    },
+    {
+      "line_no": 333,
+      "key": "PrintedMaterialManufacturingSupplyChainOps",
+      "category": "ui_or_other",
+      "en": "PRINTED MATERIAL / MANUFACTURING / SUPPLY CHAIN OPERATIONS:",
+      "id": ""
+    },
+    {
+      "line_no": 334,
+      "key": "VPEuropeDistributionOperations",
+      "category": "ui_or_other",
+      "en": "VP Europe Distribution Operations",
+      "id": ""
+    },
+    {
+      "line_no": 335,
+      "key": "ManufacturingDirector",
+      "category": "ui_or_other",
+      "en": "Manufacturing Director",
+      "id": ""
+    },
+    {
+      "line_no": 336,
+      "key": "Copywriter",
+      "category": "ui_or_other",
+      "en": "Copywriter",
+      "id": ""
+    },
+    {
+      "line_no": 337,
+      "key": "DirectorSupplyChain",
+      "category": "ui_or_other",
+      "en": "Director Supply Chain",
+      "id": ""
+    },
+    {
+      "line_no": 338,
+      "key": "ManufacturingCoordinators",
+      "category": "ui_or_other",
+      "en": "Manufacturing Coordinators",
+      "id": ""
+    },
+    {
+      "line_no": 339,
+      "key": "PlanningProjectManager",
+      "category": "ui_or_other",
+      "en": "Planning Project Manager",
+      "id": ""
+    },
+    {
+      "line_no": 340,
+      "key": "SalesAdministrationManager",
+      "category": "ui_or_other",
+      "en": "Sales Administration Manager",
+      "id": ""
+    },
+    {
+      "line_no": 341,
+      "key": "PrintedMaterialsProjectManager",
+      "category": "ui_or_other",
+      "en": "Printed Materials Project Manager",
+      "id": ""
+    },
+    {
+      "line_no": 342,
+      "key": "LocalMarketingTeam",
+      "category": "ui_or_other",
+      "en": "LOCAL MARKETING TEAM",
+      "id": ""
+    },
+    {
+      "line_no": 343,
+      "key": "ProductManager",
+      "category": "ui_or_other",
+      "en": "Product Manager",
+      "id": ""
+    },
+    {
+      "line_no": 344,
+      "key": "MarketingManager",
+      "category": "ui_or_other",
+      "en": "Marketing Manager",
+      "id": ""
+    },
+    {
+      "line_no": 345,
+      "key": "ProductManagers",
+      "category": "ui_or_other",
+      "en": "Product Managers",
+      "id": ""
+    },
+    {
+      "line_no": 346,
+      "key": "MarketingDirector",
+      "category": "ui_or_other",
+      "en": "Marketing Director",
+      "id": ""
+    },
+    {
+      "line_no": 347,
+      "key": "ManagingDirector",
+      "category": "ui_or_other",
+      "en": "Managing Director",
+      "id": ""
+    },
+    {
+      "line_no": 348,
+      "key": "GroupMarketingDirector",
+      "category": "ui_or_other",
+      "en": "Group Marketing Director",
+      "id": ""
+    },
+    {
+      "line_no": 349,
+      "key": "WebTeam",
+      "category": "ui_or_other",
+      "en": "WEB TEAM",
+      "id": ""
+    },
+    {
+      "line_no": 350,
+      "key": "EuropeanWebManager",
+      "category": "ui_or_other",
+      "en": "European Web Manager",
+      "id": ""
+    },
+    {
+      "line_no": 351,
+      "key": "WebCoordinationManager",
+      "category": "ui_or_other",
+      "en": "Web Coordination Manager",
+      "id": ""
+    },
+    {
+      "line_no": 352,
+      "key": "MarketingSalesOperationsNA",
+      "category": "ui_or_other",
+      "en": "Marketing Sales & Operations - North America",
+      "id": ""
+    },
+    {
+      "line_no": 353,
+      "key": "VPMarketing",
+      "category": "ui_or_other",
+      "en": "VP of Marketing",
+      "id": ""
+    },
+    {
+      "line_no": 354,
+      "key": "Marketing Coordinator",
+      "category": "ui_or_other",
+      "en": "MarketingCoordinator",
+      "id": ""
+    },
+    {
+      "line_no": 355,
+      "key": "ManagerCustomerRelationshipManagement",
+      "category": "ui_or_other",
+      "en": "Manager of Customer Relationship Management",
+      "id": ""
+    },
+    {
+      "line_no": 356,
+      "key": "CustomerSupportRepresentative",
+      "category": "ui_or_other",
+      "en": "Customer Support Representative",
+      "id": ""
+    },
+    {
+      "line_no": 357,
+      "key": "ManagerChannelMarketing",
+      "category": "ui_or_other",
+      "en": "Manager of Channel Marketing",
+      "id": ""
+    },
+    {
+      "line_no": 358,
+      "key": "PRManager",
+      "category": "ui_or_other",
+      "en": "Public Relations Manager",
+      "id": ""
+    },
+    {
+      "line_no": 359,
+      "key": "CreativeManager",
+      "category": "ui_or_other",
+      "en": "Creative Manager",
+      "id": ""
+    },
+    {
+      "line_no": 360,
+      "key": "SVPSales",
+      "category": "ui_or_other",
+      "en": "SVP of Sales",
+      "id": ""
+    },
+    {
+      "line_no": 361,
+      "key": "DirectorSalesCanadaMexicoUSA",
+      "category": "ui_or_other",
+      "en": "Director of Sales, Canada, Mexico, USA",
+      "id": ""
+    },
+    {
+      "line_no": 362,
+      "key": "SrNationalSalesDirector",
+      "category": "ui_or_other",
+      "en": "Senior National Sales Director",
+      "id": ""
+    },
+    {
+      "line_no": 363,
+      "key": "VPInventoryOperationsAccounting",
+      "category": "ui_or_other",
+      "en": "VP of Inventory & Operations Accounting",
+      "id": ""
+    },
+    {
+      "line_no": 364,
+      "key": "LeadSeniorBuyer",
+      "category": "ui_or_other",
+      "en": "Lead Senior Buyer",
+      "id": ""
+    },
+    {
+      "line_no": 365,
+      "key": "PresidentAtari",
+      "category": "ui_or_other",
+      "en": "President of Atari, Inc",
+      "id": ""
+    },
+    {
+      "line_no": 366,
+      "key": "ProductManager",
+      "category": "ui_or_other",
+      "en": "Product Manager",
+      "id": ""
+    },
+    {
+      "line_no": 367,
+      "key": "ProductManagers",
+      "category": "ui_or_other",
+      "en": "Product Managers",
+      "id": ""
+    },
+    {
+      "line_no": 368,
+      "key": "MarketingDirector",
+      "category": "ui_or_other",
+      "en": "Marketing Director",
+      "id": ""
+    },
+    {
+      "line_no": 369,
+      "key": "HeadofProduction",
+      "category": "ui_or_other",
+      "en": "Head of Production",
+      "id": ""
+    },
+    {
+      "line_no": 370,
+      "key": "LeadTesters",
+      "category": "ui_or_other",
+      "en": "Lead Testers",
+      "id": ""
+    },
+    {
+      "line_no": 371,
+      "key": "TestersPC",
+      "category": "ui_or_other",
+      "en": "Testers - PC",
+      "id": ""
+    },
+    {
+      "line_no": 372,
+      "key": "TestersPS3",
+      "category": "ui_or_other",
+      "en": "Testers - PlayStation 3",
+      "id": ""
+    },
+    {
+      "line_no": 373,
+      "key": "TestersXBOX",
+      "category": "ui_or_other",
+      "en": "Testers - XBox 360",
+      "id": ""
+    },
+    {
+      "line_no": 374,
+      "key": "ComplianceProjectManagers",
+      "category": "ui_or_other",
+      "en": "Compliance Project Managers",
+      "id": ""
+    },
+    {
+      "line_no": 375,
+      "key": "ComplianceLeadTesters",
+      "category": "ui_or_other",
+      "en": "Compliance Lead Testers",
+      "id": ""
+    },
+    {
+      "line_no": 376,
+      "key": "ComplianceTesters",
+      "category": "ui_or_other",
+      "en": "Compliance Testers",
+      "id": ""
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\lost_island.txt",
+  "includes": [
+    "#include \"lost_island_diag.txt\""
+  ],
+  "count": 124,
+  "entries": [
+    {
+      "line_no": 10,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Lost Island Rising",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "obj_Short_Start",
+      "category": "objective",
+      "en": "Explore the Island for Signs of Paranormal Activity.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "obj_Long_Start",
+      "category": "objective",
+      "en": "Search the lost island for the mandala location.  Eliminate all paranormal entities.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "obj_Short_GetPastHole",
+      "category": "objective",
+      "en": "Find a way over the hole in the docks.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "obj_Long_GetPastHole",
+      "category": "objective",
+      "en": "There must be some way to fill in that hole in the docks.  If your strength is not enough try one of your gadgets.  You may need to get creative.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "obj_Short_GetinCastle",
+      "category": "objective",
+      "en": "Find a Way into Shandor Castle.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "obj_Long_GetinCastle",
+      "category": "objective",
+      "en": "Explore the grounds.  Locate the entrance to Shandor Castle and figure out how to get it open.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "obj_Long_SearchIsland",
+      "category": "objective",
+      "en": "Search Lost Island for the mandala location.  Eliminate all paranormal entities.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "obj_Short_InsideCastle",
+      "category": "objective",
+      "en": "Explore the interior of Shandor Castle.",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "obj_Long_InsideCastle",
+      "category": "objective",
+      "en": "Explore the interior of Shandor Castle.  Locate the mandala and shut it down.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "obj_Short_AfterBlackMass",
+      "category": "objective",
+      "en": "Leave the Black Mass.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "obj_Long_AfterBlackMass",
+      "category": "objective",
+      "en": "Leave the Black Mass.  Locate the mandala and shut it down.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Winston_LOS_S_012_b",
+      "category": "subtitle",
+      "en": "That's a big hole, guys. And I am not swimming in the Hudson River in November. So, how do you want to get across?",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Peter_PAR_S_022",
+      "category": "subtitle",
+      "en": "Wait. Are we in Ghostworld?",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Peter_TSQ_S_101",
+      "category": "subtitle",
+      "en": "Uh, pardon me. Incoming!",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Peter_PAR_S_183",
+      "category": "subtitle",
+      "en": "Now what?",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Peter_PAR_S_050",
+      "category": "subtitle",
+      "en": "Is it my turn to lead? I don't want to jump in front.",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Peter_PAR_S_051",
+      "category": "subtitle",
+      "en": "Well, I wonder what paralyzing terror's on the other side of this hatch?",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Peter_MUS_S_116",
+      "category": "subtitle",
+      "en": "Yeah, that'll work.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Peter_TSQ_S_203",
+      "category": "subtitle",
+      "en": "What's with you? You know we only get paid if we live.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Peter_GEN_C_263_b",
+      "category": "subtitle",
+      "en": "Well. If you could that from over there to over here...make the world a better place.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Peter_GEN_C_249_a",
+      "category": "subtitle",
+      "en": "Hmm.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Peter_GEN_C_249_b",
+      "category": "subtitle",
+      "en": "Mm-Hm.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Peter_GEN_C_249_c",
+      "category": "subtitle",
+      "en": "Hm.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Peter_SPLIT_149",
+      "category": "subtitle",
+      "en": "Just another screwed up day at the office.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Peter_GEN_C_242_b",
+      "category": "subtitle",
+      "en": "D-ahh!",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Peter_GEN_C_115_b",
+      "category": "subtitle",
+      "en": "Careful, we don't wear helmets.",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Peter_GEN_C_039_b",
+      "category": "subtitle",
+      "en": "Heads up!",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Egon_PAR_S_009",
+      "category": "subtitle",
+      "en": "Hm. Strange.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Peter_PAR_S_010",
+      "category": "subtitle",
+      "en": "Well, that is your conversation starter. What's strange?",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Egon_TSQ_S_048",
+      "category": "subtitle",
+      "en": "I'm detecting something...significant...",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Egon_PAR_S_032",
+      "category": "subtitle",
+      "en": "Check your meters.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Egon_PAR_S_049",
+      "category": "subtitle",
+      "en": "Well. That doesn't sound good.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Egon_PAR_S_137_b",
+      "category": "subtitle",
+      "en": "There's an open door!",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Egon_SPLIT_003",
+      "category": "subtitle",
+      "en": "Move! Take the lead!",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Egon_SPLIT_005",
+      "category": "subtitle",
+      "en": "Recruit, you okay? Let's keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Egon_GEN_C_282",
+      "category": "subtitle",
+      "en": "Good idea!",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Egon_GEN_C_406_a",
+      "category": "subtitle",
+      "en": "Alright, swing it around!",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Egon_GEN_C_284",
+      "category": "subtitle",
+      "en": "Kid's on to something.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Egon_SPLIT_007",
+      "category": "subtitle",
+      "en": "You. Take the lead. Don't worry, we do this all the time.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Winston_GEN_C_066_b",
+      "category": "subtitle",
+      "en": "Oh!",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Winston_GEN_C_069",
+      "category": "subtitle",
+      "en": "You alright?",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Winston_GEN_C_019",
+      "category": "subtitle",
+      "en": "Good work!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Winston_GEN_C_020",
+      "category": "subtitle",
+      "en": "Well done!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Peter_SPLIT_163",
+      "category": "subtitle",
+      "en": "Yo! New guy!",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Peter_SPLIT_110",
+      "category": "subtitle",
+      "en": "Ahh... guys.",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Winston_GEN_C_058_a",
+      "category": "subtitle",
+      "en": "That's a lot of... whatever they are!",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Egon_SPLIT_011",
+      "category": "subtitle",
+      "en": "Okay, cadet. You first... I've got your back.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Peter_SPLIT_036",
+      "category": "subtitle",
+      "en": "Hey you. You're up, buddy!",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Winston_GEN_C_313",
+      "category": "subtitle",
+      "en": "Hit the deck!",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Peter_SPLIT_011",
+      "category": "subtitle",
+      "en": "Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Peter_SPLIT_135",
+      "category": "subtitle",
+      "en": "Winston.",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Peter_SPLIT_073",
+      "category": "subtitle",
+      "en": "Can we get outta here?",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Egon_PAR_S_052_a",
+      "category": "subtitle",
+      "en": "Only one way to find out.",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Winston_GEN_C_056_b",
+      "category": "subtitle",
+      "en": "Here they come!",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Peter_SPLIT_050",
+      "category": "subtitle",
+      "en": "I love this plan!",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Peter_SPLIT_137",
+      "category": "subtitle",
+      "en": "Exciting! And somehow risky!",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Egon_SPLIT_015",
+      "category": "subtitle",
+      "en": "Let's keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Peter_SPLIT_098",
+      "category": "subtitle",
+      "en": "My apartment used to look like this.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Peter_SPLIT_138",
+      "category": "subtitle",
+      "en": "Uh huh.",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Egon_SPLIT_006",
+      "category": "subtitle",
+      "en": "Let's keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Winston_SPLIT_012",
+      "category": "subtitle",
+      "en": "It is officially time for us to go.",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Peter_SPLIT_002",
+      "category": "subtitle",
+      "en": "This is gravy.",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Winston_LOS_PU_001",
+      "category": "subtitle",
+      "en": "Well, I don't see any controls on that crane. How can we get it to move?",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Winston_LOS_PU_002",
+      "category": "subtitle",
+      "en": "Hm. Shooting at it doesn't seem to help...",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Winston_LOS_PU_003",
+      "category": "subtitle",
+      "en": "Hey! What about the slime tether!?",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Winston_LOS_PU_004",
+      "category": "subtitle",
+      "en": "Almost! Work it over this way to cover the hole!",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Winston_LOS_PU_005",
+      "category": "subtitle",
+      "en": "Make a bridge, man! Make a bridge!",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Winston_LOS_PU_006",
+      "category": "subtitle",
+      "en": "So the fossilized boat wasn't enough? Now you want to activate some pre-Colombian deathtrap machinery?",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Egon_LOS_PU_001",
+      "category": "subtitle",
+      "en": "Pre-Colombian deathtrap machinery utilizes an entirely different principle.",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Winston_LOS_PU_007",
+      "category": "subtitle",
+      "en": "Look at that! Rookie moved the crane!",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Winston_LOS_PU_008",
+      "category": "subtitle",
+      "en": "Swing it over this way!",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Egon_LOS_PU_002",
+      "category": "subtitle",
+      "en": "Bring it in! Almost there! Whoa! Great!",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Peter_SPLIT_077",
+      "category": "subtitle",
+      "en": "Don't be timid.",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Peter_SPLIT_079",
+      "category": "subtitle",
+      "en": "Hey! What about the slime tether?",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Peter_SPLIT_105",
+      "category": "subtitle",
+      "en": "You're almost there.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Peter_GEN_C_178_a",
+      "category": "subtitle",
+      "en": "Scooter? We need to go, let's roll.",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Peter_GEN_C_178_b",
+      "category": "subtitle",
+      "en": "We're burning daylight, pilgrim. Can we get outta here?",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Winston_GEN_C_154",
+      "category": "subtitle",
+      "en": "Don't give up now!",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Winston_GEN_PU_036",
+      "category": "subtitle",
+      "en": "There are some things I need to do before I get too old.",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Egon_GEN_C_291_a",
+      "category": "subtitle",
+      "en": "Try a different approach.",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Egon_GEN_PU_023",
+      "category": "subtitle",
+      "en": "In my experience, this city rarely if ever saves itself. Lets move.",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Egon_GEN_PU_020",
+      "category": "subtitle",
+      "en": "Let's go! There's still a lot to do!",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Ray_LOS_PU_001",
+      "category": "subtitle",
+      "en": "The island is too unstable!  I'm going to have to take Ecto-8 out and circle!",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Ray_LOS_PU_002",
+      "category": "subtitle",
+      "en": "Guys? There's way too much dangerous debris falling in here. I've gotta take Marine Ecto-8 out where it's safer.",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Winston_LOS_PU_009_a",
+      "category": "subtitle",
+      "en": "Don't get too far, Ray. If we need you, we're gonna need you really fast!",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Winston_LOS_PU_009_b",
+      "category": "subtitle",
+      "en": "Don't get too far, Ray. If we need you, we're gonna need you really fast!",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Ray_LOS_PU_003",
+      "category": "subtitle",
+      "en": "Aye-aye, Z. Raise me on the horn if you need me!",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Winston_LOS_PU_010",
+      "category": "subtitle",
+      "en": "Now he's Captain Ahab. Be careful, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Egon_LOS_PU_003",
+      "category": "subtitle",
+      "en": "That's a three-million-dollar view, even by Manhattan standards.",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_Winston_LOS_PU_011",
+      "category": "subtitle",
+      "en": "Shandor must have employed hundreds of workers for years to build this place!",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Egon_LOS_PU_004",
+      "category": "subtitle",
+      "en": "The supports are waterlogged, the mortar is decrepit, and the foundation is shattered. In purely physical terms, there's no way all this can still be standing.",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Winston_LOS_PU_012_a",
+      "category": "subtitle",
+      "en": "You sound like you're surprised.",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Winston_LOS_PU_012_b",
+      "category": "subtitle",
+      "en": "You sound like you're surprised.",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Egon_LOS_PU_005",
+      "category": "subtitle",
+      "en": "No. Not really.",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Egon_LOS_PU_006",
+      "category": "subtitle",
+      "en": "It's beautiful, in a horrific way.",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Ray_RF_PU_127",
+      "category": "subtitle",
+      "en": "You can't deny the pure genius of Shandor, it's a pity that it was all used for evil. If he would have just channeled some of it for good, the things he could have done.",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Egon_LOS_PU_007",
+      "category": "subtitle",
+      "en": "Hm. I take it we're not welcome.",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Winston_LOS_PU_013",
+      "category": "subtitle",
+      "en": "Yeah? There's a first.",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Winston_LOS_PU_014",
+      "category": "subtitle",
+      "en": "See, that door? We've gotta find a way to open it.",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Winston_LOS_PU_015",
+      "category": "subtitle",
+      "en": "I'm gonna get us all name badges that say 'Hello. I'm not welcome.' Or maybe t-shirts. Or coffee mugs.",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Winston_LOS_PU_016",
+      "category": "subtitle",
+      "en": "Now. How do we get inside?",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Winston_LOS_PU_017",
+      "category": "subtitle",
+      "en": "Look. The door's controlled by that chain!",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Winston_LOS_PU_018",
+      "category": "subtitle",
+      "en": "Hey. Jayhawk. You want to go down there and check it out?",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_Winston_LOS_PU_019_a",
+      "category": "subtitle",
+      "en": "Keep going! You're getting closer!",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "Diag_Winston_LOS_PU_019_b",
+      "category": "subtitle",
+      "en": "Keep going! You're getting closer!",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "Diag_Winston_LOS_PU_019_c",
+      "category": "subtitle",
+      "en": "Keep going! You're getting closer!",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_Egon_GEN_C_431",
+      "category": "subtitle",
+      "en": "Keep an eye out.",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_Peter_SPLIT_151",
+      "category": "subtitle",
+      "en": "Come on. Today.",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "Diag_Egon_GEN_PU_024",
+      "category": "subtitle",
+      "en": "If I wanted a procrastinator, I would have invited Venkman.",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "Diag_Egon_LOS_PU_008",
+      "category": "subtitle",
+      "en": "Did you know that hedge mazes are historically designed to conceal a secret shortcut?",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Winston_LOS_PU_020",
+      "category": "subtitle",
+      "en": "That did it! The door's wide open! Get back up here!",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "Diag_Egon_LOS_PU_009",
+      "category": "subtitle",
+      "en": "Wind the chain!",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_Winston_LOS_PU_021",
+      "category": "subtitle",
+      "en": "Put it in gear, man!",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_Winston_LOS_PU_022",
+      "category": "subtitle",
+      "en": "Well there's still one crank that works down here, try using it to open the door.",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "Diag_Winston_LOS_PU_023",
+      "category": "subtitle",
+      "en": "The door looks like it's connected to that crank, see if you can get it to turn.",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "Diag_Winston_LOS_PU_024",
+      "category": "subtitle",
+      "en": "Good job, let's get back up to the door and head into the castle.",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "Diag_Egon_LOS_PU_010",
+      "category": "subtitle",
+      "en": "That might explain how these structures are still standing!",
+      "id": ""
+    },
+    {
+      "line_no": 151,
+      "key": "Diag_Ray_LOS_PU_005",
+      "category": "subtitle",
+      "en": "Oh yeah! Ethereal stability induced by sheer focused concentration of posthumous will! Unbelievable!",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "Diag_Winston_LOS_PU_025",
+      "category": "subtitle",
+      "en": "Yeah, right. 'Unbelievable.' What's unbelievable is that you can still use that word in context.",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "Diag_Egon_LOS_PU_011",
+      "category": "subtitle",
+      "en": "Unless my sensory array is malfunctioning, that is definitely the place we're looking for.",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "Diag_Winston_LOS_PU_026",
+      "category": "subtitle",
+      "en": "They're making a break for it, head after them!",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "Diag_Winston_LOS_PU_027",
+      "category": "subtitle",
+      "en": "Look! A Mandala!",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "Diag_Winston_LOS_PU_028",
+      "category": "subtitle",
+      "en": "The node for the island is still on.",
+      "id": ""
+    }
+  ]
+}

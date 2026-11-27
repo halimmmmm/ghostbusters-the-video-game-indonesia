@@ -1,0 +1,813 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\achievements.txt",
+  "includes": [],
+  "count": 115,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "AchievementTitle0",
+      "category": "ui_or_other",
+      "en": "We Have the Talent!",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "AchievementTitle1",
+      "category": "ui_or_other",
+      "en": "The Flowers are Still Standing!",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "AchievementTitle2",
+      "category": "ui_or_other",
+      "en": "Once S'more into the Breach",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "AchievementTitle3",
+      "category": "ui_or_other",
+      "en": "Get Her!",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "AchievementTitle4",
+      "category": "ui_or_other",
+      "en": "Ghost Fever Grips New York",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "AchievementTitle5",
+      "category": "ui_or_other",
+      "en": "Somebody Saw a Cockroach on 12",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "AchievementTitle6",
+      "category": "ui_or_other",
+      "en": "Let Me Guess, Gozer Worshippers",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "AchievementTitle7",
+      "category": "ui_or_other",
+      "en": "Disaster of Biblical Proportions",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "AchievementTitle8",
+      "category": "ui_or_other",
+      "en": "We Came, We Saw...",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "AchievementTitle9",
+      "category": "ui_or_other",
+      "en": "Are You A God?",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "AchievementTitle10",
+      "category": "ui_or_other",
+      "en": "Slam Dunk!",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "AchievementTitle11",
+      "category": "ui_or_other",
+      "en": "Slime Dunk!",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "AchievementTitle12",
+      "category": "ui_or_other",
+      "en": "Stasis Dunk!",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "AchievementTitle13",
+      "category": "ui_or_other",
+      "en": "I Ain't 'Fraid of No Ghost!",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "AchievementTitle14",
+      "category": "ui_or_other",
+      "en": "Aim for the Flat Top!",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "AchievementTitle15",
+      "category": "ui_or_other",
+      "en": "Heat 'Em Up",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "AchievementTitle16",
+      "category": "ui_or_other",
+      "en": "Mother Pus Bucket!",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "AchievementTitle17",
+      "category": "ui_or_other",
+      "en": "We be fast! They be slow!",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "AchievementTitle18",
+      "category": "ui_or_other",
+      "en": "I Don't Want My Face Burned Off",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "AchievementTitle19",
+      "category": "ui_or_other",
+      "en": "We Have the Tools!",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "AchievementTitle20",
+      "category": "ui_or_other",
+      "en": "The Destructor",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "AchievementTitle21",
+      "category": "ui_or_other",
+      "en": "Nice Shootin', Tex!",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "AchievementTitle22",
+      "category": "ui_or_other",
+      "en": "...And You Want to Keep It?",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "AchievementTitle23",
+      "category": "ui_or_other",
+      "en": "Spores, Molds, and Fungus",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "AchievementTitle24",
+      "category": "ui_or_other",
+      "en": "I'm Picking Up A Signal...",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "AchievementTitle25",
+      "category": "ui_or_other",
+      "en": "Back Off Man. I'm a Scientist",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "AchievementTitle26",
+      "category": "ui_or_other",
+      "en": "I'm a Ghostbuster, Not a Doctor!",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "AchievementTitle27",
+      "category": "ui_or_other",
+      "en": "I Feel So Funky",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "AchievementTitle28",
+      "category": "ui_or_other",
+      "en": "Total Protonic Reversal",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "AchievementTitle29",
+      "category": "ui_or_other",
+      "en": "You Gotta Try This Pole!",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "AchievementTitle30",
+      "category": "ui_or_other",
+      "en": "It's Slime Time",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "AchievementTitle31",
+      "category": "ui_or_other",
+      "en": "I Looked at the Trap, Ray!",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "AchievementTitle32",
+      "category": "ui_or_other",
+      "en": "Kosher!",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "AchievementTitle33",
+      "category": "ui_or_other",
+      "en": "I Love You When You Rough-House!",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "AchievementTitle34",
+      "category": "ui_or_other",
+      "en": "But the Kids Love Us!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "AchievementTitle35",
+      "category": "ui_or_other",
+      "en": "You Never Studied",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "AchievementTitle36",
+      "category": "ui_or_other",
+      "en": "I've Quit Better Jobs Than This.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "AchievementTitle37",
+      "category": "ui_or_other",
+      "en": "Hedgebuster",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "AchievementTitle38",
+      "category": "ui_or_other",
+      "en": "One down, on the Ground!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "AchievementTitle39",
+      "category": "ui_or_other",
+      "en": "Ghostbusters Drinking Game",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "AchievementTitle40",
+      "category": "ui_or_other",
+      "en": "Loans Paid off",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "AchievementTitle41",
+      "category": "ui_or_other",
+      "en": "On the Payroll",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "AchievementTitle42",
+      "category": "ui_or_other",
+      "en": "Egon's Guinea Pig",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "AchievementTitle43",
+      "category": "ui_or_other",
+      "en": "Payday!",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "AchievementTitle44",
+      "category": "ui_or_other",
+      "en": "It's a Living",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "AchievementTitle45",
+      "category": "ui_or_other",
+      "en": "Wanted!",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "AchievementTitle46",
+      "category": "ui_or_other",
+      "en": "Employee of the Month",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "AchievementTitle47",
+      "category": "ui_or_other",
+      "en": "No Job Too Big",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "AchievementTitle48",
+      "category": "ui_or_other",
+      "en": "Gozer's Most Wanted",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "AchievementTitle49",
+      "category": "ui_or_other",
+      "en": "Overachiever",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "AchievementDesc0",
+      "category": "ui_or_other",
+      "en": "Complete the Firehouse training level.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "AchievementDesc1",
+      "category": "ui_or_other",
+      "en": "Complete the 'Welcome to the Hotel Sedgewick' level.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "AchievementDesc2",
+      "category": "ui_or_other",
+      "en": "Complete the 'Panic in Times Square' level.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "AchievementDesc3",
+      "category": "ui_or_other",
+      "en": "Complete the 'Checking Out the Library' level.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "AchievementDesc4",
+      "category": "ui_or_other",
+      "en": "Complete the 'Museum of (Super)Natural History' level.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "AchievementDesc5",
+      "category": "ui_or_other",
+      "en": "Complete the 'Return to the Sedgewick' level.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "AchievementDesc6",
+      "category": "ui_or_other",
+      "en": "Complete the 'Lost Island Rising' level.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "AchievementDesc7",
+      "category": "ui_or_other",
+      "en": "Complete the 'Central Park Cemetery' level.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "AchievementDesc8",
+      "category": "ui_or_other",
+      "en": "Complete the game on 'Casual' or 'Experienced' difficulty.",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "AchievementDesc9",
+      "category": "ui_or_other",
+      "en": "Complete the game on 'Professional' difficulty.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "AchievementDesc10",
+      "category": "ui_or_other",
+      "en": "Slam dunk a ghost into a trap.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "AchievementDesc11",
+      "category": "ui_or_other",
+      "en": "Trap a ghost using the Slime Tether.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "AchievementDesc12",
+      "category": "ui_or_other",
+      "en": "Trap a ghost using the Stasis Stream.",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "AchievementDesc13",
+      "category": "ui_or_other",
+      "en": "Trap a ghost.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "AchievementDesc14",
+      "category": "ui_or_other",
+      "en": "Eliminate a creature.",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "AchievementDesc15",
+      "category": "ui_or_other",
+      "en": "Purchase all upgrades for the Proton Gun.",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "AchievementDesc16",
+      "category": "ui_or_other",
+      "en": "Purchase all upgrades for the Slime Gun.",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "AchievementDesc17",
+      "category": "ui_or_other",
+      "en": "Purchase all upgrades for the Dark Matter Generator.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "AchievementDesc18",
+      "category": "ui_or_other",
+      "en": "Purchase all upgrades for the Meson Collider.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "AchievementDesc19",
+      "category": "ui_or_other",
+      "en": "Purchase all available equipment upgrades.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "AchievementDesc20",
+      "category": "ui_or_other",
+      "en": "Complete the the game with more than $3,000,000 in property damage.",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "AchievementDesc21",
+      "category": "ui_or_other",
+      "en": "Complete the the game with less than $100,000 in property damage.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "AchievementDesc22",
+      "category": "ui_or_other",
+      "en": "Collect a Cursed Artifact.",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "AchievementDesc23",
+      "category": "ui_or_other",
+      "en": "Collect all Cursed Artifacts.",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "AchievementDesc24",
+      "category": "ui_or_other",
+      "en": "Obtain a 100% PKE scan on a paranormal creature.",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "AchievementDesc25",
+      "category": "ui_or_other",
+      "en": "Obtain 100% PKE scans for every paranormal creature.",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "AchievementDesc26",
+      "category": "ui_or_other",
+      "en": "Revive your teammates 20 times.",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "AchievementDesc27",
+      "category": "ui_or_other",
+      "en": "Get slimed by a charging ghost.",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "AchievementDesc28",
+      "category": "ui_or_other",
+      "en": "Knock yourself down with your own weapon.",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "AchievementDesc29",
+      "category": "ui_or_other",
+      "en": "Slide down the fire pole.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "AchievementDesc30",
+      "category": "ui_or_other",
+      "en": "Use the Slime Tether on 15 ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "AchievementDesc31",
+      "category": "ui_or_other",
+      "en": "Recover 20 of your own full ghost traps.",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "AchievementDesc32",
+      "category": "ui_or_other",
+      "en": "Remedy a dubious food choice to make the bar mitzvah as orthodox as it can be.",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "AchievementDesc33",
+      "category": "ui_or_other",
+      "en": "The tidy arcitectural office could use some Proton-based humbling.",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "AchievementDesc34",
+      "category": "ui_or_other",
+      "en": "The children's reading room has a story to tell, but it will take more than your eyes to see it.",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "AchievementDesc35",
+      "category": "ui_or_other",
+      "en": "Keep your ears open to learn everything you can about the Civil War.",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "AchievementDesc36",
+      "category": "ui_or_other",
+      "en": "Some ghosts had a real blowout in the Coat Room.  Clean it up?",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "AchievementDesc37",
+      "category": "ui_or_other",
+      "en": "The hedge maze is a real eyesore; do some Protonic pruning.",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "AchievementDesc38",
+      "category": "ui_or_other",
+      "en": "Airborne coffins are an affront to gravity; use your Proton Pack to avenge Mother Nature!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "AchievementDesc39",
+      "category": "ui_or_other",
+      "en": "Quench your thirst wherever possible to avoid being scared spitless.",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "AchievementDesc40",
+      "category": "ui_or_other",
+      "en": "More than $100,000 earned in multiplayer",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "AchievementDesc41",
+      "category": "ui_or_other",
+      "en": "Successfully complete one multiplayer campaign.",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "AchievementDesc42",
+      "category": "ui_or_other",
+      "en": "Use one of every Pickup (both Power-ups and Equipment).",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "AchievementDesc43",
+      "category": "ui_or_other",
+      "en": "Be the overall top earner in each multiplayer campaign setting.",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "AchievementDesc44",
+      "category": "ui_or_other",
+      "en": "Trap over 50 ghosts in your multiplayer Ghostbusting career.",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "AchievementDesc45",
+      "category": "ui_or_other",
+      "en": "Defeat three Most Wanted Ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "AchievementDesc46",
+      "category": "ui_or_other",
+      "en": "Be top earner in each multiplayer job type.",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "AchievementDesc47",
+      "category": "ui_or_other",
+      "en": "Defeat all Most Wanted Ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "AchievementDesc48",
+      "category": "ui_or_other",
+      "en": "Successfully complete each Xbox LIVE job in every location.",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "AchievementDesc49",
+      "category": "ui_or_other",
+      "en": "Get over $2,500,000 in multiplayer, over 30 Post-Job Awards, 50 Jobs completed.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "PresenceStatusPlaying",
+      "category": "ui_or_other",
+      "en": "Playing",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "PresenceStatusIdle",
+      "category": "ui_or_other",
+      "en": "Idle",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "PresenceLevelFirehouse",
+      "category": "ui_or_other",
+      "en": "Firehouse",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "PresenceLevelHotel1",
+      "category": "ui_or_other",
+      "en": "Welcome to the Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "PresenceLevelHotel2",
+      "category": "ui_or_other",
+      "en": "Back To the Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "PresenceLevelCemetery",
+      "category": "ui_or_other",
+      "en": "Central Park Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "PresenceLevelLostIsland",
+      "category": "ui_or_other",
+      "en": "Lost Island Rising",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "PresenceLevelLibrary",
+      "category": "ui_or_other",
+      "en": "Checking Out the Library",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "PresenceLevelMuseum",
+      "category": "ui_or_other",
+      "en": "Museum of Natural History",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "PresenceLevelParade",
+      "category": "ui_or_other",
+      "en": "Ghost Parade",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "PresenceLevelTimesSquare",
+      "category": "ui_or_other",
+      "en": "Panic in Times Square",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "PS3TrophySetTitle",
+      "category": "ui_or_other",
+      "en": "Ghostbusters",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "PS3TrophySetDesc",
+      "category": "ui_or_other",
+      "en": "The Ghostbusters Trophy Room",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "PS3PlatinumTrophyTitle",
+      "category": "ui_or_other",
+      "en": "Platinum Trophy",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "PS3PlatinumTrophyDesc",
+      "category": "ui_or_other",
+      "en": "Awarded for outstanding performance in Ghostbusters!",
+      "id": ""
+    }
+  ]
+}

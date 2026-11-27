@@ -1,0 +1,15 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\bobtesttimessquare.txt",
+  "includes": [],
+  "count": 1,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "entry1",
+      "category": "ui_or_other",
+      "en": "nothing",
+      "id": ""
+    }
+  ]
+}

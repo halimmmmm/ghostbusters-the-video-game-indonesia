@@ -1,0 +1,106 @@
+{
+  "version": 3,
+  "guid_hex": "3f4f8d405e14c3462ba0ea2eb6eb5db3",
+  "flags": 0,
+  "count": 4,
+  "entries": [
+    {
+      "index": 0,
+      "start_sec": 0.0,
+      "end_sec": 1.935,
+      "start_hex": "00000000",
+      "end_hex": "14aef73f",
+      "en": "This way. Looks like he's drifting upstairs.",
+      "id": "Lewat sini. Sepertinya dia melayang ke lantai atas.",
+      "_orig_langs": [
+        "This way. Looks like he's drifting upstairs.",
+        "Par ici. On dirait qu'il monte.",
+        "Di qua. Va verso il piano di sopra.",
+        "Por aquí. Parece que está yendo para arriba.",
+        "Hier lang. Es scheint, als würde er nach oben schweben.",
+        "This way. Looks like he's drifting upstairs.",
+        "This way. Looks like he's drifting upstairs.",
+        "Deze kant op. Hij lijkt naar boven te gaan.",
+        "This way. Looks like he's drifting upstairs.",
+        "This way. Looks like he's drifting upstairs.",
+        "This way. Looks like he's drifting upstairs.",
+        "This way. Looks like he's drifting upstairs.",
+        "This way. Looks like he's drifting upstairs."
+      ]
+    },
+    {
+      "index": 1,
+      "start_sec": 6.907,
+      "end_sec": 7.608,
+      "start_hex": "2506dd40",
+      "end_hex": "bc74f340",
+      "en": "Shh.",
+      "id": "Ssst.",
+      "_orig_langs": [
+        "Shh.",
+        "Chut...",
+        "Sst.",
+        "Sssh…",
+        "Pssst.",
+        "Shh.",
+        "Shh.",
+        "Shh.",
+        "Shh.",
+        "Shh.",
+        "[Undefined text tag 'Diag_Egon_LIB_S_137_a']",
+        "[Undefined text tag 'Diag_Egon_LIB_S_137_a']",
+        "[Undefined text tag 'Diag_Egon_LIB_S_137_a']"
+      ]
+    },
+    {
+      "index": 2,
+      "start_sec": 25.359,
+      "end_sec": 25.993,
+      "start_hex": "3bdfca41",
+      "end_hex": "aaf1cf41",
+      "en": "Look out!",
+      "id": "Awas!",
+      "_orig_langs": [
+        "Look out!",
+        "Attention !",
+        "Attento!",
+        "¡Cuidado!",
+        "Pass auf!",
+        "Look out!",
+        "Look out!",
+        "Kijk uit!",
+        "Look out!",
+        "Look out!",
+        "[Undefined text tag 'Diag_Egon_GEN_C_487_c']",
+        "[Undefined text tag 'Diag_Egon_GEN_C_487_c']",
+        "[Undefined text tag 'Diag_Egon_GEN_C_487_c']"
+      ]
+    },
+    {
+      "index": 3,
+      "start_sec": 28.729,
+      "end_sec": 32.032,
+      "start_hex": "fed4e541",
+      "end_hex": "c5200042",
+      "en": "Can't get across there! Move! Take the lead! Take this trap!",
+      "id": "Aku tidak bisa menyeberang ke sana! Ayo jalan! Pimpin di depan! Ambil Ghost Trap ini!",
+      "_orig_langs": [
+        "Can't get across there! Move! Take the lead! Take this trap!",
+        "Je ne peux pas passer ! Vas-y ! Passe devant ! Prends ce piège !",
+        "Non riesco a passare! Presto, va' avanti tu! Tieni la trappola!",
+        "¡No puedo llegar ahí! ¡Muévete! ¡Ve delante! ¡Coge esta trampa!",
+        "Ich komm da nicht rüber! Bewegung! Geh voraus! Nimm diese Falle!",
+        "Can't get across there! Move! Take the lead! Take this trap!",
+        "Can't get across there! Move! Take the lead! Take this trap!",
+        "Ik kan daar niet komen. Kom op! Ga voorop. Pak deze val.",
+        "Can't get across there! Move! Take the lead! Take this trap!",
+        "Can't get across there! Move! Take the lead! Take this trap!",
+        "Can't get across there! Move! Take the lead! Take this trap!",
+        "Can't get across there! Move! Take the lead! Take this trap!",
+        "Can't get across there! Move! Take the lead! Take this trap!"
+      ]
+    }
+  ],
+  "source_pod": "COMMON.POD",
+  "internal_path": "data\\subtitle\\cs_h1_07.subb"
+}

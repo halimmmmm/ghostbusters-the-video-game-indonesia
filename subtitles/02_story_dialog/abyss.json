@@ -1,0 +1,654 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\abyss.txt",
+  "includes": [
+    "#include \"abyss_diag.txt\""
+  ],
+  "count": 92,
+  "entries": [
+    {
+      "line_no": 9,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Abyss",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "objTextShort_Mayor",
+      "category": "objective",
+      "en": "'De-possess' the Mayor.",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "objTextLong_Mayor",
+      "category": "objective",
+      "en": "The Mayor is possessed by Ivo Shandor. Use the Slime Blower to 'de-possess' him.",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "objTextShort_ShandorShield",
+      "category": "objective",
+      "en": "Eliminate Shandor's Protective Shell.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "objTextLong_ShandorShield",
+      "category": "objective",
+      "en": "The pillars are healing Shandor! Find a way to damage or destroy them!",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "objTextShort_ShandorWrangle",
+      "category": "objective",
+      "en": "Wrangle Shandor through the Portal.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "objTextLong_ShandorWrangle",
+      "category": "objective",
+      "en": "Shandor is too powerful to be contained by a ghost trap. Try to wrangle him into the Ghostworld portal instead.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "objTextShort_Architect",
+      "category": "objective",
+      "en": "Defeat Shandor's Destructor Form.",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "objTextLong_Architect",
+      "category": "objective",
+      "en": "Shandor's Destructor form, known as Shandor the Architect, rules this portion of the Ghostworld. Destroy him or you will never get back to the real world.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Peter_CEM_F_172",
+      "category": "subtitle",
+      "en": "Slime him!",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Ilyssa_CEM_S_175",
+      "category": "subtitle",
+      "en": "And I'm still tied to this damn alter!",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Ray_CEM_S_176",
+      "category": "subtitle",
+      "en": "Beat him down! Then get a capture stream on him!",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Egon_CEM_S_177",
+      "category": "subtitle",
+      "en": "He's too powerful! It'll take all of our streams!",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Peter_CEM_S_178",
+      "category": "subtitle",
+      "en": "Trap is in!",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Egon_CEM_S_179",
+      "category": "subtitle",
+      "en": "Forget it, Venkman. He's absorbed too much power to contain in the portable unit!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Peter_CEM_S_180",
+      "category": "subtitle",
+      "en": "Okay...I'm drawing a blank here, Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Ray_CEM_S_181",
+      "category": "subtitle",
+      "en": "The open portal! Wrangle him into the portal!",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Winston_CEM_S_182",
+      "category": "subtitle",
+      "en": "Yeah! We can seal it shut behind him!",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Ray_CEM_F_183",
+      "category": "subtitle",
+      "en": "He's through! Now de-activate your pulse and we'll cross the streams with the blast function!",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Egon_CEM_F_184",
+      "category": "subtitle",
+      "en": "I can't shut down mine, Ray!",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Peter_CEM_F_185",
+      "category": "subtitle",
+      "en": "Me too! Me neither, I mean!",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Winston_CEM_F_186_a",
+      "category": "subtitle",
+      "en": "Who's idea was it to attach these things to our bodies?! Yaaaahhhh!!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Winston_CEM_F_186_b",
+      "category": "subtitle",
+      "en": "Who decided to reinforce these shoulder straps?! Yaaaahhhh!!",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Ray_GEN_E_352_a",
+      "category": "subtitle",
+      "en": "Now!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Winston_GEN_C_563",
+      "category": "subtitle",
+      "en": "Coat him in slime!",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Egon_GEN_C_398",
+      "category": "subtitle",
+      "en": "Slime it!",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Egon_GEN_C_401",
+      "category": "subtitle",
+      "en": "I'd blow the whole tank on it!",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Ray_GEN_E_585",
+      "category": "subtitle",
+      "en": "Get it good and slimy, chief!",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Ray_GEN_E_218",
+      "category": "subtitle",
+      "en": "Classic form, Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Egon_GEN_C_195",
+      "category": "subtitle",
+      "en": "Who's next?",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Winston_GEN_C_258",
+      "category": "subtitle",
+      "en": "As much an art as a science!",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Ray_GEN_E_426",
+      "category": "subtitle",
+      "en": "That's great!",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Peter_SPLIT_006",
+      "category": "subtitle",
+      "en": "No Ray. It's not.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Peter_SPLIT_117",
+      "category": "subtitle",
+      "en": "Why does this always happen to me?",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Egon_GEN_C_327",
+      "category": "subtitle",
+      "en": "Quick! Before it closes up again!",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Egon_GEN_C_353",
+      "category": "subtitle",
+      "en": "Hit that when it's exposed!",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Egon_GEN_C_357",
+      "category": "subtitle",
+      "en": "Now's your chance!",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Egon_GEN_C_358",
+      "category": "subtitle",
+      "en": "Quick! Take your shot!",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Winston_GEN_C_491",
+      "category": "subtitle",
+      "en": "Quick! Before it closes up again!",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Ray_GEN_E_462",
+      "category": "subtitle",
+      "en": "Yeah, that's using your head junior!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Peter_GEN_C_011_c",
+      "category": "subtitle",
+      "en": "*yawn* Was someone waken out of their nap?",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Ray_GEN_E_026",
+      "category": "subtitle",
+      "en": "Job well done!",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Ray_GEN_E_008",
+      "category": "subtitle",
+      "en": "You've got it!",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Ray_GEN_E_027_a",
+      "category": "subtitle",
+      "en": "Way to go!",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Ray_GEN_E_028",
+      "category": "subtitle",
+      "en": "Nice work!",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Ray_GEN_E_029",
+      "category": "subtitle",
+      "en": "Like a pro!",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Egon_GEN_C_323",
+      "category": "subtitle",
+      "en": "Get the other one!",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Egon_GEN_C_324",
+      "category": "subtitle",
+      "en": "Alright! I see what you're doing!",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Egon_GEN_C_325",
+      "category": "subtitle",
+      "en": "Good idea!",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Egon_GEN_C_283",
+      "category": "subtitle",
+      "en": "Hey, look what the new guy did.",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Egon_GEN_C_284",
+      "category": "subtitle",
+      "en": "Kid's on to something.",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Winston_GEN_C_453",
+      "category": "subtitle",
+      "en": "Good idea!",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Winston_GEN_C_454",
+      "category": "subtitle",
+      "en": "The kid's on to something!",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Winston_GEN_C_458",
+      "category": "subtitle",
+      "en": "Do that again!",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Winston_GEN_C_471",
+      "category": "subtitle",
+      "en": "You're weakening it!",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Egon_GEN_C_328",
+      "category": "subtitle",
+      "en": "It's using shielding!",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Egon_GEN_C_329",
+      "category": "subtitle",
+      "en": "That's not stopping it!",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Egon_GEN_C_331",
+      "category": "subtitle",
+      "en": "We've gotta get through it's shielding!",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Winston_GEN_C_462",
+      "category": "subtitle",
+      "en": "That's not affecting it!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Winston_GEN_C_479",
+      "category": "subtitle",
+      "en": "It's protecting itself!",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Winston_GEN_C_494",
+      "category": "subtitle",
+      "en": "We've got to get through this shielding!",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Ray_GEN_E_467",
+      "category": "subtitle",
+      "en": "We need to try something else!",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Ray_GEN_E_468",
+      "category": "subtitle",
+      "en": "That's not affecting it.",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Ray_GEN_E_491",
+      "category": "subtitle",
+      "en": "It's shielding itself.",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Winston_GEN_C_470",
+      "category": "subtitle",
+      "en": "It's getting stronger!",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Winston_GEN_C_466",
+      "category": "subtitle",
+      "en": "Don't let it recharge!",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Egon_GEN_C_296",
+      "category": "subtitle",
+      "en": "Don't let it recharge!",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Egon_GEN_C_300",
+      "category": "subtitle",
+      "en": "It's growing stronger!",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Egon_GEN_C_354",
+      "category": "subtitle",
+      "en": "Don't let it power up!",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Ray_GEN_E_473",
+      "category": "subtitle",
+      "en": "Don't let it recharge.",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Egon_GEN_C_404",
+      "category": "subtitle",
+      "en": "Tether it!",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Egon_GEN_C_405",
+      "category": "subtitle",
+      "en": "Looks like a good place for slime tethering!",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Winston_GEN_C_573",
+      "category": "subtitle",
+      "en": "How about some slime tethering?!",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Ray_GEN_E_595",
+      "category": "subtitle",
+      "en": "Tether it open!",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Ray_GEN_E_600",
+      "category": "subtitle",
+      "en": "Slime tether!",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Egon_GEN_C_362",
+      "category": "subtitle",
+      "en": "Blast it!",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Egon_GEN_C_001",
+      "category": "subtitle",
+      "en": "Pour it on!",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Egon_GEN_C_002",
+      "category": "subtitle",
+      "en": "Keep it coming!",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Egon_GEN_C_016",
+      "category": "subtitle",
+      "en": "It's fading!",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Winston_GEN_C_001",
+      "category": "subtitle",
+      "en": "Give it to him!",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Winston_GEN_C_002",
+      "category": "subtitle",
+      "en": "Light them up!",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Winston_GEN_C_013",
+      "category": "subtitle",
+      "en": "Blast its sorry behind!",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Ray_GEN_E_001",
+      "category": "subtitle",
+      "en": "Give it to him!",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Ray_GEN_E_003",
+      "category": "subtitle",
+      "en": "That's the stuff!",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Ray_GEN_E_016_a",
+      "category": "subtitle",
+      "en": "Don't let up!",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Ray_GEN_E_192_a",
+      "category": "subtitle",
+      "en": "Okay, step one.",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Ray_GEN_E_017",
+      "category": "subtitle",
+      "en": "Almost there!",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Ray_GEN_E_781",
+      "category": "subtitle",
+      "en": "Flying skulls! Flying skulls! Look out!!!",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Winston_GEN_C_055",
+      "category": "subtitle",
+      "en": "Hey, more trouble!",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Peter_SPLIT_129",
+      "category": "subtitle",
+      "en": "Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Ray_GEN_E_469",
+      "category": "subtitle",
+      "en": "Come on guys, the cadet needs some help.",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Peter_GEN_C_169_a",
+      "category": "subtitle",
+      "en": "Okay, kid, here's the death-defying part. Ready? Set?",
+      "id": ""
+    }
+  ]
+}

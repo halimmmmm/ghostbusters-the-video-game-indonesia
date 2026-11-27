@@ -1,0 +1,2528 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\firehouse_diag.txt",
+  "includes": [],
+  "count": 360,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Janine_FH1_F_001",
+      "category": "subtitle",
+      "en": "Ghostbustas. Is your haunting an apparition, poltergeist, phantasm, wraith, banshee, demon, specter, tortured soul or...",
+      "id": "Ghostbusters di sini. Apakah gangguan Anda berupa Apparition, Poltergeist, Phantasm, Wraith, Banshee, Demon, Specter, arwah penasaran, atau..."
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Janine_FH1_F_002",
+      "category": "subtitle",
+      "en": "What? No, we do not summon dead family members then catch them so you can ask the combination to the safe...",
+      "id": "Apa? Tidak, kami tidak memanggil arwah anggota keluarga yang sudah meninggal lalu menangkapnya hanya agar Anda bisa menanyakan kombinasi brankas..."
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Janine_FH1_F_003",
+      "category": "subtitle",
+      "en": "Yeah, well, same to you, pal.",
+      "id": "Ya, terserah Anda sajalah, Bung."
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Janine_FH1_F_004",
+      "category": "subtitle",
+      "en": "Another exciting night, huh?",
+      "id": "Malam yang seru lagi, ya?"
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Janine_FH1_F_005",
+      "category": "subtitle",
+      "en": "Oh, and you get refrigerator privileges, but listen: if you didn't put it there, you don't want to eat it. Especially if it looks like cottage cheese. Ick.",
+      "id": "Oh, kamu juga bebas memakai kulkas kantor, tapi dengar: kalau bukan kamu yang menaruhnya di sana, sebaiknya jangan dimakan. Terutama kalau bentuknya mirip keju cottage. Menjijikkan."
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Egon_FH1_F_006",
+      "category": "subtitle",
+      "en": "This might be a little dangerous.",
+      "id": "Ini mungkin akan sedikit berbahaya."
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Ray_FH1_F_007",
+      "category": "subtitle",
+      "en": "Great. Danger is our life.",
+      "id": "Bagus. Bahaya adalah hidup kita."
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Egon_FH1_F_008",
+      "category": "subtitle",
+      "en": "We'll start at fifty-percent capacity. That should keep any burning or tissue damage to a minimum.",
+      "id": "Kita mulai dari kapasitas lima puluh persen. Itu seharusnya bisa menekan risiko luka bakar atau kerusakan jaringan seminimal mungkin."
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Ray_FH1_F_010",
+      "category": "subtitle",
+      "en": "I guess he's right. What's your name again, kid?",
+      "id": "Kurasa dia benar. Ngomong-ngomong, siapa namamu tadi, Nak?"
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Egon_FH1_F_012",
+      "category": "subtitle",
+      "en": "You may feel a little tingle.",
+      "id": "Kamu mungkin akan merasakan sedikit sengatan kecil."
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Egon_FH1_S_014",
+      "category": "subtitle",
+      "en": "He's our new \"Experimental Equipment Technician\".",
+      "id": "Dia adalah \"Teknisi Peralatan Eksperimental\" baru kita."
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Ray_FH1_S_016",
+      "category": "subtitle",
+      "en": "It means he gets to carry around a bunch of untested, extremely dangerous hardware that if not handled correctly could blow him somewhere into New Jersey.",
+      "id": "Artinya dia bertugas membawa berbagai perangkat keras berbahaya yang belum teruji, yang bila tidak ditangani dengan benar bisa menerbangkannya sampai ke New Jersey."
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Ray_FH1_F_018",
+      "category": "subtitle",
+      "en": "He's tuned and ready to go.",
+      "id": "Setelannya sudah pas dan siap beraksi."
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Egon_FH1_F_019",
+      "category": "subtitle",
+      "en": "Good. We've perfected an extensive and rigorous training regimen that will teach you all your equipment's basic functions.",
+      "id": "Bagus. Kami telah menyempurnakan program pelatihan yang lengkap dan ketat untuk mengajarkan semua fungsi dasar peralatanmu."
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Ray_FH1_F_020",
+      "category": "subtitle",
+      "en": "It takes some time to achieve Master Throw Skill, but it's definitely worth the effort.",
+      "id": "Memang butuh waktu untuk menguasai keahlian melempar tingkat master, tapi hasilnya jelas sepadan dengan usahanya."
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Egon_FH1_F_021",
+      "category": "subtitle",
+      "en": "Was that us?",
+      "id": "Apakah itu ulah kita?"
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Ray_FH1_F_022",
+      "category": "subtitle",
+      "en": "I don't think so.",
+      "id": "Kurasa bukan."
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Ray_FH1_F_024",
+      "category": "subtitle",
+      "en": "Had to be some sort of Psi energy pulse. Substantial!",
+      "id": "Pasti semacam gelombang energi Psi. Sangat besar!"
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Ray_FH1_F_025",
+      "category": "subtitle",
+      "en": "A significant collected and centralized necromantic convulsion level seven or more.",
+      "id": "Guncangan nekromantik terpusat berskala besar, setidaknya level tujuh atau lebih."
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Egon_FH1_F_026",
+      "category": "subtitle",
+      "en": "Agreed. We need EMF measurement checks now.",
+      "id": "Setuju. Kita perlu memeriksa pengukuran EMF sekarang juga."
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Janine_FH1_F_027",
+      "category": "subtitle",
+      "en": "I know the answer, but I'm gonna ask anyway... is a level seven, uh, whatever...bad? Or very bad?",
+      "id": "Aku sudah tahu jawabannya, tapi tetap ingin bertanya... apakah level tujuh, eh, apa pun itu tadi... buruk? Atau sangat buruk?"
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Egon_FH1_F_028",
+      "category": "subtitle",
+      "en": "On a scale of one to ten, I would say...",
+      "id": "Dalam skala satu sampai sepuluh, menurutku..."
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Ray_FH1_F_030",
+      "category": "subtitle",
+      "en": "Let's just say we're about to get real busy.",
+      "id": "Anggap saja kita akan sangat sibuk sebentar lagi."
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Ray_FH1_F_032",
+      "category": "subtitle",
+      "en": "Look out. Slimer's escaped again!",
+      "id": "Awas. Slimer kabur lagi!"
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Ray_FH1_F_034",
+      "category": "subtitle",
+      "en": "All hands on deck. Slimer's ECG.",
+      "id": "Semuanya bersiap. Slimer ECG."
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Egon_FH1_F_035",
+      "category": "subtitle",
+      "en": "Where to, Ray?",
+      "id": "Ke mana tujuan kita, Ray?"
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Ray_FH1_F_034_b",
+      "category": "subtitle",
+      "en": "ONE CLASS FIVE FRV ESCAPED CONTAINMENT GRID. ONE CLASS FIVE FRV ESCAPED CONTAINMENT GRID. CLASS FIVE ECG. CLASS FIVE ECG",
+      "id": "SATU CLASS FIVE FRV LEPAS DARI CONTAINMENT GRID. SATU CLASS FIVE FRV LEPAS DARI CONTAINMENT GRID. CLASS FIVE ECG. CLASS FIVE ECG."
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Ray_FH1_F_036",
+      "category": "subtitle",
+      "en": "The Sedgewick Hotel. It's the first place that little spud will go.",
+      "id": "Sedgewick Hotel. Itu tempat pertama yang akan dituju si kentang kecil rakus itu."
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Egon_FH1_F_037",
+      "category": "subtitle",
+      "en": "Right. Back to its initial manifestation point.",
+      "id": "Benar. Kembali ke titik manifestasi awalnya."
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Ray_FH1_F_038",
+      "category": "subtitle",
+      "en": "They've got a real good buffet.",
+      "id": "Hidangan prasmanan di sana memang luar biasa enak."
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Ray_FH2_S_001",
+      "category": "subtitle",
+      "en": "Here's something new that Egon and I have been developing: The Shockblast; expels a conical pattern of stripped dark matter particles that diffuse quickly in the atmosphere.",
+      "id": "Ini sesuatu yang baru saja aku dan Egon kembangkan: Shock Blast; melontarkan pola kerucut partikel materi gelap terurai yang menyebar cepat di atmosfer."
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Egon_FH2_S_002",
+      "category": "subtitle",
+      "en": "And please be careful, it's a prototype. We're trusting you with it.",
+      "id": "Dan tolong berhati-hatilah, alat ini masih prototipe. Kami mempercayakannya kepadamu."
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Ray_FH2_S_004",
+      "category": "subtitle",
+      "en": "Not just to the cadet, Venkman.",
+      "id": "Bukan hanya untuk Cadet, Venkman."
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Winston_FH2_S_005",
+      "category": "subtitle",
+      "en": "So, you know so much about Gozer because...?",
+      "id": "Jadi, kamu tahu begitu banyak tentang Gozer karena...?"
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Ilyssa_FH2_S_006",
+      "category": "subtitle",
+      "en": "Because I'm a specialist in ancient Mesopotamian cultures and architecture. Sumerian, primarily. Gozerian, more specifically. I'm here as a guest curator for the Gozerian exhibit that's opening tomorrow at the Natural History Museum.",
+      "id": "Karena aku spesialis budaya dan arsitektur Mesopotamia kuno. Utamanya Sumeria. Lebih spesifiknya lagi, Gozerian. Aku di sini sebagai kurator tamu untuk pameran Gozerian yang akan dibuka besok di Museum of Natural History."
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Egon_FH2_S_007",
+      "category": "subtitle",
+      "en": "You are aware that we also have some... history with Gozer.",
+      "id": "Kamu tentu tahu bahwa kami juga punya... sejarah tersendiri dengan Gozer."
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Ilyssa_FH2_S_008",
+      "category": "subtitle",
+      "en": "Yes, of course.",
+      "id": "Ya, tentu saja."
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Ray_FH2_S_009",
+      "category": "subtitle",
+      "en": "Gozer was a bush-leaguer before he met us. A strictly farm-team deity! We put him on the map!",
+      "id": "Gozer itu hanya pemain kelas teri sebelum bertemu kami. Dewa liga amatiran belaka! Kamilah yang melambungkan namanya!"
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Ilyssa_FH2_S_011",
+      "category": "subtitle",
+      "en": "I don't have anything to do with that.",
+      "id": "Aku sama sekali tidak ada urusannya dengan hal itu."
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Peck_FH2_S_012",
+      "category": "subtitle",
+      "en": "That, gentlemen, was all me! And I can assure you, it was not an oversight!",
+      "id": "Itu semua keputusan saya, Tuan-tuan! Dan bisa saya pastikan, itu sama sekali bukan kelalaian!"
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Janine_FH2_S_013",
+      "category": "subtitle",
+      "en": "Oh, by the way, you have visitors.",
+      "id": "Oh, ngomong-ngomong, kalian kedatangan tamu."
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Mayor_FH2_S_016",
+      "category": "subtitle",
+      "en": "Okay... everybody put 'em back in their skivvies! (laughs)",
+      "id": "Oke... simpan kembali senjata kalian di balik celana dalam! (tertawa)"
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Mayor_FH2_S_017",
+      "category": "subtitle",
+      "en": "Apologies, uh, Dr. Selwyn. Are you alright?",
+      "id": "Maafkan saya, eh, Dr. Selwyn. Apakah Anda baik-baik saja?"
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Ilyssa_FH2_S_018",
+      "category": "subtitle",
+      "en": "I think so, but...I'm worried about the exhibit.",
+      "id": "Kurasa begitu, tapi... aku mengkhawatirkan pamerannya."
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Mayor_FH2_S_019",
+      "category": "subtitle",
+      "en": "Are you kidding?! You can't buy publicity like this! The guest curator of the Gozer Exhibit...the expert Peck recommended...is attacked the night before the opening by Gozer himself?! Please...tell me that was Gozer!",
+      "id": "Anda bercanda?! Publisitas seperti ini tidak bisa dibeli dengan uang! Kurator tamu Gozer Exhibit... pakar yang direkomendasikan Peck... diserang tepat malam sebelum pembukaan oleh Gozer sendiri?! Tolong... katakan pada saya bahwa itu memang Gozer!"
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Ilyssa_FH2_S_019",
+      "category": "subtitle",
+      "en": "That's not really what I meant.",
+      "id": "Bukan itu maksudku sebenarnya."
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Egon_FH2_S_020",
+      "category": "subtitle",
+      "en": "Gozer manifested in a familiar form; one he had used before: The Stay Puft Marshmallow Man. But this event was weaker than his first encounter with us.",
+      "id": "Gozer bermanifestasi dalam wujud yang sudah tidak asing lagi; wujud yang pernah digunakannya sebelumnya: Stay Puft Marshmallow Man. Namun kemunculan kali ini lebih lemah dibandingkan pertemuan pertamanya dengan kami."
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Mayor_FH2_S_021",
+      "category": "subtitle",
+      "en": "Ha! That's all I need. Thanks!",
+      "id": "Ha! Itu saja yang saya perlukan. Terima kasih!"
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Mayor_FH2_S_025",
+      "category": "subtitle",
+      "en": "Listen. Here's the deal. You and Peck and all you guys are going to work together.",
+      "id": "Dengar. Begini kesepakatannya. Kamu, Peck, dan kalian semua akan bekerja sama."
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Ray_FH2_S_027",
+      "category": "subtitle",
+      "en": "No way, no how...",
+      "id": "Tidak mungkin, sampai kapan pun..."
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Egon_FH2_S_028",
+      "category": "subtitle",
+      "en": "Impossible.",
+      "id": "Mustahil."
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Winston_FH2_S_028",
+      "category": "subtitle",
+      "en": "Don't bet on it.",
+      "id": "Jangan harap."
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Mayor_FH2_S_029",
+      "category": "subtitle",
+      "en": "Look. This city has given you at least a dozen contracts for the jails, courthouses and wharves. You guys want to grow your business. Get some county and state work too. I'm all for it. You've been big supporters, and great for my campaign.",
+      "id": "Begini. Kota ini sudah memberi kalian sedikitnya selusin kontrak untuk penjara, gedung pengadilan, dan dermaga. Kalian ingin mengembangkan bisnis kalian. Mendapatkan proyek wilayah dan negara bagian juga. Saya mendukung penuh. Kalian telah menjadi pendukung besar dan sangat membantu kampanye saya."
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Ray_FH2_S_030",
+      "category": "subtitle",
+      "en": "Well some have said our endorsement is what got you elected.",
+      "id": "Yah, ada yang bilang dukungan resmi kamilah yang membuat Anda terpilih."
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Winston_FH2_S_030",
+      "category": "subtitle",
+      "en": "Some people say our support got you elected.",
+      "id": "Sebagian orang bilang dukungan kamilah yang membuat Anda terpilih."
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Mayor_FH2_S_031",
+      "category": "subtitle",
+      "en": "But not out loud. Anyway, after all the damage you've been causing lately, the city council wants you under close supervision for a period of no less than six months!",
+      "id": "Tapi tidak diucapkan terang-terangan. Ngomong-ngomong, setelah semua kerusakan yang kalian timbulkan belakangan ini, dewan kota ingin kalian berada di bawah pengawasan ketat selama sedikitnya enam bulan!"
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Mayor_FH2_S_033",
+      "category": "subtitle",
+      "en": "Ha, ha, ha! Funny guy, Venkman! You've always been my favorite.",
+      "id": "Ha, ha, ha! Kamu memang lucu, Venkman! Kamu selalu jadi favorit saya."
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Mayor_FH2_S_034",
+      "category": "subtitle",
+      "en": "Well, that's where your old friend Peck comes in. He's annoying, a stickler for the rules. In other words, the perfect \"Peck\" for the job. He's our new head of P-COC!",
+      "id": "Nah, di sinilah teman lama kalian, Peck, berperan. Dia menyebalkan dan sangat kaku soal aturan. Dengan kata lain, \"Peck\" yang paling tepat untuk tugas ini. Dia kepala P-COC kita yang baru!"
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Ray_FH2_S_035",
+      "category": "subtitle",
+      "en": "P-COC?",
+      "id": "P-COC?"
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Mayor_FH2_S_036",
+      "category": "subtitle",
+      "en": "Oh, sorry! This is all so new and exciting! P.C.O.C. The Paranormal Contracts Oversight Commission.",
+      "id": "Oh, maaf! Semua ini masih sangat baru dan seru! P.C.O.C. Paranormal Contracts Oversight Commission."
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Peck_FH2_S_037_a",
+      "category": "subtitle",
+      "en": "Buildings in mid-town are now coated in a fast adhesing layer of sucrose crystals from their last clean-up job, sir. My recommendation is we immediately suspend their operating license.",
+      "id": "Gedung-gedung di pusat kota kini dilapisi kristal sukrosa yang melekat cepat akibat pekerjaan pembersihan terakhir mereka, Pak. Rekomendasi saya adalah segera membekukan izin operasi mereka."
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Peck_FH2_S_037_b",
+      "category": "subtitle",
+      "en": "P-C-O-C: Paranormal Contracts Oversight Commission. And my first official act is going to be suspending you clown's operating license.",
+      "id": "P-C-O-C: Paranormal Contracts Oversight Commission. Dan tindakan resmi pertama saya adalah membekukan izin operasi kalian para badut."
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Mayor_FH2_S_038",
+      "category": "subtitle",
+      "en": "Lighten up, Peck. Launch your investigation if you have to but for now, just keep them under control and my office in the loop. But remember, if the Ghostbusters cease to exist, so does your job. So you need each other. Beautiful, in an ironic symmetrical kind of way, isn't it?",
+      "id": "Santai sedikit, Peck. Lakukan penyelidikanmu bila memang harus, tapi untuk saat ini, cukup kendalikan mereka dan terus beri tahu kantor saya perkembangannya. Tapi ingat, jika Ghostbusters bubar, jabatanmu juga ikut lenyap. Jadi kalian saling membutuhkan. Indah sekali dengan cara yang ironis sekaligus simetris, bukan?"
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Mayor_FH2_S_040",
+      "category": "subtitle",
+      "en": "It's Mayor Mulligan to you, Venkman. So, we have an understanding? This kind of protects us all. You want more government business, I want to keep my approval rating, and Peck wants his little fiefdom. You play by the rules. Easy, we all get what we want and the city council gets what they need.",
+      "id": "Panggil saya Wali Kota Mulligan, Venkman. Jadi, kita sudah sepakat? Pengaturan ini sedikit banyak melindungi kita semua. Kalian ingin lebih banyak proyek pemerintah, saya ingin menjaga tingkat kepuasan publik, dan Peck menginginkan wilayah kekuasaan kecilnya. Kalian bermain sesuai aturan. Mudah saja, kita semua mendapatkan apa yang kita inginkan dan dewan kota mendapatkan apa yang mereka butuhkan."
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Mayor_FH2_S_041",
+      "category": "subtitle",
+      "en": "Okay, big night tomorrow, Ilyssa! Get some rest!",
+      "id": "Baiklah, besok malam besar, Ilyssa! Beristirahatlah!"
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Ray_FH2_S_042",
+      "category": "subtitle",
+      "en": "So! Now that we're all friends, can we get invites to the Museum opening?",
+      "id": "Jadi! Berhubung sekarang kita semua sudah berteman, boleh kami minta undangan ke malam pembukaan museum?"
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Peck_FH2_S_043",
+      "category": "subtitle",
+      "en": "Not likely. But I'll be seeing you soon. You can count on that.",
+      "id": "Jangan harap. Tapi saya akan segera menemui kalian lagi. Pegang kata-kata saya."
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Egon_FH2_F_046",
+      "category": "subtitle",
+      "en": "Ray and I have been talking...",
+      "id": "Aku dan Ray tadi sempat berbicara..."
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Winston_FH2_F_047",
+      "category": "subtitle",
+      "en": "Verbally or telepathically?",
+      "id": "Secara lisan atau lewat telepati?"
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Ray_FH2_F_048",
+      "category": "subtitle",
+      "en": "...and we think we should have a look at the museum. Whatever happened tonight, it started there.",
+      "id": "...dan menurut kami sebaiknya kita memeriksa museum itu. Apa pun yang terjadi malam ini, semuanya bermula di sana."
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Winston_FH2_F_051",
+      "category": "subtitle",
+      "en": "What about Peck? He's supposed to be informed of everything we do.",
+      "id": "Bagaimana dengan Peck? Dia seharusnya diberi tahu tentang semua yang kita lakukan."
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Ray_FH2_F_052",
+      "category": "subtitle",
+      "en": "What he doesn't know can't hurt us.",
+      "id": "Apa yang tidak dia ketahui tidak akan merugikan kita."
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Winston_FH2_F_053",
+      "category": "subtitle",
+      "en": "Janine will give him a call...",
+      "id": "Biar Janine yang meneleponnya nanti..."
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Janine_FH2_F_054",
+      "category": "subtitle",
+      "en": "Yeah, I'll get on it right after my break. If I can find his number.",
+      "id": "Ya, akan segera kuurus begitu jam istirahatku selesai. Itu pun kalau aku bisa menemukan nomornya."
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Janine_FH3_S_001",
+      "category": "subtitle",
+      "en": "Egon, our new boss called again...",
+      "id": "Egon, bos baru kita menelepon lagi..."
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Egon_FH3_S_002",
+      "category": "subtitle",
+      "en": "Please don't call him that. Just 'Peck.' That's bad enough.",
+      "id": "Tolong jangan panggil dia begitu. Cukup panggil 'Peck'. Itu saja sudah cukup buruk."
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Janine_FH3_S_003",
+      "category": "subtitle",
+      "en": "Peck called again. He's not happy. He says that if you guys fire just one more unauthorized proton stream, he'll shut us down for good.",
+      "id": "Peck menelepon lagi. Dia marah besar. Katanya, kalau kalian menembakkan satu saja Proton Stream tanpa izin lagi, dia akan menutup kita selamanya."
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Egon_FH3_S_004",
+      "category": "subtitle",
+      "en": "I added something new to the pack.",
+      "id": "Aku menambahkan sesuatu yang baru pada Proton Pack."
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Egon_FH3_S_005",
+      "category": "subtitle",
+      "en": "This is the PDS: Plasm Distribution System. Basically, it's slime blower, Mark II, heavily modified from the earlier version.",
+      "id": "Ini adalah PDS: Plasm Distribution System. Pada dasarnya ini Slime Blower Mark II, yang sudah dimodifikasi besar-besaran dari versi terdahulunya."
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Egon_FH3_S_006",
+      "category": "subtitle",
+      "en": "Your plasm banks are now integrated into the Proton pack. It uses a base culture of ectoplasm that can impair entities, cause caustic Black Slime to go inert, and reveal otherwise invisible ethereal structures that reside on this plane.",
+      "id": "Tabung plasmamu kini terintegrasi langsung ke dalam Proton Pack. Alat ini menggunakan kultur dasar Ectoplasm yang dapat melemahkan entitas, menetralkan sifat korosif Black Slime, dan menampakkan struktur etereal tak kasatmata yang berada di dimensi ini."
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Egon_FH3_S_007",
+      "category": "subtitle",
+      "en": "The proto-culture is cross-strained with the original material and samples from various other ectoplasmic entities we've collected.",
+      "id": "Protokulturnya disilangkan dengan bahan aslinya serta berbagai sampel entitas ektoplasmik lain yang telah kita kumpulkan."
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Egon_FH3_S_008",
+      "category": "subtitle",
+      "en": "Well, this lends optimal properties to the final product: a self-regenerating strain of ectoplasm that can impair entities, cause caustic Black Slime to go inert, and reveal otherwise invisible ethereal structures that reside on this plane. You may wanna takes notes, you will be tested.",
+      "id": "Hal ini memberikan sifat optimal pada hasil akhirnya: galur Ectoplasm yang beregenerasi sendiri, yang mampu melemahkan entitas, menetralkan sifat korosif Black Slime, dan menampakkan struktur etereal tak kasatmata yang berada di dimensi ini. Sebaiknya kamu mencatatnya, karena nanti akan diujikan."
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Ray_FH3_F_009",
+      "category": "subtitle",
+      "en": "Well, it's a great read. But nothing about that.",
+      "id": "Yah, bacaan yang sangat menarik. Tapi tidak ada penjelasan soal simbol itu."
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Ilyssa_FH3_F_010",
+      "category": "subtitle",
+      "en": "I know that symbol.",
+      "id": "Aku mengenali simbol itu."
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Egon_FH3_F_011",
+      "category": "subtitle",
+      "en": "How?",
+      "id": "Bagaimana bisa?"
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Ilyssa_FH3_F_012",
+      "category": "subtitle",
+      "en": "It shows up sometimes in Sumerian ritual magic. There's a statue on loan at the museum that features it.",
+      "id": "Simbol itu terkadang muncul dalam ritual sihir Sumeria. Ada sebuah patung pinjaman di museum yang memuat simbol tersebut."
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Ray_FH3_F_013",
+      "category": "subtitle",
+      "en": "What does it represent?",
+      "id": "Melambangkan apa simbol itu?"
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Ilyssa_FH3_F_014",
+      "category": "subtitle",
+      "en": "Just a symbol: signifies a path to obtain great power. Most of my colleagues assume it's an old constellation.",
+      "id": "Hanya sebuah simbol: menandakan jalan untuk meraih kekuatan besar. Sebagian besar rekanku mengira itu rasi bintang kuno."
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Winston_FH3_F_016",
+      "category": "subtitle",
+      "en": "No constellation I ever saw. And I used to tell fortunes on Coney Island.",
+      "id": "Bukan rasi bintang yang pernah kulihat. Padahal dulu aku pernah bekerja sebagai peramal di Coney Island."
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Winston_FH3_F_018",
+      "category": "subtitle",
+      "en": "No, man. A red velvet cape with moons. It was plush.",
+      "id": "Tidak, Kawan. Jubah beludru merah bermotif bulan. Mewah sekali."
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Ray_FH3_F_019",
+      "category": "subtitle",
+      "en": "Get this. The Codex does indicate there is some kind of feeder system required to channel energy to a Destructor Form.",
+      "id": "Dengar ini. Codex memang menyebutkan adanya semacam sistem penyalur yang dibutuhkan untuk mengalirkan energi ke Destructor Form."
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Winston_FH3_F_020",
+      "category": "subtitle",
+      "en": "A Destructor Form...like Stay Puft?",
+      "id": "Destructor Form... seperti Stay Puft?"
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Egon_FH3_F_021",
+      "category": "subtitle",
+      "en": "It's entirely possible that system and this pattern are connected.",
+      "id": "Sangat mungkin sistem itu dan pola ini saling berhubungan."
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Ray_FH3_F_022",
+      "category": "subtitle",
+      "en": "It's possible.",
+      "id": "Bisa jadi."
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Egon_FH3_F_023",
+      "category": "subtitle",
+      "en": "Wait. You said the Gozerian statuary at the Museum is on loan. From whom?",
+      "id": "Tunggu. Tadi kamu bilang koleksi patung Gozerian di museum itu berstatus pinjaman. Dipinjam dari siapa?"
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Ilyssa_FH3_F_024",
+      "category": "subtitle",
+      "en": "Ivo Shandor, the architect. Well, the Shandor Foundation. They control Shandor's remaining estate and holdings. Ivo was a big collector of Gozerian artifacts.",
+      "id": "Ivo Shandor, sang arsitek. Lebih tepatnya, Shandor Foundation. Merekalah yang mengelola sisa warisan dan aset milik Shandor. Ivo dulunya kolektor besar artefak Gozerian."
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Winston_FH3_F_025",
+      "category": "subtitle",
+      "en": "By \"Ivo Shandor the Architect\", you mean \"Ivo Shandor the Genocidal Maniac.\" Right?",
+      "id": "Maksudmu dengan \"Ivo Shandor sang Arsitek\" itu \"Ivo Shandor si Maniak Genosida\", kan?"
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Ilyssa_FH3_F_027",
+      "category": "subtitle",
+      "en": "That's what I was researching when Gozer attacked me. Shandor's architecture firm was involved in a number of projects around town in the late 18-, early 1900s.",
+      "id": "Itulah yang sedang kuteliti saat Gozer menyerangku. Firma arsitektur milik Shandor terlibat dalam sejumlah proyek di penjuru kota pada akhir 1800-an hingga awal 1900-an."
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Egon_FH3_F_028",
+      "category": "subtitle",
+      "en": "Including Dana Barrett's old building on Central Park West.",
+      "id": "Termasuk gedung lama Dana Barrett di Central Park West."
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Ilyssa_FH3_F_030",
+      "category": "subtitle",
+      "en": "Yes, but he also did some renovations on existing buildings and a number of public works. There was controversy...because a lot of people thought the work was unnecessary.",
+      "id": "Ya, tapi dia juga melakukan sejumlah renovasi pada gedung-gedung lama dan berbagai fasilitas umum. Sempat timbul kontroversi... karena banyak orang menganggap proyek itu tidak diperlukan."
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Winston_FH3_F_031",
+      "category": "subtitle",
+      "en": "Let me guess. He did some renovations on the Public Library building on Fifth.",
+      "id": "Biar kutebak. Dia melakukan renovasi pada gedung Public Library di Fifth Avenue."
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Ilyssa_FH3_F_032",
+      "category": "subtitle",
+      "en": "Riiiight. And...The Museum of Natural History.",
+      "id": "Tepat sekali. Dan... Museum of Natural History."
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Ray_FH3_F_033",
+      "category": "subtitle",
+      "en": "Recent visitations, specific, localized paranormal activity, singing Vikings...",
+      "id": "Penampakan belakangan ini, aktivitas paranormal spesifik yang terlokalisasi, para Viking yang bernyanyi..."
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Egon_FH3_F_034",
+      "category": "subtitle",
+      "en": "They're all connected to Shandor...and this pattern.",
+      "id": "Semuanya terhubung dengan Shandor... dan pola ini."
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Winston_FH3_F_035",
+      "category": "subtitle",
+      "en": "We should warn the Mayor.",
+      "id": "Kita harus memperingatkan Wali Kota."
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Ray_FH3_F_036",
+      "category": "subtitle",
+      "en": "I don't know, he's likely to just sick Peck on us even more.",
+      "id": "Entahlah, dia paling-paling malah menyuruh Peck makin menekan kita."
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Egon_FH3_F_037",
+      "category": "subtitle",
+      "en": "You should get a closer look at the Museum.",
+      "id": "Kalian sebaiknya memeriksa museum itu lebih dekat."
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Ilyssa_FH3_F_038",
+      "category": "subtitle",
+      "en": "Well, the Mayor's gonna be at the Museum for the exhibition opening gala tonight. It's where I need to be, too.",
+      "id": "Nah, Wali Kota akan hadir di museum untuk pesta gala pembukaan pameran malam ini. Aku juga harus berada di sana."
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Ilyssa_FH3_F_040",
+      "category": "subtitle",
+      "en": "Are you kidding? He doesn't want you guys within three city blocks of the Museum tonight! He thinks you make his campaign contributors nervous. Besides, that Peck guy will be at the party, too.",
+      "id": "Kamu bercanda? Dia tidak mau kalian berada dalam radius tiga blok kota dari museum malam ini! Menurutnya kalian membuat para donatur kampanyenya gugup. Lagi pula, si Peck itu juga akan hadir di pesta."
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Ray_FH3_F_041",
+      "category": "subtitle",
+      "en": "Okay, Egon'll stay here and finish analyzing the data from the library.",
+      "id": "Oke, Egon akan tetap di sini dan menyelesaikan analisis data dari perpustakaan."
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Ray_FH3_F_042",
+      "category": "subtitle",
+      "en": "The rest of us will go in by the service entrance of the museum and lay low. Peter can attend the party as Ilyssa's guest and stay in plain sight of Peck.",
+      "id": "Kita yang lain akan masuk lewat pintu khusus petugas museum dan bergerak diam-diam. Peter bisa menghadiri pestanya sebagai tamu Ilyssa dan tetap terlihat jelas di depan mata Peck."
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Winston_FH3_F_043",
+      "category": "subtitle",
+      "en": "And that frees us up to check out the rest of the building.",
+      "id": "Dengan begitu kita leluasa memeriksa bagian gedung lainnya."
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Ilyssa_FH3_F_046",
+      "category": "subtitle",
+      "en": "(Ilyssa takes a deep breath.)",
+      "id": "(Ilyssa menarik napas panjang.)"
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Ilyssa_FH4_S_001",
+      "category": "subtitle",
+      "en": "I saw... on TV...what you guys did at the parade. You're real heroes.",
+      "id": "Aku melihat... di TV... apa yang kalian lakukan di parade tadi. Kalian benar-benar pahlawan sejati."
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Ilyssa_FH4_S_001_a",
+      "category": "subtitle",
+      "en": "I saw... on TV...what you guys did at the parade.",
+      "id": "Aku melihat... di TV... apa yang kalian lakukan di parade tadi."
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Ilyssa_FH4_S_001_b",
+      "category": "subtitle",
+      "en": "You're real heroes.",
+      "id": "Kalian benar-benar pahlawan sejati."
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Ray_FH4_S_003",
+      "category": "subtitle",
+      "en": "We're fired heroes. Peck's gonna pull our license.",
+      "id": "Kita pahlawan yang dipecat. Peck pasti akan mencabut izin kita."
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Janine_FH4_C_004_a",
+      "category": "subtitle",
+      "en": "Dr. Venkman if they start evacuating Manhattan I won't be coming in on Monday.",
+      "id": "Dr. Venkman, kalau mereka mulai mengevakuasi Manhattan, aku tidak akan masuk kerja hari Senin nanti."
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_Janine_FH4_C_004_b",
+      "category": "subtitle",
+      "en": "Catastrophic exodus of the city does not count as a floating holiday. I know, I looked it up.",
+      "id": "Eksodus besar-besaran akibat bencana kota tidak dihitung sebagai jatah cuti pengganti. Aku tahu, aku sudah memeriksanya di peraturan."
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Janine_FH4_C_004_c",
+      "category": "subtitle",
+      "en": "That's not Louis' handwriting, Dr. Venkman. It's yours. And it was written in pencil just now when I went to get your coffee.",
+      "id": "Itu bukan tulisan tangan Louis, Dr. Venkman. Itu tulisan tanganmu. Dan baru saja ditulis pakai pensil saat aku pergi mengambilkan kopimu tadi."
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Ray_FH4_S_005",
+      "category": "subtitle",
+      "en": "What does this symbol mean?",
+      "id": "Sebenarnya apa arti simbol ini?"
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Winston_FH4_S_006",
+      "category": "subtitle",
+      "en": "Uh, guys...",
+      "id": "Eh, Teman-teman..."
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Winston_FH4_S_007",
+      "category": "subtitle",
+      "en": "Perfect fit.",
+      "id": "Pas sekali."
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Ray_FH4_S_008",
+      "category": "subtitle",
+      "en": "It's not a constellation. It's a mandala.",
+      "id": "Itu bukan rasi bintang. Itu sebuah Mandala."
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Ilyssa_FH4_S_008",
+      "category": "subtitle",
+      "en": "I can't believe I never saw it before.",
+      "id": "Sulit dipercaya aku tidak pernah menyadarinya sebelumnya."
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Egon_FH4_S_010_d",
+      "category": "subtitle",
+      "en": "A mandala is like a spiritual labyrinth.",
+      "id": "Mandala itu semacam labirin spiritual."
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Egon_FH4_S_010_a",
+      "category": "subtitle",
+      "en": "A mandala is like a prayer labyrinth.",
+      "id": "Mandala itu semacam labirin doa."
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Ilyssa_FH4_S_010",
+      "category": "subtitle",
+      "en": "A mandala is like a prayer labyrinth.",
+      "id": "Mandala itu semacam labirin doa."
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Ray_FH4_S_011",
+      "category": "subtitle",
+      "en": "And this one looks like a spiraling system that feeds into each successive node along the line until it reaches a culmination point. Before he died, Shandor must have set some mechanism in place similar to the antenna in Dana's building.",
+      "id": "Dan yang satu ini tampak seperti sistem spiral yang menyalurkan energi ke setiap Node secara berurutan di sepanjang jalurnya hingga mencapai titik puncak. Sebelum mati, Shandor pasti telah memasang semacam mekanisme yang mirip dengan antena di gedung Dana."
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Ray_FH4_S_013",
+      "category": "subtitle",
+      "en": "That's...that's right, Peter!",
+      "id": "Itu... itu benar sekali, Peter!"
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Ilyssa_FH4_S_013",
+      "category": "subtitle",
+      "en": "Well! Dr. Venkman!",
+      "id": "Wah! Dr. Venkman!"
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Egon_FH4_S_015",
+      "category": "subtitle",
+      "en": "Alright, I'm just speculating but it's possible Ghosts are trapped in the system, funneled from node to node, and they get stronger and stronger, until they reach the end, and then they...",
+      "id": "Baiklah, aku hanya berspekulasi, tapi mungkin saja hantu-hantu terperangkap di dalam sistem ini, disalurkan dari Node ke Node, dan menjadi makin lama makin kuat hingga mencapai ujungnya, lalu mereka..."
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Winston_FH4_015",
+      "category": "subtitle",
+      "en": "Those weird tunnels you guys were in.",
+      "id": "Terowongan-terowongan aneh yang kalian masuki tadi."
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Ray_FH4_S_016",
+      "category": "subtitle",
+      "en": "Look! The first portal...the library. The second...the museum. And the third...the Sedgewick.",
+      "id": "Lihat! Portal pertama... perpustakaan. Yang kedua... museum. Dan yang ketiga... Sedgewick."
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_Egon_FH4_S_017",
+      "category": "subtitle",
+      "en": "And that means the fourth portal must be...right...here.",
+      "id": "Dan itu berarti Portal keempat pasti berada... tepat... di sini."
+    },
+    {
+      "line_no": 136,
+      "key": "Diag_Winston_FH4_S_018",
+      "category": "subtitle",
+      "en": "The middle of the Hudson River?",
+      "id": "Di tengah Sungai Hudson?"
+    },
+    {
+      "line_no": 137,
+      "key": "Diag_Ray_FH4_S_019",
+      "category": "subtitle",
+      "en": "Well, according to the mandala, yes.",
+      "id": "Yah, menurut Mandala ini, memang begitu."
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_Egon_FH4_S_020",
+      "category": "subtitle",
+      "en": "It may need a little tweaking.",
+      "id": "Mungkin masih perlu sedikit penyesuaian."
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_Winston_FH4_021",
+      "category": "subtitle",
+      "en": "I don't know, there's plenty of bodies dumped in that river to become ghosts.",
+      "id": "Entahlah, ada banyak sekali mayat yang dibuang ke sungai itu sampai bisa menjadi hantu."
+    },
+    {
+      "line_no": 140,
+      "key": "Diag_Ilyssa_FH4_S_022",
+      "category": "subtitle",
+      "en": "But what does this have to do with me? What did I do?",
+      "id": "Tapi apa hubungannya semua ini denganku? Apa yang sudah kulakukan?"
+    },
+    {
+      "line_no": 141,
+      "key": "Diag_Ray_FH4_S_023",
+      "category": "subtitle",
+      "en": "You were at the museum and the Sedgewick.",
+      "id": "Kamu sempat berada di museum dan di Sedgewick."
+    },
+    {
+      "line_no": 142,
+      "key": "Diag_Egon_FH4_S_024",
+      "category": "subtitle",
+      "en": "Maybe you were some sort of catalyst... accidentally setting things in motion.",
+      "id": "Mungkin kamu semacam katalis... yang tanpa sengaja memicu seluruh rangkaian peristiwa ini."
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Ilyssa_FH4_S_025",
+      "category": "subtitle",
+      "en": "You're saying this is my fault?",
+      "id": "Maksud kalian semua ini salahku?"
+    },
+    {
+      "line_no": 144,
+      "key": "Diag_Egon_FH4_S_027_a",
+      "category": "subtitle",
+      "en": "Yes, that's right, Peter.",
+      "id": "Ya, benar begitu, Peter."
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_Egon_FH4_S_027_b",
+      "category": "subtitle",
+      "en": "That's right, Peter.",
+      "id": "Benar begitu, Peter."
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_Ray_FH4_S_028",
+      "category": "subtitle",
+      "en": "Ilyssa, do you remember where you were going when you were at the Sedgewick?",
+      "id": "Ilyssa, apakah kamu ingat hendak pergi ke mana saat berada di Sedgewick?"
+    },
+    {
+      "line_no": 147,
+      "key": "Diag_Ilyssa_FH4_S_029",
+      "category": "subtitle",
+      "en": "I was standing outside a room... 1221. Something was compelling me to go in, but I woke up just before the door opened. I ran out of there as fast as I could. And then some jerk tried to pick me up on the elevator.",
+      "id": "Aku sedang berdiri di depan sebuah kamar... nomor 1221. Ada sesuatu yang mendorongku untuk masuk, tapi aku tersadar tepat sebelum pintunya terbuka. Aku berlari keluar dari sana secepat mungkin. Lalu ada pria menyebalkan yang mencoba merayuku di dalam lift."
+    },
+    {
+      "line_no": 148,
+      "key": "Diag_Winston_FH4_S_031",
+      "category": "subtitle",
+      "en": "The boys? And what about you, superstar?",
+      "id": "Anak-anak? Lalu bagaimana denganmu sendiri, Bintang Utama?"
+    },
+    {
+      "line_no": 149,
+      "key": "Diag_Ray_FH4_S_033",
+      "category": "subtitle",
+      "en": "Good idea. Meet us at the hotel when you're done.",
+      "id": "Ide bagus. Temui kami di hotel begitu urusanmu selesai."
+    },
+    {
+      "line_no": 150,
+      "key": "Diag_Egon_FH4_S_034_b",
+      "category": "subtitle",
+      "en": "Wait, before we go, I want you to have this. This is the Dark Matter Generator.",
+      "id": "Tunggu, sebelum kita berangkat, aku ingin kamu membawa ini. Ini adalah Dark Matter Generator."
+    },
+    {
+      "line_no": 151,
+      "key": "Diag_Winston_FH4_S_035",
+      "category": "subtitle",
+      "en": "How does it work?",
+      "id": "Bagaimana cara kerjanya?"
+    },
+    {
+      "line_no": 152,
+      "key": "Diag_Egon_FH4_S_037_a",
+      "category": "subtitle",
+      "en": "It emits a high capacity stream of order reversed particles that hypo-bond to ectoplasmic matter.",
+      "id": "Alat ini memancarkan aliran berkapasitas tinggi dari partikel berurutan terbalik yang membentuk ikatan hipo dengan materi ektoplasmik."
+    },
+    {
+      "line_no": 153,
+      "key": "Diag_Egon_FH4_S_037_b",
+      "category": "subtitle",
+      "en": "It emits a high capacity stream of order reversed particles that hypo-bond to ectoplasmic matter.",
+      "id": "Alat ini memancarkan aliran berkapasitas tinggi dari partikel berurutan terbalik yang membentuk ikatan hipo dengan materi ektoplasmik."
+    },
+    {
+      "line_no": 154,
+      "key": "Diag_Winston_FH4_S_038",
+      "category": "subtitle",
+      "en": "Cool! A freeze ray!",
+      "id": "Keren! Sinar pembeku!"
+    },
+    {
+      "line_no": 155,
+      "key": "Diag_Ray_FH4_S_039",
+      "category": "subtitle",
+      "en": "A stasis stream. This has nothing to do with cold. But the effect is similar.",
+      "id": "Stasis Stream. Sama sekali tidak ada hubungannya dengan suhu dingin. Namun efeknya memang serupa."
+    },
+    {
+      "line_no": 156,
+      "key": "Diag_Winston_FH4_S_040",
+      "category": "subtitle",
+      "en": "When do you have the time to work on all this stuff, Egon?",
+      "id": "Kapan kamu punya waktu untuk mengerjakan semua alat ini, Egon?"
+    },
+    {
+      "line_no": 157,
+      "key": "Diag_Egon_FH4_S_041",
+      "category": "subtitle",
+      "en": "I've been conducting an experiment in which I sleep an average fourteen minutes a day. Leaves me a lot of time to work.",
+      "id": "Aku sedang menjalani eksperimen dengan tidur rata-rata empat belas menit sehari. Itu memberiku banyak sekali waktu luang untuk bekerja."
+    },
+    {
+      "line_no": 158,
+      "key": "Diag_Egon_FH4_S_042",
+      "category": "subtitle",
+      "en": "This is how you use it.",
+      "id": "Begini cara menggunakannya."
+    },
+    {
+      "line_no": 159,
+      "key": "Diag_Egon_FH4_S_044",
+      "category": "subtitle",
+      "en": "Hey.",
+      "id": "Hei."
+    },
+    {
+      "line_no": 160,
+      "key": "Diag_Egon_FH4_S_046",
+      "category": "subtitle",
+      "en": "No.",
+      "id": "Tidak."
+    },
+    {
+      "line_no": 161,
+      "key": "Diag_Egon_FH5_F_001",
+      "category": "subtitle",
+      "en": "Well, that could've been worse.",
+      "id": "Yah, tadi bisa saja berakhir jauh lebih buruk."
+    },
+    {
+      "line_no": 162,
+      "key": "Diag_Ray_FH5_F_003",
+      "category": "subtitle",
+      "en": "We need to call the Mayor. Tell him to call off the evacuation.",
+      "id": "Kita harus menelepon Wali Kota. Minta dia membatalkan evakuasinya."
+    },
+    {
+      "line_no": 163,
+      "key": "Diag_Janine_FH5_F_004",
+      "category": "subtitle",
+      "en": "Oh, thank god you're here!",
+      "id": "Oh, syukurlah kalian sudah tiba!"
+    },
+    {
+      "line_no": 164,
+      "key": "Diag_Ray_FH5_F_005",
+      "category": "subtitle",
+      "en": "What's going on, Janine? Where's Ilyssa?",
+      "id": "Ada apa ini, Janine? Di mana Ilyssa?"
+    },
+    {
+      "line_no": 165,
+      "key": "Diag_Janine_FH5_F_006",
+      "category": "subtitle",
+      "en": "She's gone! They took her! One minute everything was fine, the next it was chaos! Ghosts flying everywhere!",
+      "id": "Dia tidak ada! Mereka menculiknya! Satu menit semuanya baik-baik saja, menit berikutnya langsung kacau balau! Hantu beterbangan di mana-mana!"
+    },
+    {
+      "line_no": 166,
+      "key": "Diag_Egon_FH5_F_007",
+      "category": "subtitle",
+      "en": "Janine, slow down! Start from the beginning.",
+      "id": "Janine, tenanglah! Ceritakan dari awal."
+    },
+    {
+      "line_no": 167,
+      "key": "Diag_Janine_FH5_F_008",
+      "category": "subtitle",
+      "en": "Okay. Well. I was a little late this morning because one of the heels on my favorite pair of pumps broke and Lester's was out of my favorite tea. You know how I love my chamomile. Well, a-and...",
+      "id": "Oke. Begini. Tadi pagi aku datang sedikit terlambat karena salah satu hak sepatu favoritku patah dan kedai Lester kehabisan teh kesukaanku. Kalian tahu sendiri betapa sukanya aku pada teh kamomil. Nah, l-lalu..."
+    },
+    {
+      "line_no": 168,
+      "key": "Diag_Janine_FH5_F_010",
+      "category": "subtitle",
+      "en": "Okay, okay. Somebody jumped me from behind. And before I passed out, I heard Ilyssa struggling and yelling, 'No!' And the last thing I remember was the screams of the dead and damned echoing in my brain!",
+      "id": "Oke, oke. Seseorang menyergapku dari belakang. Dan sebelum aku pingsan, kudengar Ilyssa meronta sambil berteriak, 'Jangan!' Hal terakhir yang kuingat adalah jeritan arwah orang mati dan terkutuk yang menggema di kepalaku!"
+    },
+    {
+      "line_no": 169,
+      "key": "Diag_Egon_FH5_F_012_a",
+      "category": "subtitle",
+      "en": "...or someone shut down our containment grid. Again.",
+      "id": "...atau seseorang mematikan Containment Grid kita. Lagi."
+    },
+    {
+      "line_no": 170,
+      "key": "Diag_Ray_FH5_F_013",
+      "category": "subtitle",
+      "en": "Again?",
+      "id": "Lagi?"
+    },
+    {
+      "line_no": 171,
+      "key": "Diag_Winston_FH5_F_014_a",
+      "category": "subtitle",
+      "en": "Peck did say he was going to do just that.",
+      "id": "Peck memang sempat bilang dia akan melakukan hal itu."
+    },
+    {
+      "line_no": 172,
+      "key": "Diag_Winston_FH5_F_014_b",
+      "category": "subtitle",
+      "en": "Just like Peck threatened to do.",
+      "id": "Persis seperti yang diancamkan Peck."
+    },
+    {
+      "line_no": 173,
+      "key": "Diag_Ray_FH5_F_016",
+      "category": "subtitle",
+      "en": "But where did he take her?",
+      "id": "Tapi ke mana dia membawanya?"
+    },
+    {
+      "line_no": 174,
+      "key": "Diag_Winston_FH5_F_017",
+      "category": "subtitle",
+      "en": "And where are all the ghosts? 'Cause, no offense, but if all the ghosts we've ever caught just escaped, I'm clocking out.",
+      "id": "Dan ke mana perginya semua hantu itu? Karena, bukannya mau menyinggung, tapi kalau semua hantu yang pernah kita tangkap baru saja kabur, aku pamit pulang sekarang juga."
+    },
+    {
+      "line_no": 175,
+      "key": "Diag_Ray_FH5_F_018",
+      "category": "subtitle",
+      "en": "Yeah, they would be awfully mad at us.",
+      "id": "Ya, mereka pasti sangat marah kepada kita."
+    },
+    {
+      "line_no": 176,
+      "key": "Diag_Winston_FH5_F_019_a",
+      "category": "subtitle",
+      "en": "Exactly. To them... (looks around) ...this place is Rikers.",
+      "id": "Tepat sekali. Bagi mereka... (melihat sekeliling) ...tempat ini adalah Rikers."
+    },
+    {
+      "line_no": 177,
+      "key": "Diag_Winston_FH5_F_019_b",
+      "category": "subtitle",
+      "en": "Exactly. It's generally a bad idea for the guards to hang out in the cell blocks just after a prison break.",
+      "id": "Tepat sekali. Biasanya ide buruk bagi para sipir untuk bersantai di blok sel tepat setelah terjadi pembobolan penjara."
+    },
+    {
+      "line_no": 178,
+      "key": "Diag_News_FH5_F_020",
+      "category": "subtitle",
+      "en": "This just in: as authorities continue to supervise the Thanksgiving evacuation of Manhattan, increasingly powerful tremors are rocking Central Park. The question is: where are the Ghostbusters?",
+      "id": "Berita terkini: sementara pihak berwenang terus mengawasi evakuasi Hari Thanksgiving di Manhattan, getaran yang kian kuat mengguncang Central Park. Pertanyaannya adalah: di manakah para Ghostbusters?"
+    },
+    {
+      "line_no": 179,
+      "key": "Diag_Ray_FH5_F_022",
+      "category": "subtitle",
+      "en": "Okay! The Ghostbusters ride again!",
+      "id": "Oke! Ghostbusters beraksi kembali!"
+    },
+    {
+      "line_no": 180,
+      "key": "Diag_Peter_FH1_F_009",
+      "category": "subtitle",
+      "en": "Hey. If you're gonna burn any tissue, do it to the new kid. You can't use Ray. Our mortgage is in his name.",
+      "id": "Hei. Kalau kamu mau membakar jaringan tubuh seseorang, lakukan saja pada anak baru ini. Jangan gunakan Ray. Hipotek gedung kita atas nama dia."
+    },
+    {
+      "line_no": 181,
+      "key": "Diag_Peter_FH1_F_011",
+      "category": "subtitle",
+      "en": "No names, Ray. I don't want to get too attached to this kid. You know, just in case. You remember what happened to the last guy?",
+      "id": "Jangan pakai nama, Ray. Aku tidak ingin terlalu terikat dengan anak ini. Sekadar berjaga-jaga. Kamu masih ingat apa yang terjadi pada orang terakhir?"
+    },
+    {
+      "line_no": 182,
+      "key": "Diag_Peter_FH1_S_013",
+      "category": "subtitle",
+      "en": "Hey, how come this mump gets all the new stuff?",
+      "id": "Hei, kenapa anak kemarin sore ini yang mendapat semua peralatan barunya?"
+    },
+    {
+      "line_no": 183,
+      "key": "Diag_Peter_FH1_S_015",
+      "category": "subtitle",
+      "en": "He gets a cool title, too?",
+      "id": "Dia dapat jabatan keren juga?"
+    },
+    {
+      "line_no": 184,
+      "key": "Diag_Peter_FH1_S_017",
+      "category": "subtitle",
+      "en": "Oh, this knucklehead lugs around our very dangerous prototype hardware that could potentially blow us into New Jersey? Thanks! Keep the title, kid. It'll work hard for you.",
+      "id": "Oh, jadi anak polos ini yang menggendong perangkat prototipe berbahaya kita yang berpotensi meledakkan kita sampai ke New Jersey? Terima kasih! Simpan saja jabatannya, Nak. Pasti berguna untukmu."
+    },
+    {
+      "line_no": 185,
+      "key": "Diag_Peter_FH1_F_023",
+      "category": "subtitle",
+      "en": "Ray?",
+      "id": "Ray?"
+    },
+    {
+      "line_no": 186,
+      "key": "Diag_Peter_FH1_F_029",
+      "category": "subtitle",
+      "en": "Let me guess. It's a seven.",
+      "id": "Biar kutebak. Pasti tujuh."
+    },
+    {
+      "line_no": 187,
+      "key": "Diag_Peter_FH1_F_031",
+      "category": "subtitle",
+      "en": "And that is not the fun kind of getting busy - is it, Ray?",
+      "id": "Dan itu jelas bukan jenis kesibukan yang menyenangkan - bukan begitu, Ray?"
+    },
+    {
+      "line_no": 188,
+      "key": "Diag_Peter_FH1_F_033",
+      "category": "subtitle",
+      "en": "No, wait. Come back.",
+      "id": "Jangan pergi, tunggu. Kembalilah."
+    },
+    {
+      "line_no": 189,
+      "key": "Diag_Peter_FH1_F_039",
+      "category": "subtitle",
+      "en": "It is a great one. When Winston returns from the opera, extend an invitation to join us at our table at the Sedgewick.",
+      "id": "Memang luar biasa. Saat Winston pulang dari opera nanti, sampaikan undangan untuk bergabung di meja kita di Sedgewick."
+    },
+    {
+      "line_no": 190,
+      "key": "Diag_Peter_FH1_F_040",
+      "category": "subtitle",
+      "en": "Hey you! You're up, buddy! Training will be on the job tonight. Try not to destroy too many Manhattan landmarks...",
+      "id": "Hei, kamu! Giliranmu beraksi, Kawan! Pelatihan malam ini langsung terjun di lapangan. Usahakan jangan menghancurkan terlalu banyak ikon kota Manhattan..."
+    },
+    {
+      "line_no": 191,
+      "key": "Diag_Peter_FH1_F_041",
+      "category": "subtitle",
+      "en": "...that's our job.",
+      "id": "...karena itu tugas kami."
+    },
+    {
+      "line_no": 192,
+      "key": "Diag_Peter_FH2_S_003_a",
+      "category": "subtitle",
+      "en": "Ah, heh...he's talking about you. Ok?",
+      "id": "Ah, heh... yang dia maksud itu kamu. Oke?"
+    },
+    {
+      "line_no": 193,
+      "key": "Diag_Peter_FH2_S_003_b",
+      "category": "subtitle",
+      "en": "heh...he's talking about you.",
+      "id": "Heh... yang dia maksud itu kamu."
+    },
+    {
+      "line_no": 194,
+      "key": "Diag_Peter_FH2_S_010",
+      "category": "subtitle",
+      "en": "But our getting stiffed on invites to opening night...just an oversight, right?",
+      "id": "Tapi soal kami yang dilewatkan dari daftar undangan malam pembukaan... itu murni kelalaian saja, kan?"
+    },
+    {
+      "line_no": 195,
+      "key": "Diag_Peter_FH2_S_014",
+      "category": "subtitle",
+      "en": "Thanks, Janine. You're a first class lookout.",
+      "id": "Terima kasih, Janine. Kamu memang pengintai kelas satu."
+    },
+    {
+      "line_no": 196,
+      "key": "Diag_Peter_FH2_S_015",
+      "category": "subtitle",
+      "en": "Walter Peck. I did not recognize you without the Mayor's backside attached to your nose.",
+      "id": "Walter Peck. Aku sampai tidak mengenalimu tanpa bokong Wali Kota menempel di hidungmu."
+    },
+    {
+      "line_no": 197,
+      "key": "Diag_Peter_FH2_S_022",
+      "category": "subtitle",
+      "en": "Come on, Jock, what's the idea bringing ... (coughs)...preck around here? Oh, have I coughed at the wrong time?",
+      "id": "Ayolah, Jock, apa maksudnya membawa... (terbatuk) ...si breng-Peck ke mari? Oh, apakah aku terbatuk di saat yang salah?"
+    },
+    {
+      "line_no": 198,
+      "key": "Diag_Peter_FH2_S_026",
+      "category": "subtitle",
+      "en": "What?!",
+      "id": "Apa?!"
+    },
+    {
+      "line_no": 199,
+      "key": "Diag_Peter_FH2_S_032",
+      "category": "subtitle",
+      "en": "We file reports on time. There's no need for extra supervision.",
+      "id": "Kami selalu menyerahkan laporan tepat waktu. Tidak perlu ada pengawasan tambahan."
+    },
+    {
+      "line_no": 200,
+      "key": "Diag_Peter_FH2_S_039",
+      "category": "subtitle",
+      "en": "Hey, Mulligan. Come on...",
+      "id": "Hei, Mulligan. Ayolah..."
+    },
+    {
+      "line_no": 201,
+      "key": "Diag_Peter_FH2_S_044",
+      "category": "subtitle",
+      "en": "Doesn't Peck look exactly like the kind of guy who would \"accidentally\" walk into the stream of a boson collider?",
+      "id": "Bukankah Peck terlihat persis seperti tipe orang yang bisa \"tidak sengaja\" berjalan masuk ke aliran Boson Collider?"
+    },
+    {
+      "line_no": 202,
+      "key": "Diag_Peter_FH2_S_045",
+      "category": "subtitle",
+      "en": "I'm just saying...it could happen.",
+      "id": "Aku hanya bilang... hal itu bisa saja terjadi."
+    },
+    {
+      "line_no": 203,
+      "key": "Diag_Peter_FH2_F_049",
+      "category": "subtitle",
+      "en": "Okay. I'll take one for the team and stay with Ilyssa.",
+      "id": "Oke. Biar aku berkorban demi tim dan menemani Ilyssa."
+    },
+    {
+      "line_no": 204,
+      "key": "Diag_Peter_FH2_F_050",
+      "category": "subtitle",
+      "en": "You guys go with Winston and the Recruit. I'll be her personal protection.",
+      "id": "Kalian berdua pergilah bersama Winston dan Recruit. Aku akan menjadi pengawal pribadinya."
+    },
+    {
+      "line_no": 205,
+      "key": "Diag_Peter_FH3_F_017",
+      "category": "subtitle",
+      "en": "Is that right. Did you wear a turban?",
+      "id": "Benarkah itu? Apakah kamu memakai sorban?"
+    },
+    {
+      "line_no": 206,
+      "key": "Diag_Peter_FH3_F_029",
+      "category": "subtitle",
+      "en": "You mean the one with the extra dimensional antenna that drew Gozer to our world so he could attempt to destroy it? Had a nice view of the park, though.",
+      "id": "Maksudmu gedung dengan antena lintas dimensi yang menarik Gozer ke dunia kita agar dia bisa mencoba menghancurkannya? Tapi pemandangan ke arah tamannya memang bagus."
+    },
+    {
+      "line_no": 207,
+      "key": "Diag_Peter_FH3_F_039",
+      "category": "subtitle",
+      "en": "Ilyssa, you sure make work fun for me. Is business casual okay? I don't have a tux.",
+      "id": "Ilyssa, kamu benar-benar membuat pekerjaanku jadi menyenangkan. Pakai kemeja rapi santai boleh, kan? Aku tidak punya tuksedo."
+    },
+    {
+      "line_no": 208,
+      "key": "Diag_Peter_FH3_F_044",
+      "category": "subtitle",
+      "en": "I love this plan! It's just dull enough to work.",
+      "id": "Aku suka rencana ini! Cukup membosankan sampai-sampai pasti berhasil."
+    },
+    {
+      "line_no": 209,
+      "key": "Diag_Peter_FH3_F_045",
+      "category": "subtitle",
+      "en": "Ill, I'm gonna bring you a corsage.",
+      "id": "Ill, akan kubawakan rangkaian bunga korsase untukmu."
+    },
+    {
+      "line_no": 210,
+      "key": "Diag_Peter_FH4_S_002",
+      "category": "subtitle",
+      "en": "Kinda routine. As usual, I led the charge.",
+      "id": "Yah, rutinitas biasa. Seperti biasa, aku yang memimpin di garis depan."
+    },
+    {
+      "line_no": 211,
+      "key": "Diag_Peter_FH4_S_004",
+      "category": "subtitle",
+      "en": "Get real, Ray. It's the holidays! Nobody in this town is gonna be around to pull our license till Monday. We got the whole weekend to stop this calamity and probably half a dozen others, save the city. We got a four day weekend! We have time left for ourselves.",
+      "id": "Ayolah berpikir realistis, Ray. Ini musim liburan! Tidak akan ada pejabat di kota ini yang masuk kerja untuk mencabut izin kita sampai hari Senin. Kita punya sepanjang akhir pekan untuk menghentikan bencana ini dan mungkin setengah lusin bencana lainnya, lalu menyelamatkan kota. Kita punya libur akhir pekan empat hari! Bahkan masih ada sisa waktu untuk bersantai."
+    },
+    {
+      "line_no": 212,
+      "key": "Diag_Peter_FH4_S_009",
+      "category": "subtitle",
+      "en": "Ok, for one minute pretend someone here doesn't know what a Mandala is.",
+      "id": "Oke, selama satu menit saja pura-puralah ada orang di sini yang tidak tahu apa itu Mandala."
+    },
+    {
+      "line_no": 213,
+      "key": "Diag_Peter_FH4_S_012",
+      "category": "subtitle",
+      "en": "You know, I think you helped to make that clearer. So this was the gizmo that's supposed to feed energy to the destructor form?",
+      "id": "Tahu tidak, kurasa penjelasanmu barusan cukup memperjelasnya. Jadi ini alat yang dirancang untuk menyalurkan energi ke Destructor Form?"
+    },
+    {
+      "line_no": 214,
+      "key": "Diag_Peter_FH4_S_014",
+      "category": "subtitle",
+      "en": "Well I had to get one right eventually. Didn't I? I mean, it's just math.",
+      "id": "Yah, cepat atau lambat aku pasti menebak satu hal dengan benar, kan? Lagi pula, ini hanya soal matematika."
+    },
+    {
+      "line_no": 215,
+      "key": "Diag_Peter_FH4_S_021",
+      "category": "subtitle",
+      "en": "I don't know, plenty of bodies in that river to become ghosts.",
+      "id": "Entahlah, ada banyak mayat di sungai itu yang bisa menjadi hantu."
+    },
+    {
+      "line_no": 216,
+      "key": "Diag_Peter_FH4_S_026",
+      "category": "subtitle",
+      "en": "You are blameless! What Egon meant to say was that you have some sort of connection to this thing and we're gonna go back to the Sedgewick and find out what. Isn't that right, brainiac?",
+      "id": "Kamu sama sekali tidak bersalah! Yang ingin Egon katakan adalah kamu memiliki semacam keterkaitan dengan hal ini, dan kami akan kembali ke Sedgewick untuk mencari tahu apa itu. Bukankah begitu, Si Jenius?"
+    },
+    {
+      "line_no": 217,
+      "key": "Diag_Peter_FH4_S_030",
+      "category": "subtitle",
+      "en": "Okay, you need to stay here, where it's safe, and where you can't set off any more crossdimensional shockwaves, hot stuff. Here, read up on the mandala, and the boys will check out the Sedgewick.",
+      "id": "Oke, kamu harus tetap di sini, di tempat yang aman, supaya kamu tidak memicu gelombang kejut lintas dimensi lagi, Manis. Ini, pelajari soal Mandala itu, dan biar anak-anak ini yang memeriksa Sedgewick."
+    },
+    {
+      "line_no": 218,
+      "key": "Diag_Peter_FH4_S_032",
+      "category": "subtitle",
+      "en": "I'm gonna have you drop me off near Peck's office. Something tells me he's not quite what he seems.",
+      "id": "Aku minta kalian menurunkan aku di dekat kantor Peck. Firasatku mengatakan dia tidak seperti kelihatannya."
+    },
+    {
+      "line_no": 219,
+      "key": "Diag_Peter_FH4_S_036",
+      "category": "subtitle",
+      "en": "Oh why do you have to ask!? The guy only lives to tell us about the creepy, wacky inventions.",
+      "id": "Oh, kenapa harus kamu tanyakan segala?! Orang ini hidupnya hanya menunggu kesempatan menceritakan penemuan-penemuannya yang aneh dan menyeramkan kepada kita."
+    },
+    {
+      "line_no": 220,
+      "key": "Diag_Peter_FH4_S_043",
+      "category": "subtitle",
+      "en": "We just can't risk you up front. You know, meeting the ladies. No offense.",
+      "id": "Kita tidak bisa ambil risiko membiarkanmu duduk di kursi depan. Tahu sendiri, kalau berpapasan dengan para wanita. Jangan tersinggung."
+    },
+    {
+      "line_no": 221,
+      "key": "Diag_Peter_FH4_S_045",
+      "category": "subtitle",
+      "en": "Did you call it?",
+      "id": "Memangnya kamu sudah pesan duluan?"
+    },
+    {
+      "line_no": 222,
+      "key": "Diag_Peter_FH4_S_047",
+      "category": "subtitle",
+      "en": "What do you say we draw some attention to ourselves?",
+      "id": "Bagaimana kalau kita menarik sedikit perhatian di jalan?"
+    },
+    {
+      "line_no": 223,
+      "key": "Diag_Peter_FH5_F_002",
+      "category": "subtitle",
+      "en": "Ladies love Italian. Gonna take her to...",
+      "id": "Para wanita suka masakan Italia. Aku mau mengajaknya ke..."
+    },
+    {
+      "line_no": 224,
+      "key": "Diag_Peter_FH5_F_009",
+      "category": "subtitle",
+      "en": "Okay, maybe not the beginning. Start when things went haywire around here?",
+      "id": "Oke, mungkin jangan terlalu dari awal. Mulai saja dari saat keadaan di sini menjadi kacau?"
+    },
+    {
+      "line_no": 225,
+      "key": "Diag_Peter_FH5_F_011",
+      "category": "subtitle",
+      "en": "So either there was a mass escape from Rikers...",
+      "id": "Jadi kemungkinannya antara terjadi pelarian massal dari Penjara Rikers..."
+    },
+    {
+      "line_no": 226,
+      "key": "Diag_Peter_FH5_F_015",
+      "category": "subtitle",
+      "en": "It's funny. I always knew that Peck was a pencil-necked, bureaucratic prick. But I never pegged him as an evil occultist.",
+      "id": "Lucu juga. Aku memang selalu tahu kalau Peck itu birokrat berleher kurus yang brengsek. Tapi aku tidak pernah menyangka dia penganut okultisme yang jahat."
+    },
+    {
+      "line_no": 227,
+      "key": "Diag_Peter_FH5_F_021",
+      "category": "subtitle",
+      "en": "Tell you what... Kind of a nice day. Why don't we go to Central Park? Could round up some ghosts, save the girl... get back in time for a nap?",
+      "id": "Begini saja... Cuaca hari ini lumayan cerah. Bagaimana kalau kita jalan-jalan ke Central Park? Kita bisa meringkus beberapa hantu, menyelamatkan gadis kita... lalu pulang tepat waktu untuk tidur siang?"
+    },
+    {
+      "line_no": 230,
+      "key": "Diag_Ray_FH1_PU_001",
+      "category": "subtitle",
+      "en": "Hey, is the new recruit here yet!? Cool! Send him up here!",
+      "id": "Hei, apakah anggota barunya sudah datang!? Bagus! Suruh dia naik ke sini!"
+    },
+    {
+      "line_no": 231,
+      "key": "Diag_Ray_FH1_PU_002",
+      "category": "subtitle",
+      "en": "Plug it in! Do it!",
+      "id": "Pasang konektornya! Lakukan sekarang!"
+    },
+    {
+      "line_no": 232,
+      "key": "Diag_Ray_FH1_PU_003",
+      "category": "subtitle",
+      "en": "Hey! It's the new cadet. Welcome aboard!",
+      "id": "Hei! Ini dia Cadet baru kita. Selamat bergabung!"
+    },
+    {
+      "line_no": 233,
+      "key": "Diag_Ray_FH1_PU_004",
+      "category": "subtitle",
+      "en": "Your pack's equipped with an automatic searchlight that's operated by a photovoltaic cell and a rudimentary AI brain. Works great. Most of the time. Egon's still working on the brain.",
+      "id": "Proton Pack milikmu dilengkapi lampu sorot otomatis yang digerakkan oleh sel fotovoltaik dan otak AI sederhana. Bekerja dengan baik. Setidaknya hampir setiap saat. Egon masih menyempurnakan bagian otaknya."
+    },
+    {
+      "line_no": 234,
+      "key": "Diag_Ray_FH1_PU_005",
+      "category": "subtitle",
+      "en": "Hey, this will work out great! Since you're already strapped into a pack, it's a perfect opportunity for some training!",
+      "id": "Hei, ini kebetulan yang bagus! Karena kamu sudah mengenakan Proton Pack, ini kesempatan sempurna untuk sedikit latihan!"
+    },
+    {
+      "line_no": 235,
+      "key": "Diag_Ray_FH1_PU_006",
+      "category": "subtitle",
+      "en": "Whoa! Wait up!",
+      "id": "Hei! Tunggu!"
+    },
+    {
+      "line_no": 236,
+      "key": "Diag_Egon_FH1_PU_001",
+      "category": "subtitle",
+      "en": "There it is. It seems oddly drawn to the containment grid.",
+      "id": "Itu dia. Anehnya dia tampak tertarik ke arah Containment Grid."
+    },
+    {
+      "line_no": 237,
+      "key": "Diag_Ray_FH1_PU_007",
+      "category": "subtitle",
+      "en": "He's been fascinated with it ever since you added the viewer to the unit.",
+      "id": "Dia memang terus terpikat sejak kamu menambahkan kaca pengintai pada unit itu."
+    },
+    {
+      "line_no": 238,
+      "key": "Diag_Ray_FH1_PU_008",
+      "category": "subtitle",
+      "en": "Okay. Easy now, cadet. I'll talk you through this. Use the proton stream to get his attention.",
+      "id": "Oke. Tenang saja, Cadet. Aku akan memandumu. Gunakan Proton Stream untuk menarik perhatiannya."
+    },
+    {
+      "line_no": 239,
+      "key": "Diag_Ray_FH1_PU_009",
+      "category": "subtitle",
+      "en": "No! Not the Containment Unit! That's some highly sensitive equipment you're disintegrating there, kid!",
+      "id": "Jangan! Jangan tembak Containment Unit-nya! Itu peralatan sangat sensitif yang sedang kamu hancurkan, Nak!"
+    },
+    {
+      "line_no": 240,
+      "key": "Diag_Ray_FH1_PU_010",
+      "category": "subtitle",
+      "en": "Oops! You let one out!",
+      "id": "Ups! Kamu membuat satu hantu lagi terlepas!"
+    },
+    {
+      "line_no": 241,
+      "key": "Diag_Egon_FH1_PU_002",
+      "category": "subtitle",
+      "en": "That's my fault. I was fine-tuning the interspatial gasket this afternoon. I'll fix it. You two get those ghosts back.",
+      "id": "Itu kesalahanku. Tadi siang aku sedang menyetel segel interspasialnya. Biar aku perbaiki. Kalian berdua tangkap kembali hantu-hantu itu."
+    },
+    {
+      "line_no": 242,
+      "key": "Diag_Ray_FH1_PU_011",
+      "category": "subtitle",
+      "en": "Slimer! Come on, Boy! I've got a nice fatty slab of, uh, fat here with your name on it!",
+      "id": "Slimer! Kemarilah, Manis! Aku punya potongan lemak lezat spesial untukmu di sini!"
+    },
+    {
+      "line_no": 243,
+      "key": "Diag_Egon_FH1_PU_003",
+      "category": "subtitle",
+      "en": "Clinical detachment, Ray. Remember?",
+      "id": "Jaga jarak emosional secara ilmiah, Ray. Ingat?"
+    },
+    {
+      "line_no": 244,
+      "key": "Diag_Ray_FH1_PU_012",
+      "category": "subtitle",
+      "en": "Aw, he's not falling for it this time, anyway. I can hear him in there. C'mon!",
+      "id": "Ah, kali ini dia tidak mempan dibujuk. Aku bisa mendengarnya di dalam sana. Ayo!"
+    },
+    {
+      "line_no": 245,
+      "key": "Diag_Ray_FH1_PU_013",
+      "category": "subtitle",
+      "en": "Slimer went that way! Follow him!",
+      "id": "Slimer pergi ke arah sana! Ikuti dia!"
+    },
+    {
+      "line_no": 246,
+      "key": "Diag_Ray_FH1_PU_014",
+      "category": "subtitle",
+      "en": "He went into the sub-basement! And his escapee friend went with him! Hmm. Come on kid, we got a job for ya.",
+      "id": "Dia turun ke ruang bawah tanah terdalam! Dan temannya yang ikut kabur itu bersamanya! Hmm. Ayo, Nak, ada tugas untukmu."
+    },
+    {
+      "line_no": 247,
+      "key": "Diag_Ray_FH1_PU_015",
+      "category": "subtitle",
+      "en": "Cadet, you're on! Over here!",
+      "id": "Cadet, giliranmu! Sebelah sini!"
+    },
+    {
+      "line_no": 248,
+      "key": "Diag_Ray_FH1_PU_016",
+      "category": "subtitle",
+      "en": "Taking the right precautions, Slimer's harmless. Uh, more or less. Not sure about the other guy, though...",
+      "id": "Dengan penanganan yang tepat, Slimer sebenarnya tidak berbahaya. Yah, kurang lebih begitu. Tapi aku kurang yakin soal temannya yang satu lagi..."
+    },
+    {
+      "line_no": 249,
+      "key": "Diag_Ray_FH1_PU_017",
+      "category": "subtitle",
+      "en": "Oh, and don't sweat the containment unit. It's easy to get excited your first time out with the proton stream. Egon will fix it in no time.",
+      "id": "Oh, dan jangan khawatirkan soal Containment Unit tadi. Wajar bila terlalu bersemangat saat pertama kali mencoba Proton Stream. Egon akan segera memperbaikinya."
+    },
+    {
+      "line_no": 250,
+      "key": "Diag_Ray_FH1_PU_018",
+      "category": "subtitle",
+      "en": "Now, first and foremost, before things get out of hand. You want to get to know your proton pack. It can be your best friend out there in the field.",
+      "id": "Pertama-tama, sebelum situasinya makin tak terkendali, kamu perlu mengenali Proton Pack milikmu. Alat ini bisa menjadi sahabat terbaikmu di lapangan."
+    },
+    {
+      "line_no": 251,
+      "key": "Diag_Ray_FH1_PU_019",
+      "category": "subtitle",
+      "en": "Everything you need to know is displayed on the pack itself!",
+      "id": "Semua informasi yang perlu kamu ketahui ditampilkan langsung pada Proton Pack itu sendiri!"
+    },
+    {
+      "line_no": 252,
+      "key": "Diag_Ray_FH1_PU_020",
+      "category": "subtitle",
+      "en": "Here's where you keep an eye on your current physical condition. The more green that's on the bar, the more damage you can sustain and still stay on your feet.",
+      "id": "Di sinilah kamu memantau kondisi fisikmu saat ini. Semakin penuh indikator hijaunya, semakin banyak serangan yang bisa kamu tahan tanpa tumbang."
+    },
+    {
+      "line_no": 253,
+      "key": "Diag_Ray_FH1_PU_021",
+      "category": "subtitle",
+      "en": "When the bar drops and your vision starts to get hazy, step back and take a breather. You'll be fine again in no time.",
+      "id": "Saat indikatornya menurun dan pandanganmu mulai kabur, mundurlah sejenak untuk mengambil napas. Kondisimu akan pulih kembali dalam waktu singkat."
+    },
+    {
+      "line_no": 254,
+      "key": "Diag_Ray_FH1_PU_022",
+      "category": "subtitle",
+      "en": "The proton pack generates plenty of energy, so you never need ammo. But it can overheat, and that will cause problems. When the pack reaches critical temperature It will temporarily shut itself down to prevent explosion.",
+      "id": "Proton Pack menghasilkan energi yang melimpah, jadi kamu tidak pernah membutuhkan amunisi. Namun alat ini bisa mengalami Overheat dan menimbulkan masalah. Saat mencapai suhu kritis, unit akan mati sementara secara otomatis demi mencegah ledakan."
+    },
+    {
+      "line_no": 255,
+      "key": "Diag_Ray_FH1_PU_023",
+      "category": "subtitle",
+      "en": "This bar indicates your pack's heat level. When it gets to the top, you'll want to vent the pack and keep it from shorting out and resetting.",
+      "id": "Indikator ini menunjukkan tingkat panas Proton Pack milikmu. Saat mencapai puncak, buang uap panasnya agar tidak korslet dan melakukan Reset."
+    },
+    {
+      "line_no": 256,
+      "key": "Diag_Ray_FH1_PU_024",
+      "category": "subtitle",
+      "en": "The pack allows you to mount new prototype equipment as we develop it. The equipment that's currently mounted is displayed here, by the color of these cyclotronic indicators, as well as the state of the pack itself.",
+      "id": "Proton Pack ini juga memungkinkan pemasangan peralatan prototipe baru seiring pengembangannya. Peralatan yang sedang aktif ditampilkan di sini lewat warna indikator siklotroniknya."
+    },
+    {
+      "line_no": 257,
+      "key": "Diag_Ray_FH1_PU_026",
+      "category": "subtitle",
+      "en": "You got all that, or do you want to run through it again?",
+      "id": "Sudah paham semuanya, atau perlu kita ulangi sekali lagi?"
+    },
+    {
+      "line_no": 258,
+      "key": "Diag_Ray_FH1_PU_027",
+      "category": "subtitle",
+      "en": "Okay, let's go get 'em, then.",
+      "id": "Baiklah, mari kita tangkap mereka."
+    },
+    {
+      "line_no": 259,
+      "key": "Diag_Ray_FH1_PU_028",
+      "category": "subtitle",
+      "en": "There it is! Truly disgusting and not even a little ashamed.",
+      "id": "Itu dia! Benar-benar menjijikkan dan sama sekali tidak tahu malu."
+    },
+    {
+      "line_no": 260,
+      "key": "Diag_Ray_FH1_PU_029",
+      "category": "subtitle",
+      "en": "For the most part, capturing a ghost is pretty straightforward. We break it into three basic steps: Sap 'em, Cap 'em, and Trap 'em.",
+      "id": "Pada dasarnya, menangkap hantu itu cukup sederhana. Kita membaginya menjadi tiga langkah dasar: Kuras, Jerat, dan Jebak."
+    },
+    {
+      "line_no": 261,
+      "key": "Diag_Ray_FH1_PU_030",
+      "category": "subtitle",
+      "en": "The first step is blasting a ghost to sap its energy.",
+      "id": "Langkah pertama adalah menembak hantu untuk menguras energinya."
+    },
+    {
+      "line_no": 262,
+      "key": "Diag_Ray_FH1_PU_031",
+      "category": "subtitle",
+      "en": "Spectral entities derive all their strength from an accumulation of PK energy. Blasting them with your proton stream or other offensive equipment helps to dissipate that energy.",
+      "id": "Entitas spektral memperoleh seluruh kekuatannya dari akumulasi PK Energy. Menembak mereka dengan Proton Stream atau peralatan serang lainnya akan membuyarkan energi tersebut."
+    },
+    {
+      "line_no": 263,
+      "key": "Diag_Ray_FH1_PU_032",
+      "category": "subtitle",
+      "en": "Dissipating their PK energy also makes them easier to capture.",
+      "id": "Membuyarkan PK Energy mereka juga membuatnya jauh lebih mudah ditangkap."
+    },
+    {
+      "line_no": 264,
+      "key": "Diag_Ray_FH1_PU_033",
+      "category": "subtitle",
+      "en": "There he is! Let 'em have it!",
+      "id": "Itu dia! Serang dia!"
+    },
+    {
+      "line_no": 265,
+      "key": "Diag_Ray_FH1_PU_034",
+      "category": "subtitle",
+      "en": "Any time, there, cadet! Blast him!",
+      "id": "Tunggu apa lagi, Cadet! Tembak dia!"
+    },
+    {
+      "line_no": 266,
+      "key": "Diag_Ray_FH1_PU_035",
+      "category": "subtitle",
+      "en": "We can't move to the next step until you've got this one locked!",
+      "id": "Kita tidak bisa lanjut ke tahap berikutnya sampai kamu menguasai langkah ini!"
+    },
+    {
+      "line_no": 267,
+      "key": "Diag_Ray_FH1_PU_036",
+      "category": "subtitle",
+      "en": "Yeah! That's the stuff!",
+      "id": "Ya! Begitu caranya!"
+    },
+    {
+      "line_no": 268,
+      "key": "Diag_Ray_FH1_PU_037",
+      "category": "subtitle",
+      "en": "You're a wicked shot, Noobie!",
+      "id": "Tembakan yang hebat, Noobie!"
+    },
+    {
+      "line_no": 269,
+      "key": "Diag_Ray_FH1_PU_038",
+      "category": "subtitle",
+      "en": "Do it again!",
+      "id": "Lakukan lagi!"
+    },
+    {
+      "line_no": 270,
+      "key": "Diag_Ray_FH1_PU_039",
+      "category": "subtitle",
+      "en": "See that overlay on the ghost? It indicates the current accumulation of a ghost's PKE. The more you disperse, the weaker it becomes.",
+      "id": "Lihat lapisan cahaya pada hantu itu? Itu menandakan akumulasi PKE miliknya saat ini. Semakin banyak yang kamu buyarkan, semakin lemah dia."
+    },
+    {
+      "line_no": 271,
+      "key": "Diag_Ray_FH1_PU_040",
+      "category": "subtitle",
+      "en": "All right, you've got it good and winded. Next stage: Cap 'em!",
+      "id": "Baiklah, kamu sudah membuatnya kewalahan. Tahap berikutnya: Jerat dia!"
+    },
+    {
+      "line_no": 272,
+      "key": "Diag_Ray_FH1_PU_041",
+      "category": "subtitle",
+      "en": "Throw a capture stream on it!",
+      "id": "Tembakkan Capture Stream ke arahnya!"
+    },
+    {
+      "line_no": 273,
+      "key": "Diag_Ray_FH1_PU_042",
+      "category": "subtitle",
+      "en": "You can project a capture stream, or wrangler, manually, using this control.",
+      "id": "Kamu bisa menembakkan Capture Stream, atau Wrangler, secara manual menggunakan kendali ini."
+    },
+    {
+      "line_no": 274,
+      "key": "Diag_Ray_FH1_PU_043",
+      "category": "subtitle",
+      "en": "If you throw it on a ghost that's still at peak energy levels, though, you can be in for a real fight!",
+      "id": "Namun kalau kamu mengikat hantu yang energinya masih penuh, bersiaplah menghadapi perlawanan sengit!"
+    },
+    {
+      "line_no": 275,
+      "key": "Diag_Ray_FH1_PU_044",
+      "category": "subtitle",
+      "en": "On the other hand, the pack will detect when a ghost is sufficiently weakened and auto-select the capture stream setting.",
+      "id": "Sebaliknya, Proton Pack akan mendeteksi saat hantu sudah cukup melemah dan memilih mode Capture Stream secara otomatis."
+    },
+    {
+      "line_no": 276,
+      "key": "Diag_Ray_FH1_PU_045",
+      "category": "subtitle",
+      "en": "Get in there and throw a capture stream on that tub of goo!",
+      "id": "Majulah dan tembakkan Capture Stream ke gumpalan lendir itu!"
+    },
+    {
+      "line_no": 277,
+      "key": "Diag_Ray_FH1_PU_046",
+      "category": "subtitle",
+      "en": "Uh, looks like Orca's getting hungry again. You'd better harpoon it quick.",
+      "id": "Sepertinya si paus pembunuh itu mulai lapar lagi. Sebaiknya segera tangkap dia."
+    },
+    {
+      "line_no": 278,
+      "key": "Diag_Ray_FH1_PU_047",
+      "category": "subtitle",
+      "en": "It's still too powerful! You've got to disperse more of  its energy first!",
+      "id": "Dia masih terlalu kuat! Kamu harus menguras energinya lebih banyak lagi terlebih dahulu!"
+    },
+    {
+      "line_no": 279,
+      "key": "Diag_Ray_FH1_PU_048",
+      "category": "subtitle",
+      "en": "You're working against the clock, here! Ghosts can regenerate PK energy if you give them enough time!",
+      "id": "Kita berpacu dengan waktu di sini! Hantu dapat memulihkan PK Energy miliknya jika kamu memberinya cukup waktu!"
+    },
+    {
+      "line_no": 280,
+      "key": "Diag_Ray_FH1_PU_049",
+      "category": "subtitle",
+      "en": "Hurry! Before it accumulates all its strength back!",
+      "id": "Cepat! Sebelum dia mengumpulkan kembali seluruh kekuatannya!"
+    },
+    {
+      "line_no": 281,
+      "key": "Diag_Ray_FH1_PU_050",
+      "category": "subtitle",
+      "en": "Oh! Close, though! Try it again!",
+      "id": "Oh! Hampir saja! Coba sekali lagi!"
+    },
+    {
+      "line_no": 282,
+      "key": "Diag_Ray_FH1_PU_051",
+      "category": "subtitle",
+      "en": "Fantastic! You've got it!",
+      "id": "Luar biasa! Kamu berhasil mengikatnya!"
+    },
+    {
+      "line_no": 283,
+      "key": "Diag_Ray_FH1_PU_052",
+      "category": "subtitle",
+      "en": "Good roping, Cowboy!",
+      "id": "Jeratan yang bagus, Koboi!"
+    },
+    {
+      "line_no": 284,
+      "key": "Diag_Ray_FH1_PU_053",
+      "category": "subtitle",
+      "en": "Now, dig in hard and hold onto it!",
+      "id": "Sekarang tahan pijakanmu dan pegang erat-erat!"
+    },
+    {
+      "line_no": 285,
+      "key": "Diag_Ray_FH1_PU_054",
+      "category": "subtitle",
+      "en": "They hate it when you throw the capture stream on them!",
+      "id": "Mereka paling benci saat dijerat dengan Capture Stream!"
+    },
+    {
+      "line_no": 286,
+      "key": "Diag_Ray_FH1_PU_055",
+      "category": "subtitle",
+      "en": "Looks like it still has some fight left in it!",
+      "id": "Sepertinya dia masih punya sisa tenaga untuk melawan!"
+    },
+    {
+      "line_no": 287,
+      "key": "Diag_Ray_FH1_PU_056",
+      "category": "subtitle",
+      "en": "How d'ya like that, ya two-tone pork belly?!",
+      "id": "Bagaimana rasanya itu, dasar gumpalan lemak?!"
+    },
+    {
+      "line_no": 288,
+      "key": "Diag_Ray_FH1_PU_057",
+      "category": "subtitle",
+      "en": "Now we can move to stage three: trap 'em! You're gonna need some place to put that!",
+      "id": "Sekarang kita masuk ke tahap ketiga: Jebak dia! Kamu butuh wadah untuk mengurungnya!"
+    },
+    {
+      "line_no": 289,
+      "key": "Diag_Ray_FH1_PU_058",
+      "category": "subtitle",
+      "en": "Throw out your trap!",
+      "id": "Lemparkan Ghost Trap milikmu!"
+    },
+    {
+      "line_no": 290,
+      "key": "Diag_Ray_FH1_PU_059",
+      "category": "subtitle",
+      "en": "Come on, cadet! You've got to throw out your trap!",
+      "id": "Ayo, Cadet! Kamu harus melemparkan Ghost Trap milikmu!"
+    },
+    {
+      "line_no": 291,
+      "key": "Diag_Ray_FH1_PU_060",
+      "category": "subtitle",
+      "en": "Just wind it up and let it go!",
+      "id": "Cukup ayunkan dan lepaskan!"
+    },
+    {
+      "line_no": 292,
+      "key": "Diag_Ray_FH1_PU_061",
+      "category": "subtitle",
+      "en": "Just right!",
+      "id": "Tepat sasaran!"
+    },
+    {
+      "line_no": 293,
+      "key": "Diag_Ray_FH1_PU_062",
+      "category": "subtitle",
+      "en": "There you go! Perfect!",
+      "id": "Nah, begitu! Sempurna!"
+    },
+    {
+      "line_no": 294,
+      "key": "Diag_Ray_FH1_PU_063",
+      "category": "subtitle",
+      "en": "See the beacon signal coming from the closed trap? That helps you find it when things get crazy.",
+      "id": "Lihat sinyal suar dari Ghost Trap yang tertutup itu? Itu membantumu menemukannya saat situasi sedang kacau."
+    },
+    {
+      "line_no": 295,
+      "key": "Diag_Ray_FH1_PU_064",
+      "category": "subtitle",
+      "en": "Now drag the ghost over the trap!",
+      "id": "Sekarang seret hantunya ke atas Ghost Trap!"
+    },
+    {
+      "line_no": 296,
+      "key": "Diag_Ray_FH1_PU_065",
+      "category": "subtitle",
+      "en": "Come on, now! Just put that big blob of ectoplasm right over the trap!",
+      "id": "Ayo! Arahkan gumpalan Ectoplasm besar itu tepat ke atas Ghost Trap!"
+    },
+    {
+      "line_no": 297,
+      "key": "Diag_Ray_FH1_PU_066",
+      "category": "subtitle",
+      "en": "Good work!",
+      "id": "Kerja bagus!"
+    },
+    {
+      "line_no": 298,
+      "key": "Diag_Ray_FH1_PU_067",
+      "category": "subtitle",
+      "en": "Oh ho! This one's still playing you!",
+      "id": "Oh ho! Yang satu ini masih mempermainkanmu!"
+    },
+    {
+      "line_no": 299,
+      "key": "Diag_Ray_FH1_PU_068",
+      "category": "subtitle",
+      "en": "Believe this: no ghost is gonna go willingly into that trap!",
+      "id": "Percayalah: tidak ada hantu yang mau masuk ke Ghost Trap dengan sukarela!"
+    },
+    {
+      "line_no": 300,
+      "key": "Diag_Ray_FH1_PU_069",
+      "category": "subtitle",
+      "en": "If a ghost still has some serious fight in him, it's almost impossible to drag him into the trap! You've got to soften him up!",
+      "id": "Jika hantu masih melawan dengan sengit, hampir mustahil menyeretnya masuk ke Ghost Trap! Kamu harus melemahkannya dulu!"
+    },
+    {
+      "line_no": 301,
+      "key": "Diag_Ray_FH1_PU_070",
+      "category": "subtitle",
+      "en": "Make sure your pack's slam meter is charged, and let him have it!",
+      "id": "Pastikan Slam Meter pada Proton Pack sudah terisi, lalu banting dia!"
+    },
+    {
+      "line_no": 302,
+      "key": "Diag_Ray_FH1_PU_071",
+      "category": "subtitle",
+      "en": "You can tell whether it's charged or empty by this indicator light on your pack!",
+      "id": "Kamu bisa mengetahui apakah meternya sudah terisi atau kosong lewat lampu indikator di Proton Pack ini!"
+    },
+    {
+      "line_no": 303,
+      "key": "Diag_Ray_FH1_PU_072",
+      "category": "subtitle",
+      "en": "Trigger the slam meter and choose a direction. You can bash captured ghosts into anything, really hard!",
+      "id": "Aktifkan Slam Meter dan pilih arahnya. Kamu bisa membanting hantu yang terikat ke permukaan apa pun dengan keras!"
+    },
+    {
+      "line_no": 304,
+      "key": "Diag_Ray_FH1_PU_073",
+      "category": "subtitle",
+      "en": "A couple of good slams will take the fight out of just about any entity.",
+      "id": "Beberapa kali Slam yang telak akan mematahkan perlawanan hampir semua entitas."
+    },
+    {
+      "line_no": 305,
+      "key": "Diag_Ray_FH1_PU_075",
+      "category": "subtitle",
+      "en": "Slam it!",
+      "id": "Lakukan Slam!"
+    },
+    {
+      "line_no": 306,
+      "key": "Diag_Ray_FH1_PU_076",
+      "category": "subtitle",
+      "en": "Keep at it! It just takes a little concentration!",
+      "id": "Teruskan! Hanya butuh sedikit konsentrasi!"
+    },
+    {
+      "line_no": 307,
+      "key": "Diag_Ray_FH1_PU_077",
+      "category": "subtitle",
+      "en": "You can do this!",
+      "id": "Kamu pasti bisa!"
+    },
+    {
+      "line_no": 308,
+      "key": "Diag_Ray_FH1_PU_078",
+      "category": "subtitle",
+      "en": "Slam meter's empty!",
+      "id": "Slam Meter masih kosong!"
+    },
+    {
+      "line_no": 309,
+      "key": "Diag_Ray_FH1_PU_079",
+      "category": "subtitle",
+      "en": "Ka-pow! That's right!",
+      "id": "Ka-pow! Tepat sekali!"
+    },
+    {
+      "line_no": 310,
+      "key": "Diag_Ray_FH1_PU_080",
+      "category": "subtitle",
+      "en": "Blammo! You play rough, kid! I love it!",
+      "id": "Blammo! Permainanmu keras juga, Nak! Aku suka gayamu!"
+    },
+    {
+      "line_no": 311,
+      "key": "Diag_Ray_FH1_PU_081",
+      "category": "subtitle",
+      "en": "Ouch! That's brutal! We did run a background check on you, right?",
+      "id": "Aduh! Itu brutal sekali! Kita sudah memeriksa latar belakangmu sebelumnya, kan?"
+    },
+    {
+      "line_no": 312,
+      "key": "Diag_Ray_FH1_PU_082",
+      "category": "subtitle",
+      "en": "Soon as your ghost is in your capture stream, the slam meter begins to slowly charge.",
+      "id": "Begitu hantu terikat pada Capture Stream, Slam Meter akan mulai terisi secara perlahan."
+    },
+    {
+      "line_no": 313,
+      "key": "Diag_Ray_FH1_PU_083",
+      "category": "subtitle",
+      "en": "If you want to accelerate the slam meter charge, you can wrangle or counter-wrangle the ghost at the end of the line.",
+      "id": "Jika ingin mempercepat pengisian Slam Meter, lakukan Wrangle atau Counter-Wrangle terhadap hantu di ujung aliran."
+    },
+    {
+      "line_no": 314,
+      "key": "Diag_Ray_FH1_PU_084",
+      "category": "subtitle",
+      "en": "Here's how you do that: watch the ghost. When he makes a dash in one direction, you pull the stream quickly in the other direction.",
+      "id": "Begini caranya: perhatikan gerak hantunya. Saat dia melesat ke satu arah, sentak alirannya dengan cepat ke arah berlawanan."
+    },
+    {
+      "line_no": 315,
+      "key": "Diag_Ray_FH1_PU_085",
+      "category": "subtitle",
+      "en": "Give it a shot!",
+      "id": "Cobalah!"
+    },
+    {
+      "line_no": 316,
+      "key": "Diag_Ray_FH1_PU_086",
+      "category": "subtitle",
+      "en": "Wait for it to commit...now! Pull the opposite way!",
+      "id": "Tunggu dia bergerak... sekarang! Tarik ke arah berlawanan!"
+    },
+    {
+      "line_no": 317,
+      "key": "Diag_Ray_FH1_PU_087",
+      "category": "subtitle",
+      "en": "When he jolts left, you tug to the right! Get it?!",
+      "id": "Saat dia menyentak ke kiri, tarik ke kanan! Mengerti?!"
+    },
+    {
+      "line_no": 318,
+      "key": "Diag_Ray_FH1_PU_088",
+      "category": "subtitle",
+      "en": "Yank to the left!",
+      "id": "Sentak ke kiri!"
+    },
+    {
+      "line_no": 319,
+      "key": "Diag_Ray_FH1_PU_089",
+      "category": "subtitle",
+      "en": "Pull hard to the right!",
+      "id": "Tarik kuat ke kanan!"
+    },
+    {
+      "line_no": 320,
+      "key": "Diag_Ray_FH1_PU_090",
+      "category": "subtitle",
+      "en": "Up!",
+      "id": "Ke atas!"
+    },
+    {
+      "line_no": 321,
+      "key": "Diag_Ray_FH1_PU_091",
+      "category": "subtitle",
+      "en": "Tug down!",
+      "id": "Tarik ke bawah!"
+    },
+    {
+      "line_no": 322,
+      "key": "Diag_Ray_FH1_PU_092",
+      "category": "subtitle",
+      "en": "Almost. You've got to anticipate where the ghost wants to go and counter it!",
+      "id": "Hampir berhasil. Kamu harus mengantisipasi arah gerak hantunya dan melawan tarikannya!"
+    },
+    {
+      "line_no": 323,
+      "key": "Diag_Ray_FH1_PU_093",
+      "category": "subtitle",
+      "en": "Nothing a little practice won't help!",
+      "id": "Sedikit latihan lagi pasti berhasil!"
+    },
+    {
+      "line_no": 324,
+      "key": "Diag_Ray_FH1_PU_094",
+      "category": "subtitle",
+      "en": "That's it! Perfecto!",
+      "id": "Itu dia! Sempurna!"
+    },
+    {
+      "line_no": 325,
+      "key": "Diag_Ray_FH1_PU_095",
+      "category": "subtitle",
+      "en": "The slam meter signals you just like that, and now you can smash that greasy penguin around anywhere you want!",
+      "id": "Slam Meter akan memberi tanda seperti itu, dan sekarang kamu bisa membanting penguin berminyak itu ke mana saja sesukamu!"
+    },
+    {
+      "line_no": 326,
+      "key": "Diag_Ray_FH1_PU_096",
+      "category": "subtitle",
+      "en": "Quick. You've got it stunned. Just drag it over to the trap!",
+      "id": "Cepat! Dia sedang pusing. Langsung seret dia ke atas Ghost Trap!"
+    },
+    {
+      "line_no": 327,
+      "key": "Diag_Ray_FH1_PU_097",
+      "category": "subtitle",
+      "en": "Come on! Before it comes to and starts thrashing around again!",
+      "id": "Ayo! Sebelum dia siuman dan kembali mengamuk!"
+    },
+    {
+      "line_no": 328,
+      "key": "Diag_Ray_FH1_PU_098",
+      "category": "subtitle",
+      "en": "What's that you're waiting for, sunshine? We're burning daylight here.",
+      "id": "Tunggu apa lagi, Kawan? Kita membuang-buang waktu di sini."
+    },
+    {
+      "line_no": 329,
+      "key": "Diag_Ray_FH1_PU_099",
+      "category": "subtitle",
+      "en": "Good! Great! Put it right...there!",
+      "id": "Bagus! Hebat! Tahan tepat di... situ!"
+    },
+    {
+      "line_no": 330,
+      "key": "Diag_Ray_FH1_PU_100",
+      "category": "subtitle",
+      "en": "When a trappable ghost moves into proximity, the trap will open automatically and project the trap cone.",
+      "id": "Saat hantu yang siap ditangkap mendekat, Ghost Trap akan terbuka otomatis dan memancarkan Trap Cone."
+    },
+    {
+      "line_no": 331,
+      "key": "Diag_Ray_FH1_PU_101",
+      "category": "subtitle",
+      "en": "Just guide your mark into the trap cone and the trap will do the rest.",
+      "id": "Cukup arahkan targetmu ke dalam Trap Cone dan biarkan perangkap itu menyelesaikan sisanya."
+    },
+    {
+      "line_no": 332,
+      "key": "Diag_Ray_FH1_PU_102",
+      "category": "subtitle",
+      "en": "Try it now.",
+      "id": "Coba sekarang."
+    },
+    {
+      "line_no": 333,
+      "key": "Diag_Ray_FH1_PU_103",
+      "category": "subtitle",
+      "en": "Whoops! Monkey suit doesn't like that! You've gotta fight him to keep him in the cone!",
+      "id": "Ups! Dia tidak menyukainya! Kamu harus menahan perlawanannya agar tetap berada di dalam Trap Cone!"
+    },
+    {
+      "line_no": 334,
+      "key": "Diag_Ray_FH1_PU_104",
+      "category": "subtitle",
+      "en": "When he zigs, you zag, kid! Left and right!",
+      "id": "Saat dia bergerak ke kiri, balas ke kanan, Nak! Kiri dan kanan!"
+    },
+    {
+      "line_no": 335,
+      "key": "Diag_Ray_FH1_PU_105",
+      "category": "subtitle",
+      "en": "Just like charging up the slam meter, but faster!",
+      "id": "Persis seperti mengisi Slam Meter tadi, tapi lebih cepat!"
+    },
+    {
+      "line_no": 336,
+      "key": "Diag_Ray_FH1_PU_106",
+      "category": "subtitle",
+      "en": "When it goes left, you pull to the right!",
+      "id": "Saat dia ke kiri, tarik ke kanan!"
+    },
+    {
+      "line_no": 337,
+      "key": "Diag_Ray_FH1_PU_107",
+      "category": "subtitle",
+      "en": "Keep it centered in the cone and let the trap do the work!",
+      "id": "Tahan tetap di tengah Trap Cone dan biarkan perangkapnya bekerja!"
+    },
+    {
+      "line_no": 338,
+      "key": "Diag_Ray_FH1_PU_108",
+      "category": "subtitle",
+      "en": "Whatever you do, keep him in that trap cone!",
+      "id": "Apa pun yang terjadi, tahan dia tetap di dalam Trap Cone itu!"
+    },
+    {
+      "line_no": 339,
+      "key": "Diag_Ray_FH1_PU_109",
+      "category": "subtitle",
+      "en": "Fight it, cadet! The trap cone's working it down!",
+      "id": "Lawan terus, Cadet! Trap Cone sedang menariknya masuk!"
+    },
+    {
+      "line_no": 340,
+      "key": "Diag_Ray_FH1_PU_110",
+      "category": "subtitle",
+      "en": "The trap draws down different ghosts at different rates. But they all flush the same in the end!",
+      "id": "Ghost Trap menarik tiap jenis hantu dengan kecepatan berbeda. Tapi pada akhirnya semuanya akan tersedot masuk!"
+    },
+    {
+      "line_no": 341,
+      "key": "Diag_Ray_FH1_PU_111",
+      "category": "subtitle",
+      "en": "And...there! Oh, yes! One escapee accounted for.",
+      "id": "Dan... masuk! Oh, ya! Satu buronan berhasil diamankan."
+    },
+    {
+      "line_no": 342,
+      "key": "Diag_Ray_FH1_PU_112",
+      "category": "subtitle",
+      "en": "Very nice, cadet. You've got some real promise!",
+      "id": "Sangat bagus, Cadet. Kamu benar-benar punya bakat!"
+    },
+    {
+      "line_no": 343,
+      "key": "Diag_Ray_FH1_PU_113",
+      "category": "subtitle",
+      "en": "Oh and always remember to retrieve your trap!",
+      "id": "Oh, dan selalu ingat untuk mengambil kembali Ghost Trap milikmu!"
+    },
+    {
+      "line_no": 344,
+      "key": "Diag_Ray_FH1_PU_114",
+      "category": "subtitle",
+      "en": "Aw, man. That's okay. Let's start again.",
+      "id": "Yah, sayang sekali. Tidak apa-apa, mari kita mulai lagi."
+    },
+    {
+      "line_no": 345,
+      "key": "Diag_Ray_FH1_PU_115",
+      "category": "subtitle",
+      "en": "Yeah, they'll do that if you let 'em.",
+      "id": "Ya, mereka memang akan kabur kalau dibiarkan lengah."
+    },
+    {
+      "line_no": 346,
+      "key": "Diag_Ray_FH1_PU_116",
+      "category": "subtitle",
+      "en": "You'll get the hang of it. Just need a little practice.",
+      "id": "Kamu pasti segera terbiasa. Hanya butuh sedikit latihan."
+    },
+    {
+      "line_no": 347,
+      "key": "Diag_Ray_FH1_PU_117",
+      "category": "subtitle",
+      "en": "Not bad! Keep at it!",
+      "id": "Tidak buruk! Teruskan!"
+    },
+    {
+      "line_no": 348,
+      "key": "Diag_Ray_FH1_PU_118",
+      "category": "subtitle",
+      "en": "Whoa there, let off some steam, rook! That thing can't fire forever!",
+      "id": "Tenang sedikit, Rook! Alat itu tidak bisa menembak tanpa henti selamanya!"
+    },
+    {
+      "line_no": 349,
+      "key": "Diag_Ray_FH1_PU_119",
+      "category": "subtitle",
+      "en": "Pack's moving into the red, cadet! Vent it!",
+      "id": "Proton Pack milikmu memasuki batas merah, Cadet! Vent sekarang!"
+    },
+    {
+      "line_no": 350,
+      "key": "Diag_Ray_FH1_PU_120",
+      "category": "subtitle",
+      "en": "Too much stress on the pack will cause it to overheat. You've got to vent the pack to cool it off. Otherwise, it'll short out while its systems come back online.",
+      "id": "Beban berlebih pada Proton Pack akan menyebabkannya Overheat. Kamu harus membuang uap panasnya untuk mendinginkannya, atau sistemnya akan mati sementara hingga aktif kembali."
+    },
+    {
+      "line_no": 351,
+      "key": "Diag_Ray_FH1_PU_121",
+      "category": "subtitle",
+      "en": "You're looking a little shaky, kid!",
+      "id": "Kamu terlihat sedikit goyah, Nak!"
+    },
+    {
+      "line_no": 352,
+      "key": "Diag_Ray_FH1_PU_122",
+      "category": "subtitle",
+      "en": "Hey, take a breather, will ya?",
+      "id": "Hei, mundur dan ambil napas dulu!"
+    },
+    {
+      "line_no": 353,
+      "key": "Diag_Ray_FH1_PU_123",
+      "category": "subtitle",
+      "en": "Not too shabby, slick. Now we'll just put this one back where we found him.",
+      "id": "Tidak buruk sama sekali, Kawan. Sekarang tinggal kita kembalikan hantu ini ke tempat asalnya."
+    },
+    {
+      "line_no": 354,
+      "key": "Diag_Ray_FH1_PU_124",
+      "category": "subtitle",
+      "en": "So, you got all that? Or do you want me to let this one out and we run through it again?",
+      "id": "Bagaimana, sudah paham semuanya? Atau mau kulepaskan lagi yang satu ini supaya kita bisa berlatih ulang?"
+    },
+    {
+      "line_no": 355,
+      "key": "Diag_Ray_FH1_PU_125",
+      "category": "subtitle",
+      "en": "We'll catch him later! Let's get this other guy under control!",
+      "id": "Kita tangkap Slimer nanti! Sekarang kita amankan dulu hantu yang satu ini!"
+    },
+    {
+      "line_no": 356,
+      "key": "Diag_Ray_FH1_PU_126",
+      "category": "subtitle",
+      "en": "Ooh! We lost Slimer!",
+      "id": "Waduh! Kita kehilangan Slimer!"
+    },
+    {
+      "line_no": 357,
+      "key": "Diag_Egon_FH1_PU_004",
+      "category": "subtitle",
+      "en": "Did you get them?",
+      "id": "Apakah kalian berhasil menangkap keduanya?"
+    },
+    {
+      "line_no": 358,
+      "key": "Diag_Ray_FH1_PU_127",
+      "category": "subtitle",
+      "en": "Ah, we're batting .500. Slimer slipped out. Our cadet bagged his first one though! A very nasty customer.",
+      "id": "Yah, berhasil setengahnya. Slimer lolos keluar. Tapi Cadet kita berhasil menangkap hantu pertamanya! Lawan yang cukup ganas pula."
+    },
+    {
+      "line_no": 359,
+      "key": "Diag_Ray_FH1_PU_128",
+      "category": "subtitle",
+      "en": "Oh, and you've got to be very careful about crossing the streams. In a word: don't do it.",
+      "id": "Oh, dan kamu harus sangat berhati-hati agar tidak menyilangkan aliran proton. Singkatnya: jangan lakukan itu."
+    },
+    {
+      "line_no": 360,
+      "key": "Diag_Egon_FH1_PU_005",
+      "category": "subtitle",
+      "en": "Seriously.",
+      "id": "Serius."
+    },
+    {
+      "line_no": 361,
+      "key": "Diag_Egon_FH1_PU_006",
+      "category": "subtitle",
+      "en": "Violently.",
+      "id": "Akibatnya sangat fatal."
+    },
+    {
+      "line_no": 362,
+      "key": "Diag_Ray_FH1_PU_129",
+      "category": "subtitle",
+      "en": "Stings like the dickens, too.",
+      "id": "Dan rasanya juga luar biasa perih."
+    }
+  ]
+}

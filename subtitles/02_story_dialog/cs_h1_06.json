@@ -1,0 +1,294 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\cs_h1_06.txt",
+  "includes": [
+    "#include \"hotel1b_diag.txt\""
+  ],
+  "count": 40,
+  "entries": [
+    {
+      "line_no": 12,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "The Angry Fisherman",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "objShrt_FindFisherman",
+      "category": "objective",
+      "en": "Track down the fisherman ghost.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "objLong_FindFisherman",
+      "category": "objective",
+      "en": "You've been separated from Egon. You'll have to track the fisherman ghost down yourself.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "objLong_3rdFloor1",
+      "category": "objective",
+      "en": "You've got a strong signal detected on your PKE Meter. It must be the fisherman ghost.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "objLong_3rdFloor2",
+      "category": "objective",
+      "en": "Kill the animated sconces.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "objLong_3rdFloor3",
+      "category": "objective",
+      "en": "There's another PKE signal to track. It must be the fisherman ghost.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "objLong_3rdFloor4",
+      "category": "objective",
+      "en": "Find the fisherman ghost in the 3rd floor hallways.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "objShrt_CaptureFisherman",
+      "category": "objective",
+      "en": "Capture the fisherman ghost.",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "objLong_CaptureFisherman",
+      "category": "objective",
+      "en": "You've cornered the fisherman ghost. Time to bring him down.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "objLong_IntroBoss",
+      "category": "objective",
+      "en": "Track the PKE signal in the lounge.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "objLong_FightBoss",
+      "category": "objective",
+      "en": "Defeat the Kitchen Golem.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "PKE_3rd_Sconce_Rollover",
+      "category": "pke_scan",
+      "en": "Wall Sconce",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "PKE_3rd_Sconce_Scan",
+      "category": "pke_scan",
+      "en": "There doesn't seem to be anything out of the ordinary here. Where did that fisherman ghost go?",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "PKE_3rd_Ambush2_Rollover",
+      "category": "pke_scan",
+      "en": "Fisherman's Hiding Place",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "PKE_3rd_Ambush2_Scan",
+      "category": "pke_scan",
+      "en": "The fisherman hid from me here.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "tutorial_trap1",
+      "category": "tutorial",
+      "en": "Press @@DeployTrapButtonName@@ to deploy your trap. Press the button again to automatically retrieve it, or walk up to the trap and press @@InteractButtonName@@.",
+      "id": "",
+      "macros": [
+        "@@DeployTrapButtonName@@",
+        "@@InteractButtonName@@"
+      ]
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Egon_LIB_S_168",
+      "category": "subtitle",
+      "en": "Now that is a fine example of a Level 6 Bi-Dimensional Attractor.",
+      "id": "Nah, itu contoh sempurna dari Penarik Dua Dimensi Level 6."
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Egon_LIB_S_169",
+      "category": "subtitle",
+      "en": "And it rebuilds itself.",
+      "id": "Dan dia menyusun dirinya kembali."
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Ray_LIB_S_170",
+      "category": "subtitle",
+      "en": "It's losing strength! Keep tearing it down!",
+      "id": "Dia mulai kehilangan kekuatan! Terus runtuhkan dia!"
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Ray_LIB_S_171",
+      "category": "subtitle",
+      "en": "Man. How much PK energy must it take to collect and animate an entity like that?",
+      "id": "Ya ampun. Sebanyak apa PK Energy yang dibutuhkan untuk mengumpulkan dan menggerakkan entitas seperti itu?"
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Egon_LIB_S_172",
+      "category": "subtitle",
+      "en": "A lot. A lot of very angry energy.",
+      "id": "Banyak sekali. Energi penuh amarah dalam jumlah sangat besar."
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Egon_LIB_S_174",
+      "category": "subtitle",
+      "en": "Recruit, you okay? Let's keep moving.",
+      "id": "Anak baru, kau baik-baik saja? Ayo terus bergerak."
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Egon_GEN_C_326",
+      "category": "subtitle",
+      "en": "Wrangle it out!",
+      "id": "Wrangle dia keluar!"
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Egon_GEN_C_363",
+      "category": "subtitle",
+      "en": "Wrangle it!",
+      "id": "Wrangle dia!"
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Ray_GEN_E_495",
+      "category": "subtitle",
+      "en": "Wrangle it away.",
+      "id": "Wrangle dia menjauh."
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Ray_GEN_E_509",
+      "category": "subtitle",
+      "en": "Wrangle that.",
+      "id": "Wrangle itu."
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Peter_SPLIT_062",
+      "category": "subtitle",
+      "en": "It's all you!",
+      "id": "Giliranmu sepenuhnya!"
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Peter_SPLIT_065",
+      "category": "subtitle",
+      "en": "Yo, a little help!",
+      "id": "Hei, bantu sedikit!"
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Peter_SPLIT_163",
+      "category": "subtitle",
+      "en": "Yo! New guy!",
+      "id": "Hei! Anak baru!"
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Ray_GEN_E_728",
+      "category": "subtitle",
+      "en": "Help me wrangle this!",
+      "id": "Bantu aku Wrangle ini!"
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Ray_GEN_E_004",
+      "category": "subtitle",
+      "en": "You're hurting it.",
+      "id": "Seranganmu melukainya."
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Ray_GEN_E_542",
+      "category": "subtitle",
+      "en": "Lasso him, cadet!",
+      "id": "Jerat dia, Cadet!"
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Ray_GEN_E_544",
+      "category": "subtitle",
+      "en": "Grab him and slam him.",
+      "id": "Cengkeram dia dan lakukan Slam."
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Ray_GEN_E_541",
+      "category": "subtitle",
+      "en": "Yank it out of there.",
+      "id": "Sentakkan dia keluar dari sana."
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Ray_GEN_E_538",
+      "category": "subtitle",
+      "en": "Blast it!",
+      "id": "Tembak itu!"
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Peter_GEN_C_082_b",
+      "category": "subtitle",
+      "en": "Hey, over here. A little help? Yo, a little, help?",
+      "id": "Hei, di sebelah sini. Bisa bantu sedikit? Hei, minta bantuan sedikit?"
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Egon_HT1_PU_010",
+      "category": "subtitle",
+      "en": "What's the holdup, Peter?",
+      "id": "Apa yang menghambatmu, Peter?"
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Egon_HT1_PU_011",
+      "category": "subtitle",
+      "en": "Wow. There's a lot of PKE activity up here! Something has cranked the paranormal volume way up.",
+      "id": "Wah. Aktivitas PKE di atas sini tinggi sekali! Sesuatu telah memacu tingkat paranormalnya habis-habisan."
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Ray_HT1_PU_052",
+      "category": "subtitle",
+      "en": "Let's split up and move out! We've got to rescue a hotel manager that no one seems to care very much for!",
+      "id": "Ayo berpencar dan bergerak! Kita harus menyelamatkan manajer hotel yang tampaknya tidak terlalu disukai siapa pun!"
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Rescue_GEN_E_001",
+      "category": "subtitle",
+      "en": "Thanks! Man, I didn't think I was ever gonna get out of there!",
+      "id": "Terima kasih! Ya ampun, kukira aku tidak akan pernah bisa keluar dari sana!"
+    }
+  ]
+}

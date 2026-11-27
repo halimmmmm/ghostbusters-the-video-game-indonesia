@@ -1,0 +1,337 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\library1b_diag.txt",
+  "includes": [],
+  "count": 47,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Ray_LIB_S_135",
+      "category": "subtitle",
+      "en": "Ungh...gives you the willies, doesn't it?",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Children_LIB_S_135_b",
+      "category": "subtitle",
+      "en": "Bye!",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Ray_LIB_S_136",
+      "category": "subtitle",
+      "en": "Okay, she's in here with Egon. No noise!",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Egon_LIB_S_137",
+      "category": "subtitle",
+      "en": "Shh...almost...",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Ray_LIB_S_138",
+      "category": "subtitle",
+      "en": "Oh, boy.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Egon_LIB_S_139",
+      "category": "subtitle",
+      "en": "Looks like they're throwing the whole science fiction section at us.",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Egon_LIB_S_140",
+      "category": "subtitle",
+      "en": "Their shields! Use the Capture Stream on their shields!",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Ray_LIB_S_141",
+      "category": "subtitle",
+      "en": "Remember how you were saying print was dead?",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Egon_LIB_S_142",
+      "category": "subtitle",
+      "en": "I wish.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Ray_LIB_S_143",
+      "category": "subtitle",
+      "en": "Now where'd she go?",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Egon_LIB_S_144",
+      "category": "subtitle",
+      "en": "Valences up. She definitely left a trace somewhere...",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Egon_LIB_S_145",
+      "category": "subtitle",
+      "en": "Big spike! Riiiiiight...here!",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Ray_LIB_S_146",
+      "category": "subtitle",
+      "en": "Yeah! Check this out! I feel a breeze...oh, cool! Secret passages! These are great!",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Ray_LIB_S_147",
+      "category": "subtitle",
+      "en": "I didn't even know this area existed.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Egon_LIB_S_148",
+      "category": "subtitle",
+      "en": "Looks like the janitors didn't, either. For the last eighty years, anyway.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Egon_LIB_S_149",
+      "category": "subtitle",
+      "en": "What ARE those? I don't recognize them from Tobin's.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Ray_LIB_S_150",
+      "category": "subtitle",
+      "en": "No, they're in the Revised Etheary Catalog. I think the Gray Lady is constructing them from the books and minor spirits here. She may be more powerful than we thought.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Egon_LIB_S_151",
+      "category": "subtitle",
+      "en": "I'm having serious doubts about the structural integrity of this sub-basement.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Ray_LIB_S_152",
+      "category": "subtitle",
+      "en": "Take a look at this place! I could spend a month taking inventory of these books!",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Ray_LIB_S_153",
+      "category": "subtitle",
+      "en": "Wow. Dig THAT!",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Egon_LIB_S_154",
+      "category": "subtitle",
+      "en": "Ray, I'm not entirely convinced this is the best course of action.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Ray_LIB_S_155",
+      "category": "subtitle",
+      "en": "Wait! You mean this might be a trap?",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Egon_LIB_S_156",
+      "category": "subtitle",
+      "en": "Welcome back, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Ray_LIB_S_157",
+      "category": "subtitle",
+      "en": "They're taking cover! Find a better throwing position!",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Egon_LIB_S_158",
+      "category": "subtitle",
+      "en": "I'm telling you this sub-structure is unstable! The ceiling could come down on top of us!",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Ray_LIB_S_159",
+      "category": "subtitle",
+      "en": "Hey, are you getting clairvoyant? Maybe our lobe-probe experiment is working!",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Egon_LIB_S_160",
+      "category": "subtitle",
+      "en": "No, I saw the support columns buckle.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Ray_LIB_S_161",
+      "category": "subtitle",
+      "en": "Uh-oh! They've got friends!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Ray_LIB_S_162",
+      "category": "subtitle",
+      "en": "Creepy.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Egon_LIB_S_163",
+      "category": "subtitle",
+      "en": "I tried to raise Winston but something's interfering with the signal.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Ray_LIB_S_164",
+      "category": "subtitle",
+      "en": "Maybe there are materials here which could cause interference. Selenium, rare alloys...",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Egon_LIB_S_165",
+      "category": "subtitle",
+      "en": "Sounds like some place familiar.",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Ray_LIB_S_166",
+      "category": "subtitle",
+      "en": "Ungh...kind of damp.",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Egon_LIB_S_167",
+      "category": "subtitle",
+      "en": "Wonderful. Hope you don't have any open cuts. I'm thinking of flesh eating bacteria.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Egon_LIB_S_168",
+      "category": "subtitle",
+      "en": "Now that is a fine example of a Level 6 Bi-Dimensional Attractor.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Egon_LIB_S_169",
+      "category": "subtitle",
+      "en": "And it rebuilds itself.",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Ray_LIB_S_170",
+      "category": "subtitle",
+      "en": "It's losing strength! Keep tearing it down!",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Ray_LIB_S_171",
+      "category": "subtitle",
+      "en": "Man. How much PK energy must it take to collect and animate an entity like that?",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Egon_LIB_S_172",
+      "category": "subtitle",
+      "en": "A lot. A lot of very angry energy.",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Ray_LIB_S_173",
+      "category": "subtitle",
+      "en": "Yeah, and I think this Collector guy is a most likely candidate.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Egon_LIB_S_174",
+      "category": "subtitle",
+      "en": "Recruit, you okay? Let's keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Egon_LIB_S_175",
+      "category": "subtitle",
+      "en": "Interesting mood lighting. Bad mood.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Ray_LIB_S_176",
+      "category": "subtitle",
+      "en": "There she is! Flank her! She's got nowhere to run!",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Ray_LIB_S_177",
+      "category": "subtitle",
+      "en": "Except through the grate.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Egon_LIB_S_178",
+      "category": "subtitle",
+      "en": "I'm not clear on how the flanking was supposed to work.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Ray_LIB_S_179",
+      "category": "subtitle",
+      "en": "Whatcha find there, Youngblood? Good work! Spengler, the kid found the exit.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Egon_LIB_S_180",
+      "category": "subtitle",
+      "en": "So we're going even deeper. Exactly how far down is the ninth circle of Hell?",
+      "id": ""
+    }
+  ]
+}

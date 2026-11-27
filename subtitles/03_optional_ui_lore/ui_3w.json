@@ -1,0 +1,4447 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\ui_3w.txt",
+  "includes": [],
+  "count": 632,
+  "entries": [
+    {
+      "line_no": 10,
+      "key": "CHudScore_Destroyed",
+      "category": "ui_or_other",
+      "en": "Evil Relics",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "CHudScore_Captured",
+      "category": "ui_or_other",
+      "en": "Defeated",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "CHudScore_GhostsRemaining",
+      "category": "ui_or_other",
+      "en": "Ghosts Left",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "CHudScore_Waves",
+      "category": "ui_or_other",
+      "en": "Wave",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "CHudScore_Dunked",
+      "category": "ui_or_other",
+      "en": "Score",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "CHudScore_Target",
+      "category": "ui_or_other",
+      "en": "Disruptor",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "CHudScore_Stolen",
+      "category": "ui_or_other",
+      "en": "Artifacts",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "CHudScore_Assist",
+      "category": "ui_or_other",
+      "en": "Assist! (50%)",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "CHudScore_Combo",
+      "category": "ui_or_other",
+      "en": "Combo x%1!",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "CHudScore_SimpleCombo",
+      "category": "ui_or_other",
+      "en": "Combo!",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "CHudScore_DefaultScore",
+      "category": "ui_or_other",
+      "en": "Cash Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "CHudScore_StayPuftKilled",
+      "category": "ui_or_other",
+      "en": "Boss Bonus!",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "CHudScore_GolemHead",
+      "category": "ui_or_other",
+      "en": "Beheader Bonus!",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "CHudScore_SlamDunk",
+      "category": "ui_or_other",
+      "en": "Slam Dunk!",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "CHudScore_TetherBonus",
+      "category": "ui_or_other",
+      "en": "Tether Bonus! (125%)",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "CHudScore_FreezeBonus",
+      "category": "ui_or_other",
+      "en": "Freeze Assist! (75%)",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "CHudMPScoreboard_Header",
+      "category": "ui_or_other",
+      "en": "Scoreboard",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "CHudMPScoreboard_Currency",
+      "category": "ui_or_other",
+      "en": "$%1",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "CHudTime_TenMinutesLeft",
+      "category": "ui_or_other",
+      "en": "Ten Minutes Remaining",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "CHudTime_FiveMinutesLeft",
+      "category": "ui_or_other",
+      "en": "Five Minutes Remaining",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "CHudTime_OneMinuteLeft",
+      "category": "ui_or_other",
+      "en": "One Minute Remaining",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "CTeammateStatus_GhostbusterDown",
+      "category": "ui_or_other",
+      "en": "Ghostbuster Down!",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "CTeammateStatus_HelpOnItsWay",
+      "category": "ui_or_other",
+      "en": "Help is on the way!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "CTeammateStatus_MissionFailed",
+      "category": "ui_or_other",
+      "en": "Job Failed!",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "CHudMPMostWanted_MostWanted",
+      "category": "ui_or_other",
+      "en": "Most Wanted",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "CHudMPMostWanted_MostWantedInLevel",
+      "category": "ui_or_other",
+      "en": "A Most Wanted Ghost has been detected in the area!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "CHudMPMostWanted_MostWantedAppears",
+      "category": "ui_or_other",
+      "en": "A Most Wanted Ghost has appeared!",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "CHudMPMostWanted_Captured",
+      "category": "ui_or_other",
+      "en": "The Most Wanted Ghost \"%1\" has been defeated!",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "CGameDestruction_IntroTitle",
+      "category": "ui_or_other",
+      "en": "DESTRUCTION",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "CGameDestruction_IntroText_1",
+      "category": "ui_or_other",
+      "en": "Obliterate as many Evil Relics as you can!",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "CGameDestruction_IntroText_2",
+      "category": "ui_or_other",
+      "en": "Destroying an Evil Relic wipes out the ghosts it generated!",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "CGameDestruction_First",
+      "category": "ui_or_other",
+      "en": "Evil Relic destroyed!",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "CGameDestruction_TimeWarning0",
+      "category": "ui_or_other",
+      "en": "5 Minutes left!",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "CGameDestruction_TimeWarning1",
+      "category": "ui_or_other",
+      "en": "1 Minute left!",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "CGameDestruction_TimeWarning2",
+      "category": "ui_or_other",
+      "en": "30 Seconds left!",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "CGameDestruction_Trapped",
+      "category": "ui_or_other",
+      "en": "Ghost Trapped - Destruction",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "CGameDestruction_Success",
+      "category": "ui_or_other",
+      "en": "You destroyed all the Evil Relics!",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "CGameDestruction_TimeUp",
+      "category": "ui_or_other",
+      "en": "Time's up! You destroyed %1 Evil Relic.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "CGameDestruction_TimeUpPlural",
+      "category": "ui_or_other",
+      "en": "Time's up! You destroyed %1 Evil Relics.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "CGameDestruction_TimeUpNone",
+      "category": "ui_or_other",
+      "en": "Time's up! You did not destroy any Evil Relics.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "CGameDestruction_Defeated",
+      "category": "ui_or_other",
+      "en": "You destroyed %1 Evil Relic...",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "CGameDestruction_DefeatedPlural",
+      "category": "ui_or_other",
+      "en": "You destroyed %1 Evil Relics...",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "CGameDestruction_DefeatedNone",
+      "category": "ui_or_other",
+      "en": "You did not destroy any Evil Relics...",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "CGameDestruction_Failure",
+      "category": "ui_or_other",
+      "en": "You did not destroy any Evil Relics...",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "CGameContainment_IntroTitle",
+      "category": "ui_or_other",
+      "en": "CONTAINMENT",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "CGameContainment_IntroText_1",
+      "category": "ui_or_other",
+      "en": "Trap as many ghosts as you can!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "CGameContainment_IntroText_2",
+      "category": "ui_or_other",
+      "en": "Each ghost you trap buys you more time!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "CGameContainment_GhostsRemaining",
+      "category": "ui_or_other",
+      "en": "%1 ghosts remain!",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "CGameContainment_OneGhostRemaining",
+      "category": "ui_or_other",
+      "en": "1 ghost remains!",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "CGameContainment_WaveComplete",
+      "category": "ui_or_other",
+      "en": "Wave Complete!",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "CGameContainment_TimeWarning1",
+      "category": "ui_or_other",
+      "en": "3 Minutes left!",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "CGameContainment_TimeWarning2",
+      "category": "ui_or_other",
+      "en": "1 Minute left!",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "CGameContainment_TimeWarning3",
+      "category": "ui_or_other",
+      "en": "30 Seconds left!",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "CGameContainment_Success",
+      "category": "ui_or_other",
+      "en": "You captured all the ghosts!",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "CGameContainment_TimeUp",
+      "category": "ui_or_other",
+      "en": "Time's up! You captured %1 ghost.",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "CGameContainment_TimeUpPlural",
+      "category": "ui_or_other",
+      "en": "Time's up! You captured %1 ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "CGameContainment_TimeUpNone",
+      "category": "ui_or_other",
+      "en": "Time's up! You did not capture any ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "CGameContainment_Defeated",
+      "category": "ui_or_other",
+      "en": "You captured %1 ghost...",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "CGameContainment_DefeatedPlural",
+      "category": "ui_or_other",
+      "en": "You captured %1 ghosts...",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "CGameContainment_DefeatedNone",
+      "category": "ui_or_other",
+      "en": "You did not capture any ghosts...",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "CGameContainment_Failure",
+      "category": "ui_or_other",
+      "en": "You did not capture any ghosts...",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "CGameContainment_Trapped",
+      "category": "ui_or_other",
+      "en": "Ghost Trapped - Containment",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "CGameSurvival_IntroTitle",
+      "category": "ui_or_other",
+      "en": "SURVIVAL",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "CGameSurvival_IntroText_1",
+      "category": "ui_or_other",
+      "en": "Survive as long as you can!",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "CGameSurvival_NextWaveTimed",
+      "category": "ui_or_other",
+      "en": "A wave of ghosts is headed your way in %1 seconds!",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "CGameSurvival_NextWaveImmediate",
+      "category": "ui_or_other",
+      "en": "A wave of ghosts is headed your way!",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "CGameSurvival_WaveComplete",
+      "category": "ui_or_other",
+      "en": "Wave Complete!",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "CGameSurvival_TimeWarning1",
+      "category": "ui_or_other",
+      "en": "1 Minute left to defeat the current wave!",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "CGameSurvival_TimeWarning2",
+      "category": "ui_or_other",
+      "en": "30 Seconds left to defeat the current wave!",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "CGameSurvival_Success",
+      "category": "ui_or_other",
+      "en": "You survived the ghost onslaught!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "CGameSurvival_TimeUp",
+      "category": "ui_or_other",
+      "en": "Time's up! Where have you been hiding for so long?",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "CGameSurvival_Defeated",
+      "category": "ui_or_other",
+      "en": "You survived %1 wave...",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "CGameSurvival_DefeatedPlural",
+      "category": "ui_or_other",
+      "en": "You survived %1 waves...",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "CGameSurvival_DefeatedNone",
+      "category": "ui_or_other",
+      "en": "You did not survive any waves...",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "CGameSurvival_Failure",
+      "category": "ui_or_other",
+      "en": "You did not survive any waves...",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "CGameSurvival_Trapped",
+      "category": "ui_or_other",
+      "en": "Ghost Trapped - Survival",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "CGameSurvival_SurviveWave",
+      "category": "ui_or_other",
+      "en": "Survive until at least wave %1!",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "CGameSurvival_SuccessWave",
+      "category": "ui_or_other",
+      "en": "Success! You survived until wave %1!",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "CGameSurvival_FailureWave",
+      "category": "ui_or_other",
+      "en": "Failure! You only survived until wave %1...",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "CGameThief_IntroTitle",
+      "category": "ui_or_other",
+      "en": "THIEF",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "CGameThief_IntroText_1",
+      "category": "ui_or_other",
+      "en": "Protect the Artifacts until the timer runs out!",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "CGameThief_IntroText_2",
+      "category": "ui_or_other",
+      "en": "The game ends when all the artifacts are stolen!",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "CGameThief_ObjectTaken",
+      "category": "ui_or_other",
+      "en": "An artifact has been taken! Get it back before it's gone!",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "CGameThief_ObjectStolen",
+      "category": "ui_or_other",
+      "en": "An artifact has been stolen!",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "CGameThief_ObjectLeft_5",
+      "category": "ui_or_other",
+      "en": "5 Artifacts remain!",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "CGameThief_ObjectLeft_3",
+      "category": "ui_or_other",
+      "en": "3 Artifacts remain!",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "CGameThief_ObjectLeft_2",
+      "category": "ui_or_other",
+      "en": "2 Artifacts are left! Be Careful!",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "CGameThief_ObjectLeft_1",
+      "category": "ui_or_other",
+      "en": "Only 1 Artifact is left! Protect it at all costs!",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "CGameThief_TimeWarning1",
+      "category": "ui_or_other",
+      "en": "2 Minutes left!",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "CGameThief_TimeWarning2",
+      "category": "ui_or_other",
+      "en": "1 Minute left!",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "CGameThief_TimeWarning3",
+      "category": "ui_or_other",
+      "en": "30 Seconds left!",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "CGameThief_Success",
+      "category": "ui_or_other",
+      "en": "You saved all the Artifacts!",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "CGameThief_TimeUp",
+      "category": "ui_or_other",
+      "en": "Time's up! You saved %1 Artifact.",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "CGameThief_TimeUpPlural",
+      "category": "ui_or_other",
+      "en": "Time's up! You saved %1 Artifacts.",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "CGameThief_TimeUpAll",
+      "category": "ui_or_other",
+      "en": "Time's up! You saved all the Artifacts.",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "CGameThief_Defeated",
+      "category": "ui_or_other",
+      "en": "You were defeated...",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "CGameThief_Failure",
+      "category": "ui_or_other",
+      "en": "All the Artifacts were stolen...",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "CGameThief_Incoming",
+      "category": "ui_or_other",
+      "en": "Thieves incoming!",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "CGameThief_Trapped",
+      "category": "ui_or_other",
+      "en": "Ghost Trapped - Thief",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "CGameProtect_IntroTitle",
+      "category": "ui_or_other",
+      "en": "PROTECTION",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "CGameProtect_IntroText_1",
+      "category": "ui_or_other",
+      "en": "Stay close to the PKE Disruptor to charge it up!",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "CGameProtect_IntroText_2",
+      "category": "ui_or_other",
+      "en": "If ghosts damage the Disruptor, it will lose some of its charge!",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "CGameProtect_IntroText_3",
+      "category": "ui_or_other",
+      "en": "Fully charge all 3 PKE Disruptors to succeed!",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "CGameProtect_PylonActivating",
+      "category": "ui_or_other",
+      "en": "The PKE Disruptor is being charged!",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "CGameProtect_PylonComplete_1",
+      "category": "ui_or_other",
+      "en": "You have charged 1 PKE Disruptor! 2 more to go!",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "CGameProtect_PylonComplete_2",
+      "category": "ui_or_other",
+      "en": "You have charged 2 PKE Disruptors! Almost there!",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "CGameProtect_TimeWarning1",
+      "category": "ui_or_other",
+      "en": "1 Minute left!",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "CGameProtect_TimeWarning2",
+      "category": "ui_or_other",
+      "en": "30 Seconds left!",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "CGameProtect_Success",
+      "category": "ui_or_other",
+      "en": "You charged all three PKE disruptors!",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "CGameProtect_TimeUp",
+      "category": "ui_or_other",
+      "en": "Time's up! You failed to charge the PKE Disruptors.",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "CGameProtect_Defeated",
+      "category": "ui_or_other",
+      "en": "You charged %1 disruptor but were defeated...",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "CGameProtect_DefeatedPlural",
+      "category": "ui_or_other",
+      "en": "You charged %1 disruptors but were defeated...",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "CGameProtect_DefeatedNone",
+      "category": "ui_or_other",
+      "en": "You did not charge any disruptors...",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "CGameProtect_Failure",
+      "category": "ui_or_other",
+      "en": "The PKE Disruptor was destroyed...",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "CGameProtect_BonusTime",
+      "category": "ui_or_other",
+      "en": "3 minute bonus time awarded!",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "CGameProtect_GenericRaised",
+      "category": "ui_or_other",
+      "en": "Good Work! The PKE Disruptor has been charged!",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "CGameProtect_GenericDamage",
+      "category": "ui_or_other",
+      "en": "The PKE Disruptor has been damaged by ghosts! Protect it!",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "CGameProtect_Trapped",
+      "category": "ui_or_other",
+      "en": "Ghost Trapped - Protection",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "CGameProtect_SuddenDeathWarning",
+      "category": "ui_or_other",
+      "en": "WARNING! Running low on time! Protect the Disruptor at all costs.",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "CGameProtect_SuddenDeathStartHeader",
+      "category": "ui_or_other",
+      "en": "SUDDEN DEATH!",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "CGameProtect_SuddenDeathStartText",
+      "category": "ui_or_other",
+      "en": "If the PKE Disruptor is hit one more time, it will be destroyed.",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "CGameSlimeDunk_IntroTitle",
+      "category": "ui_or_other",
+      "en": "SLIME DUNK",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "CGameSlimeDunk_IntroText_1",
+      "category": "ui_or_other",
+      "en": "Dunk Slimer into the Super Traps as many times as you can!",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "CGameSlimeDunk_IntroText_2",
+      "category": "ui_or_other",
+      "en": "Use Left Trigger to launch Slimer into a portal",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "CGameSlimeDunk_YourDunk",
+      "category": "ui_or_other",
+      "en": "You have dunked Slimer!",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "CGameSlimeDunk_OtherDunk",
+      "category": "ui_or_other",
+      "en": "%1 has dunked Slimer!",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "CGameSlimeDunk_TimeWarning1",
+      "category": "ui_or_other",
+      "en": "3 Minutes left in the round!",
+      "id": ""
+    },
+    {
+      "line_no": 151,
+      "key": "CGameSlimeDunk_TimeWarning2",
+      "category": "ui_or_other",
+      "en": "1 Minute left in the round!",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "CGameSlimeDunk_TimeWarning3",
+      "category": "ui_or_other",
+      "en": "30 Seconds left in the round!",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "CGameSlimeDunk_TimeUp",
+      "category": "ui_or_other",
+      "en": "Time's up! This match is over.",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "CGameSlimeDunk_Failure",
+      "category": "ui_or_other",
+      "en": "All the Ghostbusters have been defeated...",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "CGameSlimeDunk_Trapped",
+      "category": "ui_or_other",
+      "en": "Ghost Trapped - Slime Dunk",
+      "id": ""
+    },
+    {
+      "line_no": 162,
+      "key": "CGhostbuster_WaitingForRevival",
+      "category": "ui_or_other",
+      "en": "KNOCKED OUT! @@newline@@You will be automatically revived in %1 second%2.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 163,
+      "key": "CGhostbuster_YouRevivedOther",
+      "category": "ui_or_other",
+      "en": "You revived %1",
+      "id": ""
+    },
+    {
+      "line_no": 164,
+      "key": "CGhostbuster_OtherRevivedYou",
+      "category": "ui_or_other",
+      "en": "You were revived by %1!",
+      "id": ""
+    },
+    {
+      "line_no": 165,
+      "key": "CGhostbuster_OtherRevivedOther",
+      "category": "ui_or_other",
+      "en": "%1 revived %2",
+      "id": ""
+    },
+    {
+      "line_no": 168,
+      "key": "CGhostbuster_ProtonGun",
+      "category": "ui_or_other",
+      "en": "Proton Stream",
+      "id": ""
+    },
+    {
+      "line_no": 169,
+      "key": "CGhostbuster_SlimeGun",
+      "category": "ui_or_other",
+      "en": "Slime Blower",
+      "id": ""
+    },
+    {
+      "line_no": 170,
+      "key": "CGhostbuster_Shotgun",
+      "category": "ui_or_other",
+      "en": "Stasis Stream",
+      "id": ""
+    },
+    {
+      "line_no": 171,
+      "key": "CGhostbuster_Railgun",
+      "category": "ui_or_other",
+      "en": "Meson Collider",
+      "id": ""
+    },
+    {
+      "line_no": 174,
+      "key": "CGhostbuster_WeaponUpgradeL2",
+      "category": "ui_or_other",
+      "en": "Your %1 has been upgraded to level 2!",
+      "id": ""
+    },
+    {
+      "line_no": 175,
+      "key": "CGhostbuster_WeaponUpgradeL3",
+      "category": "ui_or_other",
+      "en": "Your %1 has been upgraded to level 3!",
+      "id": ""
+    },
+    {
+      "line_no": 182,
+      "key": "CPowerup_NeutronGun",
+      "category": "ui_or_other",
+      "en": "Meson Collider",
+      "id": ""
+    },
+    {
+      "line_no": 183,
+      "key": "CPowerup_StasisGun",
+      "category": "ui_or_other",
+      "en": "Stasis Stream",
+      "id": ""
+    },
+    {
+      "line_no": 184,
+      "key": "CPowerup_SlimeGun",
+      "category": "ui_or_other",
+      "en": "Slime Blower",
+      "id": ""
+    },
+    {
+      "line_no": 185,
+      "key": "CPowerup_PinkSlimeGun",
+      "category": "ui_or_other",
+      "en": "Pink Slime Blower",
+      "id": ""
+    },
+    {
+      "line_no": 188,
+      "key": "CPowerup_ProtonAccelerator",
+      "category": "ui_or_other",
+      "en": "Proton Accelerator",
+      "id": ""
+    },
+    {
+      "line_no": 189,
+      "key": "CPowerup_GhostStunner",
+      "category": "ui_or_other",
+      "en": "Ghost Stunner",
+      "id": ""
+    },
+    {
+      "line_no": 190,
+      "key": "CPowerup_GhostBait",
+      "category": "ui_or_other",
+      "en": "Ghost Bait",
+      "id": ""
+    },
+    {
+      "line_no": 191,
+      "key": "CPowerup_Ghostifier",
+      "category": "ui_or_other",
+      "en": "Ghostifier",
+      "id": ""
+    },
+    {
+      "line_no": 192,
+      "key": "CPowerup_GhostShrinker",
+      "category": "ui_or_other",
+      "en": "Ghost Shrinker",
+      "id": ""
+    },
+    {
+      "line_no": 193,
+      "key": "CPowerup_EtherealShield",
+      "category": "ui_or_other",
+      "en": "Ethereal Shield",
+      "id": ""
+    },
+    {
+      "line_no": 199,
+      "key": "COverlay_SpritGuideUpdated",
+      "category": "ui_or_other",
+      "en": "Spirit Guide Updated",
+      "id": ""
+    },
+    {
+      "line_no": 201,
+      "key": "CPKEMeter_UnknownScan",
+      "category": "ui_or_other",
+      "en": "Unknown Entity",
+      "id": ""
+    },
+    {
+      "line_no": 207,
+      "key": "PlayerAward_TheRealGhostbuster",
+      "category": "ui_or_other",
+      "en": "The Real Ghost Buster",
+      "id": ""
+    },
+    {
+      "line_no": 208,
+      "key": "PlayerAward_AintAfraidOfNoGhost",
+      "category": "ui_or_other",
+      "en": "Ain't Afraid of No Ghost",
+      "id": ""
+    },
+    {
+      "line_no": 209,
+      "key": "PlayerAward_Medic",
+      "category": "ui_or_other",
+      "en": "Medic",
+      "id": ""
+    },
+    {
+      "line_no": 210,
+      "key": "PlayerAward_MostRevived",
+      "category": "ui_or_other",
+      "en": "Most Revived",
+      "id": ""
+    },
+    {
+      "line_no": 211,
+      "key": "PlayerAward_MarathonRunner",
+      "category": "ui_or_other",
+      "en": "Marathon Runner",
+      "id": ""
+    },
+    {
+      "line_no": 212,
+      "key": "PlayerAward_Slowpoke",
+      "category": "ui_or_other",
+      "en": "Slowpoke",
+      "id": ""
+    },
+    {
+      "line_no": 213,
+      "key": "PlayerAward_SlimeMagnet",
+      "category": "ui_or_other",
+      "en": "Slime Magnet",
+      "id": ""
+    },
+    {
+      "line_no": 214,
+      "key": "PlayerAward_RollinInDough",
+      "category": "ui_or_other",
+      "en": "Rollin' In Dough",
+      "id": ""
+    },
+    {
+      "line_no": 215,
+      "key": "PlayerAward_Broke",
+      "category": "ui_or_other",
+      "en": "Broke",
+      "id": ""
+    },
+    {
+      "line_no": 216,
+      "key": "PlayerAward_TechHead",
+      "category": "ui_or_other",
+      "en": "Tech Head",
+      "id": ""
+    },
+    {
+      "line_no": 217,
+      "key": "PlayerAward_Purist",
+      "category": "ui_or_other",
+      "en": "Purist",
+      "id": ""
+    },
+    {
+      "line_no": 218,
+      "key": "PlayerAward_ItchyTriggerFinger",
+      "category": "ui_or_other",
+      "en": "Itchy Trigger Finger",
+      "id": ""
+    },
+    {
+      "line_no": 219,
+      "key": "PlayerAward_NiceShootinTex",
+      "category": "ui_or_other",
+      "en": "Nice Shootin' Tex",
+      "id": ""
+    },
+    {
+      "line_no": 220,
+      "key": "PlayerAward_LightShow",
+      "category": "ui_or_other",
+      "en": "Light Show",
+      "id": ""
+    },
+    {
+      "line_no": 221,
+      "key": "PlayerAward_DeadAim",
+      "category": "ui_or_other",
+      "en": "Dead Aim",
+      "id": ""
+    },
+    {
+      "line_no": 222,
+      "key": "PlayerAward_DarkestMatter",
+      "category": "ui_or_other",
+      "en": "Darkest Matter",
+      "id": ""
+    },
+    {
+      "line_no": 223,
+      "key": "PlayerAward_Ghosticle",
+      "category": "ui_or_other",
+      "en": "Ghosticle",
+      "id": ""
+    },
+    {
+      "line_no": 224,
+      "key": "PlayerAward_Slimer",
+      "category": "ui_or_other",
+      "en": "Slimer",
+      "id": ""
+    },
+    {
+      "line_no": 225,
+      "key": "PlayerAward_Befriender",
+      "category": "ui_or_other",
+      "en": "Befriender",
+      "id": ""
+    },
+    {
+      "line_no": 226,
+      "key": "PlayerAward_DuckinandDodgin",
+      "category": "ui_or_other",
+      "en": "Duckin' and Dodgin'",
+      "id": ""
+    },
+    {
+      "line_no": 227,
+      "key": "PlayerAward_Slammer",
+      "category": "ui_or_other",
+      "en": "Slammer",
+      "id": ""
+    },
+    {
+      "line_no": 228,
+      "key": "PlayerAward_LongTimeWrangler",
+      "category": "ui_or_other",
+      "en": "Long Time Wrangler",
+      "id": ""
+    },
+    {
+      "line_no": 229,
+      "key": "PlayerAward_DemolitionsMan",
+      "category": "ui_or_other",
+      "en": "Demolitions Man",
+      "id": ""
+    },
+    {
+      "line_no": 230,
+      "key": "PlayerAward_KeepingAnEyeOut",
+      "category": "ui_or_other",
+      "en": "Keeping An Eye Out",
+      "id": ""
+    },
+    {
+      "line_no": 231,
+      "key": "PlayerAward_MyGhostsMyTrap",
+      "category": "ui_or_other",
+      "en": "My Ghosts, My Trap!",
+      "id": ""
+    },
+    {
+      "line_no": 232,
+      "key": "PlayerAward_WeCameWeSaw",
+      "category": "ui_or_other",
+      "en": "We Came, We Saw...",
+      "id": ""
+    },
+    {
+      "line_no": 233,
+      "key": "PlayerAward_DestructionMaster",
+      "category": "ui_or_other",
+      "en": "Destruction Master",
+      "id": ""
+    },
+    {
+      "line_no": 234,
+      "key": "PlayerAward_SmashySmashy",
+      "category": "ui_or_other",
+      "en": "Smashy Smashy",
+      "id": ""
+    },
+    {
+      "line_no": 235,
+      "key": "PlayerAward_BlinkOut",
+      "category": "ui_or_other",
+      "en": "Blink Out",
+      "id": ""
+    },
+    {
+      "line_no": 236,
+      "key": "PlayerAward_Rampager",
+      "category": "ui_or_other",
+      "en": "Rampager",
+      "id": ""
+    },
+    {
+      "line_no": 237,
+      "key": "PlayerAward_SoulSurvivor",
+      "category": "ui_or_other",
+      "en": "Soul Survivor",
+      "id": ""
+    },
+    {
+      "line_no": 238,
+      "key": "PlayerAward_TeamSavior",
+      "category": "ui_or_other",
+      "en": "Team Savior",
+      "id": ""
+    },
+    {
+      "line_no": 239,
+      "key": "PlayerAward_FirstDeath",
+      "category": "ui_or_other",
+      "en": "First Death",
+      "id": ""
+    },
+    {
+      "line_no": 240,
+      "key": "PlayerAward_Commando",
+      "category": "ui_or_other",
+      "en": "Commando",
+      "id": ""
+    },
+    {
+      "line_no": 241,
+      "key": "PlayerAward_MVP",
+      "category": "ui_or_other",
+      "en": "MVP",
+      "id": ""
+    },
+    {
+      "line_no": 242,
+      "key": "PlayerAward_SlimerWrangler",
+      "category": "ui_or_other",
+      "en": "Slimer Wrangler",
+      "id": ""
+    },
+    {
+      "line_no": 243,
+      "key": "PlayerAward_SlimerDodger",
+      "category": "ui_or_other",
+      "en": "Slimer Dodger",
+      "id": ""
+    },
+    {
+      "line_no": 244,
+      "key": "PlayerAward_GloopDreams",
+      "category": "ui_or_other",
+      "en": "Gloop Dreams",
+      "id": ""
+    },
+    {
+      "line_no": 245,
+      "key": "PlayerAward_BestRescuer",
+      "category": "ui_or_other",
+      "en": "Best Rescuer",
+      "id": ""
+    },
+    {
+      "line_no": 246,
+      "key": "PlayerAward_FirstRescuer",
+      "category": "ui_or_other",
+      "en": "First Rescuer",
+      "id": ""
+    },
+    {
+      "line_no": 247,
+      "key": "PlayerAward_RedHanded",
+      "category": "ui_or_other",
+      "en": "Red Handed",
+      "id": ""
+    },
+    {
+      "line_no": 248,
+      "key": "PlayerAward_TrueProtector",
+      "category": "ui_or_other",
+      "en": "True Protector",
+      "id": ""
+    },
+    {
+      "line_no": 249,
+      "key": "PlayerAward_ComebackKid",
+      "category": "ui_or_other",
+      "en": "Comeback Kid",
+      "id": ""
+    },
+    {
+      "line_no": 250,
+      "key": "PlayerAward_Vendetta",
+      "category": "ui_or_other",
+      "en": "Vendetta",
+      "id": ""
+    },
+    {
+      "line_no": 252,
+      "key": "PlayerAwardDesc_TheRealGhostbuster",
+      "category": "ui_or_other",
+      "en": "Most ghosts trapped or destroyed",
+      "id": ""
+    },
+    {
+      "line_no": 253,
+      "key": "PlayerAwardDesc_AintAfraidOfNoGhost",
+      "category": "ui_or_other",
+      "en": "Least amount of knockouts",
+      "id": ""
+    },
+    {
+      "line_no": 254,
+      "key": "PlayerAwardDesc_Medic",
+      "category": "ui_or_other",
+      "en": "Most revivals of teammates",
+      "id": ""
+    },
+    {
+      "line_no": 255,
+      "key": "PlayerAwardDesc_MostRevived",
+      "category": "ui_or_other",
+      "en": "Most times revived by a teammate",
+      "id": ""
+    },
+    {
+      "line_no": 256,
+      "key": "PlayerAwardDesc_MarathonRunner",
+      "category": "ui_or_other",
+      "en": "Longest total distance traveled in the match",
+      "id": ""
+    },
+    {
+      "line_no": 257,
+      "key": "PlayerAwardDesc_Slowpoke",
+      "category": "ui_or_other",
+      "en": "Shortest total distance traveled in the match",
+      "id": ""
+    },
+    {
+      "line_no": 258,
+      "key": "PlayerAwardDesc_SlimeMagnet",
+      "category": "ui_or_other",
+      "en": "Most times slimed",
+      "id": ""
+    },
+    {
+      "line_no": 259,
+      "key": "PlayerAwardDesc_RollinInDough",
+      "category": "ui_or_other",
+      "en": "Most cash earned in the match",
+      "id": ""
+    },
+    {
+      "line_no": 260,
+      "key": "PlayerAwardDesc_Broke",
+      "category": "ui_or_other",
+      "en": "Least cash earned in the match",
+      "id": ""
+    },
+    {
+      "line_no": 261,
+      "key": "PlayerAwardDesc_TechHead",
+      "category": "ui_or_other",
+      "en": "Most power-ups collected in the match",
+      "id": ""
+    },
+    {
+      "line_no": 262,
+      "key": "PlayerAwardDesc_Purist",
+      "category": "ui_or_other",
+      "en": "Fewest power-ups collected in the match",
+      "id": ""
+    },
+    {
+      "line_no": 263,
+      "key": "PlayerAwardDesc_ItchyTriggerFinger",
+      "category": "ui_or_other",
+      "en": "First Person to shoot in the round",
+      "id": ""
+    },
+    {
+      "line_no": 264,
+      "key": "PlayerAwardDesc_NiceShootinTex",
+      "category": "ui_or_other",
+      "en": "Highest accuracy with the Proton beam (including the Boson Dart)",
+      "id": ""
+    },
+    {
+      "line_no": 265,
+      "key": "PlayerAwardDesc_LightShow",
+      "category": "ui_or_other",
+      "en": "Lowest accuracy with the Proton beam (including the Boson Dart)",
+      "id": ""
+    },
+    {
+      "line_no": 266,
+      "key": "PlayerAwardDesc_DeadAim",
+      "category": "ui_or_other",
+      "en": "Most ghosts hit with the Meson Collider (including alternate fire)",
+      "id": ""
+    },
+    {
+      "line_no": 267,
+      "key": "PlayerAwardDesc_DarkestMatter",
+      "category": "ui_or_other",
+      "en": "Most ghosts hit with the Shock Blast (including the Stasis beam)",
+      "id": ""
+    },
+    {
+      "line_no": 268,
+      "key": "PlayerAwardDesc_Ghosticle",
+      "category": "ui_or_other",
+      "en": "Most ghosts frozen with the Stasis Beam",
+      "id": ""
+    },
+    {
+      "line_no": 269,
+      "key": "PlayerAwardDesc_Slimer",
+      "category": "ui_or_other",
+      "en": "Most shots with the Slime Blower (including the Slime Tether)",
+      "id": ""
+    },
+    {
+      "line_no": 270,
+      "key": "PlayerAwardDesc_Befriender",
+      "category": "ui_or_other",
+      "en": "Most ghosts turned into good guys with Pink Slime",
+      "id": ""
+    },
+    {
+      "line_no": 271,
+      "key": "PlayerAwardDesc_DuckinandDodgin",
+      "category": "ui_or_other",
+      "en": "Most dodges and jumps",
+      "id": ""
+    },
+    {
+      "line_no": 272,
+      "key": "PlayerAwardDesc_Slammer",
+      "category": "ui_or_other",
+      "en": "Most wrangled ghost slams",
+      "id": ""
+    },
+    {
+      "line_no": 273,
+      "key": "PlayerAwardDesc_LongTimeWrangler",
+      "category": "ui_or_other",
+      "en": "Longest ghost wrangle",
+      "id": ""
+    },
+    {
+      "line_no": 274,
+      "key": "PlayerAwardDesc_DemolitionsMan",
+      "category": "ui_or_other",
+      "en": "Most ghosts damaged in a single explosion",
+      "id": ""
+    },
+    {
+      "line_no": 275,
+      "key": "PlayerAwardDesc_KeepingAnEyeOut",
+      "category": "ui_or_other",
+      "en": "Longest period of time in PKE goggle view",
+      "id": ""
+    },
+    {
+      "line_no": 276,
+      "key": "PlayerAwardDesc_MyGhostsMyTrap",
+      "category": "ui_or_other",
+      "en": "Most ghosts trapped in your own trap",
+      "id": ""
+    },
+    {
+      "line_no": 277,
+      "key": "PlayerAwardDesc_WeCameWeSaw",
+      "category": "ui_or_other",
+      "en": "First person to trap 10 ghosts",
+      "id": ""
+    },
+    {
+      "line_no": 278,
+      "key": "PlayerAwardDesc_DestructionMaster",
+      "category": "ui_or_other",
+      "en": "Most Evil Relics destroyed",
+      "id": ""
+    },
+    {
+      "line_no": 279,
+      "key": "PlayerAwardDesc_SmashySmashy",
+      "category": "ui_or_other",
+      "en": "First player to destroy 10 Evil Relics",
+      "id": ""
+    },
+    {
+      "line_no": 280,
+      "key": "PlayerAwardDesc_BlinkOut",
+      "category": "ui_or_other",
+      "en": "Most ghosts eliminated by destroying Evil Relics",
+      "id": ""
+    },
+    {
+      "line_no": 281,
+      "key": "PlayerAwardDesc_Rampager",
+      "category": "ui_or_other",
+      "en": "Shortest period of time between destroying two Evil Relics",
+      "id": ""
+    },
+    {
+      "line_no": 282,
+      "key": "PlayerAwardDesc_SoulSurvivor",
+      "category": "ui_or_other",
+      "en": "Longest run without getting knocked out",
+      "id": ""
+    },
+    {
+      "line_no": 283,
+      "key": "PlayerAwardDesc_TeamSavior",
+      "category": "ui_or_other",
+      "en": "Revived each teammate at least once",
+      "id": ""
+    },
+    {
+      "line_no": 284,
+      "key": "PlayerAwardDesc_FirstDeath",
+      "category": "ui_or_other",
+      "en": "First knockout of the round",
+      "id": ""
+    },
+    {
+      "line_no": 285,
+      "key": "PlayerAwardDesc_Commando",
+      "category": "ui_or_other",
+      "en": "Highest ghost defeat to player knockout ratio",
+      "id": ""
+    },
+    {
+      "line_no": 286,
+      "key": "PlayerAwardDesc_MVP",
+      "category": "ui_or_other",
+      "en": "Most points in Slime Dunk",
+      "id": ""
+    },
+    {
+      "line_no": 287,
+      "key": "PlayerAwardDesc_SlimerWrangler",
+      "category": "ui_or_other",
+      "en": "Longest amount of time wrangling Slimer",
+      "id": ""
+    },
+    {
+      "line_no": 288,
+      "key": "PlayerAwardDesc_SlimerDodger",
+      "category": "ui_or_other",
+      "en": "Least number of times knocked down by Slimer",
+      "id": ""
+    },
+    {
+      "line_no": 289,
+      "key": "PlayerAwardDesc_GloopDreams",
+      "category": "ui_or_other",
+      "en": "First person to perform 5 Slime Dunks in the match",
+      "id": ""
+    },
+    {
+      "line_no": 290,
+      "key": "PlayerAwardDesc_BestRescuer",
+      "category": "ui_or_other",
+      "en": "Most Artifacts returned to the safe zone",
+      "id": ""
+    },
+    {
+      "line_no": 291,
+      "key": "PlayerAwardDesc_FirstRescuer",
+      "category": "ui_or_other",
+      "en": "First player to destroy an Artifact thief",
+      "id": ""
+    },
+    {
+      "line_no": 292,
+      "key": "PlayerAwardDesc_RedHanded",
+      "category": "ui_or_other",
+      "en": "The player who destroys the most Artifact thieves",
+      "id": ""
+    },
+    {
+      "line_no": 293,
+      "key": "PlayerAwardDesc_TrueProtector",
+      "category": "ui_or_other",
+      "en": "Trap 3 ghosts in a row while the active PKE Disruptor remains undamaged",
+      "id": ""
+    },
+    {
+      "line_no": 294,
+      "key": "PlayerAwardDesc_ComebackKid",
+      "category": "ui_or_other",
+      "en": "Trap 3 ghosts in \"Sudden Death\"",
+      "id": ""
+    },
+    {
+      "line_no": 295,
+      "key": "PlayerAwardDesc_Vendetta",
+      "category": "ui_or_other",
+      "en": "Be the first to destroy or capture a ghost after it has damaged a PKE Disruptor",
+      "id": ""
+    },
+    {
+      "line_no": 301,
+      "key": "PlayerRank_InternGhostbuster",
+      "category": "ui_or_other",
+      "en": "Intern Ghostbuster",
+      "id": ""
+    },
+    {
+      "line_no": 302,
+      "key": "PlayerRank_Rookie",
+      "category": "ui_or_other",
+      "en": "Rookie",
+      "id": ""
+    },
+    {
+      "line_no": 303,
+      "key": "PlayerRank_Greenhorn",
+      "category": "ui_or_other",
+      "en": "Greenhorn",
+      "id": ""
+    },
+    {
+      "line_no": 304,
+      "key": "PlayerRank_SupernaturalInvestigator",
+      "category": "ui_or_other",
+      "en": "Supernatural Investigator",
+      "id": ""
+    },
+    {
+      "line_no": 305,
+      "key": "PlayerRank_NoviceGhostbuster",
+      "category": "ui_or_other",
+      "en": "Novice Ghostbuster",
+      "id": ""
+    },
+    {
+      "line_no": 306,
+      "key": "PlayerRank_ParanormalExaminer",
+      "category": "ui_or_other",
+      "en": "Paranormal Examiner",
+      "id": ""
+    },
+    {
+      "line_no": 307,
+      "key": "PlayerRank_SlimeCollector",
+      "category": "ui_or_other",
+      "en": "Slime Collector",
+      "id": ""
+    },
+    {
+      "line_no": 308,
+      "key": "PlayerRank_SpookSpotter",
+      "category": "ui_or_other",
+      "en": "Spook Spotter",
+      "id": ""
+    },
+    {
+      "line_no": 309,
+      "key": "PlayerRank_SpiritTrapper",
+      "category": "ui_or_other",
+      "en": "Spirit Trapper",
+      "id": ""
+    },
+    {
+      "line_no": 310,
+      "key": "PlayerRank_Ghostbuster",
+      "category": "ui_or_other",
+      "en": "Ghostbuster",
+      "id": ""
+    },
+    {
+      "line_no": 311,
+      "key": "PlayerRank_ProtonSlinger",
+      "category": "ui_or_other",
+      "en": "Proton Slinger",
+      "id": ""
+    },
+    {
+      "line_no": 312,
+      "key": "PlayerRank_SlimerSnagger",
+      "category": "ui_or_other",
+      "en": "Slimer Snagger",
+      "id": ""
+    },
+    {
+      "line_no": 313,
+      "key": "PlayerRank_PhantomBlaster",
+      "category": "ui_or_other",
+      "en": "Phantom Blaster",
+      "id": ""
+    },
+    {
+      "line_no": 314,
+      "key": "PlayerRank_EctoExterminator",
+      "category": "ui_or_other",
+      "en": "Ecto Exterminator",
+      "id": ""
+    },
+    {
+      "line_no": 315,
+      "key": "PlayerRank_EliteGhostbuster",
+      "category": "ui_or_other",
+      "en": "Elite Ghostbuster",
+      "id": ""
+    },
+    {
+      "line_no": 316,
+      "key": "PlayerRank_WraithWrangler",
+      "category": "ui_or_other",
+      "en": "Wraith Wrangler",
+      "id": ""
+    },
+    {
+      "line_no": 317,
+      "key": "PlayerRank_SoulHunter",
+      "category": "ui_or_other",
+      "en": "Soul Hunter",
+      "id": ""
+    },
+    {
+      "line_no": 318,
+      "key": "PlayerRank_SpecterSlayer",
+      "category": "ui_or_other",
+      "en": "Specter Slayer",
+      "id": ""
+    },
+    {
+      "line_no": 319,
+      "key": "PlayerRank_DefenderofNewYork",
+      "category": "ui_or_other",
+      "en": "Defender of New York",
+      "id": ""
+    },
+    {
+      "line_no": 320,
+      "key": "PlayerRank_GhostbusteroftheYear",
+      "category": "ui_or_other",
+      "en": "Ghostbuster of the Year",
+      "id": ""
+    },
+    {
+      "line_no": 326,
+      "key": "CAchievementNames_LoansPaidOff",
+      "category": "ui_or_other",
+      "en": "Loans Paid Off",
+      "id": ""
+    },
+    {
+      "line_no": 327,
+      "key": "CAchievementNames_OnThePayroll",
+      "category": "ui_or_other",
+      "en": "On the Payroll",
+      "id": ""
+    },
+    {
+      "line_no": 328,
+      "key": "CAchievementNames_EgonsGuineaPig",
+      "category": "ui_or_other",
+      "en": "Egon's Guinea Pig",
+      "id": ""
+    },
+    {
+      "line_no": 329,
+      "key": "CAchievementNames_Payday",
+      "category": "ui_or_other",
+      "en": "Payday!",
+      "id": ""
+    },
+    {
+      "line_no": 330,
+      "key": "CAchievementNames_ItsALiving",
+      "category": "ui_or_other",
+      "en": "It's a Living",
+      "id": ""
+    },
+    {
+      "line_no": 331,
+      "key": "CAchievementNames_Wanted",
+      "category": "ui_or_other",
+      "en": "Wanted!",
+      "id": ""
+    },
+    {
+      "line_no": 332,
+      "key": "CAchievementNames_EmployeeOfTheMonth",
+      "category": "ui_or_other",
+      "en": "Employee of the Month",
+      "id": ""
+    },
+    {
+      "line_no": 333,
+      "key": "CAchievementNames_NoJobTooBig",
+      "category": "ui_or_other",
+      "en": "No Job Too Big",
+      "id": ""
+    },
+    {
+      "line_no": 334,
+      "key": "CAchievementNames_GozersMostWanted",
+      "category": "ui_or_other",
+      "en": "Gozer's Most Wanted",
+      "id": ""
+    },
+    {
+      "line_no": 335,
+      "key": "CAchievementNames_Overachiever",
+      "category": "ui_or_other",
+      "en": "Overachiever",
+      "id": ""
+    },
+    {
+      "line_no": 337,
+      "key": "CAchievementDesc_LoansPaidOff",
+      "category": "ui_or_other",
+      "en": "Earn over $%1 in your Ghostbusting career",
+      "id": ""
+    },
+    {
+      "line_no": 338,
+      "key": "CAchievementDesc_OnThePayroll",
+      "category": "ui_or_other",
+      "en": "Successfully complete one campaign",
+      "id": ""
+    },
+    {
+      "line_no": 339,
+      "key": "CAchievementDesc_EgonsGuineaPig",
+      "category": "ui_or_other",
+      "en": "Use one of every Pickup (both Power-ups and Equipment)",
+      "id": ""
+    },
+    {
+      "line_no": 340,
+      "key": "CAchievementDesc_Payday",
+      "category": "ui_or_other",
+      "en": "Be the overall top earner in each campaign setting",
+      "id": ""
+    },
+    {
+      "line_no": 341,
+      "key": "CAchievementDesc_ItsALiving",
+      "category": "ui_or_other",
+      "en": "Defeat over %1 ghosts in your Ghostbusting career",
+      "id": ""
+    },
+    {
+      "line_no": 342,
+      "key": "CAchievementDesc_Wanted",
+      "category": "ui_or_other",
+      "en": "Defeat one Most Wanted ghost",
+      "id": ""
+    },
+    {
+      "line_no": 343,
+      "key": "CAchievementDesc_EmployeeOfTheMonth",
+      "category": "ui_or_other",
+      "en": "Be the top earner in each job type",
+      "id": ""
+    },
+    {
+      "line_no": 344,
+      "key": "CAchievementDesc_NoJobTooBig",
+      "category": "ui_or_other",
+      "en": "Defeat all Most Wanted ghosts",
+      "id": ""
+    },
+    {
+      "line_no": 345,
+      "key": "CAchievementDesc_GozersMostWanted",
+      "category": "ui_or_other",
+      "en": "Successfully complete each multiplayer job in every location",
+      "id": ""
+    },
+    {
+      "line_no": 346,
+      "key": "CAchievementDesc_Overachiever",
+      "category": "ui_or_other",
+      "en": "Get over %1 Cash, earn over %2 Awards, and complete %3 Jobs Successfully",
+      "id": ""
+    },
+    {
+      "line_no": 352,
+      "key": "CMostWantedNames_BookOfPain",
+      "category": "ui_or_other",
+      "en": "Book of Pain",
+      "id": ""
+    },
+    {
+      "line_no": 353,
+      "key": "CMostWantedNames_CaptainOfTheGuard",
+      "category": "ui_or_other",
+      "en": "Captain of the Guard",
+      "id": ""
+    },
+    {
+      "line_no": 354,
+      "key": "CMostWantedNames_OlgaTheTerrible",
+      "category": "ui_or_other",
+      "en": "Olga the Terrible",
+      "id": ""
+    },
+    {
+      "line_no": 355,
+      "key": "CMostWantedNames_BookBrute",
+      "category": "ui_or_other",
+      "en": "Book Brute",
+      "id": ""
+    },
+    {
+      "line_no": 356,
+      "key": "CMostWantedNames_Dredge",
+      "category": "ui_or_other",
+      "en": "Dredge",
+      "id": ""
+    },
+    {
+      "line_no": 357,
+      "key": "CMostWantedNames_SmellyNed",
+      "category": "ui_or_other",
+      "en": "Smelly Ned",
+      "id": ""
+    },
+    {
+      "line_no": 358,
+      "key": "CMostWantedNames_DolnanskyTheForeman",
+      "category": "ui_or_other",
+      "en": "Dolansky the Foreman",
+      "id": ""
+    },
+    {
+      "line_no": 359,
+      "key": "CMostWantedNames_Grimgreave",
+      "category": "ui_or_other",
+      "en": "Grimgreave",
+      "id": ""
+    },
+    {
+      "line_no": 360,
+      "key": "CMostWantedNames_Binky",
+      "category": "ui_or_other",
+      "en": "Binky",
+      "id": ""
+    },
+    {
+      "line_no": 361,
+      "key": "CMostWantedNames_Grundel",
+      "category": "ui_or_other",
+      "en": "Grundel",
+      "id": ""
+    },
+    {
+      "line_no": 362,
+      "key": "CMostWantedNames_SharpshooterBailey",
+      "category": "ui_or_other",
+      "en": "Sharpshooter Bailey",
+      "id": ""
+    },
+    {
+      "line_no": 363,
+      "key": "CMostWantedNames_TheMaestro",
+      "category": "ui_or_other",
+      "en": "Maestro",
+      "id": ""
+    },
+    {
+      "line_no": 364,
+      "key": "CMostWantedNames_GrandPappySargassi",
+      "category": "ui_or_other",
+      "en": "Grand Pappy Sargassi",
+      "id": ""
+    },
+    {
+      "line_no": 365,
+      "key": "CMostWantedNames_MadMadMinimo",
+      "category": "ui_or_other",
+      "en": "Mad Mad Minimo",
+      "id": ""
+    },
+    {
+      "line_no": 366,
+      "key": "CMostWantedNames_Darkest",
+      "category": "ui_or_other",
+      "en": "Darkest",
+      "id": ""
+    },
+    {
+      "line_no": 367,
+      "key": "CMostWantedNames_TheClawedMenace",
+      "category": "ui_or_other",
+      "en": "The Clawed Menace",
+      "id": ""
+    },
+    {
+      "line_no": 368,
+      "key": "CMostWantedNames_TheUprising",
+      "category": "ui_or_other",
+      "en": "The Uprising",
+      "id": ""
+    },
+    {
+      "line_no": 369,
+      "key": "CMostWantedNames_RottenSlimer",
+      "category": "ui_or_other",
+      "en": "Rotten Slimer",
+      "id": ""
+    },
+    {
+      "line_no": 370,
+      "key": "CMostWantedNames_WeeSlimer",
+      "category": "ui_or_other",
+      "en": "Wee Slimer",
+      "id": ""
+    },
+    {
+      "line_no": 371,
+      "key": "CMostWantedNames_PolarSlimer",
+      "category": "ui_or_other",
+      "en": "Polar Slimer",
+      "id": ""
+    },
+    {
+      "line_no": 372,
+      "key": "CMostWantedNames_GluttonSlimer",
+      "category": "ui_or_other",
+      "en": "Glutton Slimer",
+      "id": ""
+    },
+    {
+      "line_no": 374,
+      "key": "CMostWantedPkeScan_BookOfPain",
+      "category": "ui_or_other",
+      "en": "Class III Inhabiting Swarmer",
+      "id": ""
+    },
+    {
+      "line_no": 375,
+      "key": "CMostWantedPkeScan_CaptainOfTheGuard",
+      "category": "ui_or_other",
+      "en": "Class VII Armored Composite",
+      "id": ""
+    },
+    {
+      "line_no": 376,
+      "key": "CMostWantedPkeScan_OlgaTheTerrible",
+      "category": "ui_or_other",
+      "en": "Class VI Full-Roaming Phantom",
+      "id": ""
+    },
+    {
+      "line_no": 377,
+      "key": "CMostWantedPkeScan_BookBrute",
+      "category": "ui_or_other",
+      "en": "Class VII Bi-Dimensional Attractor",
+      "id": ""
+    },
+    {
+      "line_no": 378,
+      "key": "CMostWantedPkeScan_Dredge",
+      "category": "ui_or_other",
+      "en": "Class VII Black Slime Shambler",
+      "id": ""
+    },
+    {
+      "line_no": 379,
+      "key": "CMostWantedPkeScan_SmellyNed",
+      "category": "ui_or_other",
+      "en": "Class V Full-Torsoed Floater",
+      "id": ""
+    },
+    {
+      "line_no": 380,
+      "key": "CMostWantedPkeScan_DolnanskyTheForeman",
+      "category": "ui_or_other",
+      "en": "Class V Full-Torsoed Animating Specter",
+      "id": ""
+    },
+    {
+      "line_no": 381,
+      "key": "CMostWantedPkeScan_Grimgreave",
+      "category": "ui_or_other",
+      "en": "Class VII Kinetic Animator",
+      "id": ""
+    },
+    {
+      "line_no": 382,
+      "key": "CMostWantedPkeScan_Binky",
+      "category": "ui_or_other",
+      "en": "Class VIII Lesser Kinetic Animator",
+      "id": ""
+    },
+    {
+      "line_no": 383,
+      "key": "CMostWantedPkeScan_Grundel",
+      "category": "ui_or_other",
+      "en": "Class VI Full-Roaming Telekinetic Animator",
+      "id": ""
+    },
+    {
+      "line_no": 384,
+      "key": "CMostWantedPkeScan_SharpshooterBailey",
+      "category": "ui_or_other",
+      "en": "Class VI Full-Torsoed Floater",
+      "id": ""
+    },
+    {
+      "line_no": 385,
+      "key": "CMostWantedPkeScan_TheMaestro",
+      "category": "ui_or_other",
+      "en": "Class V Full-Torsoed Animating Specter",
+      "id": ""
+    },
+    {
+      "line_no": 386,
+      "key": "CMostWantedPkeScan_GrandPappySargassi",
+      "category": "ui_or_other",
+      "en": "Class VII Full-Roaming Phantom",
+      "id": ""
+    },
+    {
+      "line_no": 387,
+      "key": "CMostWantedPkeScan_MadMadMinimo",
+      "category": "ui_or_other",
+      "en": "Class V Elevated Remnant",
+      "id": ""
+    },
+    {
+      "line_no": 388,
+      "key": "CMostWantedPkeScan_Darkest",
+      "category": "ui_or_other",
+      "en": "Class VII Black Slime Floater",
+      "id": ""
+    },
+    {
+      "line_no": 389,
+      "key": "CMostWantedPkeScan_TheClawedMenace",
+      "category": "ui_or_other",
+      "en": "Class IX Vermin Dominant",
+      "id": ""
+    },
+    {
+      "line_no": 390,
+      "key": "CMostWantedPkeScan_TheUprising",
+      "category": "ui_or_other",
+      "en": "Class VIII Reanimator",
+      "id": ""
+    },
+    {
+      "line_no": 391,
+      "key": "CMostWantedPkeScan_RottenSlimer",
+      "category": "ui_or_other",
+      "en": "Class VI Full-Roaming Vapor",
+      "id": ""
+    },
+    {
+      "line_no": 392,
+      "key": "CMostWantedPkeScan_WeeSlimer",
+      "category": "ui_or_other",
+      "en": "Class IV Full-Roaming Vapor",
+      "id": ""
+    },
+    {
+      "line_no": 393,
+      "key": "CMostWantedPkeScan_PolarSlimer",
+      "category": "ui_or_other",
+      "en": "Class VI Full-Roaming Vapor",
+      "id": ""
+    },
+    {
+      "line_no": 394,
+      "key": "CMostWantedPkeScan_GluttonSlimer",
+      "category": "ui_or_other",
+      "en": "Class VIII Full-Roaming Vapor",
+      "id": ""
+    },
+    {
+      "line_no": 396,
+      "key": "CMostWantedDesc_BookOfPain",
+      "category": "ui_or_other",
+      "en": "Visit the library to be schooled by the Book of Pain!",
+      "id": ""
+    },
+    {
+      "line_no": 397,
+      "key": "CMostWantedDesc_CaptainOfTheGuard",
+      "category": "ui_or_other",
+      "en": "Destroy enough Paper ghouls and the Captain of the Guard will track you down! (requires: Book of Pain)",
+      "id": ""
+    },
+    {
+      "line_no": 398,
+      "key": "CMostWantedDesc_OlgaTheTerrible",
+      "category": "ui_or_other",
+      "en": "Complete Library jobs to hear the sweet vibrations of Olga the Terrible. (requires: Captain of the Guard)",
+      "id": ""
+    },
+    {
+      "line_no": 399,
+      "key": "CMostWantedDesc_BookBrute",
+      "category": "ui_or_other",
+      "en": "deprecated!",
+      "id": ""
+    },
+    {
+      "line_no": 400,
+      "key": "CMostWantedDesc_Dredge",
+      "category": "ui_or_other",
+      "en": "To encounter this hulking beast, keep playing Destruction jobs in the library! (requires: Olga the Terrible)",
+      "id": ""
+    },
+    {
+      "line_no": 401,
+      "key": "CMostWantedDesc_SmellyNed",
+      "category": "ui_or_other",
+      "en": "Smelly Ned is haunting the Times Square. Capture his friends and he will raise a stink!",
+      "id": ""
+    },
+    {
+      "line_no": 402,
+      "key": "CMostWantedDesc_DolnanskyTheForeman",
+      "category": "ui_or_other",
+      "en": "Collecting powerups on his watch is a sure ticket to meet Dolnansky the Foreman. (requires: Smelly Ned)",
+      "id": ""
+    },
+    {
+      "line_no": 403,
+      "key": "CMostWantedDesc_Grimgreave",
+      "category": "ui_or_other",
+      "en": "Slam and shatter Stone Angels or Stone Gargoyles to witness Grimgreave's anger. (requires: Dolnansky the Foreman)",
+      "id": ""
+    },
+    {
+      "line_no": 404,
+      "key": "CMostWantedDesc_Binky",
+      "category": "ui_or_other",
+      "en": "Stopping thieves on Times Square jobs will inspire Blinky's fiery presence. (requires: Grimgreave)",
+      "id": ""
+    },
+    {
+      "line_no": 405,
+      "key": "CMostWantedDesc_Grundel",
+      "category": "ui_or_other",
+      "en": "Grundel has been spotted at the Museum! This reckless grump is known to have a grudge against PKE Disruptors.",
+      "id": ""
+    },
+    {
+      "line_no": 406,
+      "key": "CMostWantedDesc_SharpshooterBailey",
+      "category": "ui_or_other",
+      "en": "Hunt down enough Union Ghosts and Sharpshooter Bailey will hunt down you! (requires: Grundel)",
+      "id": ""
+    },
+    {
+      "line_no": 407,
+      "key": "CMostWantedDesc_TheMaestro",
+      "category": "ui_or_other",
+      "en": "Survive Museum jobs to face The Maestro's music. (requires: Sharpshooter Bailey)",
+      "id": ""
+    },
+    {
+      "line_no": 408,
+      "key": "CMostWantedDesc_GrandPappySargassi",
+      "category": "ui_or_other",
+      "en": "Grand Pappy Sargassi wants you to turn it down! Complete enough jobs in the Museum and he will not be happy. (requires: The Maestro)",
+      "id": ""
+    },
+    {
+      "line_no": 409,
+      "key": "CMostWantedDesc_MadMadMinimo",
+      "category": "ui_or_other",
+      "en": "Mad Mad Minimo can't resist the smell of cash! Acquiring enough cash in a Graveyard job to lure him out of hiding.",
+      "id": ""
+    },
+    {
+      "line_no": 410,
+      "key": "CMostWantedDesc_Darkest",
+      "category": "ui_or_other",
+      "en": "Darkest rarely sees the sun, this graveyard spook will appear if you defeat enough Black Slime Floaters. (requires: Mad Mad Minimo)",
+      "id": ""
+    },
+    {
+      "line_no": 411,
+      "key": "CMostWantedDesc_TheClawedMenace",
+      "category": "ui_or_other",
+      "en": "Smash enough Gravestone Crawlers and you could unearth the Clawed Menace! (requires: Darkest)",
+      "id": ""
+    },
+    {
+      "line_no": 412,
+      "key": "CMostWantedDesc_TheUprising",
+      "category": "ui_or_other",
+      "en": "Legend has it The Uprising will only appear near graveyards. Raise enough trouble and this giant will show itself. (requires: The Clawed Menace)",
+      "id": ""
+    },
+    {
+      "line_no": 413,
+      "key": "CMostWantedDesc_RottenSlimer",
+      "category": "ui_or_other",
+      "en": "There is Rotten Slimer in every bunch!",
+      "id": ""
+    },
+    {
+      "line_no": 414,
+      "key": "CMostWantedDesc_WeeSlimer",
+      "category": "ui_or_other",
+      "en": "Wee Slimer is a sore loser! It hates when you win Slime Dunk jobs. (requires: Rotten Slimer)",
+      "id": ""
+    },
+    {
+      "line_no": 415,
+      "key": "CMostWantedDesc_PolarSlimer",
+      "category": "ui_or_other",
+      "en": "The Polar Slimer in not your fan! He will make it clear to mastered Slime Dunker's with a chilly temper. (requires: Wee Slimer)",
+      "id": ""
+    },
+    {
+      "line_no": 416,
+      "key": "CMostWantedDesc_GluttonSlimer",
+      "category": "ui_or_other",
+      "en": "The massive Glutton Slimer rarely bothers to make an appearance. Only the most experienced Ghostbuster will draw him out. (requires: Polar Slimer)",
+      "id": ""
+    },
+    {
+      "line_no": 418,
+      "key": "CMostWantedGhost_Captured",
+      "category": "ui_or_other",
+      "en": "%1 - Captured!",
+      "id": ""
+    },
+    {
+      "line_no": 424,
+      "key": "CLoadingScreenHints_ContainmentTitle",
+      "category": "ui_or_other",
+      "en": "Containment",
+      "id": ""
+    },
+    {
+      "line_no": 425,
+      "key": "CLoadingScreenHints_SurvivalTitle",
+      "category": "ui_or_other",
+      "en": "Survival",
+      "id": ""
+    },
+    {
+      "line_no": 426,
+      "key": "CLoadingScreenHints_DestructionTitle",
+      "category": "ui_or_other",
+      "en": "Destruction",
+      "id": ""
+    },
+    {
+      "line_no": 427,
+      "key": "CLoadingScreenHints_SlimeDunkTitle",
+      "category": "ui_or_other",
+      "en": "Slime Dunk",
+      "id": ""
+    },
+    {
+      "line_no": 428,
+      "key": "CLoadingScreenHints_ProtectionTitle",
+      "category": "ui_or_other",
+      "en": "Protection",
+      "id": ""
+    },
+    {
+      "line_no": 429,
+      "key": "CLoadingScreenHints_ThiefTitle",
+      "category": "ui_or_other",
+      "en": "Thief",
+      "id": ""
+    },
+    {
+      "line_no": 431,
+      "key": "CLoadingScreenHints_0",
+      "category": "ui_or_other",
+      "en": "Hint: DON'T CROSS THE STREAMS!",
+      "id": ""
+    },
+    {
+      "line_no": 432,
+      "key": "CLoadingScreenHints_1",
+      "category": "ui_or_other",
+      "en": "Hint: Remember that ghosts are easier to trap with more players wrangling them!",
+      "id": ""
+    },
+    {
+      "line_no": 433,
+      "key": "CLoadingScreenHints_2",
+      "category": "ui_or_other",
+      "en": "Hint: Score cash bonuses for assisting your teammates.",
+      "id": ""
+    },
+    {
+      "line_no": 434,
+      "key": "CLoadingScreenHints_3",
+      "category": "ui_or_other",
+      "en": "Hint: Ghostbusters work as a team! Teamwork will increase your score.",
+      "id": ""
+    },
+    {
+      "line_no": 435,
+      "key": "CLoadingScreenHints_4",
+      "category": "ui_or_other",
+      "en": "Hint: Vent that pack! Overheating can mean the difference between success and failure!",
+      "id": ""
+    },
+    {
+      "line_no": 436,
+      "key": "CLoadingScreenHints_5",
+      "category": "ui_or_other",
+      "en": "Hint: Use the Shock Blast to hit multiple enemies at once!",
+      "id": ""
+    },
+    {
+      "line_no": 437,
+      "key": "CLoadingScreenHints_6",
+      "category": "ui_or_other",
+      "en": "Hint: Use the freezing power of the Stasis Beam to make ghosts easier to trap!",
+      "id": ""
+    },
+    {
+      "line_no": 438,
+      "key": "CLoadingScreenHints_7",
+      "category": "ui_or_other",
+      "en": "Hint: Use the Meson Collider to stun ghosts from long range!",
+      "id": ""
+    },
+    {
+      "line_no": 439,
+      "key": "CLoadingScreenHints_8",
+      "category": "ui_or_other",
+      "en": "Hint: Use the Overload Pulse of the Meson Collider to clear out groups of small enemies!",
+      "id": ""
+    },
+    {
+      "line_no": 440,
+      "key": "CLoadingScreenHints_9",
+      "category": "ui_or_other",
+      "en": "Hint: If you slam a ghost directly onto a trap, you'll get a \"Slam Dunk\" and won't have to wait for the ghost to be pulled in!",
+      "id": ""
+    },
+    {
+      "line_no": 441,
+      "key": "CLoadingScreenHints_10",
+      "category": "ui_or_other",
+      "en": "Hint: Ghosts get mad too! When a ghost is glowing orange, it's getting angry!",
+      "id": ""
+    },
+    {
+      "line_no": 442,
+      "key": "CLoadingScreenHints_11",
+      "category": "ui_or_other",
+      "en": "Hint: Stop ghosts sabotaging your trap! Deal with interfering ghosts swiftly!",
+      "id": ""
+    },
+    {
+      "line_no": 443,
+      "key": "CLoadingScreenHints_12",
+      "category": "ui_or_other",
+      "en": "Hint: A sparking trap has been sabotaged by ghosts! You must wait until it stops sparking to retrieve it or use it.",
+      "id": ""
+    },
+    {
+      "line_no": 444,
+      "key": "CLoadingScreenHints_13",
+      "category": "ui_or_other",
+      "en": "Hint: Watch out for Black Slime Ghosts! Their leftover slime splatter will hurt you!",
+      "id": ""
+    },
+    {
+      "line_no": 445,
+      "key": "CLoadingScreenHints_14",
+      "category": "ui_or_other",
+      "en": "Hint: Don't be a ghost hog! Revive your fellow Ghostbusters as soon as you can!",
+      "id": ""
+    },
+    {
+      "line_no": 446,
+      "key": "CLoadingScreenHints_15",
+      "category": "ui_or_other",
+      "en": "Hint: Don't hog all the ammunition! Sharing with your teammates makes you all more effective!",
+      "id": ""
+    },
+    {
+      "line_no": 447,
+      "key": "CLoadingScreenHints_16",
+      "category": "ui_or_other",
+      "en": "Hint: Know your ghosts! Some ghosts can be destroyed, but others can only be trapped!",
+      "id": ""
+    },
+    {
+      "line_no": 448,
+      "key": "CLoadingScreenHints_17",
+      "category": "ui_or_other",
+      "en": "Hint: Watch out for Black Slime! Clean it up or you'll take damage if you come into contact with it!",
+      "id": ""
+    },
+    {
+      "line_no": 449,
+      "key": "CLoadingScreenHints_18",
+      "category": "ui_or_other",
+      "en": "Hint: Don't double the trouble! If two or more people pull a ghost in opposite directions@@newline@@the ghost could split in half and you'll have to deal with two spooks!",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 450,
+      "key": "CLoadingScreenHints_19",
+      "category": "ui_or_other",
+      "en": "Hint: Use the Pink Slime launcher to make ghosts friendly! Ghosts hit with Pink Slime will fight on your side!",
+      "id": ""
+    },
+    {
+      "line_no": 451,
+      "key": "CLoadingScreenHints_20",
+      "category": "ui_or_other",
+      "en": "Hint: Try using the Slime Gun to tether a ghost to your trap for a quick capture!",
+      "id": ""
+    },
+    {
+      "line_no": 452,
+      "key": "CLoadingScreenHints_21",
+      "category": "ui_or_other",
+      "en": "Hint: Angry ghosts might copy themselves! Make sure you get them before this happens!",
+      "id": ""
+    },
+    {
+      "line_no": 453,
+      "key": "CLoadingScreenHints_22",
+      "category": "ui_or_other",
+      "en": "Hint: Angry ghosts might go berserk and cause massive damage to you and the environment! Be careful!",
+      "id": ""
+    },
+    {
+      "line_no": 454,
+      "key": "CLoadingScreenHints_23",
+      "category": "ui_or_other",
+      "en": "Hint: Angry ghosts might sabotage your trap, making it unusable for several seconds!@@newline@@When you see a ghost heading for your trap, catch that ghost!",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 455,
+      "key": "CLoadingScreenHints_24",
+      "category": "ui_or_other",
+      "en": "Hint: Angry ghosts might attack with a splatter of painful black slime. Keep an eye out!",
+      "id": ""
+    },
+    {
+      "line_no": 456,
+      "key": "CLoadingScreenHints_25",
+      "category": "ui_or_other",
+      "en": "Hint: Angry ghosts might fuse together to become a bigger ghost!@@newline@@If you see them fusing, try to destroy them before they can make a bigger ghost!",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 457,
+      "key": "CLoadingScreenHints_26",
+      "category": "ui_or_other",
+      "en": "Hint: Increase your rank to change the color of your Ghostbuster uniform!",
+      "id": ""
+    },
+    {
+      "line_no": 458,
+      "key": "CLoadingScreenHints_27",
+      "category": "ui_or_other",
+      "en": "Hint: You can't Slime-Tether your fellow Ghostbusters. Stop trying.",
+      "id": ""
+    },
+    {
+      "line_no": 460,
+      "key": "CLoadingScreenHints_Containment0",
+      "category": "ui_or_other",
+      "en": "Catch the most ghosts within the time limit. Every ghost you trap adds more time on the clock.",
+      "id": ""
+    },
+    {
+      "line_no": 461,
+      "key": "CLoadingScreenHints_Containment1",
+      "category": "ui_or_other",
+      "en": "Use the PKE Meter to find hidden ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 462,
+      "key": "CLoadingScreenHints_Destruction0",
+      "category": "ui_or_other",
+      "en": "Destroy the Evil Relics to stop them from generating more ghosts. Try to keep up as the pace increases.",
+      "id": ""
+    },
+    {
+      "line_no": 463,
+      "key": "CLoadingScreenHints_Destruction1",
+      "category": "ui_or_other",
+      "en": "Destroying an Evil Relic destroys every ghost it spawned.",
+      "id": ""
+    },
+    {
+      "line_no": 464,
+      "key": "CLoadingScreenHints_Survival0",
+      "category": "ui_or_other",
+      "en": "Survive as long as you can while more and more waves of ghosts come out at you! How many waves can you last?",
+      "id": ""
+    },
+    {
+      "line_no": 465,
+      "key": "CLoadingScreenHints_Survival1",
+      "category": "ui_or_other",
+      "en": "Survival only lasts as long as one Ghostbuster remains conscious. Revive your teammates!",
+      "id": ""
+    },
+    {
+      "line_no": 466,
+      "key": "CLoadingScreenHints_Thief0",
+      "category": "ui_or_other",
+      "en": "Stop the ghosts from stealing Artifacts. To win, you must have at least one Artifact remaining when the clock counts down!",
+      "id": ""
+    },
+    {
+      "line_no": 467,
+      "key": "CLoadingScreenHints_Thief1",
+      "category": "ui_or_other",
+      "en": "Use the Slime Tether to keep Artifacts anchored to the ground!",
+      "id": ""
+    },
+    {
+      "line_no": 468,
+      "key": "CLoadingScreenHints_SlimeDunk0",
+      "category": "ui_or_other",
+      "en": "Compete against other Ghostbusters to trap Slimer as many times as you can! Grab him and slam him into Super Traps scattered throughout the level!",
+      "id": ""
+    },
+    {
+      "line_no": 469,
+      "key": "CLoadingScreenHints_SlimeDunk1",
+      "category": "ui_or_other",
+      "en": "Dunk rare slimers to receive additional score!",
+      "id": ""
+    },
+    {
+      "line_no": 470,
+      "key": "CLoadingScreenHints_Protection0",
+      "category": "ui_or_other",
+      "en": "Stand within a PKE Disruptor's radius to activate it, then defend it from attacking ghosts until it's fully activated!",
+      "id": ""
+    },
+    {
+      "line_no": 471,
+      "key": "CLoadingScreenHints_Protection1",
+      "category": "ui_or_other",
+      "en": "Place as many traps around the PKE Disruptors as possible - hostile ghosts will be easier to trap.",
+      "id": ""
+    },
+    {
+      "line_no": 477,
+      "key": "CGameRules_Disconnected",
+      "category": "ui_or_other",
+      "en": "Disconnected",
+      "id": ""
+    },
+    {
+      "line_no": 478,
+      "key": "CGameRules_LoadInTime",
+      "category": "ui_or_other",
+      "en": "Failed to Load Map in Time",
+      "id": ""
+    },
+    {
+      "line_no": 479,
+      "key": "CGameRules_WrongMapVersion",
+      "category": "ui_or_other",
+      "en": "Wrong Map Version",
+      "id": ""
+    },
+    {
+      "line_no": 480,
+      "key": "CGameRules_CantLoadMap",
+      "category": "ui_or_other",
+      "en": "Unable to Load Map",
+      "id": ""
+    },
+    {
+      "line_no": 481,
+      "key": "CGameRules_ServerDead",
+      "category": "ui_or_other",
+      "en": "Connection to Server Lost",
+      "id": ""
+    },
+    {
+      "line_no": 482,
+      "key": "CGameRules_HostMigration",
+      "category": "ui_or_other",
+      "en": "Connection to Server Lost, Migrating the Host to Another Client",
+      "id": ""
+    },
+    {
+      "line_no": 483,
+      "key": "CGameRules_PlayerCountLow",
+      "category": "ui_or_other",
+      "en": "All other Players have left the game. Exiting the match now.",
+      "id": ""
+    },
+    {
+      "line_no": 484,
+      "key": "CGameRules_NetworkDead",
+      "category": "ui_or_other",
+      "en": "A connection error occurred.",
+      "id": ""
+    },
+    {
+      "line_no": 490,
+      "key": "CGameMode_Campaign",
+      "category": "ui_or_other",
+      "en": "Campaign",
+      "id": ""
+    },
+    {
+      "line_no": 491,
+      "key": "CGameMode_InstantAction",
+      "category": "ui_or_other",
+      "en": "Instant Action",
+      "id": ""
+    },
+    {
+      "line_no": 493,
+      "key": "CDifficultySetting_Easy",
+      "category": "ui_or_other",
+      "en": "Easy",
+      "id": ""
+    },
+    {
+      "line_no": 494,
+      "key": "CDifficultySetting_Medium",
+      "category": "ui_or_other",
+      "en": "Medium",
+      "id": ""
+    },
+    {
+      "line_no": 495,
+      "key": "CDifficultySetting_Hard",
+      "category": "ui_or_other",
+      "en": "Hard",
+      "id": ""
+    },
+    {
+      "line_no": 497,
+      "key": "CJobType_Survival",
+      "category": "ui_or_other",
+      "en": "Survival",
+      "id": ""
+    },
+    {
+      "line_no": 498,
+      "key": "CJobType_Containment",
+      "category": "ui_or_other",
+      "en": "Containment",
+      "id": ""
+    },
+    {
+      "line_no": 499,
+      "key": "CJobType_Destruction",
+      "category": "ui_or_other",
+      "en": "Destruction",
+      "id": ""
+    },
+    {
+      "line_no": 500,
+      "key": "CJobType_Protection",
+      "category": "ui_or_other",
+      "en": "Protection",
+      "id": ""
+    },
+    {
+      "line_no": 501,
+      "key": "CJobType_Thief",
+      "category": "ui_or_other",
+      "en": "Thief",
+      "id": ""
+    },
+    {
+      "line_no": 502,
+      "key": "CJobType_SlimeDunk",
+      "category": "ui_or_other",
+      "en": "Slime Dunk",
+      "id": ""
+    },
+    {
+      "line_no": 504,
+      "key": "CJobTypeDesc_Random",
+      "category": "ui_or_other",
+      "en": "Play a randomly selected Job.",
+      "id": ""
+    },
+    {
+      "line_no": 505,
+      "key": "CJobTypeDesc_Survival",
+      "category": "ui_or_other",
+      "en": "Stay alive as long as you can while battling waves of ghosts!",
+      "id": ""
+    },
+    {
+      "line_no": 506,
+      "key": "CJobTypeDesc_Containment",
+      "category": "ui_or_other",
+      "en": "Capture as many ghosts as possible within the time limit!",
+      "id": ""
+    },
+    {
+      "line_no": 507,
+      "key": "CJobTypeDesc_Destruction",
+      "category": "ui_or_other",
+      "en": "Destroy the Evil Relics! They are generating ghosts!",
+      "id": ""
+    },
+    {
+      "line_no": 508,
+      "key": "CJobTypeDesc_Thief",
+      "category": "ui_or_other",
+      "en": "Stop ghosts from stealing the precious Artifacts!",
+      "id": ""
+    },
+    {
+      "line_no": 509,
+      "key": "CJobTypeDesc_Protection",
+      "category": "ui_or_other",
+      "en": "Activate and defend the PKE Disruptors!",
+      "id": ""
+    },
+    {
+      "line_no": 510,
+      "key": "CJobTypeDesc_SlimeDunk",
+      "category": "ui_or_other",
+      "en": "Compete with your teammates to dunk Slimer in the Super Slammer Traps!",
+      "id": ""
+    },
+    {
+      "line_no": 512,
+      "key": "CCampaignType_Library",
+      "category": "ui_or_other",
+      "en": "NYC Public Library",
+      "id": ""
+    },
+    {
+      "line_no": 513,
+      "key": "CCampaignType_TimesSquare",
+      "category": "ui_or_other",
+      "en": "Times Square District",
+      "id": ""
+    },
+    {
+      "line_no": 514,
+      "key": "CCampaignType_Museum",
+      "category": "ui_or_other",
+      "en": "Museum of Natural History",
+      "id": ""
+    },
+    {
+      "line_no": 515,
+      "key": "CCampaignType_Graveyard",
+      "category": "ui_or_other",
+      "en": "Graveyard",
+      "id": ""
+    },
+    {
+      "line_no": 517,
+      "key": "CCampaignTypeDesc_Random",
+      "category": "ui_or_other",
+      "en": "Play a randomly selected Campaign.",
+      "id": ""
+    },
+    {
+      "line_no": 518,
+      "key": "CCampaignTypeDesc_Library",
+      "category": "ui_or_other",
+      "en": "Hideous ghosts have infested the Library! Time to throw the book at them!",
+      "id": ""
+    },
+    {
+      "line_no": 519,
+      "key": "CCampaignTypeDesc_TimesSquare",
+      "category": "ui_or_other",
+      "en": "Vile spooks have spilled into Times Square and are causing all sorts of mischief!",
+      "id": ""
+    },
+    {
+      "line_no": 520,
+      "key": "CCampaignTypeDesc_Museum",
+      "category": "ui_or_other",
+      "en": "The ancient exhibits in the museum are coming back to life - make them history once more!",
+      "id": ""
+    },
+    {
+      "line_no": 521,
+      "key": "CCampaignTypeDesc_Graveyard",
+      "category": "ui_or_other",
+      "en": "Spooky, otherworldly sites have mysteriously appeared across New York City...",
+      "id": ""
+    },
+    {
+      "line_no": 523,
+      "key": "CMapType_Any",
+      "category": "ui_or_other",
+      "en": "Any",
+      "id": ""
+    },
+    {
+      "line_no": 524,
+      "key": "CMapType_Random",
+      "category": "ui_or_other",
+      "en": "Random",
+      "id": ""
+    },
+    {
+      "line_no": 525,
+      "key": "CMapType_ReadingRoom",
+      "category": "ui_or_other",
+      "en": "Reading Room",
+      "id": ""
+    },
+    {
+      "line_no": 526,
+      "key": "CMapType_BasementStacks",
+      "category": "ui_or_other",
+      "en": "Basement Stacks",
+      "id": ""
+    },
+    {
+      "line_no": 527,
+      "key": "CMapType_TwistedStacks",
+      "category": "ui_or_other",
+      "en": "Twisted Stacks",
+      "id": ""
+    },
+    {
+      "line_no": 528,
+      "key": "CMapType_Streets",
+      "category": "ui_or_other",
+      "en": "Streets",
+      "id": ""
+    },
+    {
+      "line_no": 529,
+      "key": "CMapType_Office",
+      "category": "ui_or_other",
+      "en": "Office",
+      "id": ""
+    },
+    {
+      "line_no": 530,
+      "key": "CMapType_Rooftops",
+      "category": "ui_or_other",
+      "en": "Rooftops",
+      "id": ""
+    },
+    {
+      "line_no": 531,
+      "key": "CMapType_Rotunda",
+      "category": "ui_or_other",
+      "en": "Rotunda",
+      "id": ""
+    },
+    {
+      "line_no": 532,
+      "key": "CMapType_Mayan",
+      "category": "ui_or_other",
+      "en": "Mayan",
+      "id": ""
+    },
+    {
+      "line_no": 533,
+      "key": "CMapType_Egypt",
+      "category": "ui_or_other",
+      "en": "Egypt",
+      "id": ""
+    },
+    {
+      "line_no": 534,
+      "key": "CMapType_Cemetery",
+      "category": "ui_or_other",
+      "en": "Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 535,
+      "key": "CMapType_Altar",
+      "category": "ui_or_other",
+      "en": "Altar",
+      "id": ""
+    },
+    {
+      "line_no": 536,
+      "key": "CMapType_LostIsland",
+      "category": "ui_or_other",
+      "en": "Lost Island",
+      "id": ""
+    },
+    {
+      "line_no": 538,
+      "key": "CMapTypeDesc_ReadingRoom",
+      "category": "ui_or_other",
+      "en": "An elegant reading wing of the Library - now a home for mischievous specters.",
+      "id": ""
+    },
+    {
+      "line_no": 539,
+      "key": "CMapTypeDesc_BasementStacks",
+      "category": "ui_or_other",
+      "en": "This mysterious hidden basement of the Library houses many ghostly secrets.",
+      "id": ""
+    },
+    {
+      "line_no": 540,
+      "key": "CMapTypeDesc_TwistedStacks",
+      "category": "ui_or_other",
+      "en": "The Library, violently transformed into a Gozerian nightmare dimension.",
+      "id": ""
+    },
+    {
+      "line_no": 541,
+      "key": "CMapTypeDesc_Streets",
+      "category": "ui_or_other",
+      "en": "The streets of midtown NYC smolder from a major spectral disturbance.",
+      "id": ""
+    },
+    {
+      "line_no": 542,
+      "key": "CMapTypeDesc_Office",
+      "category": "ui_or_other",
+      "en": "This ritzy office space is being torn apart by a recent surge in paranormal activity.",
+      "id": ""
+    },
+    {
+      "line_no": 543,
+      "key": "CMapTypeDesc_Rooftops",
+      "category": "ui_or_other",
+      "en": "This maze of connected rooftops overlooks the glittering skyline of NYC.",
+      "id": ""
+    },
+    {
+      "line_no": 544,
+      "key": "CMapTypeDesc_Rotunda",
+      "category": "ui_or_other",
+      "en": "Primal forces haunt the main entrance to the Museum of Natural History.",
+      "id": ""
+    },
+    {
+      "line_no": 545,
+      "key": "CMapTypeDesc_Mayan",
+      "category": "ui_or_other",
+      "en": "Paranormal energy twists the Mayan cultural exhibit into a focal point for spectral entities.",
+      "id": ""
+    },
+    {
+      "line_no": 546,
+      "key": "CMapTypeDesc_Egypt",
+      "category": "ui_or_other",
+      "en": "This collection of Egyptian Artifacts attracts spooks from across the city.",
+      "id": ""
+    },
+    {
+      "line_no": 547,
+      "key": "CMapTypeDesc_Cemetery",
+      "category": "ui_or_other",
+      "en": "An eerie phantom cemetery materializes in a New York City suburb.",
+      "id": ""
+    },
+    {
+      "line_no": 548,
+      "key": "CMapTypeDesc_Altar",
+      "category": "ui_or_other",
+      "en": "This ancient cursed altar sits amongst gnarled trees, calling to doomed souls.",
+      "id": ""
+    },
+    {
+      "line_no": 549,
+      "key": "CMapTypeDesc_LostIsland",
+      "category": "ui_or_other",
+      "en": "The grounds of Shandor's mysterious island castle are home to vile spirits and monsters.",
+      "id": ""
+    },
+    {
+      "line_no": 555,
+      "key": "CPageTitle_Disclaimer",
+      "category": "ui_or_other",
+      "en": "DISCLAIMER",
+      "id": ""
+    },
+    {
+      "line_no": 556,
+      "key": "CPageTitle_Lobby",
+      "category": "ui_or_other",
+      "en": "GAME LOBBY",
+      "id": ""
+    },
+    {
+      "line_no": 557,
+      "key": "CPageTitle_CreateMatch",
+      "category": "ui_or_other",
+      "en": "CREATE MATCH",
+      "id": ""
+    },
+    {
+      "line_no": 558,
+      "key": "CPageTitle_Stats",
+      "category": "ui_or_other",
+      "en": "STATISTICS",
+      "id": ""
+    },
+    {
+      "line_no": 559,
+      "key": "CPageTitle_Friends",
+      "category": "ui_or_other",
+      "en": "FRIENDS",
+      "id": ""
+    },
+    {
+      "line_no": 560,
+      "key": "CPageTitle_FriendAction",
+      "category": "ui_or_other",
+      "en": "FRIEND ACTION",
+      "id": ""
+    },
+    {
+      "line_no": 561,
+      "key": "CPageTitle_Invitations",
+      "category": "ui_or_other",
+      "en": "INVITATIONS",
+      "id": ""
+    },
+    {
+      "line_no": 568,
+      "key": "CButtonText_Ok",
+      "category": "ui_or_other",
+      "en": "Ok",
+      "id": ""
+    },
+    {
+      "line_no": 569,
+      "key": "CButtonText_Select",
+      "category": "ui_or_other",
+      "en": "Select",
+      "id": ""
+    },
+    {
+      "line_no": 570,
+      "key": "CButtonText_Back",
+      "category": "ui_or_other",
+      "en": "Back",
+      "id": ""
+    },
+    {
+      "line_no": 571,
+      "key": "CButtonText_Accept",
+      "category": "ui_or_other",
+      "en": "Accept",
+      "id": ""
+    },
+    {
+      "line_no": 572,
+      "key": "CButtonText_Decline",
+      "category": "ui_or_other",
+      "en": "Decline",
+      "id": ""
+    },
+    {
+      "line_no": 573,
+      "key": "CButtonText_Refresh",
+      "category": "ui_or_other",
+      "en": "Refresh",
+      "id": ""
+    },
+    {
+      "line_no": 574,
+      "key": "CButtonText_PageNext",
+      "category": "ui_or_other",
+      "en": "Next Page",
+      "id": ""
+    },
+    {
+      "line_no": 575,
+      "key": "CButtonText_PagePrev",
+      "category": "ui_or_other",
+      "en": "Prev Page",
+      "id": ""
+    },
+    {
+      "line_no": 576,
+      "key": "CButtonText_PrevPlayer",
+      "category": "ui_or_other",
+      "en": "Prev Player",
+      "id": ""
+    },
+    {
+      "line_no": 577,
+      "key": "CButtonText_NextPlayer",
+      "category": "ui_or_other",
+      "en": "Next Player",
+      "id": ""
+    },
+    {
+      "line_no": 578,
+      "key": "CButtonText_StartMatch",
+      "category": "ui_or_other",
+      "en": "Start Match",
+      "id": ""
+    },
+    {
+      "line_no": 579,
+      "key": "CButtonText_SearchAgain",
+      "category": "ui_or_other",
+      "en": "Search Again",
+      "id": ""
+    },
+    {
+      "line_no": 580,
+      "key": "CButtonText_ScrollUp",
+      "category": "ui_or_other",
+      "en": "Scroll Up",
+      "id": ""
+    },
+    {
+      "line_no": 581,
+      "key": "CButtonText_ScrollDown",
+      "category": "ui_or_other",
+      "en": "Scroll Down",
+      "id": ""
+    },
+    {
+      "line_no": 582,
+      "key": "CButtonText_BackToSP",
+      "category": "ui_or_other",
+      "en": "Back to Single Player",
+      "id": ""
+    },
+    {
+      "line_no": 583,
+      "key": "CButtonText_SignIn",
+      "category": "ui_or_other",
+      "en": "Sign In",
+      "id": ""
+    },
+    {
+      "line_no": 586,
+      "key": "CButtonText_Invite",
+      "category": "ui_or_other",
+      "en": "Invite",
+      "id": ""
+    },
+    {
+      "line_no": 587,
+      "key": "CButtonText_InvitePlayToMatch",
+      "category": "ui_or_other",
+      "en": "Invite Player to Match",
+      "id": ""
+    },
+    {
+      "line_no": 588,
+      "key": "CButtonText_View",
+      "category": "ui_or_other",
+      "en": "View",
+      "id": ""
+    },
+    {
+      "line_no": 589,
+      "key": "CButtonText_Ready",
+      "category": "ui_or_other",
+      "en": "Ready",
+      "id": ""
+    },
+    {
+      "line_no": 590,
+      "key": "CButtonText_Mute",
+      "category": "ui_or_other",
+      "en": "Mute",
+      "id": ""
+    },
+    {
+      "line_no": 591,
+      "key": "CButtonText_Unmute",
+      "category": "ui_or_other",
+      "en": "Unmute",
+      "id": ""
+    },
+    {
+      "line_no": 592,
+      "key": "CButtonText_Ghostbuster",
+      "category": "ui_or_other",
+      "en": "Ghostbuster",
+      "id": ""
+    },
+    {
+      "line_no": 593,
+      "key": "CButtonText_EquipSpecializtion",
+      "category": "ui_or_other",
+      "en": "Equip Specialization",
+      "id": ""
+    },
+    {
+      "line_no": 594,
+      "key": "CButtonText_FindMatch",
+      "category": "ui_or_other",
+      "en": "Find Match",
+      "id": ""
+    },
+    {
+      "line_no": 597,
+      "key": "CButtonText_ToggleRanked",
+      "category": "ui_or_other",
+      "en": "Toggle Ranked",
+      "id": ""
+    },
+    {
+      "line_no": 598,
+      "key": "CButtonText_CreateMatch",
+      "category": "ui_or_other",
+      "en": "Create Match",
+      "id": ""
+    },
+    {
+      "line_no": 601,
+      "key": "CButtonText_SelectMatch",
+      "category": "ui_or_other",
+      "en": "Select Match",
+      "id": ""
+    },
+    {
+      "line_no": 604,
+      "key": "CButtonText_BoardNext",
+      "category": "ui_or_other",
+      "en": "Next Board",
+      "id": ""
+    },
+    {
+      "line_no": 605,
+      "key": "CButtonText_BoardPrev",
+      "category": "ui_or_other",
+      "en": "Prev Board",
+      "id": ""
+    },
+    {
+      "line_no": 608,
+      "key": "CButtonText_AddFriend",
+      "category": "ui_or_other",
+      "en": "Add Friend",
+      "id": ""
+    },
+    {
+      "line_no": 609,
+      "key": "CButtonText_InviteAnother",
+      "category": "ui_or_other",
+      "en": "Invite Another",
+      "id": ""
+    },
+    {
+      "line_no": 616,
+      "key": "CMapSkin_MapDesc",
+      "category": "ui_or_other",
+      "en": "MAP DESCRIPTION",
+      "id": ""
+    },
+    {
+      "line_no": 617,
+      "key": "CMapSkin_CampaignDesc",
+      "category": "ui_or_other",
+      "en": "CAMPAIGN DESCRIPTION",
+      "id": ""
+    },
+    {
+      "line_no": 620,
+      "key": "CSpecSkin_SelectLevel",
+      "category": "ui_or_other",
+      "en": "Level:",
+      "id": ""
+    },
+    {
+      "line_no": 621,
+      "key": "CSpecSkin_SelectCampaign",
+      "category": "ui_or_other",
+      "en": "Campaign:",
+      "id": ""
+    },
+    {
+      "line_no": 624,
+      "key": "CDisclaimerPage_Header",
+      "category": "ui_or_other",
+      "en": "Played the Single Player Game Yet?",
+      "id": ""
+    },
+    {
+      "line_no": 625,
+      "key": "CDisclaimerPage_Text",
+      "category": "ui_or_other",
+      "en": "It'll show you how to play!",
+      "id": ""
+    },
+    {
+      "line_no": 626,
+      "key": "CDisclaimerPage_Continue",
+      "category": "ui_or_other",
+      "en": "Continue to Multiplayer",
+      "id": ""
+    },
+    {
+      "line_no": 627,
+      "key": "CDisclaimerPage_SinglePlayer",
+      "category": "ui_or_other",
+      "en": "Single Player",
+      "id": ""
+    },
+    {
+      "line_no": 630,
+      "key": "CMultiplayerPage_Options",
+      "category": "ui_or_other",
+      "en": "Options",
+      "id": ""
+    },
+    {
+      "line_no": 631,
+      "key": "CMultiplayerPage_DownloadContent",
+      "category": "ui_or_other",
+      "en": "Download Content",
+      "id": ""
+    },
+    {
+      "line_no": 632,
+      "key": "CMultiplayerPage_QuickMatch",
+      "category": "ui_or_other",
+      "en": "Quick Match",
+      "id": ""
+    },
+    {
+      "line_no": 633,
+      "key": "CMultiplayerPage_FindMatch",
+      "category": "ui_or_other",
+      "en": "Find Match",
+      "id": ""
+    },
+    {
+      "line_no": 634,
+      "key": "CMultiplayerPage_BrowseMatches",
+      "category": "ui_or_other",
+      "en": "Browse Matches",
+      "id": ""
+    },
+    {
+      "line_no": 635,
+      "key": "CMultiplayerPage_CreateMatch",
+      "category": "ui_or_other",
+      "en": "Create Match",
+      "id": ""
+    },
+    {
+      "line_no": 636,
+      "key": "CMultiplayerPage_Stats",
+      "category": "ui_or_other",
+      "en": "Multiplayer Statistics",
+      "id": ""
+    },
+    {
+      "line_no": 637,
+      "key": "CMultiplayerPage_MostWanted",
+      "category": "ui_or_other",
+      "en": "Most Wanted",
+      "id": ""
+    },
+    {
+      "line_no": 638,
+      "key": "CMultiplayerPage_Leaderboards",
+      "category": "ui_or_other",
+      "en": "Leaderboards",
+      "id": ""
+    },
+    {
+      "line_no": 640,
+      "key": "CMultiplayerPageDesc_QuickMatch",
+      "category": "ui_or_other",
+      "en": "Quick Match - Do a Quick Search for a Random Selection of Ranked Online Campaigns or Instant Action Matches",
+      "id": ""
+    },
+    {
+      "line_no": 641,
+      "key": "CMultiplayerPageDesc_UnrankedMatch",
+      "category": "ui_or_other",
+      "en": "Quick Match - Do a Quick Search for a Random Selection of Unranked Online Campaigns or Instant Action Matches",
+      "id": ""
+    },
+    {
+      "line_no": 642,
+      "key": "CMultiplayerPageDesc_CustomMatch",
+      "category": "ui_or_other",
+      "en": "Customize your Search Parameters to Find the Online Campaign or Instant Action Match that you want",
+      "id": ""
+    },
+    {
+      "line_no": 643,
+      "key": "CMultiplayerPageDesc_CreateMatch",
+      "category": "ui_or_other",
+      "en": "Start your own Online Campaign or Instant Action Match!",
+      "id": ""
+    },
+    {
+      "line_no": 644,
+      "key": "CMultiplayerPageDesc_Stats",
+      "category": "ui_or_other",
+      "en": "View all your Multiplayer Statistics",
+      "id": ""
+    },
+    {
+      "line_no": 645,
+      "key": "CMultiplayerPageDesc_Friends",
+      "category": "ui_or_other",
+      "en": "View your Ghostbusters' Friends",
+      "id": ""
+    },
+    {
+      "line_no": 646,
+      "key": "CMultiplayerPageDesc_Invitations",
+      "category": "ui_or_other",
+      "en": "View your Game Invites",
+      "id": ""
+    },
+    {
+      "line_no": 647,
+      "key": "CMultiplayerPageDesc_Options",
+      "category": "ui_or_other",
+      "en": "Adjust your Video, Audio and Gameplay Options",
+      "id": ""
+    },
+    {
+      "line_no": 648,
+      "key": "CMultiplayerPageDesc_Download",
+      "category": "ui_or_other",
+      "en": "Download Additional Multiplayer Content",
+      "id": ""
+    },
+    {
+      "line_no": 651,
+      "key": "CMatchesPage_SessionName",
+      "category": "ui_or_other",
+      "en": "Session Name",
+      "id": ""
+    },
+    {
+      "line_no": 652,
+      "key": "CMatchesPage_Mode",
+      "category": "ui_or_other",
+      "en": "Game Mode",
+      "id": ""
+    },
+    {
+      "line_no": 653,
+      "key": "CMatchesPage_Job",
+      "category": "ui_or_other",
+      "en": "Job Type",
+      "id": ""
+    },
+    {
+      "line_no": 654,
+      "key": "CMatchesPage_Difficulty",
+      "category": "ui_or_other",
+      "en": "Difficulty",
+      "id": ""
+    },
+    {
+      "line_no": 655,
+      "key": "CMatchesPage_Map",
+      "category": "ui_or_other",
+      "en": "Map",
+      "id": ""
+    },
+    {
+      "line_no": 656,
+      "key": "CMatchesPage_Players",
+      "category": "ui_or_other",
+      "en": "Players",
+      "id": ""
+    },
+    {
+      "line_no": 657,
+      "key": "CMatchesPage_MatchSearching",
+      "category": "ui_or_other",
+      "en": "Searching for Matches...",
+      "id": ""
+    },
+    {
+      "line_no": 660,
+      "key": "CStatisticsPage_NoStatsFound",
+      "category": "ui_or_other",
+      "en": "No Statistics were Found.",
+      "id": ""
+    },
+    {
+      "line_no": 661,
+      "key": "CStatisticsPage_NextRank",
+      "category": "ui_or_other",
+      "en": "Next Rank: %1",
+      "id": ""
+    },
+    {
+      "line_no": 662,
+      "key": "CStatisticsPage_Loading",
+      "category": "ui_or_other",
+      "en": "Loading Statistics...",
+      "id": ""
+    },
+    {
+      "line_no": 663,
+      "key": "CStatisticsPage_NoData",
+      "category": "ui_or_other",
+      "en": "You have not Played any %1 Matches",
+      "id": ""
+    },
+    {
+      "line_no": 666,
+      "key": "CLobbyPage_GameStarting",
+      "category": "ui_or_other",
+      "en": "Game Starting in %1...",
+      "id": ""
+    },
+    {
+      "line_no": 668,
+      "key": "CLobbyPageHeader_Ready",
+      "category": "ui_or_other",
+      "en": "Ready?",
+      "id": ""
+    },
+    {
+      "line_no": 669,
+      "key": "CLobbyPageHeader_Ghostbuster",
+      "category": "ui_or_other",
+      "en": "Ghostbuster",
+      "id": ""
+    },
+    {
+      "line_no": 670,
+      "key": "CLobbyPageHeader_Equip",
+      "category": "ui_or_other",
+      "en": "Equip",
+      "id": ""
+    },
+    {
+      "line_no": 671,
+      "key": "CLobbyPageHeader_VoiceDisabled",
+      "category": "ui_or_other",
+      "en": "Chat is disabled due to parental control restrictions.",
+      "id": ""
+    },
+    {
+      "line_no": 673,
+      "key": "CLobbyPageColumn_Rank",
+      "category": "ui_or_other",
+      "en": "Rank",
+      "id": ""
+    },
+    {
+      "line_no": 674,
+      "key": "CLobbyPageColumn_Cash",
+      "category": "ui_or_other",
+      "en": "Cash",
+      "id": ""
+    },
+    {
+      "line_no": 675,
+      "key": "CLobbyPageColumn_Recruiting",
+      "category": "ui_or_other",
+      "en": "Recruiting...",
+      "id": ""
+    },
+    {
+      "line_no": 681,
+      "key": "CDialogOption_No",
+      "category": "ui_or_other",
+      "en": "No",
+      "id": ""
+    },
+    {
+      "line_no": 682,
+      "key": "CDialogOption_Yes",
+      "category": "ui_or_other",
+      "en": "Yes",
+      "id": ""
+    },
+    {
+      "line_no": 683,
+      "key": "CDialogOption_Cancel",
+      "category": "ui_or_other",
+      "en": "Cancel",
+      "id": ""
+    },
+    {
+      "line_no": 685,
+      "key": "CMainMenu_SystemLink",
+      "category": "ui_or_other",
+      "en": "System Link",
+      "id": ""
+    },
+    {
+      "line_no": 687,
+      "key": "CGraphicsAudioMenu_ConfigureVAD",
+      "category": "ui_or_other",
+      "en": "Configure VAD",
+      "id": ""
+    },
+    {
+      "line_no": 688,
+      "key": "CGraphicsAudioMenu_ConfigureVAD_Desc",
+      "category": "ui_or_other",
+      "en": "Configure your VAD",
+      "id": ""
+    },
+    {
+      "line_no": 694,
+      "key": "CDLCMenu_Title",
+      "category": "ui_or_other",
+      "en": "Downloadable Content",
+      "id": ""
+    },
+    {
+      "line_no": 695,
+      "key": "CDLCMenu_DialogBody",
+      "category": "ui_or_other",
+      "en": "Scanning for Downloadable Content.@@newline@@Please Wait.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 697,
+      "key": "CMultiplayerDisabledMenu3W_Title",
+      "category": "ui_or_other",
+      "en": "Multiplayer Disabled",
+      "id": ""
+    },
+    {
+      "line_no": 698,
+      "key": "CMultiplayerDisabledMenu3W_DialogBody",
+      "category": "ui_or_other",
+      "en": "Multiplayer is disabled due to parental control restrictions.",
+      "id": ""
+    },
+    {
+      "line_no": 704,
+      "key": "CLeaderboardFilter_Own",
+      "category": "ui_or_other",
+      "en": "Own",
+      "id": ""
+    },
+    {
+      "line_no": 705,
+      "key": "CLeaderboardFilter_Friends",
+      "category": "ui_or_other",
+      "en": "Friends",
+      "id": ""
+    },
+    {
+      "line_no": 706,
+      "key": "CLeaderboardFilter_World",
+      "category": "ui_or_other",
+      "en": "World",
+      "id": ""
+    },
+    {
+      "line_no": 708,
+      "key": "CLeaderboardButtonText_ToggleFilterToWorld",
+      "category": "ui_or_other",
+      "en": "Toggle Filter to World",
+      "id": ""
+    },
+    {
+      "line_no": 709,
+      "key": "CLeaderboardButtonText_ToggleFilterToOwn",
+      "category": "ui_or_other",
+      "en": "Toggle Filter to Own",
+      "id": ""
+    },
+    {
+      "line_no": 710,
+      "key": "CLeaderboardButtonText_ToggleFilterToFriends",
+      "category": "ui_or_other",
+      "en": "Toggle Filter to Friends",
+      "id": ""
+    },
+    {
+      "line_no": 712,
+      "key": "CLeaderboardTitle_CampaignCash",
+      "category": "ui_or_other",
+      "en": "Campaign Cash",
+      "id": ""
+    },
+    {
+      "line_no": 713,
+      "key": "CLeaderboardTitle_InstantCash",
+      "category": "ui_or_other",
+      "en": "Instant Cash",
+      "id": ""
+    },
+    {
+      "line_no": 714,
+      "key": "CLeaderboardTitle_CampaignLibrary",
+      "category": "ui_or_other",
+      "en": "Campaign High Scores: Library",
+      "id": ""
+    },
+    {
+      "line_no": 715,
+      "key": "CLeaderboardTitle_CampaignTimesSquare",
+      "category": "ui_or_other",
+      "en": "Campaign High Scores: Times Square",
+      "id": ""
+    },
+    {
+      "line_no": 716,
+      "key": "CLeaderboardTitle_CampaignMuseum",
+      "category": "ui_or_other",
+      "en": "Campaign High Scores: Museum of Natural History",
+      "id": ""
+    },
+    {
+      "line_no": 717,
+      "key": "CLeaderboardTitle_CampaignGraveyard",
+      "category": "ui_or_other",
+      "en": "Campaign High Scores: Graveyard",
+      "id": ""
+    },
+    {
+      "line_no": 718,
+      "key": "CLeaderboardTitle_SoloSurvival",
+      "category": "ui_or_other",
+      "en": "Solo High Scores: Survival",
+      "id": ""
+    },
+    {
+      "line_no": 719,
+      "key": "CLeaderboardTitle_SoloContainment",
+      "category": "ui_or_other",
+      "en": "Solo High Scores: Containment",
+      "id": ""
+    },
+    {
+      "line_no": 720,
+      "key": "CLeaderboardTitle_SoloDestruction",
+      "category": "ui_or_other",
+      "en": "Solo High Scores: Destruction",
+      "id": ""
+    },
+    {
+      "line_no": 721,
+      "key": "CLeaderboardTitle_SoloProtection",
+      "category": "ui_or_other",
+      "en": "Solo High Scores: Protection",
+      "id": ""
+    },
+    {
+      "line_no": 722,
+      "key": "CLeaderboardTitle_SoloThief",
+      "category": "ui_or_other",
+      "en": "Solo High Scores: Thief",
+      "id": ""
+    },
+    {
+      "line_no": 723,
+      "key": "CLeaderboardTitle_SoloSlimeDunk",
+      "category": "ui_or_other",
+      "en": "Solo High Scores: Slime Dunk",
+      "id": ""
+    },
+    {
+      "line_no": 725,
+      "key": "CStatsColumn_Rank",
+      "category": "ui_or_other",
+      "en": "Rank",
+      "id": ""
+    },
+    {
+      "line_no": 726,
+      "key": "CStatsColumn_Cash",
+      "category": "ui_or_other",
+      "en": "Cash",
+      "id": ""
+    },
+    {
+      "line_no": 727,
+      "key": "CStatsColumn_TotalCash",
+      "category": "ui_or_other",
+      "en": "Total Cash",
+      "id": ""
+    },
+    {
+      "line_no": 728,
+      "key": "CStatsColumn_MapPlayed",
+      "category": "ui_or_other",
+      "en": "Map Played",
+      "id": ""
+    },
+    {
+      "line_no": 729,
+      "key": "CStatsColumn_WaveReached",
+      "category": "ui_or_other",
+      "en": "Wave Reached",
+      "id": ""
+    },
+    {
+      "line_no": 730,
+      "key": "CStatsColumn_GhostsEliminated",
+      "category": "ui_or_other",
+      "en": "Ghosts Eliminated",
+      "id": ""
+    },
+    {
+      "line_no": 731,
+      "key": "CStatsColumn_EvilRelicsDestroyed",
+      "category": "ui_or_other",
+      "en": "Evil Relics Destroyed",
+      "id": ""
+    },
+    {
+      "line_no": 732,
+      "key": "CStatsColumn_ArtifactsLeft",
+      "category": "ui_or_other",
+      "en": "Artifacts Left",
+      "id": ""
+    },
+    {
+      "line_no": 733,
+      "key": "CStatsColumn_CompletionTime",
+      "category": "ui_or_other",
+      "en": "Completion Time",
+      "id": ""
+    },
+    {
+      "line_no": 735,
+      "key": "CStatsSection_PlayerStats",
+      "category": "ui_or_other",
+      "en": "Player Stats",
+      "id": ""
+    },
+    {
+      "line_no": 736,
+      "key": "CStatsSection_MostWanted",
+      "category": "ui_or_other",
+      "en": "Most Wanted Ghosts",
+      "id": ""
+    },
+    {
+      "line_no": 737,
+      "key": "CStatsSection_Leaderboards",
+      "category": "ui_or_other",
+      "en": "Leaderboards",
+      "id": ""
+    },
+    {
+      "line_no": 739,
+      "key": "CPlayerStats_NumberGhostsTrapped",
+      "category": "ui_or_other",
+      "en": "Number of Ghosts Trapped",
+      "id": ""
+    },
+    {
+      "line_no": 740,
+      "key": "CPlayerStats_GhostsDestroyed",
+      "category": "ui_or_other",
+      "en": "Number of Ghosts Destroyed",
+      "id": ""
+    },
+    {
+      "line_no": 741,
+      "key": "CPlayerStats_Assists",
+      "category": "ui_or_other",
+      "en": "Number of Assists",
+      "id": ""
+    },
+    {
+      "line_no": 742,
+      "key": "CPlayerStats_Combos",
+      "category": "ui_or_other",
+      "en": "Number of Combos",
+      "id": ""
+    },
+    {
+      "line_no": 743,
+      "key": "CPlayerStats_TimesKnockedOut",
+      "category": "ui_or_other",
+      "en": "Number of Times Knocked Out",
+      "id": ""
+    },
+    {
+      "line_no": 744,
+      "key": "CPlayerStats_TimesRevived",
+      "category": "ui_or_other",
+      "en": "Number of Times Revived",
+      "id": ""
+    },
+    {
+      "line_no": 745,
+      "key": "CPlayerStats_PlayersRevived",
+      "category": "ui_or_other",
+      "en": "Number of Players Revived",
+      "id": ""
+    },
+    {
+      "line_no": 746,
+      "key": "CPlayerStats_CampaignsPlayed",
+      "category": "ui_or_other",
+      "en": "Number of Campaigns Played",
+      "id": ""
+    },
+    {
+      "line_no": 747,
+      "key": "CPlayerStats_JobsSucceded",
+      "category": "ui_or_other",
+      "en": "Number of Jobs Succeded",
+      "id": ""
+    },
+    {
+      "line_no": 748,
+      "key": "CPlayerStats_JobsFailed",
+      "category": "ui_or_other",
+      "en": "Number of Jobs Failed",
+      "id": ""
+    },
+    {
+      "line_no": 749,
+      "key": "CPlayerStats_SurvivalJobsPlayed",
+      "category": "ui_or_other",
+      "en": "Number of Survival Jobs Played",
+      "id": ""
+    },
+    {
+      "line_no": 750,
+      "key": "CPlayerStats_DestructionJobsPlayed",
+      "category": "ui_or_other",
+      "en": "Number of Destruction Jobs Played",
+      "id": ""
+    },
+    {
+      "line_no": 751,
+      "key": "CPlayerStats_ContainmentJobsPlayed",
+      "category": "ui_or_other",
+      "en": "Number of Containment Jobs Played",
+      "id": ""
+    },
+    {
+      "line_no": 752,
+      "key": "CPlayerStats_ProtectionJobsPlayed",
+      "category": "ui_or_other",
+      "en": "Number of Protection Jobs Played",
+      "id": ""
+    },
+    {
+      "line_no": 753,
+      "key": "CPlayerStats_ThiefJobsPlayed",
+      "category": "ui_or_other",
+      "en": "Number of Thief Jobs Played",
+      "id": ""
+    },
+    {
+      "line_no": 754,
+      "key": "CPlayerStats_SlimeJobsPlayed",
+      "category": "ui_or_other",
+      "en": "Number of Slime Dunks Played",
+      "id": ""
+    },
+    {
+      "line_no": 760,
+      "key": "CWrapUpScreen_CampaignComplete",
+      "category": "ui_or_other",
+      "en": "Campaign Complete!",
+      "id": ""
+    },
+    {
+      "line_no": 761,
+      "key": "CWrapUpScreen_HeaderCampaign",
+      "category": "ui_or_other",
+      "en": "Campaign",
+      "id": ""
+    },
+    {
+      "line_no": 762,
+      "key": "CWrapUpScreen_HeaderVictory",
+      "category": "ui_or_other",
+      "en": "Victory!",
+      "id": ""
+    },
+    {
+      "line_no": 763,
+      "key": "CWrapUpScreen_HeaderFailure",
+      "category": "ui_or_other",
+      "en": "Failure!",
+      "id": ""
+    },
+    {
+      "line_no": 764,
+      "key": "CWrapUpScreen_HeaderComplete",
+      "category": "ui_or_other",
+      "en": "Round over!",
+      "id": ""
+    },
+    {
+      "line_no": 765,
+      "key": "CWrapUpScreen_TeamScoreSurvival",
+      "category": "ui_or_other",
+      "en": "Wave Reached: %1",
+      "id": ""
+    },
+    {
+      "line_no": 766,
+      "key": "CWrapUpScreen_TeamScoreContainment",
+      "category": "ui_or_other",
+      "en": "Ghosts Eliminated: %1",
+      "id": ""
+    },
+    {
+      "line_no": 767,
+      "key": "CWrapUpScreen_TeamScoreDestruction",
+      "category": "ui_or_other",
+      "en": "Evil Relics Destroyed: %1",
+      "id": ""
+    },
+    {
+      "line_no": 768,
+      "key": "CWrapUpScreen_TeamScoreProtection",
+      "category": "ui_or_other",
+      "en": "Completion Time: %1",
+      "id": ""
+    },
+    {
+      "line_no": 769,
+      "key": "CWrapUpScreen_TeamScoreThief",
+      "category": "ui_or_other",
+      "en": "Artifacts Left: %1",
+      "id": ""
+    },
+    {
+      "line_no": 770,
+      "key": "CWrapUpScreen_TeamScoreSlimeDunk",
+      "category": "ui_or_other",
+      "en": "",
+      "id": ""
+    },
+    {
+      "line_no": 771,
+      "key": "CWrapUpScreen_PlayerDetailsJobCash",
+      "category": "ui_or_other",
+      "en": "Job Cash",
+      "id": ""
+    },
+    {
+      "line_no": 772,
+      "key": "CWrapUpScreen_PlayerDetailsCampaignCash",
+      "category": "ui_or_other",
+      "en": "Campaign Cash",
+      "id": ""
+    },
+    {
+      "line_no": 773,
+      "key": "CWrapUpScreen_PlayerDetailsAward",
+      "category": "ui_or_other",
+      "en": "Award",
+      "id": ""
+    },
+    {
+      "line_no": 774,
+      "key": "CWrapUpScreen_PlayerDetailsCareerCash",
+      "category": "ui_or_other",
+      "en": "Career Cash",
+      "id": ""
+    },
+    {
+      "line_no": 775,
+      "key": "CWrapUpScreen_PlayerDetailsRankUp",
+      "category": "ui_or_other",
+      "en": "Rank Up!",
+      "id": ""
+    },
+    {
+      "line_no": 776,
+      "key": "CWrapUpScreen_PlayerDetailsNewUniform",
+      "category": "ui_or_other",
+      "en": "New Uniform!",
+      "id": ""
+    },
+    {
+      "line_no": 777,
+      "key": "CWrapUpScreen_Currency",
+      "category": "ui_or_other",
+      "en": "$%1",
+      "id": ""
+    },
+    {
+      "line_no": 778,
+      "key": "CWrapUpScreen_Minutes",
+      "category": "ui_or_other",
+      "en": "minutes",
+      "id": ""
+    },
+    {
+      "line_no": 779,
+      "key": "CWrapUpScreen_Seconds",
+      "category": "ui_or_other",
+      "en": "seconds",
+      "id": ""
+    },
+    {
+      "line_no": 781,
+      "key": "CWrapUpScreen_TimeLeft",
+      "category": "ui_or_other",
+      "en": "Time Left Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 782,
+      "key": "CWrapUpScreen_NumberOfGhostsContained",
+      "category": "ui_or_other",
+      "en": "Ghosts Captured Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 783,
+      "key": "CWrapUpScreen_AllWavesContained",
+      "category": "ui_or_other",
+      "en": "All Waves Contained Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 784,
+      "key": "CWrapUpScreen_BestDestroyer",
+      "category": "ui_or_other",
+      "en": "Best Destroyer Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 785,
+      "key": "CWrapUpScreen_SecondBestDestroyer",
+      "category": "ui_or_other",
+      "en": "2nd Best Destroyer Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 786,
+      "key": "CWrapUpScreen_ThirdBestDestroyer",
+      "category": "ui_or_other",
+      "en": "3rd Best Destroyer Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 787,
+      "key": "CWrapUpScreen_EvilRelicDestroyed",
+      "category": "ui_or_other",
+      "en": "Evil Relic Destroyed Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 788,
+      "key": "CWrapUpScreen_BestSurvivor",
+      "category": "ui_or_other",
+      "en": "Best Survivor Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 789,
+      "key": "CWrapUpScreen_SecondBestSurvivor",
+      "category": "ui_or_other",
+      "en": "2nd Best Survivor Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 790,
+      "key": "CWrapUpScreen_ThirdBestSurvivor",
+      "category": "ui_or_other",
+      "en": "3rd Best Survivor Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 791,
+      "key": "CWrapUpScreen_MostDunks",
+      "category": "ui_or_other",
+      "en": "Most Dunks Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 792,
+      "key": "CWrapUpScreen_SecondMostDunks",
+      "category": "ui_or_other",
+      "en": "2nd Most Dunks Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 793,
+      "key": "CWrapUpScreen_ThirdMostDunks",
+      "category": "ui_or_other",
+      "en": "3rd Most Dunks Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 794,
+      "key": "CWrapUpScreen_SuccessfulCompletion",
+      "category": "ui_or_other",
+      "en": "Successful Completion Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 795,
+      "key": "CWrapUpScreen_ArtifactsLeft",
+      "category": "ui_or_other",
+      "en": "Artifacts Left Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 796,
+      "key": "CWrapUpScreen_Bonus",
+      "category": "ui_or_other",
+      "en": "Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 797,
+      "key": "CWrapUpScreen_CashBonus",
+      "category": "ui_or_other",
+      "en": "Cash Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 798,
+      "key": "CWrapUpScreen_JobBonus",
+      "category": "ui_or_other",
+      "en": "Job Bonus",
+      "id": ""
+    },
+    {
+      "line_no": 799,
+      "key": "CWrapUpScreen_JobBonuses",
+      "category": "ui_or_other",
+      "en": "Job Bonuses",
+      "id": ""
+    }
+  ]
+}

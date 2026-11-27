@@ -1,0 +1,227 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\cs_h2_02.txt",
+  "includes": [
+    "#include \"CS_H2_02_diag.txt\""
+  ],
+  "count": 31,
+  "entries": [
+    {
+      "line_no": 9,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Spider Witch Fight at the end of Hotel 2",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "PKE_Activity0_RollTxt",
+      "category": "pke_scan",
+      "en": "Paranormal Activity",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "PKE_Activity0_ScanTxt",
+      "category": "pke_scan",
+      "en": "These elevator doors have no power but they seem to move at the whims of some unseen paranormal forces.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "PKE_Activity1_RollTxt",
+      "category": "pke_scan",
+      "en": "Ectoplasmic Residue",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "PKE_Activity1_ScanTxt",
+      "category": "pke_scan",
+      "en": "Trace evidence shows that a ghost of some sort has just been here.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "PKE_Activity2_RollTxt",
+      "category": "pke_scan",
+      "en": "Paranormal Activity",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "PKE_Activity2_ScanTxt",
+      "category": "pke_scan",
+      "en": "Readings indicate a strong other-worldly barrier beyond this door.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "PKE_ClueBrokenWall_RollTxt",
+      "category": "pke_scan",
+      "en": "Ectoplasmic Goo",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "PKE_ClueBrokenWall_ScanTxt",
+      "category": "pke_scan",
+      "en": "Ectoplasm oozes through a crack in the wall.",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "PKE_HallsObj0_RollTxt",
+      "category": "pke_scan",
+      "en": "Psycho-Kinetic Energy",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "PKE_HallsObj0_ScanTxt",
+      "category": "pke_scan",
+      "en": "Paranormal activity is off the charts, the meter cannot return a confirmed source for that energy.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "PKE_HallsObj1_RollTxt",
+      "category": "pke_scan",
+      "en": "Psycho-Kinetic Energy",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "PKE_HallsObj1_ScanTxt",
+      "category": "pke_scan",
+      "en": "Their is extreme paranormal activity in this area, no confirmed source.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Egon_GEN_C_022",
+      "category": "subtitle",
+      "en": "Where'd it go?",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Egon_GEN_C_026",
+      "category": "subtitle",
+      "en": "It's trying a new angle",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Egon_GEN_C_027",
+      "category": "subtitle",
+      "en": "Where'd it go?",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Egon_GEN_C_028",
+      "category": "subtitle",
+      "en": "Lost it!",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Egon_GEN_C_029",
+      "category": "subtitle",
+      "en": "It's hiding",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Egon_GEN_C_030",
+      "category": "subtitle",
+      "en": "Keep your eyes open!",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Egon_GEN_C_047",
+      "category": "subtitle",
+      "en": "It's a whole swarm",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Egon_GEN_C_048",
+      "category": "subtitle",
+      "en": "Here they come!",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Egon_GEN_C_050",
+      "category": "subtitle",
+      "en": "Multiple contacts!",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Objective_Short",
+      "category": "objective",
+      "en": "Defeat the Spider Witch",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Objective_Long",
+      "category": "objective",
+      "en": "Destroy the Spider Witch and her army of scuttler minions in order to destroy the hotels Mandala node.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "checkpoint_Name",
+      "category": "ui_or_other",
+      "en": "Lair of the SpiderWitch",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Egon_HT2_S_197",
+      "category": "subtitle",
+      "en": "Ray, Winston, come in. You there?",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Ray_HT2_S_198",
+      "category": "subtitle",
+      "en": "Egon! What happened? You alright?",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Egon_HT2_S_199",
+      "category": "subtitle",
+      "en": "The Recruit found the 13th Floor and we shut it down. PKE levels are back to acceptable parameters. This node of the mandala is fully neutronized.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Winston_HT2_S_200",
+      "category": "subtitle",
+      "en": "Alright!",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Ray_HT2_S_201",
+      "category": "subtitle",
+      "en": "Where are you? We went back down to the 12th floor and couldn't find anything. Everything seems pretty normal.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Egon_HT2_S_202_a",
+      "category": "subtitle",
+      "en": "Looks like we're back in the Ruby Ballroom. We'll meet you at Ecto-1.",
+      "id": ""
+    }
+  ]
+}

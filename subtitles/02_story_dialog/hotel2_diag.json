@@ -1,0 +1,1576 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\hotel2_diag.txt",
+  "includes": [],
+  "count": 224,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Winston_HT2_F_001",
+      "category": "subtitle",
+      "en": "Whoa. If this place were any more dead, we'd need a coroner.",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Ray_HT2_F_002",
+      "category": "subtitle",
+      "en": "Egon used to be a licensed coroner.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Winston_HT2_F_003",
+      "category": "subtitle",
+      "en": "No kidding?",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Egon_HT2_F_004",
+      "category": "subtitle",
+      "en": "It's just a hobby now.",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Winston_HT2_F_005_a",
+      "category": "subtitle",
+      "en": "Closed until further notice by the Paranormal Contracts Oversight Commission.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Egon_HT2_F_006",
+      "category": "subtitle",
+      "en": "What now? Hmm.",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Ray_HT2_F_007",
+      "category": "subtitle",
+      "en": "This notice is for the general public. It doesn't apply to us. We're bonded contractors for the city!",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Winston_HT2_F_008",
+      "category": "subtitle",
+      "en": "Especially the Ghostbusters.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Ray_HT2_F_009",
+      "category": "subtitle",
+      "en": "Alright, heat 'em up. We'll melt our way in.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Egon_HT2_F_010",
+      "category": "subtitle",
+      "en": "Wait! I have a better idea.",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Winston_HT2_F_011",
+      "category": "subtitle",
+      "en": "Good thinking.",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Egon_HT2_S_012",
+      "category": "subtitle",
+      "en": "Hmm. This is disappointing.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Winston_HT2_S_013",
+      "category": "subtitle",
+      "en": "No. Disappointing is the Jets losing in the last two minutes. Not being covered in slime by phantom ghouls out to kill us... doesn't exactly make me reach for a hanky.",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Winston_HT2_S_014",
+      "category": "subtitle",
+      "en": "Why'd they shut down? You guys didn't bang the place up that bad last time you were here.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Ray_HT2_S_015",
+      "category": "subtitle",
+      "en": "If this place is a mandala node, a few burnt walls and broken ceilings are the last thing anybody's...",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Egon_HT2_S_016",
+      "category": "subtitle",
+      "en": "And smashed furniture, broken chandeliers, destroyed paintings, shattered vases, probably some minor structural damage...",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Ray_HT2_S_017",
+      "category": "subtitle",
+      "en": "Thanks, Egon. My point being that there's more to worry about here than some minor cosmetic issues.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Egon_HT2_S_018",
+      "category": "subtitle",
+      "en": "Definitely a mandala node.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Ray_HT2_S_019",
+      "category": "subtitle",
+      "en": "If we don't shut down Shandor's Mandala soon, most of Manhattan will become as vacant as this. Not to mention also becoming a bastion of absolute, mind-numbing horror for centuries to come.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Winston_HT2_S_020",
+      "category": "subtitle",
+      "en": "Hey! I definitely don't lay out two grand a month for a 600 square foot walk-up to live in a bastion! Let's get to work.",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Winston_HT2_S_021",
+      "category": "subtitle",
+      "en": "It's an ambush! Get 'em hot!",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Ray_HT2_S_022",
+      "category": "subtitle",
+      "en": "Wait a minute...wait! I don't think they're a threat. They may only be residual hauntings.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Egon_HT2_S_023",
+      "category": "subtitle",
+      "en": "I think Ray's right. They haven't crossed entirely into this dimension. They're just psychokinetic echoes. Ghosts of ghosts. Completely harmless.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Winston_HT2_S_024",
+      "category": "subtitle",
+      "en": "Great. I was hoping to meet a friendly ghost some day, but I'll settle for 'harmless' right now.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Egon_HT2_S_025",
+      "category": "subtitle",
+      "en": "I'm getting a strong valence spike higher up in the building.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Ray_HT2_S_026",
+      "category": "subtitle",
+      "en": "Ilyssa said she was called to the 12th floor. Let's start there.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Winston_HT2_S_027",
+      "category": "subtitle",
+      "en": "Nothing.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Ray_HT2_S_028",
+      "category": "subtitle",
+      "en": "They'd have shut down the power when they closed.",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Egon_HT2_S_029",
+      "category": "subtitle",
+      "en": "Well, we can try climbing but the last time we were here, a level three animator took out the bottom of the staircase.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Ray_HT2_S_030",
+      "category": "subtitle",
+      "en": "Did you hear something?",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Winston_HT2_S_031",
+      "category": "subtitle",
+      "en": "Over there! C'mon!",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Winston_HT2_S_032",
+      "category": "subtitle",
+      "en": "I see something...",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Egon_HT2_S_033",
+      "category": "subtitle",
+      "en": "The meter isn't sensing anything remarkable. There may be too much background noise.",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Ray_HT2_S_034",
+      "category": "subtitle",
+      "en": "I think we're dealing with a Level Five Anchored Ambusher! Be careful.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Ray_HT2_S_035",
+      "category": "subtitle",
+      "en": "This is just how a Level Five Anchored Ambusher lures you in!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Winston_HT2_S_036",
+      "category": "subtitle",
+      "en": "It went into the stairwell! We've got it cornered!",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Ray_HT2_S_037",
+      "category": "subtitle",
+      "en": "The door! Where is it?",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Winston_HT2_S_038",
+      "category": "subtitle",
+      "en": "Lights on!",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Ray_HT2_S_039",
+      "category": "subtitle",
+      "en": "The Manager? What are you doing here?",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Manager_HT2_S_040",
+      "category": "subtitle",
+      "en": "Ghosts! Monsters! Everywhere!",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Winston_HT2_S_041",
+      "category": "subtitle",
+      "en": "There was another voice - a woman screamed. Are you alone in here?",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Manager_HT2_S_042",
+      "category": "subtitle",
+      "en": "Look, I just said 'ghosts and monsters everywhere.' Does that sound like I'm alone?",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Ray_HT2_S_043",
+      "category": "subtitle",
+      "en": "He meant people.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Manager_HT2_S_044",
+      "category": "subtitle",
+      "en": "Then, yes...I think so.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Ray_HT2_S_045",
+      "category": "subtitle",
+      "en": "Well, I guess that explains it.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Egon_HT2_S_046",
+      "category": "subtitle",
+      "en": "Sir, there's no need to fear. These are just shadows; echoes of actual ghosts. They can't hurt you.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Winston_HT2_S_047",
+      "category": "subtitle",
+      "en": "Ray, I'm not suggesting that my understanding of the word 'harmless' is any better than yours, but they are definitely different.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Egon_HT2_S_048",
+      "category": "subtitle",
+      "en": "I guess some of them apparently fulminate to this plane. It doesn't seem like they're happy about it.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Ray_HT2_S_049",
+      "category": "subtitle",
+      "en": "More of them!",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Winston_HT2_S_050",
+      "category": "subtitle",
+      "en": "They're gone.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Egon_HT2_S_051",
+      "category": "subtitle",
+      "en": "What are you still doing here? Why didn't you evacuate with everyone else?",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Manager_HT2_S_052",
+      "category": "subtitle",
+      "en": "I came back last night to retrieve some payroll records, but the hotel won't let me out! The doors shut on me! And the phones are down too.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Winston_HT2_S_053",
+      "category": "subtitle",
+      "en": "That means we're trapped now too. And we have to hope that Peter figures out we're missing? There goes the weekend.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Egon_HT2_S_054",
+      "category": "subtitle",
+      "en": "Not necessarily. The 12th floor is apparently the core of this node. If we can get the power back on, we can take the elevators.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Winston_HT2_S_055",
+      "category": "subtitle",
+      "en": "If the elevators don't eat us.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Egon_HT2_S_056",
+      "category": "subtitle",
+      "en": "Yes, if the elevators don't eat us.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Ray_HT2_S_057",
+      "category": "subtitle",
+      "en": "Where are the circuit breakers for this place? We don't have a lot of time.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Manager_HT2_S_058",
+      "category": "subtitle",
+      "en": "Uh...breakers. In my office. But the city came and turned off most of our power after the electrical fire on the 3rd floor. There's no way to turn it back on from here.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Egon_HT2_S_059",
+      "category": "subtitle",
+      "en": "That's inconvenient.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Winston_HT2_S_060",
+      "category": "subtitle",
+      "en": "We've gotta find some way to get the elevators moving.",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Manager_HT2_S_061",
+      "category": "subtitle",
+      "en": "There's a backup generator in the utility room off the kitchen. It's for emergency blackouts.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Ray_HT2_S_062",
+      "category": "subtitle",
+      "en": "Perfect. Let's give it a try. To the kitchen!",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Manager_HT2_S_063",
+      "category": "subtitle",
+      "en": "My God!",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Winston_HT2_S_064",
+      "category": "subtitle",
+      "en": "Someone you know?",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Manager_HT2_S_065",
+      "category": "subtitle",
+      "en": "I... don't know. Most of the old staff knows the story of the Spider Witch, a professional widow who did unimaginable things in a room on the 12th floor back in the 1920's.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Winston_HT2_S_066",
+      "category": "subtitle",
+      "en": "And you think that woman we just saw...",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Manager_HT2_S_067",
+      "category": "subtitle",
+      "en": "I don't think any photos of her exist. But I would swear on my life that was her.",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Ray_HT2_S_068",
+      "category": "subtitle",
+      "en": "Amazing! How often does she manifest inside the hotel? Has she ever made physical contact? I can't believe I've never heard of her before!",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Manager_HT2_S_069",
+      "category": "subtitle",
+      "en": "Why are you so giddy?",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Winston_HT2_S_070",
+      "category": "subtitle",
+      "en": "Don't mind him. He's passionate about his work.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Egon_HT2_S_071",
+      "category": "subtitle",
+      "en": "Ray, I have a feeling we're about to have as much contact with her as we'd ever want. The fluxes around her were at max. She may very well be the focal point for all this activity.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Ray_HT2_S_072",
+      "category": "subtitle",
+      "en": "Watch out!",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Winston_HT2_S_073",
+      "category": "subtitle",
+      "en": "Right! Now, let's find that backup generator.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Ray_HT2_S_074",
+      "category": "subtitle",
+      "en": "Looks like the way into the kitchen is blocked. Can't get in through here.",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Egon_HT2_S_075",
+      "category": "subtitle",
+      "en": "There's an entrance from the ballroom. C'mon!",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Manager_HT2_S_076",
+      "category": "subtitle",
+      "en": "Oh, what's the point anymore? Go ahead!",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Manager_HT2_S_077_a",
+      "category": "subtitle",
+      "en": "The Alhambra Ballroom! It's ruined!",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Manager_HT2_S_077_b",
+      "category": "subtitle",
+      "en": "The Ruby Ballroom! It's ruined!",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Ray_HT2_S_078",
+      "category": "subtitle",
+      "en": "Naw-naw. A little spackle and paint...she'll be good as new.",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Winston_HT2_S_079",
+      "category": "subtitle",
+      "en": "Yeah, we could have our Christmas party here.",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Ray_HT2_S_080",
+      "category": "subtitle",
+      "en": "Before we put down the deposit, let's see if there's going to be a Christmas.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Egon_HT2_S_081",
+      "category": "subtitle",
+      "en": "Or a 'here.'",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Ray_HT2_S_082",
+      "category": "subtitle",
+      "en": "Ugh. And I thought Slimer was disgusting.",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Egon_HT2_S_083",
+      "category": "subtitle",
+      "en": "Ugh! This provides a whole new frame of reference. The stench alone is maddening.",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Manager_HT2_S_084",
+      "category": "subtitle",
+      "en": "Oh my god! It's horrible!",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Winston_HT2_S_085",
+      "category": "subtitle",
+      "en": "Phew! That gut sack smells so bad it's hurting my feelings!",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Ray_HT2_S_086",
+      "category": "subtitle",
+      "en": "Whatever happens - nobody pull its finger!",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Egon_HT2_S_087_a",
+      "category": "subtitle",
+      "en": "It smells like that gland in the anus of a manatee...doesn't it?",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Egon_HT2_S_087_b",
+      "category": "subtitle",
+      "en": "Ew, it smells like the sex organs of a manatee...doesn't it?",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Egon_HT2_S_088",
+      "category": "subtitle",
+      "en": "Hold on, cadet. Maybe we should talk about this before you trap it. Do we really want that in our containment unit?",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Ray_HT2_S_089",
+      "category": "subtitle",
+      "en": "Seems sort of unfair to the other ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Winston_HT2_S_090",
+      "category": "subtitle",
+      "en": "If I break a window, can you wrangle it outside?",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Ray_HT2_S_091",
+      "category": "subtitle",
+      "en": "Z, we're trying to save the city.",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Winston_HT2_S_092",
+      "category": "subtitle",
+      "en": "Just bag it then. But I am not carrying that trap.",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Winston_HT2_S_093",
+      "category": "subtitle",
+      "en": "Room cleared. Nasal passages and sinuses...not so clear.",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Ray_HT2_S_094",
+      "category": "subtitle",
+      "en": "The kitchen. Is it through here?",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Egon_HT2_S_095",
+      "category": "subtitle",
+      "en": "Yes, just down the hall.",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Egon_HT2_S_096",
+      "category": "subtitle",
+      "en": "I think it's just down here.",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Egon_HT2_S_097",
+      "category": "subtitle",
+      "en": "Hello? Anyone there?",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Ray_HT2_S_098",
+      "category": "subtitle",
+      "en": "Alright guys, spread out. The utility room should be around here somewhere.",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Winston_HT2_S_099",
+      "category": "subtitle",
+      "en": "In some dark, scary corner.",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Egon_HT2_S_100",
+      "category": "subtitle",
+      "en": "I know I've said this before, but be careful. I don't think we're alone.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Ray_HT2_S_101",
+      "category": "subtitle",
+      "en": "Look! Cadet found the emergency generator!",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Winston_HT2_S_102",
+      "category": "subtitle",
+      "en": "Look around for a switch or something to start it up.",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Ray_HT2_S_103",
+      "category": "subtitle",
+      "en": "What's it look like?",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Egon_HT2_S_104",
+      "category": "subtitle",
+      "en": "Probably like a switch. Or something that would start up a generator.",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Ray_HT2_S_105",
+      "category": "subtitle",
+      "en": "All right, Egon. But you should know I'm keeping score.",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Egon_HT2_S_106",
+      "category": "subtitle",
+      "en": "What did I say?",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Ray_HT2_S_107",
+      "category": "subtitle",
+      "en": "Ah! Sweet music!",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Egon_HT2_S_108",
+      "category": "subtitle",
+      "en": "The elevators should be working. Unless something...nevermind. Let's get back to the lobby.",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Ray_HT2_S_109",
+      "category": "subtitle",
+      "en": "Listen! What's that smell?",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Winston_HT2_S_110",
+      "category": "subtitle",
+      "en": "Man! Did that stink bag get out of the trap?",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Ray_HT2_S_111",
+      "category": "subtitle",
+      "en": "Impossible...it's a gas leak! Everyone take cover!",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Winston_HT2_S_112",
+      "category": "subtitle",
+      "en": "(coughs) Everyone okay?",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Ray_HT2_S_113",
+      "category": "subtitle",
+      "en": "We gotta find a way out of here. Which way?",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Ray_HT2_S_114",
+      "category": "subtitle",
+      "en": "They're back...",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Winston_HT2_S_115",
+      "category": "subtitle",
+      "en": "Again?!",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Egon_HT2_S_116",
+      "category": "subtitle",
+      "en": "I suspect they'll continue to manifest as long as this node is active.",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_Egon_HT2_S_117",
+      "category": "subtitle",
+      "en": "Okay, it looks like the psycho-mass has come to rest about 190 feet above our heads.",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Ray_HT2_S_118",
+      "category": "subtitle",
+      "en": "The 13th floor.",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Manager_HT2_S_119",
+      "category": "subtitle",
+      "en": "This hotel has no 13th floor! None of the grand old hotels do!",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Winston_HT2_S_120",
+      "category": "subtitle",
+      "en": "Man's got a strong argument.",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Ray_HT2_S_121",
+      "category": "subtitle",
+      "en": "We'll split the difference. Egon, you and the Tenderfoot go to the 12th floor. Winston and I will check out the 14th. (to manager) Sir, if you'll please come with us.",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Egon_HT2_S_122_a",
+      "category": "subtitle",
+      "en": "Fine. But stay in contact. This place is extraordinarily dangerous.",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Egon_HT2_S_122_b",
+      "category": "subtitle",
+      "en": "Fine. But stay in contact. This place is extraordinarily dangerous.",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Egon_HT2_S_123",
+      "category": "subtitle",
+      "en": "Well, let's see what's on the twelfth floor.",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Winston_HT2_S_124",
+      "category": "subtitle",
+      "en": "Egon, what were you saying earlier about the mandala node?",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Egon_HT2_S_125",
+      "category": "subtitle",
+      "en": "You mean why do we keep seeing new ghosts?",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Winston_HT2_S_126",
+      "category": "subtitle",
+      "en": "Yeah.",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Egon_HT2_S_127",
+      "category": "subtitle",
+      "en": "Okay. Think of the mandala as a city bus line. At the bus station, ghosts, or waiting passengers, are drawn into the system here and trapped. This concentrates their PK energy which is then eventually forced through to the next node, or 'station,' and so on, until it all ends at a final terminus. At each successive bus station, the station manager absorbs some of the energy. This makes the station manager, or Node Guardian, stronger, so that it can keep the ghosts in line and destroy anyone who comes to the station to interfere with the flow. These nodes or bus stations gather the power used to feed a central point thus creating a much bigger threat to our world. Does that make more sense now?",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Winston_HT2_S_128",
+      "category": "subtitle",
+      "en": "TTTC. Totally Trapped Transit Company.",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Winston_HT2_S_128_a",
+      "category": "subtitle",
+      "en": "Egon, what bus do you ride on man?",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Winston_HT2_S_128_b",
+      "category": "subtitle",
+      "en": "Remind me to not to take the bus in Egon's neighborhood.",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Ray_HT2_S_129",
+      "category": "subtitle",
+      "en": "Yeah, you were going strong right up until the passengers got trapped inside the bus station.",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_Winston_HT2_S_130",
+      "category": "subtitle",
+      "en": "When is my performance review again? I deserve more stock options.",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "Diag_GhostMan_HT2_S_131",
+      "category": "subtitle",
+      "en": "I say, young lady, you are full of surprises!",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "Diag_GhostMan_HT2_S_132",
+      "category": "subtitle",
+      "en": "After you, my dear!",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_Egon_HT2_S_133",
+      "category": "subtitle",
+      "en": "Well. That was terrifying.",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_Egon_HT2_S_134",
+      "category": "subtitle",
+      "en": "Be extremely careful. This is likely to be a point of dangerous concentration.",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "Diag_Egon_HT2_S_135",
+      "category": "subtitle",
+      "en": "Odd. It's coming from everywhere and nowhere. Impossible to get a significant fix.",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "Diag_Egon_HT2_S_136",
+      "category": "subtitle",
+      "en": "Ray, come in. Are you there?",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "Diag_Ray_HT2_S_137",
+      "category": "subtitle",
+      "en": "Egon. What happened? We lost you for a minute there.",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Egon_HT2_S_138",
+      "category": "subtitle",
+      "en": "We had a close contact.",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "Diag_Ray_HT2_S_139",
+      "category": "subtitle",
+      "en": "I've got some more information on the Spider Witch ghost. Manager says authorities never found her but...",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_Manager_HT2_S_140",
+      "category": "subtitle",
+      "en": "The bodies were hung from the ceiling! They were drained of blood and dragged around!",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_Ray_HT2_S_141",
+      "category": "subtitle",
+      "en": "He says the victims were found in a pretty bad state.",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "Diag_Manager_HT2_S_142",
+      "category": "subtitle",
+      "en": "The walls were painted in blood! Furniture was half chewed and crushed and piled in a corner like a giant nest!",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "Diag_Ray_HT2_S_143",
+      "category": "subtitle",
+      "en": "She seems to have vandalized the room badly too.",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "Diag_Egon_HT2_S_144",
+      "category": "subtitle",
+      "en": "Hm. I don't want to be hung from a ceiling and drained of blood.",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "Diag_Ray_HT2_S_145",
+      "category": "subtitle",
+      "en": "I think that sentiment is unanimous.",
+      "id": ""
+    },
+    {
+      "line_no": 151,
+      "key": "Diag_Egon_HT2_S_146",
+      "category": "subtitle",
+      "en": "You've got a signal!",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "Diag_Egon_HT2_S_147",
+      "category": "subtitle",
+      "en": "Stay focused! We've got to find the source of that signal.",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "Diag_Egon_HT2_S_148",
+      "category": "subtitle",
+      "en": "Ray! Come in!",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "Diag_Ray_HT2_S_149",
+      "category": "subtitle",
+      "en": "Yeah, what's up?",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "Diag_Egon_HT2_S_150",
+      "category": "subtitle",
+      "en": "What was the Spider Witch's room number?",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "Diag_Manager_HT2_S_151",
+      "category": "subtitle",
+      "en": "1221. After her spree, it was locked up. Until about five years ago when we remodeled.",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "Diag_GhostMan_HT2_S_153",
+      "category": "subtitle",
+      "en": "My ankles? Goodness, we hardly know each other! No, I...",
+      "id": ""
+    },
+    {
+      "line_no": 158,
+      "key": "Diag_GhostMan_HT2_S_154",
+      "category": "subtitle",
+      "en": "Who...what are you?! No..! Help!",
+      "id": ""
+    },
+    {
+      "line_no": 159,
+      "key": "Diag_GhostMan_HT2_S_155",
+      "category": "subtitle",
+      "en": "No! Please...AAAAAHHHHHHHH!",
+      "id": ""
+    },
+    {
+      "line_no": 160,
+      "key": "Diag_Egon_HT2_S_156",
+      "category": "subtitle",
+      "en": "It's the Ghostworld crossing through! Happening sooner than we expected!",
+      "id": ""
+    },
+    {
+      "line_no": 161,
+      "key": "Diag_Egon_HT2_S_157",
+      "category": "subtitle",
+      "en": "It looks like this is where the node is focused! We could use some help! - (into radio) - Ray, are you there?! Come in Ray!",
+      "id": ""
+    },
+    {
+      "line_no": 162,
+      "key": "Diag_Egon_HT2_S_158",
+      "category": "subtitle",
+      "en": "Looks like it's up to us...let's find 1221 and finish this.",
+      "id": ""
+    },
+    {
+      "line_no": 163,
+      "key": "Diag_Egon_HT2_S_159",
+      "category": "subtitle",
+      "en": "Come on! The room must be through here!",
+      "id": ""
+    },
+    {
+      "line_no": 164,
+      "key": "Diag_Egon_HT2_S_160",
+      "category": "subtitle",
+      "en": "We can cut through here!",
+      "id": ""
+    },
+    {
+      "line_no": 165,
+      "key": "Diag_Egon_HT2_S_161",
+      "category": "subtitle",
+      "en": "There's an adjoining room here!",
+      "id": ""
+    },
+    {
+      "line_no": 166,
+      "key": "Diag_Egon_HT2_S_162",
+      "category": "subtitle",
+      "en": "Which way?",
+      "id": ""
+    },
+    {
+      "line_no": 167,
+      "key": "Diag_Egon_HT2_S_163",
+      "category": "subtitle",
+      "en": "This hallway's blocked! We have to find another way through!",
+      "id": ""
+    },
+    {
+      "line_no": 168,
+      "key": "Diag_Egon_HT2_S_164",
+      "category": "subtitle",
+      "en": "Your skills are improving! Let's find 1221!",
+      "id": ""
+    },
+    {
+      "line_no": 169,
+      "key": "Diag_Egon_HT2_S_165",
+      "category": "subtitle",
+      "en": "1220... 1222. No 1221.",
+      "id": ""
+    },
+    {
+      "line_no": 170,
+      "key": "Diag_Egon_HT2_S_166",
+      "category": "subtitle",
+      "en": "Where is it? 1221 has to be here.",
+      "id": ""
+    },
+    {
+      "line_no": 171,
+      "key": "Diag_Egon_HT2_S_167",
+      "category": "subtitle",
+      "en": "Good thinking! It was here all along.",
+      "id": ""
+    },
+    {
+      "line_no": 172,
+      "key": "Diag_Egon_HT2_S_168",
+      "category": "subtitle",
+      "en": "Never trust the naked eye in this work. I'm sure it's here, even if we can't see it.",
+      "id": ""
+    },
+    {
+      "line_no": 173,
+      "key": "Diag_Egon_HT2_S_169",
+      "category": "subtitle",
+      "en": "Remember, just because we can't see it doesn't mean it isn't here.",
+      "id": ""
+    },
+    {
+      "line_no": 174,
+      "key": "Diag_Egon_HT2_F_171",
+      "category": "subtitle",
+      "en": "Okay, cadet. You first. I've got your back.",
+      "id": ""
+    },
+    {
+      "line_no": 175,
+      "key": "Diag_Egon_HT2_F_172",
+      "category": "subtitle",
+      "en": "This is just a hunch, but I'm pretty sure that neither of us wants to be used to paint the walls..",
+      "id": ""
+    },
+    {
+      "line_no": 176,
+      "key": "Diag_Egon_HT2_F_173",
+      "category": "subtitle",
+      "en": "Mmm. Nice remodel.",
+      "id": ""
+    },
+    {
+      "line_no": 177,
+      "key": "Diag_Egon_HT2_F_174",
+      "category": "subtitle",
+      "en": "You've got something.",
+      "id": ""
+    },
+    {
+      "line_no": 178,
+      "key": "Diag_Egon_HT2_F_175",
+      "category": "subtitle",
+      "en": "Well, that's horrifying.",
+      "id": ""
+    },
+    {
+      "line_no": 179,
+      "key": "Diag_Egon_HT2_F_176",
+      "category": "subtitle",
+      "en": "Follow her! Through there!",
+      "id": ""
+    },
+    {
+      "line_no": 180,
+      "key": "Diag_Egon_HT2_F_177",
+      "category": "subtitle",
+      "en": "Apparently, the sedgewick does have a thirteenth floor and we just found it.",
+      "id": ""
+    },
+    {
+      "line_no": 181,
+      "key": "Diag_Egon_HT2_S_178",
+      "category": "subtitle",
+      "en": "Looks like we've crossed over! We're back in the ghostworld!",
+      "id": ""
+    },
+    {
+      "line_no": 182,
+      "key": "Diag_Egon_HT2_S_179",
+      "category": "subtitle",
+      "en": "She's toying with us. Watch your step.",
+      "id": ""
+    },
+    {
+      "line_no": 183,
+      "key": "Diag_Egon_HT2_S_180",
+      "category": "subtitle",
+      "en": "The walls! Get them off the walls!",
+      "id": ""
+    },
+    {
+      "line_no": 184,
+      "key": "Diag_Egon_HT2_S_181",
+      "category": "subtitle",
+      "en": "I don't like the look of this, but we've run out of options.",
+      "id": ""
+    },
+    {
+      "line_no": 185,
+      "key": "Diag_Egon_HT2_S_182",
+      "category": "subtitle",
+      "en": "Well, this looks inviting.",
+      "id": ""
+    },
+    {
+      "line_no": 186,
+      "key": "Diag_Egon_HT2_S_183",
+      "category": "subtitle",
+      "en": "Oh, perfect. Another elevator.",
+      "id": ""
+    },
+    {
+      "line_no": 187,
+      "key": "Diag_Egon_HT2_S_184",
+      "category": "subtitle",
+      "en": "Our chances of returning are getting slimmer all the time.",
+      "id": ""
+    },
+    {
+      "line_no": 188,
+      "key": "Diag_Egon_HT2_S_185",
+      "category": "subtitle",
+      "en": "This feels like the last stop. Are you ready?",
+      "id": ""
+    },
+    {
+      "line_no": 189,
+      "key": "Diag_Egon_HT2_S_186",
+      "category": "subtitle",
+      "en": "Hm. Guess that wasn't the last stop. There goes our ride.",
+      "id": ""
+    },
+    {
+      "line_no": 190,
+      "key": "Diag_Egon_HT2_S_187",
+      "category": "subtitle",
+      "en": "Bugs. Lots and lots of bugs.",
+      "id": ""
+    },
+    {
+      "line_no": 191,
+      "key": "Diag_Egon_HT2_S_188_a",
+      "category": "subtitle",
+      "en": "Knock it off the ceiling!",
+      "id": ""
+    },
+    {
+      "line_no": 192,
+      "key": "Diag_Egon_HT2_S_188_b",
+      "category": "subtitle",
+      "en": "Quick! Knock her down!",
+      "id": ""
+    },
+    {
+      "line_no": 193,
+      "key": "Diag_Egon_HT2_S_189_a",
+      "category": "subtitle",
+      "en": "We've gotta bring it down here!",
+      "id": ""
+    },
+    {
+      "line_no": 194,
+      "key": "Diag_Egon_HT2_S_189_b",
+      "category": "subtitle",
+      "en": "Blow it down!",
+      "id": ""
+    },
+    {
+      "line_no": 195,
+      "key": "Diag_Egon_HT2_S_191_a",
+      "category": "subtitle",
+      "en": "Freeze the strands!",
+      "id": ""
+    },
+    {
+      "line_no": 196,
+      "key": "Diag_Egon_HT2_S_191_b",
+      "category": "subtitle",
+      "en": "Hit the strands!",
+      "id": ""
+    },
+    {
+      "line_no": 197,
+      "key": "Diag_Egon_HT2_S_191_c",
+      "category": "subtitle",
+      "en": "Get the strands!",
+      "id": ""
+    },
+    {
+      "line_no": 198,
+      "key": "Diag_Egon_HT2_S_192",
+      "category": "subtitle",
+      "en": "The webbing is vulnerable to stasis!",
+      "id": ""
+    },
+    {
+      "line_no": 199,
+      "key": "Diag_Egon_HT2_S_193",
+      "category": "subtitle",
+      "en": "The mouth! Block the mouth!",
+      "id": ""
+    },
+    {
+      "line_no": 200,
+      "key": "Diag_Egon_HT2_S_194",
+      "category": "subtitle",
+      "en": "Great! There it goes!",
+      "id": ""
+    },
+    {
+      "line_no": 201,
+      "key": "Diag_Egon_HT2_S_195",
+      "category": "subtitle",
+      "en": "Not great! Here she comes again!",
+      "id": ""
+    },
+    {
+      "line_no": 202,
+      "key": "Diag_Egon_HT2_S_196",
+      "category": "subtitle",
+      "en": "Look...the Mandala Map!",
+      "id": ""
+    },
+    {
+      "line_no": 203,
+      "key": "Diag_Egon_HT2_S_197",
+      "category": "subtitle",
+      "en": "Ray, Winston, come in. You there?",
+      "id": ""
+    },
+    {
+      "line_no": 204,
+      "key": "Diag_Ray_HT2_S_198",
+      "category": "subtitle",
+      "en": "Egon! What happened? You alright?",
+      "id": ""
+    },
+    {
+      "line_no": 205,
+      "key": "Diag_Egon_HT2_S_199",
+      "category": "subtitle",
+      "en": "The Recruit found the 13th Floor and we shut it down. PKE levels are back to acceptable parameters. This node of the mandala is fully neutronized.",
+      "id": ""
+    },
+    {
+      "line_no": 206,
+      "key": "Diag_Winston_HT2_S_200",
+      "category": "subtitle",
+      "en": "Alright!",
+      "id": ""
+    },
+    {
+      "line_no": 207,
+      "key": "Diag_Ray_HT2_S_201",
+      "category": "subtitle",
+      "en": "Where are you? We went back down to the 12th floor and couldn't find anything. Everything seems pretty normal.",
+      "id": ""
+    },
+    {
+      "line_no": 208,
+      "key": "Diag_Egon_HT2_S_202_a",
+      "category": "subtitle",
+      "en": "Looks like we're back in the Ruby Ballroom. We'll meet you at Ecto-1.",
+      "id": ""
+    },
+    {
+      "line_no": 209,
+      "key": "Diag_Egon_HT2_S_202_b",
+      "category": "subtitle",
+      "en": "Looks like we're back in the Alhambra Ballroom. We'll meet you back at Ecto-1.",
+      "id": ""
+    },
+    {
+      "line_no": 210,
+      "key": "Diag_Egon_HT2_S_204",
+      "category": "subtitle",
+      "en": "Venkman, did you find anything at Peck's?",
+      "id": ""
+    },
+    {
+      "line_no": 211,
+      "key": "Diag_Winston_HT2_S_206",
+      "category": "subtitle",
+      "en": "I don't think any self-respecting Destructor Form would live with his mother! Do you?",
+      "id": ""
+    },
+    {
+      "line_no": 212,
+      "key": "Diag_Egon_HT2_F_209",
+      "category": "subtitle",
+      "en": "The final node, Venkman. Close it and we seal the Mandala, trapping the ghosts inside.",
+      "id": ""
+    },
+    {
+      "line_no": 213,
+      "key": "Diag_Peter_LOS_C_108_a",
+      "category": "subtitle",
+      "en": "Sorry to break this to you, Egon. But I just don't see a Mandala...",
+      "id": ""
+    },
+    {
+      "line_no": 214,
+      "key": "Diag_Winston_HT2_F_210",
+      "category": "subtitle",
+      "en": "And that would be the node in the middle of the East River?",
+      "id": ""
+    },
+    {
+      "line_no": 215,
+      "key": "Diag_Ray_HT2_F_211",
+      "category": "subtitle",
+      "en": "It hardly took any work at all to get it to stay on TOP of the water again. I told you guys Marine-Ecto-8 would come in handy!",
+      "id": ""
+    },
+    {
+      "line_no": 216,
+      "key": "Diag_Egon_HT2_F_214",
+      "category": "subtitle",
+      "en": "You were saying?",
+      "id": ""
+    },
+    {
+      "line_no": 217,
+      "key": "Diag_Ray_HT2_F_215",
+      "category": "subtitle",
+      "en": "Shandor Island...it's here!",
+      "id": ""
+    },
+    {
+      "line_no": 218,
+      "key": "Diag_Ray_HT2_F_216",
+      "category": "subtitle",
+      "en": "It's too unstable. I'm going to have to drop you guys and circle. If Ecto-8 sinks, we're sunk too.",
+      "id": ""
+    },
+    {
+      "line_no": 219,
+      "key": "Diag_Peter_HT2_F_208",
+      "category": "subtitle",
+      "en": "Egon, remind me. Why are we driving aimlessly in the fog?",
+      "id": ""
+    },
+    {
+      "line_no": 220,
+      "key": "Diag_Peter_HT2_F_212",
+      "category": "subtitle",
+      "en": "Your exact words. Sorry to break this to you, Egon. But I just don't see a Mandala, ghosts, ghoulish structures, or any of the usual accouterment of another world impinging on our own...I wish I did.",
+      "id": ""
+    },
+    {
+      "line_no": 221,
+      "key": "Diag_Peter_HT2_F_213",
+      "category": "subtitle",
+      "en": "Please don't be an iceberg, please don't be an iceberg.",
+      "id": ""
+    },
+    {
+      "line_no": 222,
+      "key": "Diag_Peter_HT2_F_217",
+      "category": "subtitle",
+      "en": "Ray, since you're the most excited about going to ghost island, why don't I just take the boat?",
+      "id": ""
+    },
+    {
+      "line_no": 223,
+      "key": "Diag_Peter_LOS_C_126",
+      "category": "subtitle",
+      "en": "I thought I was making a nice gesture, and you're giving me the suspicious look. Drop it instantly. Let's get going, because nobody enjoys rushing headlong towards their death more than this fellow.",
+      "id": ""
+    },
+    {
+      "line_no": 224,
+      "key": "Diag_Peter_HT2_F_218",
+      "category": "subtitle",
+      "en": "You want me to come along? Well, I thought I was making a nice gesture, and you're giving me the suspicious look. Drop it instantly. Let's get going, because nobody enjoys rushing headlong towards their death more than this fellow.",
+      "id": ""
+    }
+  ]
+}

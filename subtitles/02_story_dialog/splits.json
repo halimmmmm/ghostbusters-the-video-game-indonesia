@@ -1,0 +1,1611 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\splits.txt",
+  "includes": [],
+  "count": 229,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Egon_SPLIT_001",
+      "category": "subtitle",
+      "en": "Get down here immediately.",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Egon_SPLIT_002",
+      "category": "subtitle",
+      "en": "Need a hand?",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Egon_SPLIT_003",
+      "category": "subtitle",
+      "en": "Move! Take the lead!",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Egon_SPLIT_004",
+      "category": "subtitle",
+      "en": "This way! Quick!",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Egon_SPLIT_005",
+      "category": "subtitle",
+      "en": "Recruit, you okay? Let's keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Egon_SPLIT_006",
+      "category": "subtitle",
+      "en": "Let's keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Egon_SPLIT_007",
+      "category": "subtitle",
+      "en": "You. Take the lead. Don't worry, we do this all the time",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Egon_SPLIT_008",
+      "category": "subtitle",
+      "en": "You. Take the lead.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Egon_SPLIT_009",
+      "category": "subtitle",
+      "en": "Come on!",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Egon_SPLIT_010",
+      "category": "subtitle",
+      "en": "Which way?",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Egon_SPLIT_011",
+      "category": "subtitle",
+      "en": "Okay, cadet. You first...I've got your back.",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Egon_SPLIT_012",
+      "category": "subtitle",
+      "en": "Okay, cadet. You take the point.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Egon_SPLIT_013",
+      "category": "subtitle",
+      "en": "We need to go through here.",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Egon_SPLIT_014",
+      "category": "subtitle",
+      "en": "Are you ready?",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Egon_SPLIT_015",
+      "category": "subtitle",
+      "en": "Let's keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Egon_SPLIT_016",
+      "category": "subtitle",
+      "en": "We need to find another way out of here.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Egon_SPLIT_017",
+      "category": "subtitle",
+      "en": "Well, this looks inviting.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Ray_SPLIT_001",
+      "category": "subtitle",
+      "en": "Ah, by the way cadet. We get paid by the job, not by the hour.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Ray_SPLIT_002",
+      "category": "subtitle",
+      "en": "Let's go.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Ray_SPLIT_003",
+      "category": "subtitle",
+      "en": "Now, cadet!",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Ray_SPLIT_004",
+      "category": "subtitle",
+      "en": "Come on! Let's go!",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Ray_SPLIT_005",
+      "category": "subtitle",
+      "en": "Send the cadet.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Ray_SPLIT_006",
+      "category": "subtitle",
+      "en": "Go! Go! Go!",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Ray_SPLIT_007",
+      "category": "subtitle",
+      "en": "You're cutting this pretty close, rookie!",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Ray_SPLIT_008",
+      "category": "subtitle",
+      "en": "Come on, kid. The half life on a proton pack is only 5,000 years.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Ray_SPLIT_009",
+      "category": "subtitle",
+      "en": "Come on, kid.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Ray_SPLIT_010",
+      "category": "subtitle",
+      "en": "Hey, cadet. You need to see this.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Ray_SPLIT_011",
+      "category": "subtitle",
+      "en": "Hey, cadet.",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Ray_SPLIT_012",
+      "category": "subtitle",
+      "en": "Hey! Here! Come on!",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Ray_SPLIT_013",
+      "category": "subtitle",
+      "en": "Come on!",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Ray_SPLIT_014",
+      "category": "subtitle",
+      "en": "Let's go!",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Ray_SPLIT_015",
+      "category": "subtitle",
+      "en": "Well, if we're going...",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Ray_SPLIT_016",
+      "category": "subtitle",
+      "en": "Keep moving, sport. We sure don't wanna be trapped in here.",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Ray_SPLIT_017",
+      "category": "subtitle",
+      "en": "Keep moving, sport.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Ray_SPLIT_018",
+      "category": "subtitle",
+      "en": "Hey, cadet.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Ray_SPLIT_019",
+      "category": "subtitle",
+      "en": "This way!",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Ray_SPLIT_020",
+      "category": "subtitle",
+      "en": "Keep moving!",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Ray_SPLIT_021",
+      "category": "subtitle",
+      "en": "That's your cue, rookie!",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Ray_SPLIT_022",
+      "category": "subtitle",
+      "en": "Speed it up there, tiger.",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Ray_SPLIT_023",
+      "category": "subtitle",
+      "en": "Alright, youngblood. It's all you.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Ray_SPLIT_024",
+      "category": "subtitle",
+      "en": "Let's go.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Ray_SPLIT_025",
+      "category": "subtitle",
+      "en": "Thanks for joining the party!",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Ray_SPLIT_026",
+      "category": "subtitle",
+      "en": "This way, gentleman.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Ray_SPLIT_027",
+      "category": "subtitle",
+      "en": "Come on, let's go!",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Ray_SPLIT_028",
+      "category": "subtitle",
+      "en": "Call the elevator, junior.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Ray_SPLIT_029",
+      "category": "subtitle",
+      "en": "Alright. Showtime!",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Ray_SPLIT_030",
+      "category": "subtitle",
+      "en": "Check it out, kid.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Ray_SPLIT_031",
+      "category": "subtitle",
+      "en": "Heads up, cadet!",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Ray_SPLIT_032",
+      "category": "subtitle",
+      "en": "You're a real sport volunteeting to step up on this one. Thanks, cadet!",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Ray_SPLIT_033",
+      "category": "subtitle",
+      "en": "Everybody stick close together.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Ray_SPLIT_034",
+      "category": "subtitle",
+      "en": "We need to get out of here.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Ray_SPLIT_035",
+      "category": "subtitle",
+      "en": "Go! Go! Go!",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Ray_SPLIT_036",
+      "category": "subtitle",
+      "en": "What's your take on this?",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Winston_SPLIT_001",
+      "category": "subtitle",
+      "en": "Come on, ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Winston_SPLIT_002",
+      "category": "subtitle",
+      "en": "Let's go get him!",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Winston_SPLIT_003",
+      "category": "subtitle",
+      "en": "Scout ahead, see what you can find.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Winston_SPLIT_004",
+      "category": "subtitle",
+      "en": "Be my guest.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Winston_SPLIT_005",
+      "category": "subtitle",
+      "en": "After you.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Winston_SPLIT_006",
+      "category": "subtitle",
+      "en": "After you.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Winston_SPLIT_007",
+      "category": "subtitle",
+      "en": "We don't wanna stand here all day.",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Winston_SPLIT_008",
+      "category": "subtitle",
+      "en": "Hey, guys! A little help?!",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Winston_SPLIT_009",
+      "category": "subtitle",
+      "en": "We were starting to make good time, too.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Winston_SPLIT_010",
+      "category": "subtitle",
+      "en": "Kid! You know what to do!",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Winston_SPLIT_011",
+      "category": "subtitle",
+      "en": "That's as far as I can go.",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Winston_SPLIT_012",
+      "category": "subtitle",
+      "en": "It is officially time for us to go.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Peter_SPLIT_001",
+      "category": "subtitle",
+      "en": "Wait.",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Peter_SPLIT_002",
+      "category": "subtitle",
+      "en": "This is gravy.",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Peter_SPLIT_003",
+      "category": "subtitle",
+      "en": "What an opportunity.",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Peter_SPLIT_004",
+      "category": "subtitle",
+      "en": "Thank you.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Peter_SPLIT_005",
+      "category": "subtitle",
+      "en": "Thank you, Winston.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Peter_SPLIT_006",
+      "category": "subtitle",
+      "en": "No, Ray. It's not.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Peter_SPLIT_007",
+      "category": "subtitle",
+      "en": "No, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Peter_SPLIT_008",
+      "category": "subtitle",
+      "en": "Everybody!",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Peter_SPLIT_009",
+      "category": "subtitle",
+      "en": "Slime him!",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Peter_SPLIT_010",
+      "category": "subtitle",
+      "en": "Slime you, pal.",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Peter_SPLIT_011",
+      "category": "subtitle",
+      "en": "Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Peter_SPLIT_012",
+      "category": "subtitle",
+      "en": "Me too!",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Peter_SPLIT_013",
+      "category": "subtitle",
+      "en": "Me neither!",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Peter_SPLIT_014",
+      "category": "subtitle",
+      "en": "That's our cue.",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Peter_SPLIT_015",
+      "category": "subtitle",
+      "en": "Nope.",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Peter_SPLIT_016",
+      "category": "subtitle",
+      "en": "Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Peter_SPLIT_017",
+      "category": "subtitle",
+      "en": "Nada.",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Peter_SPLIT_018",
+      "category": "subtitle",
+      "en": "Pshew...okay.",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Peter_SPLIT_019",
+      "category": "subtitle",
+      "en": "New guy.",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Peter_SPLIT_020",
+      "category": "subtitle",
+      "en": "New guy, you decide.",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Peter_SPLIT_021",
+      "category": "subtitle",
+      "en": "Shotgun!",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Peter_SPLIT_022",
+      "category": "subtitle",
+      "en": "No, of course not.",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Peter_SPLIT_023",
+      "category": "subtitle",
+      "en": "So...okay!",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Peter_SPLIT_024",
+      "category": "subtitle",
+      "en": "That's not so scary.",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Peter_SPLIT_025",
+      "category": "subtitle",
+      "en": "I dunno.",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Peter_SPLIT_026",
+      "category": "subtitle",
+      "en": "I ...uh....(exasperated breath)",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Peter_SPLIT_027",
+      "category": "subtitle",
+      "en": "Take a break!",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Peter_SPLIT_028",
+      "category": "subtitle",
+      "en": "Whoa!",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Peter_SPLIT_029",
+      "category": "subtitle",
+      "en": "Do you ever shut up?!",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Peter_SPLIT_030",
+      "category": "subtitle",
+      "en": "Yeah, ok...ok.",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Peter_SPLIT_031",
+      "category": "subtitle",
+      "en": "Raaay.",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Peter_SPLIT_032",
+      "category": "subtitle",
+      "en": "Raaaaay.",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Peter_SPLIT_033",
+      "category": "subtitle",
+      "en": "Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Peter_SPLIT_034",
+      "category": "subtitle",
+      "en": "Correct, Ray?",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Peter_SPLIT_035",
+      "category": "subtitle",
+      "en": "It is a great one.",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Peter_SPLIT_036",
+      "category": "subtitle",
+      "en": "Hey you. You're up, buddy!",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Peter_SPLIT_037",
+      "category": "subtitle",
+      "en": "That's our job.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Peter_SPLIT_038",
+      "category": "subtitle",
+      "en": "Oh, this knuckle-head.",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Peter_SPLIT_039",
+      "category": "subtitle",
+      "en": "Ok. I'll take one for the team.",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Peter_SPLIT_040",
+      "category": "subtitle",
+      "en": "Ahh....heh.",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Peter_SPLIT_041",
+      "category": "subtitle",
+      "en": "Just an oversight, right?",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Peter_SPLIT_042",
+      "category": "subtitle",
+      "en": "Thanks, Janine.",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Peter_SPLIT_043",
+      "category": "subtitle",
+      "en": "Way to be a top lookout.",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Peter_SPLIT_044",
+      "category": "subtitle",
+      "en": "Wwwwhat?",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Peter_SPLIT_045",
+      "category": "subtitle",
+      "en": "Uuuugggghhh.",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Peter_SPLIT_046",
+      "category": "subtitle",
+      "en": "Eewwwuuuughhhh.",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Peter_SPLIT_047",
+      "category": "subtitle",
+      "en": "Whhat?!",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Peter_SPLIT_048",
+      "category": "subtitle",
+      "en": "Whhhaaattt?",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Peter_SPLIT_049",
+      "category": "subtitle",
+      "en": "Come on!",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Peter_SPLIT_050",
+      "category": "subtitle",
+      "en": "I love this plan!",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Peter_SPLIT_051",
+      "category": "subtitle",
+      "en": "Rather routine.",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Peter_SPLIT_052",
+      "category": "subtitle",
+      "en": "I don't know.",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Peter_SPLIT_053",
+      "category": "subtitle",
+      "en": "Ok, you need to stay here where's it's safe.",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_Peter_SPLIT_054",
+      "category": "subtitle",
+      "en": "No offense.",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Peter_SPLIT_055",
+      "category": "subtitle",
+      "en": "Mmmmmove it.",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Peter_SPLIT_056",
+      "category": "subtitle",
+      "en": "Let's make some noise.",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Peter_SPLIT_057",
+      "category": "subtitle",
+      "en": "Funny.",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Peter_SPLIT_058",
+      "category": "subtitle",
+      "en": "No, the other right.",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Peter_SPLIT_059",
+      "category": "subtitle",
+      "en": "To your right.",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Peter_SPLIT_060",
+      "category": "subtitle",
+      "en": "Okay.",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Peter_SPLIT_061",
+      "category": "subtitle",
+      "en": "Ghostbuster down!",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Peter_SPLIT_062",
+      "category": "subtitle",
+      "en": "It's all you!",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Peter_SPLIT_063",
+      "category": "subtitle",
+      "en": "Help!",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Peter_SPLIT_064",
+      "category": "subtitle",
+      "en": "Hey! Over here.",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Peter_SPLIT_065",
+      "category": "subtitle",
+      "en": "Yo, a little help!",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Peter_SPLIT_066",
+      "category": "subtitle",
+      "en": "Somebody'll show up.",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Peter_SPLIT_067",
+      "category": "subtitle",
+      "en": "Here's a trap.",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Peter_SPLIT_068",
+      "category": "subtitle",
+      "en": "Put him in here.",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Peter_SPLIT_069",
+      "category": "subtitle",
+      "en": "Ooohh.",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_Peter_SPLIT_070",
+      "category": "subtitle",
+      "en": "That was nowhere near fatal.",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "Diag_Peter_SPLIT_071",
+      "category": "subtitle",
+      "en": "Ready?",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "Diag_Peter_SPLIT_072",
+      "category": "subtitle",
+      "en": "Wasn't your face on the fifty dollar bill?",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_Peter_SPLIT_073",
+      "category": "subtitle",
+      "en": "Can we get outta here?",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_Peter_SPLIT_074",
+      "category": "subtitle",
+      "en": "Oh, I'm sorry.",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "Diag_Peter_SPLIT_075",
+      "category": "subtitle",
+      "en": "You gonna move?!",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "Diag_Peter_SPLIT_076",
+      "category": "subtitle",
+      "en": "Would you move, please?",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "Diag_Peter_SPLIT_077",
+      "category": "subtitle",
+      "en": "Don't be timid.",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Peter_SPLIT_078",
+      "category": "subtitle",
+      "en": "Well...",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "Diag_Peter_SPLIT_079",
+      "category": "subtitle",
+      "en": "Hey! What about the slime tether?",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_Peter_SPLIT_080",
+      "category": "subtitle",
+      "en": "Please.",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_Peter_SPLIT_081",
+      "category": "subtitle",
+      "en": "Nothing to worry about, folks.",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "Diag_Peter_SPLIT_082",
+      "category": "subtitle",
+      "en": "Haha...right.",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "Diag_Peter_SPLIT_083",
+      "category": "subtitle",
+      "en": "Dr. Stantz.",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "Diag_Peter_SPLIT_084",
+      "category": "subtitle",
+      "en": "We didn't even burn her.",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "Diag_Peter_SPLIT_085",
+      "category": "subtitle",
+      "en": "It's him.",
+      "id": ""
+    },
+    {
+      "line_no": 151,
+      "key": "Diag_Peter_SPLIT_086",
+      "category": "subtitle",
+      "en": "Nice.",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "Diag_Peter_SPLIT_087",
+      "category": "subtitle",
+      "en": "Oh, come on, Ray!",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "Diag_Peter_SPLIT_088",
+      "category": "subtitle",
+      "en": "You'd think the guy hates me.",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "Diag_Peter_SPLIT_089",
+      "category": "subtitle",
+      "en": "Oh. Glad you could make it.",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "Diag_Peter_SPLIT_090",
+      "category": "subtitle",
+      "en": "Tear 'em up, slick!",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "Diag_Peter_SPLIT_091",
+      "category": "subtitle",
+      "en": "Sssstop staring at me!",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "Diag_Peter_SPLIT_092",
+      "category": "subtitle",
+      "en": "Ah! Aaaahhhhh!",
+      "id": ""
+    },
+    {
+      "line_no": 158,
+      "key": "Diag_Peter_SPLIT_093",
+      "category": "subtitle",
+      "en": "What about pretty please?",
+      "id": ""
+    },
+    {
+      "line_no": 159,
+      "key": "Diag_Peter_SPLIT_094",
+      "category": "subtitle",
+      "en": "Kill it!",
+      "id": ""
+    },
+    {
+      "line_no": 160,
+      "key": "Diag_Peter_SPLIT_095",
+      "category": "subtitle",
+      "en": "There.",
+      "id": ""
+    },
+    {
+      "line_no": 161,
+      "key": "Diag_Peter_SPLIT_096",
+      "category": "subtitle",
+      "en": "That's all we needed to hear.",
+      "id": ""
+    },
+    {
+      "line_no": 162,
+      "key": "Diag_Peter_SPLIT_097",
+      "category": "subtitle",
+      "en": "We're out!",
+      "id": ""
+    },
+    {
+      "line_no": 163,
+      "key": "Diag_Peter_SPLIT_098",
+      "category": "subtitle",
+      "en": "My apartment used to look like this.",
+      "id": ""
+    },
+    {
+      "line_no": 164,
+      "key": "Diag_Peter_SPLIT_099",
+      "category": "subtitle",
+      "en": "Just make up your mind!",
+      "id": ""
+    },
+    {
+      "line_no": 165,
+      "key": "Diag_Peter_SPLIT_100",
+      "category": "subtitle",
+      "en": "Yep. They took some casualities.",
+      "id": ""
+    },
+    {
+      "line_no": 166,
+      "key": "Diag_Peter_SPLIT_101",
+      "category": "subtitle",
+      "en": "Alright, check this out.",
+      "id": ""
+    },
+    {
+      "line_no": 167,
+      "key": "Diag_Peter_SPLIT_102",
+      "category": "subtitle",
+      "en": "You're a pretty quick study.",
+      "id": ""
+    },
+    {
+      "line_no": 168,
+      "key": "Diag_Peter_SPLIT_103",
+      "category": "subtitle",
+      "en": "Gooood, good!",
+      "id": ""
+    },
+    {
+      "line_no": 169,
+      "key": "Diag_Peter_SPLIT_104",
+      "category": "subtitle",
+      "en": "Nyhaahh ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 170,
+      "key": "Diag_Peter_SPLIT_105",
+      "category": "subtitle",
+      "en": "You're almost there.",
+      "id": ""
+    },
+    {
+      "line_no": 171,
+      "key": "Diag_Peter_SPLIT_106",
+      "category": "subtitle",
+      "en": "Ye-ah! Ah, perfect-ah!",
+      "id": ""
+    },
+    {
+      "line_no": 172,
+      "key": "Diag_Peter_SPLIT_107",
+      "category": "subtitle",
+      "en": "What?",
+      "id": ""
+    },
+    {
+      "line_no": 173,
+      "key": "Diag_Peter_SPLIT_108",
+      "category": "subtitle",
+      "en": "Let me have my rage.",
+      "id": ""
+    },
+    {
+      "line_no": 174,
+      "key": "Diag_Peter_SPLIT_109",
+      "category": "subtitle",
+      "en": "Please.",
+      "id": ""
+    },
+    {
+      "line_no": 175,
+      "key": "Diag_Peter_SPLIT_110",
+      "category": "subtitle",
+      "en": "Ahh...guys.",
+      "id": ""
+    },
+    {
+      "line_no": 176,
+      "key": "Diag_Peter_SPLIT_111",
+      "category": "subtitle",
+      "en": "Whoa!",
+      "id": ""
+    },
+    {
+      "line_no": 177,
+      "key": "Diag_Peter_SPLIT_112",
+      "category": "subtitle",
+      "en": "Then what's our plan?",
+      "id": ""
+    },
+    {
+      "line_no": 178,
+      "key": "Diag_Peter_SPLIT_113",
+      "category": "subtitle",
+      "en": "What a...what a...what's uh...what a...wh...what do we do?",
+      "id": ""
+    },
+    {
+      "line_no": 179,
+      "key": "Diag_Peter_SPLIT_114",
+      "category": "subtitle",
+      "en": "I think I misunderstood.",
+      "id": ""
+    },
+    {
+      "line_no": 180,
+      "key": "Diag_Peter_SPLIT_115",
+      "category": "subtitle",
+      "en": "Psh...okay. Fine. I'm coming.",
+      "id": ""
+    },
+    {
+      "line_no": 181,
+      "key": "Diag_Peter_SPLIT_116",
+      "category": "subtitle",
+      "en": "Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 182,
+      "key": "Diag_Peter_SPLIT_117",
+      "category": "subtitle",
+      "en": "Why does this always happen to me?",
+      "id": ""
+    },
+    {
+      "line_no": 183,
+      "key": "Diag_Peter_SPLIT_118",
+      "category": "subtitle",
+      "en": "And that's that.",
+      "id": ""
+    },
+    {
+      "line_no": 184,
+      "key": "Diag_Peter_SPLIT_119",
+      "category": "subtitle",
+      "en": "Shhhhh!",
+      "id": ""
+    },
+    {
+      "line_no": 185,
+      "key": "Diag_Peter_SPLIT_120",
+      "category": "subtitle",
+      "en": "Thank you!",
+      "id": ""
+    },
+    {
+      "line_no": 186,
+      "key": "Diag_Peter_SPLIT_121",
+      "category": "subtitle",
+      "en": "Yeah, ok.",
+      "id": ""
+    },
+    {
+      "line_no": 187,
+      "key": "Diag_Peter_SPLIT_122",
+      "category": "subtitle",
+      "en": "Now that I'd like to be able to do every once in a while.",
+      "id": ""
+    },
+    {
+      "line_no": 188,
+      "key": "Diag_Peter_SPLIT_123",
+      "category": "subtitle",
+      "en": "What can I say?",
+      "id": ""
+    },
+    {
+      "line_no": 189,
+      "key": "Diag_Peter_SPLIT_124",
+      "category": "subtitle",
+      "en": "Ilyssa!",
+      "id": ""
+    },
+    {
+      "line_no": 190,
+      "key": "Diag_Peter_SPLIT_125",
+      "category": "subtitle",
+      "en": "Any suggestions?!",
+      "id": ""
+    },
+    {
+      "line_no": 191,
+      "key": "Diag_Peter_SPLIT_126",
+      "category": "subtitle",
+      "en": "Ahhh....that'll work.",
+      "id": ""
+    },
+    {
+      "line_no": 192,
+      "key": "Diag_Peter_SPLIT_127",
+      "category": "subtitle",
+      "en": "And next time, think about what you're doing.",
+      "id": ""
+    },
+    {
+      "line_no": 193,
+      "key": "Diag_Peter_SPLIT_128",
+      "category": "subtitle",
+      "en": "And be a little more careful out there in the world.",
+      "id": ""
+    },
+    {
+      "line_no": 194,
+      "key": "Diag_Peter_SPLIT_129",
+      "category": "subtitle",
+      "en": "Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 195,
+      "key": "Diag_Peter_SPLIT_130",
+      "category": "subtitle",
+      "en": "Ahh...he didn't look too good.",
+      "id": ""
+    },
+    {
+      "line_no": 196,
+      "key": "Diag_Peter_SPLIT_131",
+      "category": "subtitle",
+      "en": "You sittin' down?",
+      "id": ""
+    },
+    {
+      "line_no": 197,
+      "key": "Diag_Peter_SPLIT_132",
+      "category": "subtitle",
+      "en": "Yeah, well listen up, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 198,
+      "key": "Diag_Peter_SPLIT_133",
+      "category": "subtitle",
+      "en": "Alright, gimme a hand.",
+      "id": ""
+    },
+    {
+      "line_no": 199,
+      "key": "Diag_Peter_SPLIT_134",
+      "category": "subtitle",
+      "en": "But this is too much!",
+      "id": ""
+    },
+    {
+      "line_no": 200,
+      "key": "Diag_Peter_SPLIT_135",
+      "category": "subtitle",
+      "en": "Winston.",
+      "id": ""
+    },
+    {
+      "line_no": 201,
+      "key": "Diag_Peter_SPLIT_136",
+      "category": "subtitle",
+      "en": "Winston Zeddemore.",
+      "id": ""
+    },
+    {
+      "line_no": 202,
+      "key": "Diag_Peter_SPLIT_137",
+      "category": "subtitle",
+      "en": "Exciting! And somehow risky!",
+      "id": ""
+    },
+    {
+      "line_no": 203,
+      "key": "Diag_Peter_SPLIT_138",
+      "category": "subtitle",
+      "en": "Uh huh.",
+      "id": ""
+    },
+    {
+      "line_no": 204,
+      "key": "Diag_Peter_SPLIT_139",
+      "category": "subtitle",
+      "en": "Well I have my reasons.",
+      "id": ""
+    },
+    {
+      "line_no": 205,
+      "key": "Diag_Peter_SPLIT_140",
+      "category": "subtitle",
+      "en": "Same old, same old.",
+      "id": ""
+    },
+    {
+      "line_no": 206,
+      "key": "Diag_Peter_SPLIT_141",
+      "category": "subtitle",
+      "en": "See, it's either you or...Egon, Ray or Winston.",
+      "id": ""
+    },
+    {
+      "line_no": 207,
+      "key": "Diag_Peter_SPLIT_142",
+      "category": "subtitle",
+      "en": "Well, there's probably six reasons...maybe eight...that come right off the top of my head.",
+      "id": ""
+    },
+    {
+      "line_no": 208,
+      "key": "Diag_Peter_SPLIT_143",
+      "category": "subtitle",
+      "en": "Here's an easy one.",
+      "id": ""
+    },
+    {
+      "line_no": 209,
+      "key": "Diag_Peter_SPLIT_144",
+      "category": "subtitle",
+      "en": "You deadbeats are more annoying than when you were alive.",
+      "id": ""
+    },
+    {
+      "line_no": 210,
+      "key": "Diag_Peter_SPLIT_145",
+      "category": "subtitle",
+      "en": "Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 211,
+      "key": "Diag_Peter_SPLIT_146",
+      "category": "subtitle",
+      "en": "Can it hold this thing or what?",
+      "id": ""
+    },
+    {
+      "line_no": 212,
+      "key": "Diag_Peter_SPLIT_147",
+      "category": "subtitle",
+      "en": "That's all I care about.",
+      "id": ""
+    },
+    {
+      "line_no": 213,
+      "key": "Diag_Peter_SPLIT_148",
+      "category": "subtitle",
+      "en": "So far, just another Monday morning for us.",
+      "id": ""
+    },
+    {
+      "line_no": 214,
+      "key": "Diag_Peter_SPLIT_149",
+      "category": "subtitle",
+      "en": "Just another screwed up day at the office.",
+      "id": ""
+    },
+    {
+      "line_no": 215,
+      "key": "Diag_Peter_SPLIT_150",
+      "category": "subtitle",
+      "en": "Pardon me. Incoming.",
+      "id": ""
+    },
+    {
+      "line_no": 216,
+      "key": "Diag_Peter_SPLIT_151",
+      "category": "subtitle",
+      "en": "Come on. Today.",
+      "id": ""
+    },
+    {
+      "line_no": 217,
+      "key": "Diag_Peter_SPLIT_152",
+      "category": "subtitle",
+      "en": "Well, thank you!",
+      "id": ""
+    },
+    {
+      "line_no": 218,
+      "key": "Diag_Peter_SPLIT_153",
+      "category": "subtitle",
+      "en": "Ladies and gentleman!",
+      "id": ""
+    },
+    {
+      "line_no": 219,
+      "key": "Diag_Peter_SPLIT_154",
+      "category": "subtitle",
+      "en": "I gotta go over there.",
+      "id": ""
+    },
+    {
+      "line_no": 220,
+      "key": "Diag_Peter_SPLIT_155",
+      "category": "subtitle",
+      "en": "Say. Is...is that he?",
+      "id": ""
+    },
+    {
+      "line_no": 221,
+      "key": "Diag_Peter_SPLIT_156",
+      "category": "subtitle",
+      "en": "I'll be right there.",
+      "id": ""
+    },
+    {
+      "line_no": 222,
+      "key": "Diag_Peter_SPLIT_157",
+      "category": "subtitle",
+      "en": "You're gonna be okay.",
+      "id": ""
+    },
+    {
+      "line_no": 223,
+      "key": "Diag_Peter_SPLIT_158",
+      "category": "subtitle",
+      "en": "I think that we should destroy them and send them back someplace.",
+      "id": ""
+    },
+    {
+      "line_no": 224,
+      "key": "Diag_Peter_SPLIT_159",
+      "category": "subtitle",
+      "en": "No, not quite.",
+      "id": ""
+    },
+    {
+      "line_no": 225,
+      "key": "Diag_Peter_SPLIT_160",
+      "category": "subtitle",
+      "en": "Didn't make it.",
+      "id": ""
+    },
+    {
+      "line_no": 226,
+      "key": "Diag_Peter_SPLIT_161",
+      "category": "subtitle",
+      "en": "Did somebody call a break?",
+      "id": ""
+    },
+    {
+      "line_no": 227,
+      "key": "Diag_Peter_SPLIT_162",
+      "category": "subtitle",
+      "en": "Does he look upset to you, Ray?",
+      "id": ""
+    },
+    {
+      "line_no": 228,
+      "key": "Diag_Peter_SPLIT_163",
+      "category": "subtitle",
+      "en": "Yo! New guy!",
+      "id": ""
+    },
+    {
+      "line_no": 229,
+      "key": "Diag_Peter_SPLIT_164",
+      "category": "subtitle",
+      "en": "Huh.",
+      "id": ""
+    }
+  ]
+}

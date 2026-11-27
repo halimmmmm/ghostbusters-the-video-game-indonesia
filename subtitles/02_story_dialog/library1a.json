@@ -1,0 +1,843 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\library1a.txt",
+  "includes": [
+    "#include \"library1a_diag.txt\""
+  ],
+  "count": 116,
+  "entries": [
+    {
+      "line_no": 9,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Call of the Gray Lady",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "pke_ReadingRoom1_Scan",
+      "category": "pke_scan",
+      "en": "Ghost of librarian Eleanor Twitty, former head of Special Collections",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "pke_LibrarianName",
+      "category": "pke_scan",
+      "en": "Eleanor Twitty",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "pke_EctoplasmicResidue_Name",
+      "category": "pke_scan",
+      "en": "Ectoplasmic Residue",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "pke_EctoplasmicResidue_Scan",
+      "category": "pke_scan",
+      "en": "Ectoplasmic Residue",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "pke_Unknown",
+      "category": "pke_scan",
+      "en": "Unknown Entity",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "tutorial_VentPack1",
+      "category": "tutorial",
+      "en": "Press @@ManualVentButtonName@@ to vent your Proton Pack.",
+      "id": "",
+      "macros": [
+        "@@ManualVentButtonName@@"
+      ]
+    },
+    {
+      "line_no": 19,
+      "key": "tutorial_PKE1",
+      "category": "tutorial",
+      "en": "Press @@EquipMeterButtonName@@ to toggle your PKE Meter.",
+      "id": "",
+      "macros": [
+        "@@EquipMeterButtonName@@"
+      ]
+    },
+    {
+      "line_no": 20,
+      "key": "tutorial_PKE2",
+      "category": "tutorial",
+      "en": "When not being used, the PKE Meter sits on your belt. Keep an eye on it in case it picks anything up!",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "tutorial_PKE3",
+      "category": "tutorial",
+      "en": "Trace ectoplasm like this can only be detected with your PKE Meter and goggle view. Some ghosts leave these invisible trails when under stress.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "tutorial_captureBeam1",
+      "category": "tutorial",
+      "en": "The Capture Stream engages automatically on wounded ghosts, but you can press @@DeployCaptBeamButtonName@@ to trigger it manually.",
+      "id": "",
+      "macros": [
+        "@@DeployCaptBeamButtonName@@"
+      ]
+    },
+    {
+      "line_no": 24,
+      "key": "tutorial_captureBeam2",
+      "category": "tutorial",
+      "en": "When an object is wrangled, press @@ItemMode2ButtonName@@ and pull the analog stick in the direction you want to slam it.",
+      "id": "",
+      "macros": [
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 26,
+      "key": "tutorial_throwTrap1",
+      "category": "tutorial",
+      "en": "Press @@DeployTrapButtonName@@ to deploy your Ghost Trap.",
+      "id": "",
+      "macros": [
+        "@@DeployTrapButtonName@@"
+      ]
+    },
+    {
+      "line_no": 28,
+      "key": "tutorial_ShockBlastEquip",
+      "category": "tutorial",
+      "en": "Press @@EquipLeftButtonName@@ to equip the Stasis Beam/Shock Blast.",
+      "id": "",
+      "macros": [
+        "@@EquipLeftButtonName@@"
+      ]
+    },
+    {
+      "line_no": 29,
+      "key": "tutorial_BlastStreamEquip",
+      "category": "tutorial",
+      "en": "Press @@EquipUpButtonName@@ to equip your Blast Stream",
+      "id": "",
+      "macros": [
+        "@@EquipUpButtonName@@"
+      ]
+    },
+    {
+      "line_no": 31,
+      "key": "objTextShort_Library",
+      "category": "objective",
+      "en": "Search the Library.",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "objTextLong_Library",
+      "category": "objective",
+      "en": "Something strange is happening in the library. Carefully explore the building and discover the cause. Be careful! This isn't the Ghostbusters' first time here and the last visit wasn't exactly trouble-free.",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "objTextShort_LionStatue",
+      "category": "objective",
+      "en": "Examine the Lion Statue.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "objTextLong_LionStatue",
+      "category": "objective",
+      "en": "Examine the Lion Statue to see what Ray and Egon are so excited about. (And let's hope it's not another 'exotic' slime or mold.)",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "objTextShort_GhostsEnterLibrary",
+      "category": "objective",
+      "en": "Pursue Ghosts into the Library.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "objTextLong_GhostsEnterLibrary",
+      "category": "objective",
+      "en": "Two free-roaming class V's? This can't be good. Follow them into the library. And don't lose them!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "objTextShort_WeakenedGhost",
+      "category": "objective",
+      "en": "Find That Ghost.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "objTextLong_WeakenedGhost",
+      "category": "objective",
+      "en": "The ghost you are chasing has disappeared. Use your PKE Meter to track it down.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "objTextShort_BookGolem",
+      "category": "objective",
+      "en": "Defeat the Book Golem.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "objTextLong_BookGolem",
+      "category": "objective",
+      "en": "Use your Blast and Capture Streams to destroy the Book Golem. Though burning books is usually frowned upon, in this case it's probably ok.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "objTextShort_Investigate",
+      "category": "objective",
+      "en": "Investigate the Area.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "objTextLong_Investigate",
+      "category": "objective",
+      "en": "There is a strong paranormal presence in this room. Use your PKE Meter to investigate.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "objTextShort_ParanormalActivity",
+      "category": "objective",
+      "en": "Search for Additional Paranormal Activity.",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "objTextLong_ParanormalActivity",
+      "category": "objective",
+      "en": "Investigate the library for additional paranormal activity. Defeat all encountered entities.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "objTextShort_TwinGhosts",
+      "category": "objective",
+      "en": "Capture the Twin Ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "objTextLong_TwinGhosts",
+      "category": "objective",
+      "en": "You've got both of those class V's cornered. Subdue and capture them once and for all.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "objTextShort_RejoinEgon",
+      "category": "objective",
+      "en": "Rejoin Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "objTextLong_RejoinEgon",
+      "category": "objective",
+      "en": "Find the Special Collections room and rejoin Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_News_LIB_F_003",
+      "category": "subtitle",
+      "en": "...and another ghostly sighting has staff at the New York Public Library scrambling for answers.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_RescueF2_GEN_E_002",
+      "category": "subtitle",
+      "en": "Oh, thanks. I don't even want to know what the spook that locked me in here had planned.",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Winston_GEN_C_309",
+      "category": "subtitle",
+      "en": "Move!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Winston_GEN_C_031",
+      "category": "subtitle",
+      "en": "Keep your eyes peeled!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Ray_GEN_E_129",
+      "category": "subtitle",
+      "en": "Get back in there!",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Ray_GEN_E_498",
+      "category": "subtitle",
+      "en": "It has to have a weakness...",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Egon_GEN_C_322_a",
+      "category": "subtitle",
+      "en": "There's the weak spot!",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Egon_GEN_C_363",
+      "category": "subtitle",
+      "en": "Wrangle it!",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Ray_GEN_E_541",
+      "category": "subtitle",
+      "en": "Yank it out of there!",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Ray_GEN_E_495",
+      "category": "subtitle",
+      "en": "Wrangle it away!",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Ray_GEN_E_404",
+      "category": "subtitle",
+      "en": "Solid signal, better take a look.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Egon_GEN_C_234",
+      "category": "subtitle",
+      "en": "It's around here somewhere.",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Egon_GEN_C_247",
+      "category": "subtitle",
+      "en": "Sounds like it's worth a look.",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Egon_GEN_C_230",
+      "category": "subtitle",
+      "en": "See if you can pick up a signal.",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Winston_GEN_C_342_a",
+      "category": "subtitle",
+      "en": "Hey, why don't you take this one?",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Winston_GEN_C_352",
+      "category": "subtitle",
+      "en": "Follow the signal outta here.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Ray_GEN_E_564",
+      "category": "subtitle",
+      "en": "Slow it down!",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Ray_GEN_E_558",
+      "category": "subtitle",
+      "en": "Slow 'em down with the Stasis Stream!",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Ray_GEN_E_562_b",
+      "category": "subtitle",
+      "en": "Stop it cold!",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Egon_GEN_C_385",
+      "category": "subtitle",
+      "en": "Slow it down somehow!",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Egon_GEN_C_384",
+      "category": "subtitle",
+      "en": "Put it in Stasis!",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Egon_LIB_S_168",
+      "category": "subtitle",
+      "en": "Now that is a fine example of a Level 6 Bi-Dimensional Attractor.",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Egon_LIB_S_169",
+      "category": "subtitle",
+      "en": "And it rebuilds itself.",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Ray_LIB_S_170",
+      "category": "subtitle",
+      "en": "It's losing strength! Keep tearing it down!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Ray_LIB_S_171",
+      "category": "subtitle",
+      "en": "Man. How much PK energy must it take to collect and animate an entity like that?",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Egon_LIB_S_172",
+      "category": "subtitle",
+      "en": "A lot. A lot of very angry energy.",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Egon_LIB_S_174",
+      "category": "subtitle",
+      "en": "Recruit, you okay? Let's keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Ray_GEN_E_111_a",
+      "category": "subtitle",
+      "en": "You alright?",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Ray_GEN_E_111_b",
+      "category": "subtitle",
+      "en": "You alright?",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Ray_GEN_E_112_a",
+      "category": "subtitle",
+      "en": "Any damage?",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Ray_GEN_E_112_b",
+      "category": "subtitle",
+      "en": "Any damage?",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Ray_GEN_E_113_a",
+      "category": "subtitle",
+      "en": "You okay?",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Ray_GEN_E_113_b",
+      "category": "subtitle",
+      "en": "Are you okay?",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Ray_GEN_E_114",
+      "category": "subtitle",
+      "en": "How you feeling?",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Ray_GEN_E_115",
+      "category": "subtitle",
+      "en": "That looked painful.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Ray_GEN_E_124",
+      "category": "subtitle",
+      "en": "Walk it off, champ.",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Ray_GEN_E_081",
+      "category": "subtitle",
+      "en": "More than I expected!",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Ray_GEN_E_415",
+      "category": "subtitle",
+      "en": "More of them!",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Ray_GEN_E_204",
+      "category": "subtitle",
+      "en": "Good work!",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Ray_GEN_E_213",
+      "category": "subtitle",
+      "en": "Nicely done, cadet.",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Ray_GEN_E_221",
+      "category": "subtitle",
+      "en": "Okay, good job.",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Ray_SPLIT_009",
+      "category": "subtitle",
+      "en": "Come on, kid.",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Ray_SPLIT_016",
+      "category": "subtitle",
+      "en": "Keep moving, sport. We sure don't wanna be trapped in here.",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Ray_SPLIT_019",
+      "category": "subtitle",
+      "en": "This way!",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Ray_SPLIT_034",
+      "category": "subtitle",
+      "en": "We need to get out of here.",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Ray_SPLIT_022",
+      "category": "subtitle",
+      "en": "Speed it up there, tiger.",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Ray_SPLIT_024",
+      "category": "subtitle",
+      "en": "Let's go.",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Ray_SPLIT_027",
+      "category": "subtitle",
+      "en": "Come on, let's go!",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Ray_SPLIT_018",
+      "category": "subtitle",
+      "en": "Hey, cadet.",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Ray_FH2_S_001",
+      "category": "subtitle",
+      "en": "Here's something new that Egon and I have been developing: The Shockblast; expels a conical pattern of stripped dark matter particles that diffuse quickly in the atmosphere.",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Egon_FH2_S_002",
+      "category": "subtitle",
+      "en": "And please be careful, it's a prototype. We're trusting you with it.",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Egon_FH4_S_034_b",
+      "category": "subtitle",
+      "en": "Wait, before we go, I want you to have this. This is the Dark Matter Generator.",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Winston_FH4_S_035",
+      "category": "subtitle",
+      "en": "How does it work?",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Egon_FH4_S_037_a",
+      "category": "subtitle",
+      "en": "It emits a high capacity stream of order reversed particles that hypo-bond to ectoplasmic matter.",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Egon_FH4_S_037_b",
+      "category": "subtitle",
+      "en": "It emits a high capacity stream of order reversed particles that hypo-bond to ectoplasmic matter.",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Winston_FH4_S_038",
+      "category": "subtitle",
+      "en": "Cool! A freeze ray!",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Ray_FH4_S_039",
+      "category": "subtitle",
+      "en": "A stasis stream. This has nothing to do with cold. But the effect is similar.",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Winston_FH4_S_040",
+      "category": "subtitle",
+      "en": "When do you have the time to work on all this stuff, Egon?",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Egon_FH4_S_041",
+      "category": "subtitle",
+      "en": "I've been conducting an experiment in which I sleep an average fourteen minutes a day. Leaves me a lot of time to work.",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Egon_FH4_S_042",
+      "category": "subtitle",
+      "en": "This is how you use it.",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "Diag_Ray_GEN_E_453",
+      "category": "subtitle",
+      "en": "Great! Ready to roll.",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "Diag_Ray_GEN_E_455",
+      "category": "subtitle",
+      "en": "Switch equipment, cadet.",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_Ray_GEN_E_639",
+      "category": "subtitle",
+      "en": "Gives you the creeps, huh?",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "Diag_Ray_LIB_PU_001",
+      "category": "subtitle",
+      "en": "To use the Shock Blaster, it's best to get up fairly close. Its effect is powerful, but dissipate quickly over distance.",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "Diag_Ray_LIB_PU_002",
+      "category": "subtitle",
+      "en": "The Stasis Stream will temporarily slow down paranormal entities. If you train the stream on the target long enough, you can actually stop it entirely!",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Ray_LIB_PU_003",
+      "category": "subtitle",
+      "en": "Go on, kid! Go get 'em!",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "Diag_Egon_LIB_PU_001",
+      "category": "subtitle",
+      "en": "Hey! What's that? Behind you!",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_Egon_LIB_PU_002",
+      "category": "subtitle",
+      "en": "Detecting a very strong anomaly here...",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_Ray_LIB_PU_004",
+      "category": "subtitle",
+      "en": "Look! It's the cadet!",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "Diag_Ray_LIB_PU_005",
+      "category": "subtitle",
+      "en": "Hey, bloodhound! We're up here! To your right!",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "Diag_Ray_LIB_PU_006",
+      "category": "subtitle",
+      "en": "Your other right!",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "Diag_Ray_LIB_PU_007",
+      "category": "subtitle",
+      "en": "Uh-oh. Here comes something big!",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "Diag_Egon_LIB_PU_003",
+      "category": "subtitle",
+      "en": "All of its power is emitting from a single focal object!",
+      "id": ""
+    },
+    {
+      "line_no": 151,
+      "key": "Diag_Ray_LIB_PU_008",
+      "category": "subtitle",
+      "en": "It's putting a lot of its energy into protecting that focal point!",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "Diag_Ray_LIB_PU_009",
+      "category": "subtitle",
+      "en": "Well it's got plenty left over!",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "Diag_Egon_LIB_PU_004",
+      "category": "subtitle",
+      "en": "It's invulnerable until the focal point is revealed!",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "Diag_Ray_LIB_PU_010",
+      "category": "subtitle",
+      "en": "The focal object is temporarily vulnerable! Grab it with your containment stream!",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "Diag_Ray_LIB_PU_011",
+      "category": "subtitle",
+      "en": "There's its focal point! Capture it!",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "Diag_Egon_LIB_PU_005",
+      "category": "subtitle",
+      "en": "Wrangle its focal point away!",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "Diag_Ray_LIB_PU_012",
+      "category": "subtitle",
+      "en": "You got it! Fantastic!",
+      "id": ""
+    },
+    {
+      "line_no": 158,
+      "key": "Diag_Ray_LIB_PU_013",
+      "category": "subtitle",
+      "en": "Run kid! Don't let it get near you!",
+      "id": ""
+    },
+    {
+      "line_no": 159,
+      "key": "Diag_Egon_LIB_PU_006",
+      "category": "subtitle",
+      "en": "Too slow! The focal point is shielded again!",
+      "id": ""
+    },
+    {
+      "line_no": 160,
+      "key": "Diag_Ray_LIB_PU_014",
+      "category": "subtitle",
+      "en": "Egon! Did I mention what a good idea you had to come up on the balcony?",
+      "id": ""
+    }
+  ]
+}

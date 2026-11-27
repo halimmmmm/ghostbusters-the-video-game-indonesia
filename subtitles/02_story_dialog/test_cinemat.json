@@ -1,0 +1,43 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\test_cinemat.txt",
+  "includes": [],
+  "count": 5,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Proton Prototype",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Ray_Scene_1a",
+      "category": "ui_or_other",
+      "en": "Ray_Scene_1a",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Ray_Scene_1b",
+      "category": "ui_or_other",
+      "en": "Ray_Scene_1b",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Egon_Scene_1a",
+      "category": "ui_or_other",
+      "en": "Egon_Scene_1a",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Egon_Scene_1b",
+      "category": "ui_or_other",
+      "en": "Egon_Scene_1b",
+      "id": ""
+    }
+  ]
+}

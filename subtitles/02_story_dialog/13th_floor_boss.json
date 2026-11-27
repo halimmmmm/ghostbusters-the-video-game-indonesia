@@ -1,0 +1,906 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\13th_floor_boss.txt",
+  "includes": [
+    "#include \"13th_floor_boss_diag.txt\""
+  ],
+  "count": 128,
+  "entries": [
+    {
+      "line_no": 9,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Spider Witch Fight at the end of Hotel 2",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "PKE_Activity0_RollTxt",
+      "category": "pke_scan",
+      "en": "Paranormal Activity",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "PKE_Activity0_ScanTxt",
+      "category": "pke_scan",
+      "en": "These elevator doors have no power but they seem to move at the whims of some unseen paranormal forces.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "PKE_Activity1_RollTxt",
+      "category": "pke_scan",
+      "en": "Ectoplasmic Residue",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "PKE_Activity1_ScanTxt",
+      "category": "pke_scan",
+      "en": "Trace evidence shows that a ghost of some sort has just been here.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "PKE_Activity2_RollTxt",
+      "category": "pke_scan",
+      "en": "Paranormal Activity",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "PKE_Activity2_ScanTxt",
+      "category": "pke_scan",
+      "en": "Readings indicate a strong other-worldly barrier beyond this door.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "PKE_ClueBrokenWall_RollTxt",
+      "category": "pke_scan",
+      "en": "Ectoplasmic Goo",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "PKE_ClueBrokenWall_ScanTxt",
+      "category": "pke_scan",
+      "en": "Ectoplasm oozes through a crack in the wall.",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "PKE_HallsObj0_RollTxt",
+      "category": "pke_scan",
+      "en": "Psycho-Kinetic Energy",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "PKE_HallsObj0_ScanTxt",
+      "category": "pke_scan",
+      "en": "Paranormal activity is off the charts but the PKE Meter cannot localize a confirmed source for that energy.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "PKE_HallsObj1_RollTxt",
+      "category": "pke_scan",
+      "en": "Psycho-Kinetic Energy",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "PKE_HallsObj1_ScanTxt",
+      "category": "pke_scan",
+      "en": "There is extreme paranormal activity in this area but with no distinct.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "PKE_HuntSW_RollTxt",
+      "category": "pke_scan",
+      "en": "Spider Witch",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "PKE_HuntSW_ScanTxt",
+      "category": "pke_scan",
+      "en": "Caution!  The Spider Witch is lurking under this area!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Egon_GEN_C_022",
+      "category": "subtitle",
+      "en": "Where'd it go?",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Egon_GEN_C_026",
+      "category": "subtitle",
+      "en": "It's trying a new angle",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Egon_GEN_C_028",
+      "category": "subtitle",
+      "en": "Lost it!",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Egon_GEN_C_030",
+      "category": "subtitle",
+      "en": "Keep your eyes open!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Egon_GEN_C_047",
+      "category": "subtitle",
+      "en": "It's a whole swarm",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Egon_GEN_C_048",
+      "category": "subtitle",
+      "en": "Here they come!",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "ObjShrt_ExploreCave",
+      "category": "objective",
+      "en": "Explore the Spider Witch's lair.",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "ObjLong_ExploreCave",
+      "category": "objective",
+      "en": "You seem to have found the Spider Witch's lair. She must be in here somewhere.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "ObjLong_DefeatSW",
+      "category": "objective",
+      "en": "You've got the Spider Witch cornered in her lair. Finish her off.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "ObjShrt_SWFeeding",
+      "category": "objective",
+      "en": "Find the Spider Witch and interrupt her feeding.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "ObjLong_SWFeeding",
+      "category": "objective",
+      "en": "The Spider Witch has retreated in order to draw energy from her victims. Find her with your PKE and knock her down before she energizes herself.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Objective_Short_EoL",
+      "category": "objective",
+      "en": "Find the Other Ghostbusters.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Objective_Long_EoL",
+      "category": "objective",
+      "en": "The hotel's Mandala node is destroyed.  Catch up with the rest of the Ghostbusters.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Egon_HT2_S_197",
+      "category": "subtitle",
+      "en": "Ray, Winston, come in. You there?",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Ray_HT2_S_198",
+      "category": "subtitle",
+      "en": "Egon! What happened? You alright?",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Egon_HT2_S_199",
+      "category": "subtitle",
+      "en": "The Recruit found the 13th Floor and we shut it down. PKE levels are back to acceptable parameters. This node of the mandala is fully neutronized.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Winston_HT2_S_200",
+      "category": "subtitle",
+      "en": "Alright!",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Ray_HT2_S_201",
+      "category": "subtitle",
+      "en": "Where are you? We went back down to the 12th floor and couldn't find anything. Everything seems pretty normal.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Egon_HT2_S_202_a",
+      "category": "subtitle",
+      "en": "Looks like we're back in the Ruby Ballroom. We'll meet you at Ecto-1.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Egon_GEN_C_430",
+      "category": "subtitle",
+      "en": "Ever feel like you're being watched?",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Egon_GEN_C_029",
+      "category": "subtitle",
+      "en": "It's hiding.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Egon_GEN_C_027",
+      "category": "subtitle",
+      "en": "Where'd it go?",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Egon_GEN_C_043",
+      "category": "subtitle",
+      "en": "Watch it!",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Egon_GEN_C_045",
+      "category": "subtitle",
+      "en": "Whoah!",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Egon_GEN_C_213",
+      "category": "subtitle",
+      "en": "Run!",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Egon_GEN_C_214_a",
+      "category": "subtitle",
+      "en": "Get outta here!",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Egon_GEN_C_214_b",
+      "category": "subtitle",
+      "en": "Get outta here!",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Egon_GEN_C_215",
+      "category": "subtitle",
+      "en": "Get a move!",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Egon_GEN_C_050",
+      "category": "subtitle",
+      "en": "Multiple contacts!",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Egon_GEN_C_230",
+      "category": "subtitle",
+      "en": "See if you can pick up a signal.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Egon_GEN_C_301",
+      "category": "subtitle",
+      "en": "It's getting weaker!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Egon_GEN_C_310",
+      "category": "subtitle",
+      "en": "It's protecting itself!",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Egon_GEN_C_354",
+      "category": "subtitle",
+      "en": "Don't let it power up!",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Egon_GEN_C_296",
+      "category": "subtitle",
+      "en": "Don't let it recharge!",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Egon_GEN_C_362",
+      "category": "subtitle",
+      "en": "Blast it!",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Egon_GEN_C_358",
+      "category": "subtitle",
+      "en": "Quick! Take your shot!",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Egon_GEN_C_010",
+      "category": "subtitle",
+      "en": "Now! Drill it!",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Egon_GEN_C_350",
+      "category": "subtitle",
+      "en": "Right in front of you!",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Egon_GEN_C_432",
+      "category": "subtitle",
+      "en": "We're not alone in here.",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Egon_GEN_C_419",
+      "category": "subtitle",
+      "en": "Ready to be a hero?",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Egon_GEN_C_421_c",
+      "category": "subtitle",
+      "en": "Knight in shining Proton Pack time.",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Egon_GEN_C_300",
+      "category": "subtitle",
+      "en": "It's growing stronger!",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Egon_GEN_C_248",
+      "category": "subtitle",
+      "en": "We aren't alone.",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Egon_GEN_C_037",
+      "category": "subtitle",
+      "en": "Heads up!",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Egon_GEN_C_068",
+      "category": "subtitle",
+      "en": "Heads up!",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Spider_GEN_E_007",
+      "category": "subtitle",
+      "en": "Oh, you're trying to take them from me. Ha ha ha...",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Spider_GEN_E_023",
+      "category": "subtitle",
+      "en": "There...",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Spider_GEN_E_029a",
+      "category": "subtitle",
+      "en": "Ha ha ha ha ha ha ha ha ha ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Spider_GEN_E_029b",
+      "category": "subtitle",
+      "en": "Ha ha ha ha ha ha ha ha ha ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Spider_GEN_E_029c",
+      "category": "subtitle",
+      "en": "Ha ha ha ha ha ha ha ha ha ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Spider_GEN_E_029d",
+      "category": "subtitle",
+      "en": "Ha ha ha ha ha ha ha ha ha ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Spider_GEN_E_029e",
+      "category": "subtitle",
+      "en": "Ha ha ha ha ha ha ha ha ha ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Spider_GEN_E_029f",
+      "category": "subtitle",
+      "en": "Ha ha ha ha ha ha ha ha ha ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Spider_GEN_E_029g",
+      "category": "subtitle",
+      "en": "Ha ha ha ha ha ha ha ha ha ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Spider_GEN_E_029h",
+      "category": "subtitle",
+      "en": "Ha ha ha ha ha ha ha ha ha ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Spider_GEN_E_029i",
+      "category": "subtitle",
+      "en": "Ha ha ha ha ha ha ha ha ha ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Spider_GEN_E_047",
+      "category": "subtitle",
+      "en": "But where will you run?",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Spider_GEN_E_048a",
+      "category": "subtitle",
+      "en": "Ready or not, little man!",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Spider_GEN_E_048b",
+      "category": "subtitle",
+      "en": "Ready or not, little man!",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Spider_GEN_E_048c",
+      "category": "subtitle",
+      "en": "Ready or not, little man!",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Spider_GEN_E_048d",
+      "category": "subtitle",
+      "en": "Ready or not, little man!",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Spider_GEN_E_050a",
+      "category": "subtitle",
+      "en": "(out of breath)",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Spider_GEN_E_050b",
+      "category": "subtitle",
+      "en": "(out of breath)",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Spider_GEN_E_050c",
+      "category": "subtitle",
+      "en": "(out of breath)",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Spiderwitch_PU_001",
+      "category": "subtitle",
+      "en": "Come and find me if you can!",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Spiderwitch_PU_002",
+      "category": "subtitle",
+      "en": "My power grows!",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Spiderwitch_PU_003",
+      "category": "subtitle",
+      "en": "Come to me and let me feed from you",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Spiderwitch_PU_004a",
+      "category": "subtitle",
+      "en": "I'm coming to find you!",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Spiderwitch_PU_004b",
+      "category": "subtitle",
+      "en": "I'm coming to find you!",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Spiderwitch_PU_004c",
+      "category": "subtitle",
+      "en": "I'm coming to find you!",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Spiderwitch_PU_005",
+      "category": "subtitle",
+      "en": "Can't you see me, subcreature?",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Spiderwitch_PU_006",
+      "category": "subtitle",
+      "en": "The darkness wraps me in its tenderness. You can't find me!",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Spiderwitch_PU_007",
+      "category": "subtitle",
+      "en": "You! These are my chambers!",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Spiderwitch_PU_008",
+      "category": "subtitle",
+      "en": "You are uninvited, manling!",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Spiderwitch_PU_009",
+      "category": "subtitle",
+      "en": "Can you feel the coursing of pure sweet energies!? I can!!",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Spiderwitch_PU_010a",
+      "category": "subtitle",
+      "en": "Feel this!",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Spiderwitch_PU_010b",
+      "category": "subtitle",
+      "en": "Feel this!",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Spiderwitch_PU_010c",
+      "category": "subtitle",
+      "en": "Feel this!",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Spiderwitch_PU_011",
+      "category": "subtitle",
+      "en": "Sing in fear! I love that sound!",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Spiderwitch_PU_012a",
+      "category": "subtitle",
+      "en": "Where am I now?",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Spiderwitch_PU_012b",
+      "category": "subtitle",
+      "en": "Where am I now?",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Spiderwitch_PU_012c",
+      "category": "subtitle",
+      "en": "Where am I now?",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_Spiderwitch_PU_014",
+      "category": "subtitle",
+      "en": "Don't be shy. I don't like shy boys.",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Spiderwitch_PU_015",
+      "category": "subtitle",
+      "en": "I'm ready to play now!",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Spiderwitch_PU_016",
+      "category": "subtitle",
+      "en": "Where did she go?",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Spiderwitch_PU_017",
+      "category": "subtitle",
+      "en": "She's here. Waiting. Growing stronger.",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Spiderwitch_PU_018",
+      "category": "subtitle",
+      "en": "I'm hungry. Come to me!",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Spiderwitch_PU_019",
+      "category": "subtitle",
+      "en": "I have special plans for you...",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Spiderwitch_PU_020a",
+      "category": "subtitle",
+      "en": "Look upon me!!",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Spiderwitch_PU_020b",
+      "category": "subtitle",
+      "en": "Look upon me!!",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Spiderwitch_PU_022a",
+      "category": "subtitle",
+      "en": "No!! That hurts!",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Spiderwitch_PU_022b",
+      "category": "subtitle",
+      "en": "No!! That hurts!",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Spiderwitch_PU_023",
+      "category": "subtitle",
+      "en": "But...you can't hurt me!",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Spiderwitch_PU_024",
+      "category": "subtitle",
+      "en": "What are you doing?",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Spiderwitch_PU_025a",
+      "category": "subtitle",
+      "en": "(HURTS)",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Spiderwitch_PU_025b",
+      "category": "subtitle",
+      "en": "(HURTS)",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Spiderwitch_PU_025c",
+      "category": "subtitle",
+      "en": "(HURTS)",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Spiderwitch_PU_025d",
+      "category": "subtitle",
+      "en": "(HURTS)",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_Spiderwitch_PU_026a",
+      "category": "subtitle",
+      "en": "(ATTACKING EFFORTS)",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "Diag_Spiderwitch_PU_026b",
+      "category": "subtitle",
+      "en": "(ATTACKING EFFORTS)",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "Diag_Spiderwitch_PU_026c",
+      "category": "subtitle",
+      "en": "(ATTACKING EFFORTS)",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_Spiderwitch_PU_026d",
+      "category": "subtitle",
+      "en": "(ATTACKING EFFORTS)",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_Spiderwitch_PU_026e",
+      "category": "subtitle",
+      "en": "(ATTACKING EFFORTS)",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "Diag_Spiderwitch_PU_027a",
+      "category": "subtitle",
+      "en": "(SCREAMS: ANGER)",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "Diag_Spiderwitch_PU_027b",
+      "category": "subtitle",
+      "en": "(SCREAMS: ANGER)",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "Diag_Spiderwitch_PU_028a",
+      "category": "subtitle",
+      "en": "(SCREAMS: ATTACKING)",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Spiderwitch_PU_028b",
+      "category": "subtitle",
+      "en": "(SCREAMS: ATTACKING)",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "Diag_Spiderwitch_PU_028c",
+      "category": "subtitle",
+      "en": "(SCREAMS: ATTACKING)",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_Spiderwitch_PU_028d",
+      "category": "subtitle",
+      "en": "(SCREAMS: ATTACKING)",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_Spiderwitch_PU_028e",
+      "category": "subtitle",
+      "en": "(SCREAMS: ATTACKING)",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "Diag_Spiderwitch_PU_028f",
+      "category": "subtitle",
+      "en": "(SCREAMS: ATTACKING)",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "Diag_Spiderwitch_PU_030",
+      "category": "subtitle",
+      "en": "(SCREAMS: DYING)",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "Diag_Spiderwitch_PU_031",
+      "category": "subtitle",
+      "en": "(FEEDING SOUNDS: SUCKING, SLURPING)",
+      "id": ""
+    }
+  ]
+}

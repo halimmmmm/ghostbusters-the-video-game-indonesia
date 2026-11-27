@@ -1,0 +1,605 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\museum2.txt",
+  "includes": [
+    "#include \"museum2_diag.txt\""
+  ],
+  "count": 85,
+  "entries": [
+    {
+      "line_no": 9,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Hot Pursuit",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "objlong_findExit",
+      "category": "objective",
+      "en": "Paranormal forces can be used to alter our perceptions.  Use your PKE Meter to search the Egyptian Mummification room for an exit.",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "objshrt_findExit",
+      "category": "objective",
+      "en": "Find a Way Out of the Mummification Room.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "objlong_rescueIllysa",
+      "category": "objective",
+      "en": "You've found Ilyssa.  Now all you have to do is save her!",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "objshrt_rescueIllysa",
+      "category": "objective",
+      "en": "Rescue Ilyssa.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "PKE_MummyRmSPool_RollTxt",
+      "category": "pke_scan",
+      "en": "A large vat of Black slime pool.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "PKE_MummyRmSPool_ScanTxt",
+      "category": "pke_scan",
+      "en": "This is a large vat of festering, stagnate black slime.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "PKE_OddSignal_RollTxt",
+      "category": "pke_scan",
+      "en": "Odd Signal",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "PKE_OddSignal_ScanTxt",
+      "category": "pke_scan",
+      "en": "The PKE Meter is giving you some strange readings.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "PKE_ClueInvisDoor_RollTxt",
+      "category": "pke_scan",
+      "en": "Invisible Door",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "PKE_ClueInvisDoor_ScanTxt",
+      "category": "pke_scan",
+      "en": "Museum ghosts have made this door invisible, good thing we have Ecto-goggles.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "PKE_CivRescue1_RollTxt",
+      "category": "pke_scan",
+      "en": "Museum Party Guest",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "PKE_CivRescue1_ScanTxt",
+      "category": "pke_scan",
+      "en": "You calm the party guest and tell them the way out.",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "diag_ray_ext_s_013",
+      "category": "subtitle",
+      "en": "I think I just caught a glimpse of the chairman, too!  Watch out for him, he looks like a nasty one!",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Rescue_GEN_E_004",
+      "category": "subtitle",
+      "en": "Appreciate that. Getting' so a guy can't even sneak around in a museum anymore!",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Peter_SPLIT_151",
+      "category": "subtitle",
+      "en": "Come on. Today.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Peter_SPLIT_025",
+      "category": "subtitle",
+      "en": "I dunno.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Peter_SPLIT_016",
+      "category": "subtitle",
+      "en": "Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Peter_SPLIT_001",
+      "category": "subtitle",
+      "en": "Wait.",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Peter_SPLIT_080",
+      "category": "subtitle",
+      "en": "Please.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Peter_SPLIT_015",
+      "category": "subtitle",
+      "en": "Nope.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Peter_SPLIT_083",
+      "category": "subtitle",
+      "en": "Dr. Stantz.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Reception_GEN_E_020",
+      "category": "subtitle",
+      "en": "It's the Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_MusEmp_GEN_E_009",
+      "category": "subtitle",
+      "en": "Ghost!",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Reception_GEN_E_015",
+      "category": "subtitle",
+      "en": "Get away! Get away!",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Peter_CEM_F_229",
+      "category": "subtitle",
+      "en": "Nope. Nada. Not a thing.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Peter_MUS_S_090",
+      "category": "subtitle",
+      "en": "Why do the good ones always play hard to get?",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Peter_MUS_S_119",
+      "category": "subtitle",
+      "en": "Wait till you find out she's my girlfriend. W..wait till she finds out she's my girlfriend.",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Peter_GEN_C_082_a",
+      "category": "subtitle",
+      "en": "Hey, over here. Ungh",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Peter_GEN_C_082_b",
+      "category": "subtitle",
+      "en": "Hey, over here. A little help?Yo, a little help?",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Peter_SPLIT_098",
+      "category": "subtitle",
+      "en": "My apartment used to look like this.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Peter_SPLIT_014",
+      "category": "subtitle",
+      "en": "That's our cue.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Peter_SPLIT_055",
+      "category": "subtitle",
+      "en": "Mmmmmove it.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Peter_GEN_C_039_b",
+      "category": "subtitle",
+      "en": "Heads up!",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Peter_SPLIT_104",
+      "category": "subtitle",
+      "en": "Nyhaahh ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Peter_GEN_C_011_a",
+      "category": "subtitle",
+      "en": "Well, hello there.",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Peter_GEN_C_040_a",
+      "category": "subtitle",
+      "en": "Watch it now.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Peter_GEN_C_059_a",
+      "category": "subtitle",
+      "en": "Did you happen to take a picture of me doing that?",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Peter_GEN_C_062_a",
+      "category": "subtitle",
+      "en": "Oh. Thank you.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Peter_GEN_C_178_a",
+      "category": "subtitle",
+      "en": "Scooter? We need to go, let's roll.",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Peter_GEN_C_115_a",
+      "category": "subtitle",
+      "en": "Get your head down.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Peter_GEN_C_178_c",
+      "category": "subtitle",
+      "en": "Hey. I got places to go, people to meet. Can we move outta here?",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Ray_EXT_S_038",
+      "category": "subtitle",
+      "en": "Black slime is bad news. It manifests at the thinnest points between our dimension and other ones...like Ghostworld.",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Ray_EXT_S_039",
+      "category": "subtitle",
+      "en": "In early stages, when the dimensional barrier is damaged, but still in tact, people and objects can be harmed and influenced by extra-planer forces.  That's bad!",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Ray_EXT_S_040",
+      "category": "subtitle",
+      "en": "Generally, we can break the influence with our revival pulse.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Ray_EXT_S_041",
+      "category": "subtitle",
+      "en": "But what's worse, is that the more black slime corrupts the membrane, the easier it is for entities to push through.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Ray_EXT_S_042",
+      "category": "subtitle",
+      "en": "Unchecked it can eventually open a full inter-dimensional portal, an open doorway...and anything that wants to, can come through.",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Ray_EXT_S_043",
+      "category": "subtitle",
+      "en": "That's why we have to neutralize black slime with our charged ectoplasm, whenever we can.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Ray_EXT_S_044",
+      "category": "subtitle",
+      "en": "That...and it's really hard to get the stains out.",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Ray_EXT_S_045",
+      "category": "subtitle",
+      "en": "If a full portal has been opened, it has to be sealed using your Slime Blower.  That's the key reason we developed that tech.",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Ray_EXT_S_046",
+      "category": "subtitle",
+      "en": "We had a really close call with an open portal down on the Village.",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Winston_MUS_PU_050",
+      "category": "subtitle",
+      "en": "We've gotta find that oozing tub of blubber! And Ilyssa!",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Winston_MUS_PU_051",
+      "category": "subtitle",
+      "en": "Well, here we are. The Egypt exhibit. I practically lived here while I was working on my doctorate!",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Winston_MUS_PU_052",
+      "category": "subtitle",
+      "en": "There was less black slime then.",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Winston_MUS_PU_053",
+      "category": "subtitle",
+      "en": "And I don't remember the screaming skulls so much...",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Winston_MUS_PU_054",
+      "category": "subtitle",
+      "en": "Well, I guess you can't go home again.",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Winston_MUS_PU_055",
+      "category": "subtitle",
+      "en": "They're coming through the black slime! Close the portal!",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Winston_MUS_PU_056",
+      "category": "subtitle",
+      "en": "Hey folks, it's okay! Be calm. Everything's under control!",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Winston_MUS_PU_059",
+      "category": "subtitle",
+      "en": "They must have come this way",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Winston_MUS_PU_060",
+      "category": "subtitle",
+      "en": "Yeah, of course. The trap locks us in with the ghosts. Wouldn't it be nice to get locked out every now and then?",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Winston_MUS_PU_061",
+      "category": "subtitle",
+      "en": "Were they running a sale on living mannequins at the museum gift shop?",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Winston_MUS_PU_062",
+      "category": "subtitle",
+      "en": "Hey Ray, how do we get out of the Egypt exhibit? The main door is blocked up tight.",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Winston_MUS_PU_063",
+      "category": "subtitle",
+      "en": "Did they have to equip every mannequin in this museum with lethal weapons? Didn't some of these guys hold palm fans or feather dusters?",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Winston_MUS_PU_064",
+      "category": "subtitle",
+      "en": "Whew. That's done. Ray, how do we get out of here?",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Winston_MUS_PU_065",
+      "category": "subtitle",
+      "en": "I'm looking right at the West Wall, and I don't see a door.",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Ray_MUS_PU_017",
+      "category": "subtitle",
+      "en": "Oh, I get it. Clever. The ghosts used their own dimensionally anomalous signatures to slightly wrinkle the time-space continuum. The door is still there.",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Winston_MUS_PU_066",
+      "category": "subtitle",
+      "en": "All I'm seeing in the paragoggles is a kind of glowing, purple aura. No door.",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Ray_MUS_PU_018",
+      "category": "subtitle",
+      "en": "Well, this is an educated guess, but since the ghosts are gone their influence is fading. The anomaly should straighten itself out. Few hours, probably.",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Winston_MUS_PU_067",
+      "category": "subtitle",
+      "en": "A few hours? But I gotta....go.",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Ray_MUS_PU_019A_a",
+      "category": "subtitle",
+      "en": "Wish I could help ya, Z. But any analysis at this point is strictly theoretical.",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Winston_MUS_PU_068",
+      "category": "subtitle",
+      "en": "Okay. But the biological situation I'm experiencing is not theoretical at all.",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Ray_MUS_PU_020",
+      "category": "subtitle",
+      "en": "Hm...I suppose, in theory mind you, positively charged slime could dissipate the wrinkle and restore everything to its...",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Winston_MUS_PU_069",
+      "category": "subtitle",
+      "en": "Good! Thank you very much! Now let's get the hell out of here.",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Winston_MUS_PU_070",
+      "category": "subtitle",
+      "en": "The Chairman had to have gone this way.",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Winston_MUS_PU_071",
+      "category": "subtitle",
+      "en": "I liked the slime better before it talked.",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Winston_MUS_PU_072",
+      "category": "subtitle",
+      "en": "Black Slime is awfully chatty tonight...",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Winston_MUS_PU_073",
+      "category": "subtitle",
+      "en": "Where'd Peter go now?",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Winston_MUS_PU_074",
+      "category": "subtitle",
+      "en": "How'd you do that?",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Winston_MUS_PU_075",
+      "category": "subtitle",
+      "en": "Come on kid, keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Winston_MUS_PU_079",
+      "category": "subtitle",
+      "en": "There he is, let's get him!",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Winston_MUS_PU_081",
+      "category": "subtitle",
+      "en": "Come on, I think were gaining on him!",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Ray_MUS_PU_023",
+      "category": "subtitle",
+      "en": "Hey guys! Did you find Ilyssa? Where did that ghost go?",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Winston_MUS_PU_083",
+      "category": "subtitle",
+      "en": "You didn't see him? But he just came through here!",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Ray_MUS_PU_024",
+      "category": "subtitle",
+      "en": "He must be headed back to the World of Gozer exhibit!",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Winston_MUS_PU_085",
+      "category": "subtitle",
+      "en": "Cool. All together again. Now where's that Chairman?",
+      "id": ""
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\multiplayer_ballroom.txt",
+  "includes": [],
+  "count": 8,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Proton Ballroom",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Wrangle_tut_01",
+      "category": "ui_or_other",
+      "en": "The trap is deployed for you. Hold    @@strafeButtonName@@ to charge up your capture beam.",
+      "id": "",
+      "macros": [
+        "@@strafeButtonName@@"
+      ]
+    },
+    {
+      "line_no": 4,
+      "key": "Wrangle_tut_02",
+      "category": "ui_or_other",
+      "en": "When you release the capture beam at Slimer, you will see this meter. Pull   @@strafeButtonName@@ again while it is green to successfully snare him.",
+      "id": "",
+      "macros": [
+        "@@strafeButtonName@@"
+      ]
+    },
+    {
+      "line_no": 5,
+      "key": "Wrangle_tut_03",
+      "category": "ui_or_other",
+      "en": "Wrangle Slimer by pressing on the right analog stick, opposite the direction he is going, to wear him down.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Wrangle_tut_04",
+      "category": "ui_or_other",
+      "en": "When you wear Slimer down enough, he will be dazed. Now's your chance to try to move him over the trap!",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Wrangle_tut_05",
+      "category": "ui_or_other",
+      "en": "Tug the right analog stick against the direction Slimer is going to wear him down.",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Wrangle_tut_06",
+      "category": "ui_or_other",
+      "en": "The longer you pull in one direction, the less strength you have.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Wrangle_tut_07",
+      "category": "ui_or_other",
+      "en": "Wrangling builds your slam meter. Hold    @@precisionModeButtonName@@ to slam Slimer into objects for extra damage.",
+      "id": "",
+      "macros": [
+        "@@precisionModeButtonName@@"
+      ]
+    }
+  ]
+}

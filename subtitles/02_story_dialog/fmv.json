@@ -1,0 +1,666 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\fmv.txt",
+  "includes": [],
+  "count": 94,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Ray_INT_F_001_FMV",
+      "category": "subtitle",
+      "en": "are you troubled by strange noises in the night?",
+      "id": "apakah Anda terganggu oleh suara-suara aneh di malam hari?"
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Egon_INT_F_002_FMV",
+      "category": "subtitle",
+      "en": "do you experience feelings of dread in your basement or attic?",
+      "id": "apakah Anda merasakan hawa mencekam di ruang bawah tanah atau loteng?"
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Ray_INT_F_004_FMV",
+      "category": "subtitle",
+      "en": "if the answer is yes, then don't wait another minute!",
+      "id": "jika jawabannya ya, jangan tunggu satu menit pun lagi!"
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Egon_INT_F_006_FMV",
+      "category": "subtitle",
+      "en": "call the...",
+      "id": "hubungi..."
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Egon_INT_F_008",
+      "category": "subtitle",
+      "en": "Ghostbusters!",
+      "id": "Ghostbusters!"
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Ray_INT_F_011_FMV",
+      "category": "subtitle",
+      "en": "Ghostbusters! We're ready to believe you!",
+      "id": "Ghostbusters! Kami siap mempercayai Anda!"
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Egon_INT_F_010_FMV",
+      "category": "subtitle",
+      "en": "serving all your supernatural elimination needs 24 hours a day.",
+      "id": "melayani segala kebutuhan pembasmian supranatural Anda 24 jam sehari."
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Egon_INT_F_012_FMV",
+      "category": "subtitle",
+      "en": "Ghostbusters! We're ready to believe you!",
+      "id": "Ghostbusters! Kami siap mempercayai Anda!"
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Danny_INT_F_015_FMV",
+      "category": "subtitle",
+      "en": "Woah! Russell! Hey, man...you near the east wing?",
+      "id": "Astaga! Russell! Hei, Kawan... kamu sedang di dekat East Wing?"
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Harold_INT_F_018_FMV",
+      "category": "subtitle",
+      "en": "Yeah. Why?",
+      "id": "Iya. Memangnya kenapa?"
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Danny_INT_F_017_FMV",
+      "category": "subtitle",
+      "en": "B-b-by the new Gozer exhibit?",
+      "id": "D-d-di dekat pameran Gozer yang baru itu?"
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Danny_INT_F_019_FMV",
+      "category": "subtitle",
+      "en": "there's something headed your way!",
+      "id": "ada sesuatu yang sedang mengarah ke tempatmu!"
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Harold_INT_F_020_FMV",
+      "category": "subtitle",
+      "en": "If you're dressed up as Atilla The Hun again, I'm gonna smack you.",
+      "id": "Kalau kamu menyamar jadi Attila the Hun lagi, akan kupukul kamu."
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Harold_INT_F_021_FMV",
+      "category": "subtitle",
+      "en": "Wait. I hear something. I'm gonna take a look.",
+      "id": "Tunggu. Aku mendengar sesuatu. Aku akan memeriksanya."
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Danny_INT_F_022_FMV",
+      "category": "subtitle",
+      "en": "Wanna hear something really creepy? I was reading about Shandor, you know the guy who donated most of the Gozer stuff? He was into the occult...you know, the supernatural. Weird dude.",
+      "id": "Mau dengar sesuatu yang benar-benar menyeramkan? Aku baru saja membaca tentang Shandor, orang yang menyumbangkan sebagian besar koleksi Gozer itu? Dia mendalami okultisme... tahu kan, hal-hal supranatural. Orang yang aneh."
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Harold_INT_F_023_FMV",
+      "category": "subtitle",
+      "en": "Ah!",
+      "id": "Ah!"
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Harold_INT_F_024_FMV",
+      "category": "subtitle",
+      "en": "Uhhh...why don't we talk about it some other time? Any other time.",
+      "id": "Ehhh... bagaimana kalau kita bicarakan itu lain waktu saja? Kapan pun selain sekarang."
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Harold_INT_F_027_FMV_a",
+      "category": "subtitle",
+      "en": "Aaaghhh!",
+      "id": "Aaaghhh!"
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Harold_INT_F_026_FMV",
+      "category": "subtitle",
+      "en": "Hey! You can't be in here! Stop!",
+      "id": "Hei! Anda tidak boleh berada di sini! Berhenti!"
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Harold_INT_F_027_FMV_b",
+      "category": "subtitle",
+      "en": "Aaaarragghhh!",
+      "id": "Aaaarragghhh!"
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Ray_TSQ_F_001_FMV",
+      "category": "subtitle",
+      "en": "wasn't me this time, I swear it.",
+      "id": "kali ini bukan ulahku, aku berani sumpah."
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Ray_TSQ_S_121_FMV",
+      "category": "subtitle",
+      "en": "Times Square post-urban renewal. All shiny and clean. I love it!",
+      "id": "Times Square pasca-peremajaan kota. Begitu berkilau dan bersih. Aku menyukainya!"
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Winston_TSQ_S_123_FMV",
+      "category": "subtitle",
+      "en": "New Jersey.",
+      "id": "New Jersey."
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Egon_TSQ_S_126_FMV",
+      "category": "subtitle",
+      "en": "he's hard to miss.",
+      "id": "sulit untuk tidak melihatnya."
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Egon_TSQ_S_129_FMV",
+      "category": "subtitle",
+      "en": "a lot closer than this.",
+      "id": "jauh lebih dekat dari ini."
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Winston_TSQ_S_130_FMV",
+      "category": "subtitle",
+      "en": "uhh...hey, guys. The big Puff is getting fidgety over there.",
+      "id": "ehh... hei, Teman-teman. Si Gembul besar itu mulai gelisah di sebelah sana."
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Ray_TSQ_S_132_FMV",
+      "category": "subtitle",
+      "en": "he's...looking for something.",
+      "id": "dia... sedang mencari sesuatu."
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Egon_TSQ_S_134_FMV",
+      "category": "subtitle",
+      "en": "is he looking for something or someone?",
+      "id": "apakah dia mencari sesuatu, atau seseorang?"
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Ray_LIB_S_181",
+      "category": "subtitle",
+      "en": "Eerie place. I wonder if this is where the Collector killed The Librarian?",
+      "id": "Tempat yang menyeramkan. Aku penasaran apakah di sini The Collector membunuh The Librarian?"
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Egon_LIB_S_182_FMV",
+      "category": "subtitle",
+      "en": "I think that would be a safe assumption. That book she's reading is emitting massive energy.",
+      "id": "Kurasa itu asumsi yang tepat. Buku yang sedang dibacanya memancarkan energi yang sangat besar."
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Ray_LIB_S_183",
+      "category": "subtitle",
+      "en": "Ah, that's your cue, Killer. Go get 'em.",
+      "id": "Ah, itu giliranmu, Jagoan. Maju dan tangkap dia."
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Peck_MUS_F_076_FMV",
+      "category": "subtitle",
+      "en": "No! No! No! I want the Ghostbusters ejected from this facility immediately!",
+      "id": "Tidak! Tidak! Tidak! Saya ingin Ghostbusters diusir keluar dari gedung ini sekarang juga!"
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Peck_MUS_F_082_FMV",
+      "category": "subtitle",
+      "en": "The Mayor is indisposed right now. Anything you need to tell him goes through me.",
+      "id": "Wali Kota sedang berhalangan saat ini. Apa pun yang ingin kalian sampaikan kepadanya harus melalui saya."
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Peck_MUS_F_084_FMV",
+      "category": "subtitle",
+      "en": "Have it your way. Security! Remove these men - with excessive force.",
+      "id": "Terserah kalian saja. Keamanan! Singkirkan orang-orang ini - dengan kekerasan berlebih."
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Mayor_MUS_S_092_FMV",
+      "category": "subtitle",
+      "en": "What in the hell is going on here?",
+      "id": "Apa-apaan sebenarnya yang terjadi di sini?"
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Winston_MUS_S_099_FMV",
+      "category": "subtitle",
+      "en": "They got Peck!",
+      "id": "Mereka menangkap Peck!"
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Ilyssa_MUS_F_205_FMV",
+      "category": "subtitle",
+      "en": "Uh! What a nightmare!",
+      "id": "Uh! Sungguh mimpi buruk!"
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Egon_MUS_F_208_FMV",
+      "category": "subtitle",
+      "en": "Ray! Peter! I've made an extraordinarly frightening discovery! All my data indicate that the ghostword is beginning to push through multiple cross-portals from their dimension into ours.",
+      "id": "Ray! Peter! Aku baru saja membuat penemuan yang luar biasa mengerikan! Semua dataku menunjukkan bahwa dunia hantu mulai mendesak masuk melalui berbagai Cross-Portal dari dimensi mereka ke dimensi kita."
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Winston_MUS_F_213_FMV",
+      "category": "subtitle",
+      "en": "Guys, look! That symbol! The nodes are glowing!",
+      "id": "Teman-teman, lihat! Simbol itu! Node-nya berpendar!"
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Ilyssa_MUS_F_222",
+      "category": "subtitle",
+      "en": "Venkman help!",
+      "id": "Venkman, tolong!"
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Ray_MUS_F_224",
+      "category": "subtitle",
+      "en": "Block the exits!",
+      "id": "Halangi pintu keluar!"
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Egon_MUS_F_225_FMV",
+      "category": "subtitle",
+      "en": "Dont let it escape with her!",
+      "id": "Jangan biarkan makhluk itu kabur membawanya!"
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Winston_MUS_F_226_FMV",
+      "category": "subtitle",
+      "en": "You guys hit it with slime! We'll finish it with boson darts!",
+      "id": "Kalian semprot makhluk itu dengan lendir! Kami akan menghabisi sisanya dengan Boson Dart!"
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Egon_MUS_F_228_FMV",
+      "category": "subtitle",
+      "en": "Aim for the big yellow eye!",
+      "id": "Bidik mata kuning besarnya!"
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Ray_PAR_F_056_FMV",
+      "category": "subtitle",
+      "en": "Peter! It's the Thanksgiving Day parade! I completely forgot what day it was!",
+      "id": "Peter! Ini parade Hari Thanksgiving! Aku benar-benar lupa hari ini hari apa!"
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Ray_PAR_F_058_FMV",
+      "category": "subtitle",
+      "en": "Or we did...and then crossed back.",
+      "id": "Atau kita memang sempat menyeberang... lalu kembali lagi."
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Egon_PAR_F_060_FMV",
+      "category": "subtitle",
+      "en": "looks like the parade has stopped.",
+      "id": "sepertinya paradenya telah berhenti."
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Ray_PAR_F_061_FMV",
+      "category": "subtitle",
+      "en": "There's our pool of black slime!",
+      "id": "Itu dia genangan Black Slime yang kita cari!"
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Egon_PAR_F_163_FMV",
+      "category": "subtitle",
+      "en": "Mr. Mayor, an enormous event is on the horizon.",
+      "id": "Pak Wali Kota, sebuah peristiwa dahsyat sudah berada di ambang pintu."
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Egon_PAR_F_067_C",
+      "category": "subtitle",
+      "en": "I think Venkman has reason to be concerned, Ray. I'm getting the same kind in PKE spikes we had at the museum.",
+      "id": "Kurasa Venkman punya alasan kuat untuk khawatir, Ray. Aku mendeteksi lonjakan PKE yang sama seperti yang kita alami di museum."
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Ray_PAR_S_070_FMV",
+      "category": "subtitle",
+      "en": "oh man. How many more beloved icons from my youth does the paranormal have to ruin for me?",
+      "id": "astaga. Berapa banyak lagi ikon masa kecil kesayanganku yang harus dirusak oleh dunia paranormal?"
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Ray_PAR_S_072_FMV",
+      "category": "subtitle",
+      "en": "I remember.",
+      "id": "Aku ingat."
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Egon_HT2_F_209_FMV",
+      "category": "subtitle",
+      "en": "It's the final node, Venkman. Close it and we seal the mandala...trapping the ghosts inside.",
+      "id": "Ini Node terakhir, Venkman. Tutup itu maka kita akan menyegel Mandala-nya... sekaligus mengurung para hantu di dalamnya."
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Winston_HT2_F_210_FMV",
+      "category": "subtitle",
+      "en": "and that would be the node in the middle of the Hudson river.",
+      "id": "dan itu berarti Node yang berada di tengah Sungai Hudson."
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Ray_HT2_F_211",
+      "category": "subtitle",
+      "en": "It hardly took any work at all to get it to stay on TOP of the water again. I told you guys Marine-Ecto-8 would come in handy!",
+      "id": "Hampir tidak butuh banyak usaha untuk membuatnya tetap mengapung di ATAS air lagi. Sudah kubilang pada kalian Marine Ecto-8 pasti akan berguna!"
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Egon_HT2_F_214_FMV",
+      "category": "subtitle",
+      "en": "you were saying?",
+      "id": "apa katamu tadi?"
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Ray_HT2_F_215",
+      "category": "subtitle",
+      "en": "Shandor Island...it's here!",
+      "id": "Shandor Island... pulau itu ada di sini!"
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Ray_HT2_F_216",
+      "category": "subtitle",
+      "en": "I'm going to have to drop you guys and circle. It's too unstable. If Ecto-8 sinks, we're sunk too.",
+      "id": "Aku harus menurunkan kalian lalu berputar mengelilingi pulau. Perairannya terlalu tidak stabil. Kalau Ecto-8 tenggelam, tamat juga riwayat kita."
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Egon_LOS_F_147_FMV",
+      "category": "subtitle",
+      "en": "well that was a challenging first day for you.",
+      "id": "yah, hari pertama kerja yang cukup menantang untukmu."
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Ray_LOS_F_149",
+      "category": "subtitle",
+      "en": "Yeah, right! How was it!? Was it cool!? What did it look like!? Did you get any samples?! Did it have multiple eyes!?",
+      "id": "Iya, benar juga! Bagaimana rasanya di sana?! Keren tidak?! Seperti apa wujudnya?! Kalian sempat mengambil sampel?! Apakah matanya banyak?!"
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Egon_LOS_F_151_FMV",
+      "category": "subtitle",
+      "en": "shut up.",
+      "id": "diamlah."
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Winston_CEM_F_001_FMV",
+      "category": "subtitle",
+      "en": "just once, I wouldn't mind running with these other fools away from the trouble.",
+      "id": "sekali saja, aku tidak keberatan ikut berlari menjauhi bahaya bersama orang-orang konyol ini."
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Egon_CEM_F_004_FMV",
+      "category": "subtitle",
+      "en": "Any guesses on where we'll find Peck and Ilyssa?",
+      "id": "Ada tebakan di mana kita akan menemukan Peck dan Ilyssa?"
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Winston_CEM_F_150",
+      "category": "subtitle",
+      "en": "Wait... there's something above her.",
+      "id": "Tunggu... ada sesuatu di atasnya."
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Egon_CEM_F_151_FMV",
+      "category": "subtitle",
+      "en": "It's Peck.",
+      "id": "Itu Peck."
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Egon_CEM_F_157_FMV",
+      "category": "subtitle",
+      "en": "Easy Venkman. Everything points to Peck being a pawn.",
+      "id": "Tenang, Venkman. Semua petunjuk menandakan bahwa Peck hanyalah pion."
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Mayor_CEM_F_161_FMV",
+      "category": "subtitle",
+      "en": "I couldn't have said it better myself.",
+      "id": "Aku sendiri tidak mungkin merangkainya dengan lebih tepat."
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Ray_CEM_F_162",
+      "category": "subtitle",
+      "en": "It's the Mayor.",
+      "id": "Itu Wali Kota."
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Shandor_CEM_S_188_FMV",
+      "category": "subtitle",
+      "en": "I have choosen! I am the destructor! I am the Architect!",
+      "id": "Aku telah memilih! Akulah Sang Penghancur! Akulah The Architect!"
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Shandor_CEM_F_205_FMV",
+      "category": "subtitle",
+      "en": "I am a GOD!",
+      "id": "Akulah DEWA!"
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Shandor_CEM_F_207_FMV",
+      "category": "subtitle",
+      "en": "Nooooooooooooo!",
+      "id": "Tidaaaaaaaaaaaak!"
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Ray_CEM_F_208",
+      "category": "subtitle",
+      "en": "We eat gods for breakfast?",
+      "id": "Kami melahap dewa untuk sarapan?"
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Egon_CEM_F_209_FMV",
+      "category": "subtitle",
+      "en": "Too much, you think?",
+      "id": "Terlalu berlebihan, menurutmu?"
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Ray_CEM_F_210",
+      "category": "subtitle",
+      "en": "No, I liked it.",
+      "id": "Tidak, aku menyukainya."
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Mayor_CEM_F_219_FMV_a",
+      "category": "subtitle",
+      "en": "Ha! The Ghostbusters! Hey, fellas! What are you doing here? What am I doing here? Uh, Where is here?",
+      "id": "Ha! Ghostbusters! Hei, Kawan-kawan! Apa yang kalian lakukan di sini? Apa yang kulakukan di sini? Eh, ini di mana?"
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Ray_CEM_F_220",
+      "category": "subtitle",
+      "en": "You were the victim of a trans-dimensional possession, your Honor.",
+      "id": "Bapak baru saja menjadi korban kerasukan lintas dimensi, Pak Wali Kota."
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Mayor_CEM_F_221_FMV",
+      "category": "subtitle",
+      "en": "Uh...What's that mean?",
+      "id": "Eh... apa maksudnya itu?"
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Winston_CEM_F_222_FMV",
+      "category": "subtitle",
+      "en": "Ehh...you know, an evil ghost was walking around in your body for a few months.",
+      "id": "Ehh... begitulah, sesosok hantu jahat berkeliaran memakai tubuh Bapak selama beberapa bulan terakhir."
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Mayor_CEM_F_219_FMV_b",
+      "category": "subtitle",
+      "en": "Haha! The Ghostbusters! Hey, fellas! What are you doing here? Uh, what am I doing here? Uh, Where is here?",
+      "id": "Haha! Ghostbusters! Hei, Kawan-kawan! Apa yang kalian lakukan di sini? Eh, apa yang kulakukan di sini? Eh, ini di mana?"
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_PECK_CEM_F_225",
+      "category": "subtitle",
+      "en": "Get me down from here!",
+      "id": "Turunkan saya dari sini!"
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_PECK_CEM_F_227",
+      "category": "subtitle",
+      "en": "I'm asking you to get me down!",
+      "id": "Saya meminta kalian menurunkan saya!"
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Peck_CEM_F_231_FMV",
+      "category": "subtitle",
+      "en": "This is not the last you will see of me!",
+      "id": "Ini bukan terakhir kalinya kalian berurusan dengan saya!"
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Egon_CEM_F_237_FMV",
+      "category": "subtitle",
+      "en": "Oh, I'm getting slow.",
+      "id": "Oh, refleksku mulai melambat."
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Ray_CEM_F_238",
+      "category": "subtitle",
+      "en": "Looks like things are gonna be a little slow around here for a while.",
+      "id": "Sepertinya situasi di sekitar sini akan agak sepi untuk sementara waktu."
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Winston_CEM_F_239_FMV",
+      "category": "subtitle",
+      "en": "Which means we might be heavy by one too many Ghostbusters in New York.",
+      "id": "Yang artinya jumlah personel Ghostbusters kita di New York mungkin kelebihan satu orang."
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Ilyssa_CEM_F_240",
+      "category": "subtitle",
+      "en": "Wait. You're not going to fire him after everything he's done!",
+      "id": "Tunggu. Kalian tidak mungkin memecatnya setelah semua yang telah dia lakukan!"
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Egon_CEM_F_242_FMV",
+      "category": "subtitle",
+      "en": "So. Are you ready to expand the Ghostbusters family on a semi-equitable basis and be your own boss?",
+      "id": "Jadi. Apakah kamu siap memperluas keluarga besar Ghostbusters dengan bagi hasil semi-adil dan menjadi bos bagi dirimu sendiri?"
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Winston_CEM_F_243_FMV",
+      "category": "subtitle",
+      "en": "financing is available.",
+      "id": "tersedia fasilitas pembiayaan."
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Ray_CEM_F_244",
+      "category": "subtitle",
+      "en": "So Cadet, whaddya say?",
+      "id": "Jadi, Cadet, bagaimana menurutmu?"
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Peter_INT_F_003",
+      "category": "subtitle",
+      "en": "Have you or your family actually seen a spook, specter or ghost?",
+      "id": "Pernahkah Anda atau keluarga Anda melihat Spook, Specter, atau hantu secara langsung?"
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Peter_INT_F_005",
+      "category": "subtitle",
+      "en": "Just pick up the phone and call the professionals!",
+      "id": "Segera angkat telepon dan hubungi para profesional!"
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Peter_INT_F_009",
+      "category": "subtitle",
+      "en": "Ghostbusters!",
+      "id": "Ghostbusters!"
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Peter_INT_F_013",
+      "category": "subtitle",
+      "en": "Ghostbusters! We're ready to believe you!",
+      "id": "Ghostbusters! Kami siap mempercayai Anda!"
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Peter_INT_F_014",
+      "category": "subtitle",
+      "en": "Franchises available soon! Call for details.",
+      "id": "Franchise segera tersedia! Hubungi kami untuk info selengkapnya."
+    }
+  ]
+}

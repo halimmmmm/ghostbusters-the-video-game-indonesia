@@ -1,0 +1,234 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\cemetery1.txt",
+  "includes": [
+    "#include \"cemetery1_diag.txt\""
+  ],
+  "count": 32,
+  "entries": [
+    {
+      "line_no": 10,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "The Necropolis",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "pke_exitKeyHole_rollover",
+      "category": "pke_scan",
+      "en": "A large hole.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "pke_exitKeyHole_scan",
+      "category": "pke_scan",
+      "en": "This is apparently the keyhole for a large key.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "pke_Key_rollover",
+      "category": "pke_scan",
+      "en": "An interesting object.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "pke_Key_scan",
+      "category": "pke_scan",
+      "en": "A large, strange key.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "one_short",
+      "category": "ui_or_other",
+      "en": "Find a Way to Open the Cemetery's Main Gate.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "one_long",
+      "category": "ui_or_other",
+      "en": "Explore Central Park's new cemetery. Find a way to open the gate so Ecto-1 and the other Ghostbusters can enter.",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "two_short",
+      "category": "ui_or_other",
+      "en": "Open the Gate.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "two_long",
+      "category": "ui_or_other",
+      "en": "Use your Slime Tether on the gate control to open the cemetery gate.",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "three_short",
+      "category": "ui_or_other",
+      "en": "Explore the Cemetery with Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "three_long",
+      "category": "ui_or_other",
+      "en": "You've been joined by Ray. Search the cemetery with Ray and find its mandala node. Eliminate all paranormal entities.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "four_short",
+      "category": "ui_or_other",
+      "en": "Find a Way Through the Crypts.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "four_long",
+      "category": "ui_or_other",
+      "en": "You need to get deeper into the cemetery. Find a path forward through the crypts.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "five_short",
+      "category": "ui_or_other",
+      "en": "Recover the Key to Open the Crypt Door.",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "five_long",
+      "category": "ui_or_other",
+      "en": "The crypt door is locked. There must be a key around here somewhere.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "six_short",
+      "category": "ui_or_other",
+      "en": "Unlock the Crypt door.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "six_long",
+      "category": "ui_or_other",
+      "en": "You found the key. Use it to unlock the Crypt door.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_RescueF_GEN_E_001",
+      "category": "subtitle",
+      "en": "You're the best! Cute, too. Call me!",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Rescue_GEN_E_010",
+      "category": "subtitle",
+      "en": "So, I'm walking through the park, doing my rounds, and next thing I know, I'm ten feet underground with coffins and creeps everywhere. Actually, it's kinda cool.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Peter_GEN_C_178_c",
+      "category": "subtitle",
+      "en": "Hey. I got places to go, people to meet. Can we move outta here?",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Peter_GEN_C_030_b",
+      "category": "subtitle",
+      "en": "Ah!",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Peter_GEN_C_031_b",
+      "category": "subtitle",
+      "en": "Oww! That was, that was 'oww' there!",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Peter_SPLIT_030",
+      "category": "subtitle",
+      "en": "Yeah, ok...ok.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Peter_SPLIT_049",
+      "category": "subtitle",
+      "en": "Come on!",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Peter_SPLIT_057",
+      "category": "subtitle",
+      "en": "Funny.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Peter_SPLIT_069",
+      "category": "subtitle",
+      "en": "Ooohh.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Peter_SPLIT_119",
+      "category": "subtitle",
+      "en": "Shhhhh!",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Peter_SPLIT_135",
+      "category": "subtitle",
+      "en": "Winston.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Ray_CEM_PU_006",
+      "category": "subtitle",
+      "en": "There's the key!",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Ray_CEM_PU_007",
+      "category": "subtitle",
+      "en": "It's too heavy to carry ourselves.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Ray_CEM_PU_008",
+      "category": "subtitle",
+      "en": "Get it back to the gate so we can keep going!",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Egon_GEN_C_067",
+      "category": "subtitle",
+      "en": "You have to keep moving!",
+      "id": ""
+    }
+  ]
+}

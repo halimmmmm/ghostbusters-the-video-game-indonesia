@@ -1,0 +1,1434 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\hotel1a.txt",
+  "includes": [
+    "#include \"hotel1a_diag.txt\""
+  ],
+  "count": 199,
+  "entries": [
+    {
+      "line_no": 9,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Slimer Come Home",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Ray_GEN_E_063",
+      "category": "subtitle",
+      "en": "Watch it!",
+      "id": "Awas!"
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Ray_GEN_E_064_b",
+      "category": "subtitle",
+      "en": "Woaah!",
+      "id": "Woaah!"
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Ray_GEN_E_065",
+      "category": "subtitle",
+      "en": "Ah, yow!",
+      "id": "Ah, aduh!"
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Ray_GEN_E_060",
+      "category": "subtitle",
+      "en": "Contact.",
+      "id": "Ada kontak."
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Ray_GEN_E_069",
+      "category": "subtitle",
+      "en": "What the...!",
+      "id": "Apa-apaan...!"
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Ray_GEN_E_115",
+      "category": "subtitle",
+      "en": "That looked painful.",
+      "id": "Itu kelihatannya menyakitkan."
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Ray_GEN_E_113_b",
+      "category": "subtitle",
+      "en": "Are you okay?",
+      "id": "Kau baik-baik saja?"
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Ray_GEN_E_660",
+      "category": "subtitle",
+      "en": "That way!",
+      "id": "Lewat sana!"
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Ray_GEN_E_351",
+      "category": "subtitle",
+      "en": "Let's go Ghostbusters.",
+      "id": "Ayo jalan, Ghostbusters."
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Ray_GEN_E_349",
+      "category": "subtitle",
+      "en": "Come on.",
+      "id": "Ayo."
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Ray_GEN_E_105_a",
+      "category": "subtitle",
+      "en": "Jeez!",
+      "id": "Astaga!"
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Ray_GEN_E_105_b",
+      "category": "subtitle",
+      "en": "Jeez.",
+      "id": "Astaga."
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Ray_GEN_E_415",
+      "category": "subtitle",
+      "en": "More of them!",
+      "id": "Masih ada lagi!"
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Ray_GEN_E_027_a",
+      "category": "subtitle",
+      "en": "Way to go!",
+      "id": "Bagus sekali!"
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Ray_GEN_E_027_b",
+      "category": "subtitle",
+      "en": "Way to go!",
+      "id": "Bagus sekali!"
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Ray_GEN_E_028",
+      "category": "subtitle",
+      "en": "Nice work!",
+      "id": "Kerja bagus!"
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Ray_GEN_E_029",
+      "category": "subtitle",
+      "en": "Like a pro!",
+      "id": "Seperti seorang profesional!"
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Ray_GEN_E_653",
+      "category": "subtitle",
+      "en": "Let's move!",
+      "id": "Ayo bergerak!"
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Ray_GEN_E_395",
+      "category": "subtitle",
+      "en": "Use your PKE.",
+      "id": "Gunakan PKE milikmu."
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Ray_GEN_E_394",
+      "category": "subtitle",
+      "en": "Take a scan, would you?",
+      "id": "Tolong pindai sebentar, ya?"
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Ray_GEN_E_396",
+      "category": "subtitle",
+      "en": "We'd better get a scan.",
+      "id": "Sebaiknya kita pindai dulu."
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Ray_GEN_E_665",
+      "category": "subtitle",
+      "en": "Your PKE is going off.",
+      "id": "PKE milikmu berbunyi."
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Peter_GEN_C_178_a",
+      "category": "subtitle",
+      "en": "Scooter? We need to go, let's roll.",
+      "id": "Hei, anak muda? Kita harus pergi, ayo jalan."
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Peter_GEN_C_178_b",
+      "category": "subtitle",
+      "en": "We're burning daylight, pilgrim. Can we get outta here?",
+      "id": "Kita membuang-buang waktu, Kawan. Bisa kita pergi dari sini?"
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Peter_GEN_C_040_a",
+      "category": "subtitle",
+      "en": "Watch it now!",
+      "id": "Hati-hati sekarang!"
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Peter_GEN_C_039_b",
+      "category": "subtitle",
+      "en": "Heads up!",
+      "id": "Awas!"
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Peter_PAR_F_062",
+      "category": "subtitle",
+      "en": "Alright, don't touch the slime. It's slimy...and it's extremely dangerous.",
+      "id": "Baiklah, jangan sentuh lendirnya. Itu berlendir... dan sangat berbahaya."
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Manager_GEN_E_011",
+      "category": "subtitle",
+      "en": "Oh, my lovely hotel!",
+      "id": "Oh, hotelku yang indah!"
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Manager_GEN_E_013",
+      "category": "subtitle",
+      "en": "This is terrible!",
+      "id": "Ini mengerikan sekali!"
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Manager_GEN_E_014",
+      "category": "subtitle",
+      "en": "Why is this happening?",
+      "id": "Mengapa semua ini terjadi?"
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Manager_GEN_E_015",
+      "category": "subtitle",
+      "en": "I can't believe it!",
+      "id": "Saya tidak percaya ini!"
+    },
+    {
+      "line_no": 45,
+      "key": "objLong_Intro",
+      "category": "objective",
+      "en": "Investigate the Sedgewick Hotel for paranormal activity. Defeat all encountered entities.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "objShrt_gotoFloor12",
+      "category": "objective",
+      "en": "Follow Peter and Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "objLong_gotoFloor12A",
+      "category": "objective",
+      "en": "Stay close to Peter and Ray. Try to look professional.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "objLong_gotoFloor12B",
+      "category": "objective",
+      "en": "Search the 12th floor for Slimer with Peter and Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "objLong_gotoFloor12C",
+      "category": "objective",
+      "en": "Shoot Slimer with your Blast Stream.",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "objShrt_PKE12thFloor",
+      "category": "objective",
+      "en": "Use Your PKE Meter to Track Down Slimer.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "objLong_PKE12thFloorA",
+      "category": "objective",
+      "en": "Scan Slimer's ectoplasm on the wall with your PKE Meter.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "objLong_PKE12thFloorB",
+      "category": "objective",
+      "en": "You've got a signal on your PKE Meter. It could be Slimer!",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "objShrt_PKE12thFloor2",
+      "category": "objective",
+      "en": "Scan Slimer.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "objLong_PKE12thFloor2",
+      "category": "objective",
+      "en": "Get a complete PKE scan of Slimer!",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "objShrt_PKE12thFloor3",
+      "category": "objective",
+      "en": "Follow Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "objLong_PKE12thFloor3",
+      "category": "objective",
+      "en": "Stick with Ray and pay attention to what he tells you.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "objShrt_RescuePeter",
+      "category": "objective",
+      "en": "Rescue Peter.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "objLong_RescuePeterA",
+      "category": "objective",
+      "en": "Peter is in trouble! Use the on-screen portrait arrow to find him.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "objLong_RescuePeterB",
+      "category": "objective",
+      "en": "Peter has been slimed! (Again!) Walk over to him and help him up.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "objShrt_gotoLobby",
+      "category": "objective",
+      "en": "Return to the Lobby.",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "objLong_gotoLobby",
+      "category": "objective",
+      "en": "Take the elevator to the lobby to meet Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "objLong_DefeatLobbyGhosts",
+      "category": "objective",
+      "en": "Defeat the lobby ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "objShrt_FindSlimerWithPeter",
+      "category": "objective",
+      "en": "Track Down Slimer with Peter.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "objLong_FindSlimerWithPeterA",
+      "category": "objective",
+      "en": "Slimer flew towards the Ballrooms. Follow Peter to investigate.",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "objLong_FindSlimerWithPeterB",
+      "category": "objective",
+      "en": "The Manager won't let you into the ballroom. Follow Peter. He seems to have a plan.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "objLong_FindSlimerWithPeterC",
+      "category": "objective",
+      "en": "Follow Peter and find another way into the ballroom.",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "objShrt_CaptureSlimer",
+      "category": "objective",
+      "en": "Capture Slimer.",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "objLong_CaptureSlimer",
+      "category": "objective",
+      "en": "You've got Slimer cornered. It's time to finish this and trap him.",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "objLong_PeterToLobby3",
+      "category": "objective",
+      "en": "Follow Peter back out into the lobby.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "objShrt_CaptureBellhops",
+      "category": "objective",
+      "en": "Capture the Bellhop Ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "objLong_CaptureBellhopsA",
+      "category": "objective",
+      "en": "You've got the tools, you've got the talent. Finish off these Bellhop troublemakers.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "objLong_CaptureBellhopsB",
+      "category": "objective",
+      "en": "Seems like your work here is done, or is it?",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "objShrt_ChaseFisherman",
+      "category": "objective",
+      "en": "Chase after the Fisherman Ghost with Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "objLong_ChaseFisherman",
+      "category": "objective",
+      "en": "Ray and Peter will clean up down here. Follow Egon and chase down the fisherman ghost.",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "PKE_Slimer_12th_Hide_Rollover",
+      "category": "pke_scan",
+      "en": "Slimer's hiding place",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "PKE_Slimer_12th_Hide_Scan",
+      "category": "pke_scan",
+      "en": "Watch out. Slimer is hiding from you so he can spring an ambush.",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "PKE_12th_SlimerSplash_Rollover",
+      "category": "pke_scan",
+      "en": "Ectoplasm Impact",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "PKE_12th_SlimerSplash_Scan",
+      "category": "pke_scan",
+      "en": "A disgusting mess of ectoplasmic slime where Slimer forced himself through the wall.",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "PKE_12th_Vending_Rollover",
+      "category": "pke_scan",
+      "en": "Snack Remnants",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "PKE_12th_Vending_Scan",
+      "category": "pke_scan",
+      "en": "The carnage of Slimer's vending machine raid lies all over the floor, covered in slime.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "PKE_12th_VendingSlime_Rollover",
+      "category": "pke_scan",
+      "en": "Ectoplasm",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "PKE_12th_traceTrailHead_name",
+      "category": "pke_scan",
+      "en": "Slime Splat",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "PKE_12th_traceTrailHead_scan",
+      "category": "pke_scan",
+      "en": "Slimer must have exited the wall here. There is an invisible trail leading down the hall.",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "PKE_12th_traceTrailSplat_name",
+      "category": "pke_scan",
+      "en": "Trace Ectoplasm Deposit",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "PKE_Lobby_SlimerSplash_Rollover",
+      "category": "pke_scan",
+      "en": "Ectoplasm Impact",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "PKE_Lobby_SlimerSplash_Scan",
+      "category": "pke_scan",
+      "en": "The spot on the wall where Slimer flew through into the ballroom.",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "PKE_kitch_trailHead_name",
+      "category": "pke_scan",
+      "en": "Ectoplasm Smear",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "PKE_kitch_trailHead_scan",
+      "category": "pke_scan",
+      "en": "From this smear of slime, a trail of invisible ectoplasm leads across the floor.",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "pke_kitch_trailEnd_name",
+      "category": "pke_scan",
+      "en": "Condensed Ectoplasm",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "pke_kitch_trailEnd_scan",
+      "category": "pke_scan",
+      "en": "Is something hiding in here?",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "tutorial_PKE1",
+      "category": "tutorial",
+      "en": "The PKE Meter on your belt is flashing! There must be a strong PKE signal in the area that you can track.",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "tutorial_PKE2",
+      "category": "tutorial",
+      "en": "While aiming your PKE Meter at a signal's source, hold @@ItemMode1ButtonName@@ to scan it and get more information.",
+      "id": "",
+      "macros": [
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 98,
+      "key": "tutorial_PKE3",
+      "category": "tutorial",
+      "en": "Trace ectoplasm like this can only be detected with your PKE Meter and goggle view. Some ghosts leave these invisible trails when under stress.",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "tutorial_PKE4",
+      "category": "tutorial",
+      "en": "With your PKE out, you can equip your blast stream by pressing @@EquipMeterButtonName@@ again or pressing @@EquipUpButtonName@@.",
+      "id": "",
+      "macros": [
+        "@@EquipMeterButtonName@@",
+        "@@EquipUpButtonName@@"
+      ]
+    },
+    {
+      "line_no": 101,
+      "key": "tutorial_captureBeam1",
+      "category": "tutorial",
+      "en": "Use your Capture Stream to move this obstacle out of your way. While blasting it with your Blast Stream, press @@DeployCaptBeamButtonName@@ to engage the Capture Stream.",
+      "id": "",
+      "macros": [
+        "@@DeployCaptBeamButtonName@@"
+      ]
+    },
+    {
+      "line_no": 102,
+      "key": "tutorial_captureBeam2",
+      "category": "tutorial",
+      "en": "The Capture Stream engages automatically on wounded ghosts once their health is low enough.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "tutorial_captureBeam3",
+      "category": "tutorial",
+      "en": "Objects held in the Capture Stream can be sent flying by pressing @@DeployCaptBeamButtonName@@ to launch them.",
+      "id": "",
+      "macros": [
+        "@@DeployCaptBeamButtonName@@"
+      ]
+    },
+    {
+      "line_no": 104,
+      "key": "tutorial_captureBeam4",
+      "category": "tutorial",
+      "en": "The Capture Stream engages automatically on wounded ghosts.  Keep firing!",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "tutorial_dodge1",
+      "category": "tutorial",
+      "en": "When enemies charge you, move left or right and press @@JumpButtonName@@ to dodge out of the way.",
+      "id": "",
+      "macros": [
+        "@@JumpButtonName@@"
+      ]
+    },
+    {
+      "line_no": 107,
+      "key": "tutorial_sprint1",
+      "category": "tutorial",
+      "en": "Hold @@JumpButtonName@@ to sprint over short distances.",
+      "id": "",
+      "macros": [
+        "@@JumpButtonName@@"
+      ]
+    },
+    {
+      "line_no": 109,
+      "key": "tutorial_overheat1",
+      "category": "tutorial",
+      "en": "Your proton pack is about to overheat. The pack heats up as you fire the Blast Stream.",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "tutorial_overheat2",
+      "category": "tutorial",
+      "en": "When it overheats, the pack automatically shuts down for a few moments and vents itself, to prevent a core meltdown.",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "tutorial_overheat3",
+      "category": "tutorial",
+      "en": "You can vent the pack yourself at any time with @@ManualVentButtonName@@. Watch the heat meter on the pack carefully to avoid venting in the middle of a fight.",
+      "id": "",
+      "macros": [
+        "@@ManualVentButtonName@@"
+      ]
+    },
+    {
+      "line_no": 113,
+      "key": "tutorial_Wrangle1",
+      "category": "tutorial",
+      "en": "Wrangle ghosts in your Capture Stream by pulling hard in the opposite direction of their movement.",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "tutorial_Wrangle2",
+      "category": "tutorial",
+      "en": "Every time you hurt them with wrangling, you build up slam potential. Use it with @@ItemMode2ButtonName@@ to crash the ghost into things and inflict even more damage.",
+      "id": "",
+      "macros": [
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 115,
+      "key": "tutorial_Trap0",
+      "category": "tutorial",
+      "en": "Peter has deployed a trap. Deploy your own trap by pressing @@DeployTrapButtonName@@.",
+      "id": "",
+      "macros": [
+        "@@DeployTrapButtonName@@"
+      ]
+    },
+    {
+      "line_no": 116,
+      "key": "tutorial_Trap1",
+      "category": "tutorial",
+      "en": "Keep ghosts balanced over the trap, and it will pull them down for you. Don't let the ghost escape out of the cone of light!",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "tutorial_fireBeam",
+      "category": "tutorial",
+      "en": "Press @@ItemMode1ButtonName@@ to fire the Blast Stream",
+      "id": "",
+      "macros": [
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_Reception_GEN_E_001",
+      "category": "subtitle",
+      "en": "Good evening. Checking in?",
+      "id": "Selamat malam. Hendak melapor masuk?"
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Reception_GEN_E_002",
+      "category": "subtitle",
+      "en": "Welcome to the Sedgewick.",
+      "id": "Selamat datang di Sedgewick."
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Reception_GEN_E_003",
+      "category": "subtitle",
+      "en": "Do you have a reservation with us this evening?",
+      "id": "Apakah Anda sudah melakukan reservasi di tempat kami malam ini?"
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Reception_GEN_E_004",
+      "category": "subtitle",
+      "en": "I'm afraid we're fully booked, sir",
+      "id": "Mohon maaf, kamar kami sudah penuh malam ini, Pak."
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Ray_GEN_E_398",
+      "category": "subtitle",
+      "en": "We're close.",
+      "id": "Kita sudah dekat."
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Ray_GEN_E_400",
+      "category": "subtitle",
+      "en": "Getting warm.",
+      "id": "Mulai menghangat."
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Ray_GEN_E_407",
+      "category": "subtitle",
+      "en": "You hear that?",
+      "id": "Kau dengar itu?"
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Ray_GEN_E_414_a",
+      "category": "subtitle",
+      "en": "Where's it hiding?",
+      "id": "Di mana dia bersembunyi?"
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Ray_GEN_E_414_b",
+      "category": "subtitle",
+      "en": "Where's it hiding?",
+      "id": "Di mana dia bersembunyi?"
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Ray_GEN_E_430",
+      "category": "subtitle",
+      "en": "Good tracking.",
+      "id": "Pelacakan yang bagus."
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Ray_GEN_E_433",
+      "category": "subtitle",
+      "en": "Got to get closer.",
+      "id": "Harus lebih mendekat lagi."
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Ray_GEN_E_631",
+      "category": "subtitle",
+      "en": "Careful!",
+      "id": "Hati-hati!"
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Ray_GEN_E_633",
+      "category": "subtitle",
+      "en": "Keep an eye out.",
+      "id": "Tetap waspada."
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Ray_GEN_E_638",
+      "category": "subtitle",
+      "en": "Track it down.",
+      "id": "Lacak keberadaannya."
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Ray_GEN_E_640",
+      "category": "subtitle",
+      "en": "Where is it?",
+      "id": "Di mana dia?"
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_Ray_GEN_E_636",
+      "category": "subtitle",
+      "en": "Come out, come out, wherever you are.",
+      "id": "Keluarlah, keluarlah, di mana pun kau berada."
+    },
+    {
+      "line_no": 136,
+      "key": "Diag_Ray_GEN_E_637",
+      "category": "subtitle",
+      "en": "Flush it out.",
+      "id": "Pancing dia keluar."
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_Ray_GEN_E_711",
+      "category": "subtitle",
+      "en": "Yeah, ok.",
+      "id": "Ya, oke."
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_Ray_GEN_E_712",
+      "category": "subtitle",
+      "en": "Yeah.",
+      "id": "Ya."
+    },
+    {
+      "line_no": 140,
+      "key": "Diag_Ray_GEN_E_713",
+      "category": "subtitle",
+      "en": "Okay.",
+      "id": "Oke."
+    },
+    {
+      "line_no": 141,
+      "key": "Diag_Ray_GEN_E_714",
+      "category": "subtitle",
+      "en": "Let me see.",
+      "id": "Coba kulihat."
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Bellhop_GEN_E_001",
+      "category": "subtitle",
+      "en": "Which room?",
+      "id": "Kamar nomor berapa?"
+    },
+    {
+      "line_no": 144,
+      "key": "Diag_Bellhop_GEN_E_003",
+      "category": "subtitle",
+      "en": "Can I give you a hand?",
+      "id": "Boleh saya bantu?"
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_Bellhop_GEN_E_005",
+      "category": "subtitle",
+      "en": "May I get that for you?",
+      "id": "Boleh saya bawakan itu untuk Anda?"
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_Bellhop_GEN_E_021",
+      "category": "subtitle",
+      "en": "Hey, Ghostbusters!",
+      "id": "Hei, Ghostbusters!"
+    },
+    {
+      "line_no": 147,
+      "key": "Diag_Bellhop_GEN_E_023",
+      "category": "subtitle",
+      "en": "Wow!",
+      "id": "Wah!"
+    },
+    {
+      "line_no": 149,
+      "key": "Diag_Doorman_GEN_E_001",
+      "category": "subtitle",
+      "en": "Can I call you a cab?",
+      "id": "Perlu saya panggilkan taksi?"
+    },
+    {
+      "line_no": 150,
+      "key": "Diag_Doorman_GEN_E_002",
+      "category": "subtitle",
+      "en": "Good evening.",
+      "id": "Selamat malam."
+    },
+    {
+      "line_no": 151,
+      "key": "Diag_Doorman_GEN_E_003",
+      "category": "subtitle",
+      "en": "How are you this evening?",
+      "id": "Bagaimana kabar Anda malam ini?"
+    },
+    {
+      "line_no": 152,
+      "key": "Diag_Doorman_GEN_E_004",
+      "category": "subtitle",
+      "en": "Welcome to the Hotel Sedgewick.",
+      "id": "Selamat datang di Sedgewick Hotel."
+    },
+    {
+      "line_no": 153,
+      "key": "Diag_Doorman_GEN_E_005",
+      "category": "subtitle",
+      "en": "Where are you heading?",
+      "id": "Anda hendak menuju ke mana?"
+    },
+    {
+      "line_no": 154,
+      "key": "Diag_Doorman_GEN_E_020",
+      "category": "subtitle",
+      "en": "Cool, Ghostbusters.",
+      "id": "Keren, Ghostbusters."
+    },
+    {
+      "line_no": 155,
+      "key": "Diag_Doorman_GEN_E_022",
+      "category": "subtitle",
+      "en": "Those guys rock!",
+      "id": "Mereka hebat sekali!"
+    },
+    {
+      "line_no": 157,
+      "key": "Diag_GuestF_GEN_E_001",
+      "category": "subtitle",
+      "en": "I love these old hotels.",
+      "id": "Aku suka sekali hotel-hotel tua seperti ini."
+    },
+    {
+      "line_no": 158,
+      "key": "Diag_GuestF_GEN_E_004",
+      "category": "subtitle",
+      "en": "We're early for the Bar Mitzvah.",
+      "id": "Kita datang lebih awal untuk acara Bar Mitzvah-nya."
+    },
+    {
+      "line_no": 159,
+      "key": "Diag_GuestF_GEN_E_007",
+      "category": "subtitle",
+      "en": "The reception begins soon.",
+      "id": "Resepsinya akan segera dimulai."
+    },
+    {
+      "line_no": 160,
+      "key": "Diag_GuestF_GEN_E_018",
+      "category": "subtitle",
+      "en": "Oh my kids love the Stay Puft cartoon!",
+      "id": "Oh, anak-anakku suka sekali kartun Stay Puft!"
+    },
+    {
+      "line_no": 161,
+      "key": "Diag_GuestF_GEN_E_020",
+      "category": "subtitle",
+      "en": "(gasp) Look, it's them!",
+      "id": "(terkesiap) Lihat, itu mereka!"
+    },
+    {
+      "line_no": 163,
+      "key": "Diag_GuestF2_GEN_E_002",
+      "category": "subtitle",
+      "en": "Just a few cocktails, I have an early meeting.",
+      "id": "Beberapa gelas koktail saja, aku ada rapat pagi-pagi."
+    },
+    {
+      "line_no": 164,
+      "key": "Diag_GuestF2_GEN_E_003",
+      "category": "subtitle",
+      "en": "We've got tickets to \"Hindenburg\".",
+      "id": "Kami dapat tiket pertunjukan \"Hindenburg\"."
+    },
+    {
+      "line_no": 165,
+      "key": "Diag_GuestF2_GEN_E_005",
+      "category": "subtitle",
+      "en": "They upgraded us to a corner suite.",
+      "id": "Mereka memindahkan kami ke kamar utama di sudut."
+    },
+    {
+      "line_no": 166,
+      "key": "Diag_GuestF2_GEN_E_006",
+      "category": "subtitle",
+      "en": "Something about that floor just gives me the creeps.",
+      "id": "Ada sesuatu di lantai itu yang membuatku merinding."
+    },
+    {
+      "line_no": 167,
+      "key": "Diag_GuestF2_GEN_E_008",
+      "category": "subtitle",
+      "en": "It was the strangest smell, though.",
+      "id": "Tapi baunya benar-benar aneh sekali."
+    },
+    {
+      "line_no": 168,
+      "key": "Diag_GuestF2_GEN_E_019",
+      "category": "subtitle",
+      "en": "Where's Winston? Oh, he's my favorite!",
+      "id": "Di mana Winston? Oh, dia favoritku!"
+    },
+    {
+      "line_no": 170,
+      "key": "Diag_HotelGuestM_GEN_E_001",
+      "category": "subtitle",
+      "en": "Just in town for a little business.",
+      "id": "Hanya sedang di kota ini untuk sedikit urusan bisnis."
+    },
+    {
+      "line_no": 171,
+      "key": "Diag_HotelGuestM_GEN_E_002",
+      "category": "subtitle",
+      "en": "We stay here whenever we're in the city.",
+      "id": "Kami selalu menginap di sini setiap kali berkunjung ke kota ini."
+    },
+    {
+      "line_no": 172,
+      "key": "Diag_HotelGuestM_GEN_E_003",
+      "category": "subtitle",
+      "en": "We have reservations for 8:30.",
+      "id": "Kami punya reservasi untuk pukul 8.30."
+    },
+    {
+      "line_no": 173,
+      "key": "Diag_HotelGuestM_GEN_E_004",
+      "category": "subtitle",
+      "en": "Ah, have you been? It's hard to get in.",
+      "id": "Ah, kau sudah pernah ke sana? Susah sekali mendapat tempatnya."
+    },
+    {
+      "line_no": 174,
+      "key": "Diag_HotelGuestM_GEN_E_005",
+      "category": "subtitle",
+      "en": "Couldn't sleep a wink. Weird noises.",
+      "id": "Tidak bisa tidur sekejap pun. Banyak suara aneh."
+    },
+    {
+      "line_no": 175,
+      "key": "Diag_HotelGuestM_GEN_E_006",
+      "category": "subtitle",
+      "en": "I have a car coming in a half hour.",
+      "id": "Mobil jemputanku datang setengah jam lagi."
+    },
+    {
+      "line_no": 176,
+      "key": "Diag_HotelGuestM_GEN_E_007",
+      "category": "subtitle",
+      "en": "I must be jet-lagged. I thought I saw something.",
+      "id": "Aku pasti masih kelelahan sehabis terbang. Kukira tadi aku melihat sesuatu."
+    },
+    {
+      "line_no": 177,
+      "key": "Diag_HotelGuestM_GEN_E_021",
+      "category": "subtitle",
+      "en": "Are those the Ghostbusters?",
+      "id": "Apakah mereka itu Ghostbusters?"
+    },
+    {
+      "line_no": 178,
+      "key": "Diag_HotelGuestM_GEN_E_008_a",
+      "category": "subtitle",
+      "en": "What are you? Some kind of exterminator?",
+      "id": "Kau ini apa? Semacam pembasmi hama?"
+    },
+    {
+      "line_no": 179,
+      "key": "Diag_HotelGuestM_GEN_E_008_b",
+      "category": "subtitle",
+      "en": "What are you supposed to be? Some kind of cosmonaut?",
+      "id": "Kau ini sebenarnya apa? Semacam kosmonaut?"
+    },
+    {
+      "line_no": 181,
+      "key": "Diag_Egon_HT1_PU_004",
+      "category": "subtitle",
+      "en": "Hmm. Likely a direct result of the necromantic shockwave.",
+      "id": "Hmm. Kemungkinan besar akibat langsung dari gelombang kejut nekromantik tadi."
+    },
+    {
+      "line_no": 182,
+      "key": "Diag_Egon_HT1_PU_005",
+      "category": "subtitle",
+      "en": "Ray! Watch out! I think there's something coming your way!",
+      "id": "Ray! Awas! Kurasa ada sesuatu yang mengarah padamu!"
+    },
+    {
+      "line_no": 183,
+      "key": "Diag_Egon_HT1_PU_006",
+      "category": "subtitle",
+      "en": "Yes! Maybe? No! Peter, it looks like it's heading your way. Careful. It's slippery!",
+      "id": "Ya! Mungkin? Tidak! Peter, sepertinya dia mengarah padamu. Hati-hati. Dia licin!"
+    },
+    {
+      "line_no": 184,
+      "key": "Diag_Egon_HT1_PU_007",
+      "category": "subtitle",
+      "en": "I got one, but the rest slipped past me down the stairwell!",
+      "id": "Aku berhasil menangkap satu, tapi sisanya lolos dariku turun lewat tangga!"
+    },
+    {
+      "line_no": 185,
+      "key": "Diag_Egon_HT1_PU_008",
+      "category": "subtitle",
+      "en": "You didn't smell that coming?",
+      "id": "Kau tidak mencium bau kedatangannya?"
+    },
+    {
+      "line_no": 186,
+      "key": "Diag_Egon_HT1_PU_009",
+      "category": "subtitle",
+      "en": "I suppose we should go after him. Unless you want to discuss it first?",
+      "id": "Kurasa kita harus mengejarnya. Kecuali kalian ingin mendiskusikannya lebih dulu?"
+    },
+    {
+      "line_no": 188,
+      "key": "Diag_Peter_HT1_F_020_a",
+      "category": "subtitle",
+      "en": "World we live in today. You shoot a proton stream of highly charged particles at someone...they get all sue-happy.",
+      "id": "Dunia tempat kita hidup zaman sekarang. Kau menembakkan Proton Stream berisi partikel bermuatan tinggi ke arah seseorang... mereka langsung gemar menuntut."
+    },
+    {
+      "line_no": 189,
+      "key": "Diag_Peter_HT1_S_053",
+      "category": "subtitle",
+      "en": "Ray, you guys uh...good with officially stuck in the elevators? Show of hands...",
+      "id": "Ray, kalian... setuju kalau kita resmi terjebak di dalam lift? Angkat tangan..."
+    },
+    {
+      "line_no": 190,
+      "key": "Diag_Peter_HT1_S_057",
+      "category": "subtitle",
+      "en": "You always fail me, Ray. Don't you?",
+      "id": "Kau selalu mengecewakanku, Ray. Bukan begitu?"
+    },
+    {
+      "line_no": 191,
+      "key": "Diag_Peter_HT1_S_106",
+      "category": "subtitle",
+      "en": "Hello? Chef?",
+      "id": "Halo? Koki?"
+    },
+    {
+      "line_no": 193,
+      "key": "Diag_Ray_HT1_PU_005",
+      "category": "subtitle",
+      "en": "We'll take the kid with us.",
+      "id": "Kami akan mengajak anak baru ini bersama kami."
+    },
+    {
+      "line_no": 194,
+      "key": "Diag_Ray_HT1_PU_006",
+      "category": "subtitle",
+      "en": "C'mon, hotshot. Dr. Spengler's gonna check things out down here. You're coming with us to find Slimer.",
+      "id": "Ayo, jagoan. Dr. Spengler akan memeriksa keadaan di bawah sini. Kau ikut bersama kami mencari Slimer."
+    },
+    {
+      "line_no": 195,
+      "key": "Diag_Ray_HT1_PU_007",
+      "category": "subtitle",
+      "en": "Let's go, Peter.",
+      "id": "Ayo jalan, Peter."
+    },
+    {
+      "line_no": 196,
+      "key": "Diag_Ray_HT1_PU_008_a",
+      "category": "subtitle",
+      "en": "Yah-ah!",
+      "id": "Yah-ah!"
+    },
+    {
+      "line_no": 197,
+      "key": "Diag_Ray_HT1_PU_008_b",
+      "category": "subtitle",
+      "en": "Yah-ah!",
+      "id": "Yah-ah!"
+    },
+    {
+      "line_no": 198,
+      "key": "Diag_Ray_HT1_PU_009",
+      "category": "subtitle",
+      "en": "Somebody doesn't want us going that way. Guess we'll try this direction.",
+      "id": "Ada yang tidak ingin kita lewat sana. Sepertinya kita coba arah ini saja."
+    },
+    {
+      "line_no": 199,
+      "key": "Diag_Ray_HT1_PU_010",
+      "category": "subtitle",
+      "en": "What's the holdup, Peter?",
+      "id": "Apa yang menghambatmu, Peter?"
+    },
+    {
+      "line_no": 200,
+      "key": "Diag_Ray_HT1_PU_011",
+      "category": "subtitle",
+      "en": "Wow. There's a lot of PKE activity up here! Something has cranked the paranormal volume way up.",
+      "id": "Wah. Aktivitas PKE di atas sini tinggi sekali! Sesuatu telah memacu tingkat paranormalnya habis-habisan."
+    },
+    {
+      "line_no": 201,
+      "key": "Diag_Ray_HT1_PU_012",
+      "category": "subtitle",
+      "en": "Good grief! It's even more active than I thought!",
+      "id": "Ya ampun! Ternyata jauh lebih aktif dari dugaanku!"
+    },
+    {
+      "line_no": 202,
+      "key": "Diag_Ray_HT1_PU_013",
+      "category": "subtitle",
+      "en": "Would ya look at that...",
+      "id": "Coba lihat itu..."
+    },
+    {
+      "line_no": 203,
+      "key": "Diag_Ray_HT1_PU_014_a",
+      "category": "subtitle",
+      "en": "Duck!",
+      "id": "Merunduk!"
+    },
+    {
+      "line_no": 204,
+      "key": "Diag_Ray_HT1_PU_014_b",
+      "category": "subtitle",
+      "en": "Duck!",
+      "id": "Merunduk!"
+    },
+    {
+      "line_no": 205,
+      "key": "Diag_Ray_HT1_PU_042",
+      "category": "subtitle",
+      "en": "Egon! The Fisherman got by me! You got him?",
+      "id": "Egon! Si Nelayan lolos dariku! Kau menangkapnya?"
+    },
+    {
+      "line_no": 206,
+      "key": "Diag_Ray_HT1_PU_043",
+      "category": "subtitle",
+      "en": "Smells like it's low tide, too. Woof. Let's reconvene in the Lobby.",
+      "id": "Baunya juga seperti air laut surut. Huek. Ayo kita berkumpul kembali di lobi."
+    },
+    {
+      "line_no": 207,
+      "key": "Diag_Ray_HT1_PU_044",
+      "category": "subtitle",
+      "en": "Egon! Did you see them?",
+      "id": "Egon! Kau melihat mereka?"
+    },
+    {
+      "line_no": 208,
+      "key": "Diag_Ray_HT1_PU_045",
+      "category": "subtitle",
+      "en": "Egon! Did you get 'em?",
+      "id": "Egon! Kau berhasil menangkap mereka?"
+    },
+    {
+      "line_no": 209,
+      "key": "Diag_Ray_HT1_PU_046",
+      "category": "subtitle",
+      "en": "Let's get down to the Lobby!",
+      "id": "Ayo kita turun ke lobi!"
+    },
+    {
+      "line_no": 210,
+      "key": "Diag_Ray_HT1_PU_047",
+      "category": "subtitle",
+      "en": "Whoa! Where did HE come from?!",
+      "id": "Whoa! Dari mana DIA muncul?!"
+    },
+    {
+      "line_no": 211,
+      "key": "Diag_Ray_HT1_PU_048",
+      "category": "subtitle",
+      "en": "The Manager didn't either!",
+      "id": "Manajernya juga tidak!"
+    },
+    {
+      "line_no": 212,
+      "key": "Diag_Ray_HT1_PU_049",
+      "category": "subtitle",
+      "en": "It didn't look like the Fisherman was taking him to lunch. That move had 'grudge' written all over it.",
+      "id": "Sepertinya si Nelayan itu tidak sedang mengajaknya makan siang. Gerakannya tadi jelas-jelas penuh dendam."
+    },
+    {
+      "line_no": 213,
+      "key": "Diag_Ray_HT1_PU_050",
+      "category": "subtitle",
+      "en": "No. We're pledged to protect all the citizens of New York. Not just the ones we like.",
+      "id": "Tidak bisa. Kita sudah bersumpah untuk melindungi seluruh warga New York. Bukan hanya yang kita sukai."
+    },
+    {
+      "line_no": 214,
+      "key": "Diag_Ray_HT1_PU_051",
+      "category": "subtitle",
+      "en": "Let's split up and move out! We've got to rescue a hotel manager that no one seems to care very much for!",
+      "id": "Ayo berpencar dan bergerak! Kita harus menyelamatkan manajer hotel yang tampaknya tidak terlalu disukai siapa pun!"
+    },
+    {
+      "line_no": 216,
+      "key": "Diag_Lobby_PU_001",
+      "category": "subtitle",
+      "en": "We're really looking forward to this trip!",
+      "id": "Kami benar-benar menantikan liburan ini!"
+    },
+    {
+      "line_no": 217,
+      "key": "Diag_Lobby_PU_002",
+      "category": "subtitle",
+      "en": "It's really a great time of year to visit the city.",
+      "id": "Musim ini memang waktu yang sangat tepat untuk mengunjungi kota ini."
+    },
+    {
+      "line_no": 218,
+      "key": "Diag_Lobby_PU_003",
+      "category": "subtitle",
+      "en": "Yeah... we're going to try to get into the World of Gozer exhibit at the Museum...",
+      "id": "Ya... kami akan mencoba masuk ke pameran World of Gozer di Museum..."
+    },
+    {
+      "line_no": 219,
+      "key": "Diag_Lobby_PU_004",
+      "category": "subtitle",
+      "en": "It's supposed to be incredible.",
+      "id": "Katanya pameran itu luar biasa."
+    },
+    {
+      "line_no": 220,
+      "key": "Diag_Lobby_PU_005",
+      "category": "subtitle",
+      "en": "It's been sold out for months, but Harve got tickets through his office.",
+      "id": "Tiketnya sudah habis terjual berbulan-bulan, tapi Harve berhasil mendapatkannya lewat kantornya."
+    },
+    {
+      "line_no": 221,
+      "key": "Diag_Lobby_PU_006",
+      "category": "subtitle",
+      "en": "That's lucky.",
+      "id": "Beruntung sekali."
+    },
+    {
+      "line_no": 222,
+      "key": "Diag_Lobby_PU_007",
+      "category": "subtitle",
+      "en": "Right? Then we're going to see the Stay Puft on Ice show.",
+      "id": "Benar, bukan? Lalu kami akan menonton pertunjukan Stay Puft di Atas Es."
+    },
+    {
+      "line_no": 223,
+      "key": "Diag_Lobby_PU_008",
+      "category": "subtitle",
+      "en": "Really?",
+      "id": "Benarkah?"
+    },
+    {
+      "line_no": 224,
+      "key": "Diag_Lobby_PU_009",
+      "category": "subtitle",
+      "en": "Yeah, the kids have been all over us to see it.",
+      "id": "Ya, anak-anak terus merengek minta diajak menontonnya."
+    },
+    {
+      "line_no": 225,
+      "key": "Diag_Lobby_PU_010",
+      "category": "subtitle",
+      "en": "We're going to Hindenburg.",
+      "id": "Kami mau menonton Hindenburg."
+    },
+    {
+      "line_no": 226,
+      "key": "Diag_Lobby_PU_011",
+      "category": "subtitle",
+      "en": "Oh. Yeah? Isn't that the one that...",
+      "id": "Oh, ya? Bukankah itu pertunjukan yang..."
+    },
+    {
+      "line_no": 227,
+      "key": "Diag_Lobby_PU_012",
+      "category": "subtitle",
+      "en": "Yep. They just reopened it after the accident.",
+      "id": "Yap. Mereka baru saja membukanya kembali setelah kecelakaan itu."
+    },
+    {
+      "line_no": 228,
+      "key": "Diag_Lobby_PU_013",
+      "category": "subtitle",
+      "en": "Oh, hello.",
+      "id": "Oh, halo."
+    },
+    {
+      "line_no": 229,
+      "key": "Diag_Lobby_PU_014",
+      "category": "subtitle",
+      "en": "You're a Ghostbuster, right?",
+      "id": "Kau anggota Ghostbusters, bukan?"
+    },
+    {
+      "line_no": 230,
+      "key": "Diag_Lobby_PU_015",
+      "category": "subtitle",
+      "en": "I don't recognize you.",
+      "id": "Aku tidak mengenalimu."
+    },
+    {
+      "line_no": 231,
+      "key": "Diag_Lobby_PU_016",
+      "category": "subtitle",
+      "en": "Which one are you, again?",
+      "id": "Maaf, kau ini anggota yang mana, ya?"
+    },
+    {
+      "line_no": 232,
+      "key": "Diag_Lobby_PU_017",
+      "category": "subtitle",
+      "en": "Anyway, like I was saying.",
+      "id": "Omong-omong, seperti yang kukatakan tadi."
+    }
+  ]
+}

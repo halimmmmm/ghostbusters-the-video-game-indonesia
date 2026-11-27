@@ -1,0 +1,82 @@
+{
+  "version": 3,
+  "guid_hex": "0ff4e6f5f257b8f7a2bd64f380280aa1",
+  "flags": 0,
+  "count": 3,
+  "entries": [
+    {
+      "index": 0,
+      "start_sec": 1.103,
+      "end_sec": 4.473,
+      "start_hex": "1b2f8d3f",
+      "end_hex": "d1228f40",
+      "en": "Just once, I wouldn't mind running with these other fools away from the trouble.",
+      "id": "Sekali saja, aku tidak keberatan ikut berlari menjauhi bahaya bersama orang-orang konyol ini.",
+      "_orig_langs": [
+        "Just once, I wouldn't mind running with these other fools away from the trouble.",
+        "Pour une fois, j'aimerais m'éloigner du danger avec ces idiots.",
+        "Per una volta, mi piacerebbe fare come gli altri ed evitarli, i guai.",
+        "Aunque fuera por una vez, no me importaría huir con toda esta gente.",
+        "Nur ein Mal hätte ich nichts dagegen, mit diesen Idioten einfach wegzurennen.",
+        "Just once, I wouldn't mind running with these other fools away from the trouble.",
+        "Just once, I wouldn't mind running with these other fools away from the trouble.",
+        "Dit keer zou ik best eens samen met die idioten op de vlucht willen slaan.",
+        "Just once, I wouldn't mind running with these other fools away from the trouble.",
+        "Just once, I wouldn't mind running with these other fools away from the trouble.",
+        "[Undefined text tag 'Diag_Winston_CEM_F_001_b']",
+        "[Undefined text tag 'Diag_Winston_CEM_F_001_b']",
+        "[Undefined text tag 'Diag_Winston_CEM_F_001_b']"
+      ]
+    },
+    {
+      "index": 1,
+      "start_sec": 5.641,
+      "end_sec": 6.609,
+      "start_hex": "1283b440",
+      "end_hex": "ee7cd340",
+      "en": "Where's the fun in that?",
+      "id": "Lalu di mana serunya?",
+      "_orig_langs": [
+        "Where's the fun in that?",
+        "Ca ne serait pas drôle !",
+        "E il divertimento?",
+        "¿Y qué tiene de divertido?",
+        "Wo bleibt da der Spaß?",
+        "Where's the fun in that?",
+        "Where's the fun in that?",
+        "Wat is daar de lol van?",
+        "Where's the fun in that?",
+        "Where's the fun in that?",
+        "Where's the fun in that?",
+        "Where's the fun in that?",
+        "Where's the fun in that?"
+      ]
+    },
+    {
+      "index": 2,
+      "start_sec": 26.428,
+      "end_sec": 28.564,
+      "start_hex": "8b6cd341",
+      "end_hex": "1283e441",
+      "en": "Any guesses on where we'll find Peck and Ilyssa?",
+      "id": "Ada tebakan di mana kita akan menemukan Peck dan Ilyssa?",
+      "_orig_langs": [
+        "Any guesses on where we'll find Peck and Ilyssa?",
+        "Quelqu'un sait où on pourrait trouver Peck et Ilyssa ?",
+        "Idee su dove trovare Peck e Ilyssa?",
+        "¿Alguna idea de dónde encontraremos a Penn e Ilyssa?",
+        "Irgendeine Idee, wo wir Peck und Ilyssa finden?",
+        "Any guesses on where we'll find Peck and Ilyssa?",
+        "Any guesses on where we'll find Peck and Ilyssa?",
+        "Enig idee waar we Peck en Illysa kunnen vinden?",
+        "Any guesses on where we'll find Peck and Ilyssa?",
+        "Any guesses on where we'll find Peck and Ilyssa?",
+        "[Undefined text tag 'Diag_Egon_CEM_F_004_a']",
+        "[Undefined text tag 'Diag_Egon_CEM_F_004_a']",
+        "[Undefined text tag 'Diag_Egon_CEM_F_004_a']"
+      ]
+    }
+  ],
+  "source_pod": "COMMON.POD",
+  "internal_path": "data\\subtitle\\gb10.subb"
+}

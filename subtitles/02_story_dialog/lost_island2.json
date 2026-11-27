@@ -1,0 +1,1039 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\lost_island2.txt",
+  "includes": [
+    "#include \"lost_island2_diag.txt\""
+  ],
+  "count": 147,
+  "entries": [
+    {
+      "line_no": 17,
+      "key": "PKE_li2_machine1_name",
+      "category": "pke_scan",
+      "en": "Slime Machine 1",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "PKE_li2_machine2_name",
+      "category": "pke_scan",
+      "en": "Slime Machine 2",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "PKE_li2_machine3_name",
+      "category": "pke_scan",
+      "en": "Slime Machine 3",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "PKE_li2_machine4_name",
+      "category": "pke_scan",
+      "en": "Slime Machine 4",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "PKE_li2_machine5_name",
+      "category": "pke_scan",
+      "en": "Slime Machine 5",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "PKE_li2_Sarc1_name",
+      "category": "pke_scan",
+      "en": "Iron Maiden",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "PKE_li2_Egon_name",
+      "category": "pke_scan",
+      "en": "Iron Maiden",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "PKE_li2_Egon_preName",
+      "category": "pke_scan",
+      "en": "Iron Maiden holding a victim.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "PKE_li2_Egon_scan",
+      "category": "pke_scan",
+      "en": "Egon is inside this infernal contraption!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "PKE_li2_Winston_name",
+      "category": "pke_scan",
+      "en": "Iron Maiden",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "PKE_li2_Winston_preName",
+      "category": "pke_scan",
+      "en": "Iron Maiden holding a victim.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "PKE_li2_Winston_scan",
+      "category": "pke_scan",
+      "en": "Winston is inside this foul device!",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "PKE_li2_Orrery_name",
+      "category": "pke_scan",
+      "en": "Orrery",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "PKE_li2_Orrery_preName",
+      "category": "pke_scan",
+      "en": "Orrery machine",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "PKE_li2_Orrery_scan",
+      "category": "pke_scan",
+      "en": "A large, mechanical model of a solar system.",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "PKE_li2_sewerGate_name",
+      "category": "pke_scan",
+      "en": "Sewer Gate",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "PKE_li2_sewerGate_preName",
+      "category": "pke_scan",
+      "en": "Sewer Gate",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "PKE_li2_sewerGate_scan",
+      "category": "pke_scan",
+      "en": "This gate is used to control the flow of the black slime into the sewers.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "PKE_li2_slimeRiver_name",
+      "category": "pke_scan",
+      "en": "Black Slime River",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "PKE_li2_slimeRiver_preName",
+      "category": "pke_scan",
+      "en": "This is a viscous, slow-moving river of Black Slime.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "PKE_li2_slimeVat_name",
+      "category": "pke_scan",
+      "en": "Vat of Black slime",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "PKE_li2_slimeVat_preName",
+      "category": "pke_scan",
+      "en": "Black Slime Vat",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "PKE_li2_slimeVat_scan",
+      "category": "pke_scan",
+      "en": "This vat is filled with black slime.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Obj_Catacombs_Short",
+      "category": "objective",
+      "en": "Investigate the Catacombs.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Obj_Catacombs_Long",
+      "category": "objective",
+      "en": "Search the catacombs for some sign of the Lost Island's mandala node.  Eliminate all paranormal entities.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Obj_DrainCatacombs_Short",
+      "category": "objective",
+      "en": "Drain Black Slime from the Catacomb Tunnels.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Obj_DrainCatacombs_Long",
+      "category": "objective",
+      "en": "You've reached a dead end.  In order to continue you need to drain the black slime from the catacomb's tunnels. More creative gadget use may be required.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Obj_DeadEnd_short",
+      "category": "objective",
+      "en": "Investigate the sewers.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Obj_DeadEnd_Long",
+      "category": "objective",
+      "en": "Now that the black slime is out of the way, search the sewers for some way out of this maze.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Obj_Rescue_Short",
+      "category": "objective",
+      "en": "Rescue the Ghostbusters",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Obj_Rescue_Long",
+      "category": "objective",
+      "en": "The Ghostbusters have been captured.  Track down and rescue each of your teammates.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Obj_Orrery_Short",
+      "category": "objective",
+      "en": "Explore the Orrery Chamber.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Obj_Orrery_Long",
+      "category": "objective",
+      "en": "Investigate the chamber and figure out how to shut down the Orrery machine.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Obj_Boss_Short",
+      "category": "objective",
+      "en": "Defeat the Juvenile Slor",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Obj_Boss_Long",
+      "category": "objective",
+      "en": "This mandala node is protected by an enslaved juvenile slor.  He looks tough but he must have a weak point somewhere.",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Obj_RunAround_Short",
+      "category": "objective",
+      "en": "Lure the Juvenile Slor",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Obj_RunAround_Long",
+      "category": "objective",
+      "en": "The Juvenile Slor looks like it might have a weak point on top of its head, but it can't be reached from here!  Lure the Juvenile Slor into attacking you so that it exposes its weak point!",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Obj_Escape_Short",
+      "category": "objective",
+      "en": "Keep up with the Ghostbusters!",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Obj_Escape_Long",
+      "category": "objective",
+      "en": "Shandor's island is coming apart and sinking back into the harbor!  Escape with your fellow Ghostbusters and don't get left behind!",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Winston_LOS_S_060_a",
+      "category": "subtitle",
+      "en": "Stop goofing around and spring me outta here!",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Peter_GEN_C_178_c",
+      "category": "subtitle",
+      "en": "Hey. I got places to go, people to meet. Can we move outta here?",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Egon_GEN_C_405",
+      "category": "subtitle",
+      "en": "Looks like a good place for slime tethering!",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Winston_GEN_C_573",
+      "category": "subtitle",
+      "en": "How about some slime tethering?!",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Ray_GEN_E_592",
+      "category": "subtitle",
+      "en": "Looks like a good place for Slime Tether.",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Ray_GEN_E_593",
+      "category": "subtitle",
+      "en": "Howabout some Slime Tethering?",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Egon_Gen_C_465",
+      "category": "subtitle",
+      "en": "Phew!",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Egon_SPLIT_006",
+      "category": "subtitle",
+      "en": "Let's keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Peter_SPLIT_063",
+      "category": "subtitle",
+      "en": "Help!",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Peter_SPLIT_065",
+      "category": "subtitle",
+      "en": "Yo, a little help!",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Peter_SPLIT_161",
+      "category": "subtitle",
+      "en": "Did somebody call a break?",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Winston_LOS_PU_034",
+      "category": "subtitle",
+      "en": "Hey, Rook! I'm trapped in a dark place. Can barely move my arms. Can you find me?",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Winston_LOS_PU_035",
+      "category": "subtitle",
+      "en": "Keep looking, man. I've got to be around somewhere in here!",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Winston_LOS_PU_036",
+      "category": "subtitle",
+      "en": "Hey! In here! Give me a hand!",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Winston_LOS_PU_037",
+      "category": "subtitle",
+      "en": "Hey, thanks, man! I was seriously cramping up in there.",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Winston_LOS_PU_038",
+      "category": "subtitle",
+      "en": "Let's go find Egon...then we'll think about finding Peter.",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Winston_LOS_PU_039",
+      "category": "subtitle",
+      "en": "What IS this place?",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Winston_LOS_PU_040",
+      "category": "subtitle",
+      "en": "Shandor's cult was working some crazy experiments in here.",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Winston_LOS_PU_041",
+      "category": "subtitle",
+      "en": "Being dead for 80 years sure hasn't improved these guys' disposition any.",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Winston_LOS_PU_042",
+      "category": "subtitle",
+      "en": "I'm not sure which one of you shoved me in that crate, but you all owe me a big apology!",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Winston_LOS_PU_043",
+      "category": "subtitle",
+      "en": "You picked the wrong side, ghost. Shandor isn't here to help you now, is he?!",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Winston_LOS_PU_044",
+      "category": "subtitle",
+      "en": "Let's see how you like living in a tiny little box, amigo!",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Winston_LOS_PU_045",
+      "category": "subtitle",
+      "en": "It's gotta work somehow. How'd you get that crane to move?",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Winston_LOS_PU_046",
+      "category": "subtitle",
+      "en": "This is the only way through. Can you do anything to move it around?",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Winston_LOS_PU_047",
+      "category": "subtitle",
+      "en": "Maybe it folds up, like some kind of metal origami.",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Winston_LOS_PU_048",
+      "category": "subtitle",
+      "en": "What about the slime tether?",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Winston_LOS_PU_049",
+      "category": "subtitle",
+      "en": "That looks like the right idea, but not quite the right execution. You know?",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Winston_LOS_PU_050",
+      "category": "subtitle",
+      "en": "Maybe try it again. Different direction.",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Winston_LOS_PU_051",
+      "category": "subtitle",
+      "en": "There's blue slime, pink slime, yellow slime. But every ghost in here is coated with black slime.",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Winston_LOS_PU_052",
+      "category": "subtitle",
+      "en": "What's generating it all? Where's it all coming from?",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Winston_LOS_PU_053",
+      "category": "subtitle",
+      "en": "Ah. This island has got to be sitting directly on a cross-dimensional portal.",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Winston_LOS_PU_054",
+      "category": "subtitle",
+      "en": "Hey, kid. You're blocking my forward progress.",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Winston_LOS_PU_055",
+      "category": "subtitle",
+      "en": "You make a better wall than a door, rook.",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Winston_LOS_PU_056",
+      "category": "subtitle",
+      "en": "Say, suppose you were to take three steps in any direction?",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Winston_LOS_PU_057",
+      "category": "subtitle",
+      "en": "Shove over, there, man.",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Egon_LOS_PU_012",
+      "category": "subtitle",
+      "en": "Winston! Recruit! I'm in here!",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Egon_LOS_PU_013",
+      "category": "subtitle",
+      "en": "Look, I'm not a ventriloquist. Just follow the sound of my voice?",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Egon_LOS_PU_014",
+      "category": "subtitle",
+      "en": "In most cases I find close proximity to mildew stimulating. That was a little much, though.",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Egon_LOS_PU_015",
+      "category": "subtitle",
+      "en": "Thank you. This is going to reflect well on your performance review.",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Egon_LOS_PU_016",
+      "category": "subtitle",
+      "en": "Have you seen Venkman?",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Egon_LOS_PU_017",
+      "category": "subtitle",
+      "en": "Have you looked for him?",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_Winston_LOS_PU_059_a",
+      "category": "subtitle",
+      "en": "Well..you know...",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "Diag_Winston_LOS_PU_059_c",
+      "category": "subtitle",
+      "en": "Well..you know...",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "Diag_Egon_LOS_PU_018",
+      "category": "subtitle",
+      "en": "The meter seems to indicate that he's somewhere in this direction.",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_Egon_LOS_PU_019",
+      "category": "subtitle",
+      "en": "This machinery indicates an astounding level of sophistication.",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_Egon_LOS_PU_020",
+      "category": "subtitle",
+      "en": "Pure evil notwithstanding, Ivo Shandor was far ahead of his time.",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "Diag_Winston_LOS_PU_060",
+      "category": "subtitle",
+      "en": "Stay in the light, Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "Diag_Egon_LOS_PU_021",
+      "category": "subtitle",
+      "en": "I'm trying, Winston.",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Winston_LOS_PU_061",
+      "category": "subtitle",
+      "en": "Should we try to find Peter, or...?",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "Diag_Egon_LOS_PU_023",
+      "category": "subtitle",
+      "en": "They probably stashed him around here somewhere.",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_Winston_LOS_PU_062",
+      "category": "subtitle",
+      "en": "Shh! I think I hear him!",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_Winston_LOS_PU_063",
+      "category": "subtitle",
+      "en": "Yeah, that's Venkman, all right.",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "Diag_Winston_LOS_PU_064",
+      "category": "subtitle",
+      "en": "Now. We're sure about this, right?",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "Diag_Egon_LOS_PU_024",
+      "category": "subtitle",
+      "en": "We need to be at full strength to shut down this Node.",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "Diag_Egon_LOS_PU_022",
+      "category": "subtitle",
+      "en": "Makes you wonder what you could really accomplish with limitless funds, hordes of zealous followers, and a manic disregard for human wellbeing.",
+      "id": ""
+    },
+    {
+      "line_no": 151,
+      "key": "Diag_Egon_LOS_PU_025",
+      "category": "subtitle",
+      "en": "It's an orrery; a device typically used for predicting planetary alignment. In this case it appears to actually be aligning dimensions.",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "Diag_Winston_LOS_PU_065",
+      "category": "subtitle",
+      "en": "I for one do not want the dimensions to align. Not this close to Christmas.",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "Diag_Egon_LOS_PU_026",
+      "category": "subtitle",
+      "en": "That would put a damper on the holidays.",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "Diag_Egon_LOS_PU_027",
+      "category": "subtitle",
+      "en": "The motion of those devices seems to be generating some sort of energy. Hard to tell, though.",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "Diag_Winston_LOS_PU_066",
+      "category": "subtitle",
+      "en": "What if we tried locking those things down?",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "Diag_Egon_LOS_PU_028",
+      "category": "subtitle",
+      "en": "I can calculate 54 likely outcomes. We'd survive 3 of them.",
+      "id": ""
+    },
+    {
+      "line_no": 158,
+      "key": "Diag_Winston_LOS_PU_067",
+      "category": "subtitle",
+      "en": "That beats our usual odds.",
+      "id": ""
+    },
+    {
+      "line_no": 159,
+      "key": "Diag_Egon_LOS_PU_029",
+      "category": "subtitle",
+      "en": "Unfortunately, you're correct. Let's do it.",
+      "id": ""
+    },
+    {
+      "line_no": 160,
+      "key": "Diag_Winston_LOS_PU_068",
+      "category": "subtitle",
+      "en": "It looks like the movement of those spheres is stabilizing the interior structure. What if they stopped moving?",
+      "id": ""
+    },
+    {
+      "line_no": 161,
+      "key": "Diag_Winston_LOS_PU_069",
+      "category": "subtitle",
+      "en": "So far this goofy island has been a slime tether amusement park. Why should that change now?",
+      "id": ""
+    },
+    {
+      "line_no": 163,
+      "key": "Diag_Winston_LOS_PU_070",
+      "category": "subtitle",
+      "en": "Lock those sphere's down, man!",
+      "id": ""
+    },
+    {
+      "line_no": 164,
+      "key": "Diag_Winston_LOS_PU_071",
+      "category": "subtitle",
+      "en": "We gotta stop those balls from moving!",
+      "id": ""
+    },
+    {
+      "line_no": 165,
+      "key": "Diag_Winston_LOS_PU_072",
+      "category": "subtitle",
+      "en": "I mean...aw, you know what I mean.",
+      "id": ""
+    },
+    {
+      "line_no": 167,
+      "key": "Diag_Egon_LOS_PU_030",
+      "category": "subtitle",
+      "en": "I think we found the source of the black slime, Winston.",
+      "id": ""
+    },
+    {
+      "line_no": 168,
+      "key": "Diag_Winston_LOS_PU_073",
+      "category": "subtitle",
+      "en": "I wasn't that curious! The whole room's filling up! Get to higher ground!",
+      "id": ""
+    },
+    {
+      "line_no": 170,
+      "key": "Diag_Winston_LOS_PU_074",
+      "category": "subtitle",
+      "en": "It's got to be vulnerable somewhere!",
+      "id": ""
+    },
+    {
+      "line_no": 171,
+      "key": "Diag_Egon_LOS_PU_031",
+      "category": "subtitle",
+      "en": "Statistically speaking, that's not entirely accurate!",
+      "id": ""
+    },
+    {
+      "line_no": 172,
+      "key": "Diag_Winston_LOS_PU_075",
+      "category": "subtitle",
+      "en": "Statistically speaking, we better hope it is!",
+      "id": ""
+    },
+    {
+      "line_no": 173,
+      "key": "Diag_Egon_LOS_PU_032",
+      "category": "subtitle",
+      "en": "Okay! Fair enough! What about that that inaccessible anterior nodule?",
+      "id": ""
+    },
+    {
+      "line_no": 174,
+      "key": "Diag_Winston_LOS_PU_076",
+      "category": "subtitle",
+      "en": "The glowy thing on its head? That is its head, isn't it?",
+      "id": ""
+    },
+    {
+      "line_no": 175,
+      "key": "Diag_Egon_LOS_PU_033",
+      "category": "subtitle",
+      "en": "I'm not sure that matters! How can we get to it?",
+      "id": ""
+    },
+    {
+      "line_no": 176,
+      "key": "Diag_Winston_LOS_PU_077",
+      "category": "subtitle",
+      "en": "Hey! Rookie! Run around and look delicious, will you?",
+      "id": ""
+    },
+    {
+      "line_no": 177,
+      "key": "Diag_Winston_LOS_PU_078",
+      "category": "subtitle",
+      "en": "He's taking the bait!",
+      "id": ""
+    },
+    {
+      "line_no": 178,
+      "key": "Diag_Egon_LOS_PU_034",
+      "category": "subtitle",
+      "en": "There it is! Concentrate your fire at that node!",
+      "id": ""
+    },
+    {
+      "line_no": 179,
+      "key": "Diag_Winston_LOS_PU_079",
+      "category": "subtitle",
+      "en": "Hit it right there! It doesn't like that at all!",
+      "id": ""
+    },
+    {
+      "line_no": 180,
+      "key": "Diag_Winston_LOS_PU_080",
+      "category": "subtitle",
+      "en": "Why are you shooting everything BUT the glowy thing on its head?!",
+      "id": ""
+    },
+    {
+      "line_no": 182,
+      "key": "Diag_Winston_LOS_PU_081",
+      "category": "subtitle",
+      "en": "Run, rookie! RUN!!",
+      "id": ""
+    },
+    {
+      "line_no": 183,
+      "key": "Diag_Winston_LOS_PU_082",
+      "category": "subtitle",
+      "en": "Ray, keep the motor running! We are coming at you fast!",
+      "id": ""
+    },
+    {
+      "line_no": 184,
+      "key": "Diag_Ray_LOS_PU_006",
+      "category": "subtitle",
+      "en": "Roger. What's your position, Winston?",
+      "id": ""
+    },
+    {
+      "line_no": 185,
+      "key": "Diag_Winston_LOS_PU_086",
+      "category": "subtitle",
+      "en": "I'm taking the strong position that we get the hell off this sinking island, NOW,  Ray!",
+      "id": ""
+    },
+    {
+      "line_no": 186,
+      "key": "Diag_Winston_LOS_PU_084",
+      "category": "subtitle",
+      "en": "This whole cursed island is going under!",
+      "id": ""
+    },
+    {
+      "line_no": 187,
+      "key": "Diag_Winston_LOS_PU_085",
+      "category": "subtitle",
+      "en": "The water's getting higher!!",
+      "id": ""
+    },
+    {
+      "line_no": 188,
+      "key": "Diag_Ray_LOS_PU_007",
+      "category": "subtitle",
+      "en": "I'm not gonna be able to keep Marine Ecto 8 docked much longer!",
+      "id": ""
+    },
+    {
+      "line_no": 189,
+      "key": "Diag_Ray_LOS_PU_008",
+      "category": "subtitle",
+      "en": "Come on, guys, I can't wait another second!",
+      "id": ""
+    },
+    {
+      "line_no": 190,
+      "key": "Diag_Ray_LOS_PU_009",
+      "category": "subtitle",
+      "en": "Go, Peter! Go!",
+      "id": ""
+    },
+    {
+      "line_no": 191,
+      "key": "Diag_Ray_LOS_PU_010",
+      "category": "subtitle",
+      "en": "Jump! Cadet! you have to jump!",
+      "id": ""
+    },
+    {
+      "line_no": 194,
+      "key": "Diag_Winston_LOS_C_281",
+      "category": "subtitle",
+      "en": "Peter!",
+      "id": ""
+    },
+    {
+      "line_no": 195,
+      "key": "Diag_Winston_LOS_C_308",
+      "category": "subtitle",
+      "en": "Get out of there!",
+      "id": ""
+    },
+    {
+      "line_no": 196,
+      "key": "Diag_Ray_LOS_F_149_a",
+      "category": "subtitle",
+      "en": "How was it!? Was it cool!? What did it look like!? Did you get any samples?! Did it have multiple eyes!?",
+      "id": ""
+    },
+    {
+      "line_no": 199,
+      "key": "Diag_Ray_RF_PU_060",
+      "category": "subtitle",
+      "en": "Okay you need to get to the others so they can help you, please be careful we don't know what we are dealing with yet, but it sounds big and when big things attack it hurts.",
+      "id": ""
+    },
+    {
+      "line_no": 200,
+      "key": "Diag_Ray_RF_PU_061",
+      "category": "subtitle",
+      "en": "Great job kid, glad to hear Peter is okay!",
+      "id": ""
+    },
+    {
+      "line_no": 201,
+      "key": "Diag_Ray_RF_PU_062_a",
+      "category": "subtitle",
+      "en": "Way to go! I feel a momentum swing here in our favor, get out there and find the mandala node and shut it down. That should really piss someone off.",
+      "id": ""
+    },
+    {
+      "line_no": 202,
+      "key": "Diag_Winston_RF_PU_137",
+      "category": "subtitle",
+      "en": "I think you're getting closer to me, the sounds are getting louder. You know, I always did like you more than the others did.",
+      "id": ""
+    },
+    {
+      "line_no": 203,
+      "key": "Diag_Winston_RF_PU_138",
+      "category": "subtitle",
+      "en": "Egon, hang on, we are almost to you!",
+      "id": ""
+    },
+    {
+      "line_no": 204,
+      "key": "Diag_Winston_RF_PU_141",
+      "category": "subtitle",
+      "en": "Man, what are these spooks up to in here? I get the whole Mandala-immortality-and-power thing, but what's up with all the slime science?",
+      "id": ""
+    },
+    {
+      "line_no": 205,
+      "key": "Diag_Winston_RF_PU_162",
+      "category": "subtitle",
+      "en": "How come people smart enough to use science always try to take over the Universe? Huh? Egon? Ray? Anyone..didn't think so.",
+      "id": ""
+    },
+    {
+      "line_no": 206,
+      "key": "Diag_Winston_RF_PU_163",
+      "category": "subtitle",
+      "en": "This is the kind of stuff that really shows well on your review. I think you are really turning some heads back at headquarters.",
+      "id": ""
+    },
+    {
+      "line_no": 207,
+      "key": "Diag_Egon_RF_PU_013",
+      "category": "subtitle",
+      "en": "I can't see much. Looks like I'm in some kind of container, inside what appears to be some sort of laboratory.",
+      "id": ""
+    },
+    {
+      "line_no": 208,
+      "key": "Diag_Egon_RF_PU_027",
+      "category": "subtitle",
+      "en": "I think I hear you guys. Yes, that sounds like my equipment. You are getting close.",
+      "id": ""
+    },
+    {
+      "line_no": 209,
+      "key": "Diag_Egon_RF_PU_035",
+      "category": "subtitle",
+      "en": "This is incredible! I always theorized there were several kinds of slime but I had no idea that this many variations were possible! Shandor must have some incredible tools or power to be able to collect and harness this many! (crying a little) It's almost like Christmas morning must be for normal people.",
+      "id": ""
+    },
+    {
+      "line_no": 210,
+      "key": "Diag_Egon_RF_PU_052",
+      "category": "subtitle",
+      "en": "You know, I have to take my hat off to Shandor. This lab was built how many years ago? It's truly impressive. It's likely Shandor was THE parapsychology expert of his time.",
+      "id": ""
+    },
+    {
+      "line_no": 211,
+      "key": "Diag_Egon_RF_PU_071",
+      "category": "subtitle",
+      "en": "I wish I had a camera! This place is incredible! Shandor was tracking everything: planets, dimensions, portals, the living, and the dead!",
+      "id": ""
+    },
+    {
+      "line_no": 212,
+      "key": "Diag_Egon_RF_PU_073",
+      "category": "subtitle",
+      "en": "Thank you for getting to me. I'm the one usually left behind. Ask Ray about the Hell's Kitchen incident of '89. I didn't speak to anyone for a month after that.",
+      "id": ""
+    }
+  ]
+}

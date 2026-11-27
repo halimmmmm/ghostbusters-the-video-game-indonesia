@@ -1,0 +1,82 @@
+{
+  "version": 3,
+  "guid_hex": "a8a08dd303dc149a2a1b7368511bf0b8",
+  "flags": 0,
+  "count": 3,
+  "entries": [
+    {
+      "index": 0,
+      "start_sec": 5.305,
+      "end_sec": 7.641,
+      "start_hex": "8fc2a940",
+      "end_hex": "1283f440",
+      "en": "There it is again! Don't let it get me!",
+      "id": "Itu dia muncul lagi! Jangan biarkan makhluk itu menangkapku!",
+      "_orig_langs": [
+        "There it is again! Don't let it get me!",
+        "Le revoilà ! Ne le laissez pas m'attraper !",
+        "Eccola di nuovo! Non lasciate che mi prenda!",
+        "¡Ahí está otra vez! ¡No dejen que me coja!",
+        "Da ist es schon wieder! Dass es mich nur nicht erwischt!",
+        "There it is again! Don't let it get me!",
+        "There it is again! Don't let it get me!",
+        "Daar is ze weer! Hij mag me niet pakken!",
+        "There it is again! Don't let it get me!",
+        "There it is again! Don't let it get me!",
+        "There it is again! Don't let it get me!",
+        "There it is again! Don't let it get me!",
+        "There it is again! Don't let it get me!"
+      ]
+    },
+    {
+      "index": 1,
+      "start_sec": 8.008,
+      "end_sec": 10.811,
+      "start_hex": "c5200041",
+      "end_hex": "dbf92c41",
+      "en": "Don't you worry. She'll have to go through me first.",
+      "id": "Jangan khawatir. Dia harus melewatiku dulu.",
+      "_orig_langs": [
+        "Don't you worry. She'll have to go through me first.",
+        "Pas d'inquiétude. Elle devra passer par moi en premier.",
+        "Non si preoccupi. Dovrà passare attraverso me, prima.",
+        "No se preocupe. Antes tendrá que pasar a través de mí.",
+        "Keine Sorge. Durch mich kommt niemand an Sie ran.",
+        "Don't you worry. She'll have to go through me first.",
+        "Don't you worry. She'll have to go through me first.",
+        "Geen zorgen. Ze moet eerst door mij heen.",
+        "Don't you worry. She'll have to go through me first.",
+        "Don't you worry. She'll have to go through me first.",
+        "Don't you worry. She'll have to go through me first.",
+        "Don't you worry. She'll have to go through me first.",
+        "Don't you worry. She'll have to go through me first."
+      ]
+    },
+    {
+      "index": 2,
+      "start_sec": 14.915,
+      "end_sec": 17.317,
+      "start_hex": "d7a36e41",
+      "end_hex": "37898a41",
+      "en": "Mwa ta natch calla worn ormon!!",
+      "id": "Mwa ta natch calla worn ormon!!",
+      "_orig_langs": [
+        "Mwa ta natch calla worn ormon!!",
+        "Mwa ta natch calla worn ormon !",
+        "Mwa ta natch calla worn ormon!!",
+        "¡¡Mwa ta natch calla worn ormon!!",
+        "Mwa ta natch calla worn ormon!",
+        "Mwa ta natch calla worn ormon!!",
+        "Mwa ta natch calla worn ormon!!",
+        "Mwa ta natch calla worn ormon!!",
+        "Mwa ta natch calla worn ormon!!",
+        "Mwa ta natch calla worn ormon!!",
+        "Mwa ta natch calla worn ormon!!",
+        "Mwa ta natch calla worn ormon!!",
+        "Mwa ta natch calla worn ormon!!"
+      ]
+    }
+  ],
+  "source_pod": "COMMON.POD",
+  "internal_path": "data\\subtitle\\cs_mus_02.subb"
+}

@@ -1,0 +1,939 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\library1a_diag.txt",
+  "includes": [],
+  "count": 133,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Janine_LIB_F_001",
+      "category": "subtitle",
+      "en": "Hey Guys, you need to make a detour. Something big is going down. It's on 1010 WINS now.",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Ray_LIB_F_002",
+      "category": "subtitle",
+      "en": "Tune it in.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Egon_LIB_F_004",
+      "category": "subtitle",
+      "en": "The Gray Lady.",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Ray_LIB_F_005",
+      "category": "subtitle",
+      "en": "Let's get her for real this time ...go!",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Winston_LIB_F_006",
+      "category": "subtitle",
+      "en": "Well, what about the Museum?",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Ray_LIB_F_007",
+      "category": "subtitle",
+      "en": "It's been there for a hundred and four years. Where's it gonna go today?",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Winston_LIB_F_008",
+      "category": "subtitle",
+      "en": "Uh, this thing you guys have for the Gray Lady borders on the weird. You know that, right?",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Ray_LIB_F_009",
+      "category": "subtitle",
+      "en": "She made us look like schmucks. Not this time.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Janine_LIB_F_010",
+      "category": "subtitle",
+      "en": "Oh, and another thing, Peck called and says that I'm required to tell him where you are and what you are up to.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Egon_LIB_F_012",
+      "category": "subtitle",
+      "en": "Tell him he can meet us at the Museum. We'll be there... eventually.",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Egon_LIB_S_013",
+      "category": "subtitle",
+      "en": "Big crowd. Venkman would love this.",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Ray_LIB_S_014",
+      "category": "subtitle",
+      "en": "Captain McMahon from the 12th says there was a massive disturbance. Real fireworks show.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Winston_LIB_S_015",
+      "category": "subtitle",
+      "en": "Not much going on now.",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Egon_LIB_S_016",
+      "category": "subtitle",
+      "en": "Maybe. But didn't there used to be two lions out here?",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Ray_LIB_S_017",
+      "category": "subtitle",
+      "en": "Check for valences.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Ray_LIB_S_018",
+      "category": "subtitle",
+      "en": "C'mon, kid. The half-life on a Proton Pack is only five thousand years.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Egon_LIB_S_019",
+      "category": "subtitle",
+      "en": "Hmm...interesting. Ray, take a look at this.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Ray_LIB_S_020",
+      "category": "subtitle",
+      "en": "Wow! Big spikes! Hey, cadet. You need to see this.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Ray_LIB_S_021",
+      "category": "subtitle",
+      "en": "Hey! Here! Come on. Take a look!",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Egon_LIB_S_022",
+      "category": "subtitle",
+      "en": "Stand back!",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Ray_LIB_S_023",
+      "category": "subtitle",
+      "en": "Whoa! Double full torso animators!",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Winston_LIB_S_024",
+      "category": "subtitle",
+      "en": "Look out! There they go!",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Ray_LIB_S_025",
+      "category": "subtitle",
+      "en": "C'mon! After them!",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Winston_LIB_S_026",
+      "category": "subtitle",
+      "en": "You heard Stantz! Let's move.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Egon_LIB_S_027",
+      "category": "subtitle",
+      "en": "There they are!",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Ray_LIB_S_028",
+      "category": "subtitle",
+      "en": "Couple of Class-five Animators. Never seen them in tandem like that! They're really agitated!",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Winston_LIB_S_029",
+      "category": "subtitle",
+      "en": "That makes three of us.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Winston_LIB_S_030",
+      "category": "subtitle",
+      "en": "Even the spirits are acting strange. How's that for a bad sign?",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Egon_LIB_S_031",
+      "category": "subtitle",
+      "en": "Bad enough for me. Pack's on.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Winston_LIB_S_032",
+      "category": "subtitle",
+      "en": "Switching on the packs.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Ray_LIB_S_033",
+      "category": "subtitle",
+      "en": "All right...take it easy, now.",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Winston_LIB_S_034",
+      "category": "subtitle",
+      "en": "Hey! He said 'take it easy!' That's not 'easy.'",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Winston_LIB_S_035",
+      "category": "subtitle",
+      "en": "How about a little warning next time, fellas!?",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Ray_LIB_S_036",
+      "category": "subtitle",
+      "en": "Sorry, Z.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Winston_LIB_S_037",
+      "category": "subtitle",
+      "en": "Missed! Damn!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Egon_LIB_S_038",
+      "category": "subtitle",
+      "en": "That one's a beast, Ray. Let's chase him down. Winston, check that next doorway. See if he has any friends.",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Winston_LIB_S_039",
+      "category": "subtitle",
+      "en": "Leave a haunted room? I got no problem with that.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Ray_LIB_S_040",
+      "category": "subtitle",
+      "en": "Hey, Hoss. You think can handle that little fella yourself? We'll meet you back here.",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Ray_LIB_S_041",
+      "category": "subtitle",
+      "en": "Stay alert. Keep your PKE Meter up. Animators can hide in anything.",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Egon_LIB_S_042",
+      "category": "subtitle",
+      "en": "Something very strong and very angry is here.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Ray_LIB_S_043",
+      "category": "subtitle",
+      "en": "Hey! Ugly just shot around that corner!",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Winston_LIB_S_044",
+      "category": "subtitle",
+      "en": "Guys, I'm in the periodical archives looking at a stack of old newspaper clippings...",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Winston_LIB_S_045",
+      "category": "subtitle",
+      "en": "All about some nut named Edmund Hoover; AKA, 'The Collector.'",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Egon_LIB_S_046",
+      "category": "subtitle",
+      "en": "Hmm..go on.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Winston_LIB_S_047",
+      "category": "subtitle",
+      "en": "This dude has a history you should know about. He was a rare book collector who seduced Eleanor Twitty, the head librarian of this place.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Ray_LIB_S_048",
+      "category": "subtitle",
+      "en": "The Gray Lady?!",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Egon_LIB_S_049",
+      "category": "subtitle",
+      "en": "That would be my guess.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Winston_LIB_S_050",
+      "category": "subtitle",
+      "en": "Says here that this Collector used the Gray Lady to get to the rare books in her care - specifically a book called, get this, the Gozerian Codex.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Ray_LIB_S_051",
+      "category": "subtitle",
+      "en": "Great!",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Winston_LIB_S_052",
+      "category": "subtitle",
+      "en": "Yeah. And when she found out what he was up to, she dumped him.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Egon_LIB_S_053",
+      "category": "subtitle",
+      "en": "Smart lady.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Winston_LIB_S_054",
+      "category": "subtitle",
+      "en": "Not really. Evidently he murdered her for it.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Ray_LIB_S_055",
+      "category": "subtitle",
+      "en": "Uh-oh.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Ray_LIB_S_056",
+      "category": "subtitle",
+      "en": "Tell us more about this \"Collector\", Winston.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Winston_LIB_S_057",
+      "category": "subtitle",
+      "en": "The Gray Lady was his first victim, but he killed a bunch more.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Ray_LIB_S_058",
+      "category": "subtitle",
+      "en": "And let me guess, he collected their bodies, just like he collected books?",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Winston_LIB_S_059",
+      "category": "subtitle",
+      "en": "Bingo. Ray, you get to buy me dinner.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Winston_LIB_S_060",
+      "category": "subtitle",
+      "en": "And here's the last on The Collector. Seconds before he was hanged, he said he would return as Azetlor, some sort of god, to keep watch over the library and every rare book in its collection.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Ray_LIB_S_061",
+      "category": "subtitle",
+      "en": "Sounds like quite the bookworm.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Winston_LIB_S_062",
+      "category": "subtitle",
+      "en": "Sounds like the kind we run into all the time.",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Ray_LIB_S_063",
+      "category": "subtitle",
+      "en": "Kid! Up here!",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Egon_LIB_S_064",
+      "category": "subtitle",
+      "en": "Strong emanations. No direct source, though.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Ray_LIB_S_065",
+      "category": "subtitle",
+      "en": "We followed our guy in here and it gave us the slip.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Egon_LIB_S_066",
+      "category": "subtitle",
+      "en": "I think we found it!",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Ray_LIB_S_067",
+      "category": "subtitle",
+      "en": "Throw your trap, Rook!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Ray_LIB_S_068",
+      "category": "subtitle",
+      "en": "Look! Did you see that?",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Egon_LIB_S_069",
+      "category": "subtitle",
+      "en": "It's the Gray Lady!",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Egon_LIB_S_070",
+      "category": "subtitle",
+      "en": "Nice catch, cadet. Tell Venkman to send the bill to Peck.",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Ray_LIB_S_071",
+      "category": "subtitle",
+      "en": "How easy was that?",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Egon_LIB_S_072",
+      "category": "subtitle",
+      "en": "Wait. Not so fast. I'm getting some big fluxes here.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Ray_LIB_S_073",
+      "category": "subtitle",
+      "en": "I think it's her. Yes...yes, it is her! Eleanor Twitty, The Librarian!",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Egon_LIB_S_075",
+      "category": "subtitle",
+      "en": "Look! There she is! Meet us at the stairway door!",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Ray_LIB_S_076",
+      "category": "subtitle",
+      "en": "She shushed us again. That witch!",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Ray_LIB_S_077",
+      "category": "subtitle",
+      "en": "She went down that way!",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Egon_LIB_S_078",
+      "category": "subtitle",
+      "en": "Winston, check upstairs to see if the other Phantom doubled back.",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Winston_LIB_S_079",
+      "category": "subtitle",
+      "en": "Roger.",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Egon_LIB_S_080",
+      "category": "subtitle",
+      "en": "PKE's out. And try to be quiet.",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Ray_LIB_S_081",
+      "category": "subtitle",
+      "en": "Oh, wow! A full stabilizing levitation! I'd say we're close to something.",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Egon_LIB_S_082",
+      "category": "subtitle",
+      "en": "Ray...",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Ray_LIB_S_083",
+      "category": "subtitle",
+      "en": "You got something?",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Egon_LIB_S_084",
+      "category": "subtitle",
+      "en": "I've got something. Right...here.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Ray_LIB_S_085",
+      "category": "subtitle",
+      "en": "Kid, check that out.",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Egon_LIB_S_086",
+      "category": "subtitle",
+      "en": "Yaahhh!",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Ray_LIB_S_089",
+      "category": "subtitle",
+      "en": "Oooh! She keeps shushing us!",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Ray_LIB_S_090",
+      "category": "subtitle",
+      "en": "That's her! The Gray Lady! She's the first ghost we ever hunted. Man, I wish Venkman was here.",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Egon_LIB_S_091_a",
+      "category": "subtitle",
+      "en": "Venkman doesn't usually do old phantom hags. He's more into living women.",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Egon_LIB_S_091_b",
+      "category": "subtitle",
+      "en": "I'm pretty sure Venkman doesn't.",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Ray_LIB_S_093",
+      "category": "subtitle",
+      "en": "Easy now...she's real skittish.",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Egon_LIB_S_094",
+      "category": "subtitle",
+      "en": "Damn! Lost it!",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Ray_LIB_S_095",
+      "category": "subtitle",
+      "en": "Let's go! We'll cut her off!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Egon_LIB_S_096_a",
+      "category": "subtitle",
+      "en": "These readings are off the charts!",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Egon_LIB_S_096_b",
+      "category": "subtitle",
+      "en": "I've never seen readings like this before. They're off the charts!",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Egon_LIB_S_097_a",
+      "category": "subtitle",
+      "en": "Now I'll have to make new charts.",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Ray_LIB_S_098",
+      "category": "subtitle",
+      "en": "Wow! Now listen. This place is reading like a psychic pressure cooker. Prime your thrower. Everybody stick close together.",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Ray_LIB_S_099",
+      "category": "subtitle",
+      "en": "What was that?",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Egon_LIB_S_097_b",
+      "category": "subtitle",
+      "en": "We're gonna need some new charts.",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Egon_LIB_S_100",
+      "category": "subtitle",
+      "en": "Here! This way! Quick!",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Ray_LIB_S_101",
+      "category": "subtitle",
+      "en": "Okay, so much for 'stick together' - new plan is 'fan out.'",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Egon_LIB_S_102_a",
+      "category": "subtitle",
+      "en": "Flexible approach, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Ray_LIB_S_103",
+      "category": "subtitle",
+      "en": "There are two hostile spirits roaming around in here.",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Egon_LIB_S_102_b",
+      "category": "subtitle",
+      "en": "Yeah, let's go to the zone.",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Egon_LIB_S_104_a",
+      "category": "subtitle",
+      "en": "Two that we know about.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Ray_LIB_S_105",
+      "category": "subtitle",
+      "en": "Now I got ya. What?! Oh no! Kid! Look out! It's coming your way!",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Egon_LIB_S_104_b",
+      "category": "subtitle",
+      "en": "Yes, two that we know about.",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Egon_LIB_S_106",
+      "category": "subtitle",
+      "en": "Temperature's dropping. Event imminent! Brace yourselves!",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Winston_LIB_S_107",
+      "category": "subtitle",
+      "en": "Okay, guys, it's dead up here. The good kind, I mean. You all cool?",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Egon_LIB_S_108",
+      "category": "subtitle",
+      "en": "We may need to get back to you on that.",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Ray_LIB_S_109",
+      "category": "subtitle",
+      "en": "Hey, Kid. What's your 20? I'm in some kind of a dark tunnel, moving fast...towards a bright light.",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Ray_LIB_S_110",
+      "category": "subtitle",
+      "en": "Oof! Class I Swarmers! Pesky but combustable!",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Ray_LIB_S_111",
+      "category": "subtitle",
+      "en": "How's your shockblast treatin' ya?!",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Ray_LIB_S_112",
+      "category": "subtitle",
+      "en": "Now where's that Class-Five Animator? I tracked the slug here!",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Ray_LIB_S_113",
+      "category": "subtitle",
+      "en": "There's the Big Fish! See what he did?! Give him a new home - in our containment facility!",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Ray_LIB_S_114",
+      "category": "subtitle",
+      "en": "Phew. Good work. That took some doin'.",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Ray_LIB_S_115",
+      "category": "subtitle",
+      "en": "Guys, we nabbed the other animator. It's cooling its heels in the box.",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Egon_LIB_S_116",
+      "category": "subtitle",
+      "en": "Congratulations, Ray, uh... but I'm near Special Collections. Someone you've been wanting to meet again is here.",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Ray_LIB_S_117",
+      "category": "subtitle",
+      "en": "We're on our way!",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Ray_LIB_S_118",
+      "category": "subtitle",
+      "en": "Keep an eye on the twitchy ones: they'll really crease ya if you aren't careful.",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Ray_LIB_S_119",
+      "category": "subtitle",
+      "en": "Watch it!",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_Ray_LIB_S_120",
+      "category": "subtitle",
+      "en": "Get him!",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Ray_LIB_S_121",
+      "category": "subtitle",
+      "en": "Mind the paper cuts!",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Ray_LIB_S_122",
+      "category": "subtitle",
+      "en": "Roast 'em!",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Ray_LIB_S_123",
+      "category": "subtitle",
+      "en": "Looks like the Gray Lady makes her own reinforcements.",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Ray_LIB_S_124",
+      "category": "subtitle",
+      "en": "Keep your eyes open, team. She's upping the ante.",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Winston_LIB_S_125",
+      "category": "subtitle",
+      "en": "Thanks for the warning, Ray. But I have no idea of what you're talking about.",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Egon_LIB_S_126",
+      "category": "subtitle",
+      "en": "You may wanna just take our word for it.",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Ray_LIB_S_127",
+      "category": "subtitle",
+      "en": "There she is...quiet, now...let's get a solid scan...",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Egon_LIB_S_128",
+      "category": "subtitle",
+      "en": "I missed that, Ray! Please repeat!",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Ray_LIB_S_130",
+      "category": "subtitle",
+      "en": "Enough with the shushing!",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Ray_LIB_S_131",
+      "category": "subtitle",
+      "en": "Well, at least we're getting closer.",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Egon_LIB_S_132",
+      "category": "subtitle",
+      "en": "Could not hear a word of that, Ray!...Ray?!",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Ray_LIB_S_133",
+      "category": "subtitle",
+      "en": "Ah Winston, where the heck are you?",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Winston_LIB_S_134",
+      "category": "subtitle",
+      "en": "In the periodical section checking the box score from the Knicks game last night. Why?",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Children_LIB_S_135_a",
+      "category": "subtitle",
+      "en": "Where've you been?",
+      "id": ""
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\cs_li_02.txt",
+  "includes": [
+    "#include \"lost_island_diag.txt\""
+  ],
+  "count": 7,
+  "entries": [
+    {
+      "line_no": 8,
+      "key": "Diag_Egon_LOS_PU_011",
+      "category": "subtitle",
+      "en": "Unless my sensory array is malfunctioning, that is definitely the place we're looking for.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Winston_LOS_PU_026",
+      "category": "subtitle",
+      "en": "They're making a break for it, head after them!",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Winston_LOS_PU_027",
+      "category": "subtitle",
+      "en": "Look! A Mandala!",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Winston_LOS_PU_028",
+      "category": "subtitle",
+      "en": "The node for the island is still on.",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Winston_LOS_PU_029_a",
+      "category": "subtitle",
+      "en": "Egon!! Bring him back you!",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Winston_LOS_PU_031",
+      "category": "subtitle",
+      "en": "Me! They're getting me!",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Winston_LOS_PU_032",
+      "category": "subtitle",
+      "en": "They got me!",
+      "id": ""
+    }
+  ]
+}

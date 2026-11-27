@@ -1,0 +1,764 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\cemetery2_diag.txt",
+  "includes": [],
+  "count": 108,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Egon_CEM_S_068",
+      "category": "subtitle",
+      "en": "Ray, come in! Portals are opening and closing everywhere! The Ghostworld is pushing through!",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Ray_CEM_S_069",
+      "category": "subtitle",
+      "en": "Look...up there. It's getting worse.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Ray_CEM_S_070",
+      "category": "subtitle",
+      "en": "That means one of two things: either we're in trouble or we're dinner.",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Ray_CEM_S_071",
+      "category": "subtitle",
+      "en": "They're coming out of the ground!",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Ray_CEM_S_072",
+      "category": "subtitle",
+      "en": "Air strike! Take those flyers out!",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Ray_CEM_S_073",
+      "category": "subtitle",
+      "en": "We've gotta smash the coffins while they're airborne. Otherwise we have to deal with these!",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Ray_CEM_S_074",
+      "category": "subtitle",
+      "en": "They ain't all graceful!",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Winston_CEM_S_075",
+      "category": "subtitle",
+      "en": "Ray! You guys alright? Man, there ain't nothing dead in this graveyard.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Egon_CEM_S_076",
+      "category": "subtitle",
+      "en": "They're throwing everything they have at us to stop us from getting to that mausoleum.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Egon_CEM_S_078",
+      "category": "subtitle",
+      "en": "Ray, readings here are extremely unstable. Energy from the mandala and the escaped ghosts is building up to a flash point. We don't have much time.",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Egon_CEM_S_079",
+      "category": "subtitle",
+      "en": "Since the situation is so grave...",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Egon_CEM_S_081_a",
+      "category": "subtitle",
+      "en": "Alright. I'm going to unlock the pulse inhibitor on your Nutrona Wand. Now, using its alternative release mode, you should be able to throw an overloaded pulse. It won't move too fast, but it will cause a lot of damage when it gets where it's going.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Egon_CEM_S_081_b",
+      "category": "subtitle",
+      "en": "Alright. I'm going to unlock the pulse inhibitor on your Nutrona Wand. Now, using its alternative release mode, you should be able to throw an overloaded pulse. It won't move too fast, but it will cause a lot of damage when it gets where it's going.",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Ray_CEM_S_082",
+      "category": "subtitle",
+      "en": "Okay. Good tip. (to player) Let's go.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Winston_CEM_S_083",
+      "category": "subtitle",
+      "en": "That's as far as I can go. You guys gotta clear a path for me.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Winston_CEM_S_084",
+      "category": "subtitle",
+      "en": "Yeah, that's good! Thanks. Rollin' on.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Ray_CEM_S_085",
+      "category": "subtitle",
+      "en": "Hey, a little help? Peter?!",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Egon_CEM_S_088",
+      "category": "subtitle",
+      "en": "We've tried everything. This metal is psychonically charged, rendering it effectively indestructible.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Egon_CEM_S_090",
+      "category": "subtitle",
+      "en": "Well, in such an extreme situation, I suppose it's possible to cause it harm. But I don't think anything we have is going to make a dent in it.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Ray_CEM_S_091",
+      "category": "subtitle",
+      "en": "Unless you happen to be carrying a yellow dwarf star...",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Ray_CEM_S_093",
+      "category": "subtitle",
+      "en": "Dana would disagree.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Winston_CEM_S_094_a",
+      "category": "subtitle",
+      "en": "This is great. Like getting paid to go to clown college.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Winston_CEM_S_094_b",
+      "category": "subtitle",
+      "en": "This is great. Like getting paid to go to clown college.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Egon_CEM_S_095",
+      "category": "subtitle",
+      "en": "Ray, you two check out that side.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Ray_CEM_S_096",
+      "category": "subtitle",
+      "en": "I think I'm picking up something odd here. What's your take on this?",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Ray_CEM_S_097",
+      "category": "subtitle",
+      "en": "An indestructible gate attached to a damaged frame.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Ray_CEM_S_099",
+      "category": "subtitle",
+      "en": "A few concussive hits and the hinges might just break loose.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Egon_CEM_S_100",
+      "category": "subtitle",
+      "en": "They're too well protected. Our energy streams aren't going to hurt them.",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Winston_CEM_S_101",
+      "category": "subtitle",
+      "en": "Peter, go kick one.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Egon_CEM_S_103",
+      "category": "subtitle",
+      "en": "More precisely, they're little stone angels, capable of attaining speeds of 198 feet per second before they hit their targets... which is us.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Winston_CEM_S_104",
+      "category": "subtitle",
+      "en": "Kamikaze Angels? Man, I'm going back to Sunday school.",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Ray_CEM_S_105",
+      "category": "subtitle",
+      "en": "The only hope we have is to stay alive and keep them away from the Ecto.",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Winston_CEM_S_106",
+      "category": "subtitle",
+      "en": "I wholeheartedly agree with Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Ray_CEM_S_107",
+      "category": "subtitle",
+      "en": "The particle throwers aren't doing anything to them!",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Ray_CEM_S_108",
+      "category": "subtitle",
+      "en": "Tether them and smash them into something!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Ray_CEM_S_109",
+      "category": "subtitle",
+      "en": "Timber!!!",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Ray_CEM_S_111",
+      "category": "subtitle",
+      "en": "Thanks for joining the party.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Egon_CEM_S_112",
+      "category": "subtitle",
+      "en": "I think we're getting close.",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Winston_CEM_S_113",
+      "category": "subtitle",
+      "en": "Hey guys, a little help?",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Winston_CEM_S_114",
+      "category": "subtitle",
+      "en": "I bet we can pull these gates down, too. Hey, Ray. Have we got a chain or winch for this thing?",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Ray_CEM_S_115",
+      "category": "subtitle",
+      "en": "I didn't plan for a fun-filled day of off-roading with Ecto-1. So no.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Egon_CEM_S_117",
+      "category": "subtitle",
+      "en": "The Tether might prove useful here.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Winston_CEM_S_119",
+      "category": "subtitle",
+      "en": "Okay, kid. Tether the gate to my bumper and I'll pull it down.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Winston_CEM_S_120",
+      "category": "subtitle",
+      "en": "Ok, good! Give me a few more, just to be sure.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Ray_CEM_S_121",
+      "category": "subtitle",
+      "en": "This way, gentlemen.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Winston_CEM_S_122",
+      "category": "subtitle",
+      "en": "I'm spinnin' wheels. Somebody give me a push!",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Ray_CEM_S_123",
+      "category": "subtitle",
+      "en": "Tree fell.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Egon_CEM_S_125",
+      "category": "subtitle",
+      "en": "Yes, Peter, it definitely made a sound.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Winston_CEM_S_126_a",
+      "category": "subtitle",
+      "en": "Well, as the only one stuck in this metal coffin that everything wants to attack, can somebody please get that thing outta the way please?",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Winston_CEM_S_126",
+      "category": "subtitle",
+      "en": "How 'bout the sound of eight hands helping me to get me the hell outta here! That's the sound I wanna hear!",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Ray_CEM_S_128",
+      "category": "subtitle",
+      "en": "Give it a good tug.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Egon_CEM_S_129",
+      "category": "subtitle",
+      "en": "Careful! This matrix is becoming increasingly unstable!",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Ray_CEM_S_131",
+      "category": "subtitle",
+      "en": "This is fantastic! It's like a monster mash!",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Winston_CEM_S_132",
+      "category": "subtitle",
+      "en": "Hook me up, again! I'll take care of it.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Egon_CEM_S_133",
+      "category": "subtitle",
+      "en": "I'm not sure going underground now is a good idea.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Ray_CEM_S_135",
+      "category": "subtitle",
+      "en": "Come on, Spengs. Getting there is the fun part.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Egon_CEM_S_136",
+      "category": "subtitle",
+      "en": "Get ready! Same drill as before!",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Ray_CEM_S_137",
+      "category": "subtitle",
+      "en": "Right. The tethers.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Egon_CEM_S_139",
+      "category": "subtitle",
+      "en": "At least the tethers held.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Winston_CEM_S_140",
+      "category": "subtitle",
+      "en": "It's stuck! For real!",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Ray_CEM_S_141",
+      "category": "subtitle",
+      "en": "Rear differential's snapped, too. Gonna be hard to get a tow truck in here.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Winston_CEM_S_142",
+      "category": "subtitle",
+      "en": "Guess we're walking from here.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Egon_CEM_S_144",
+      "category": "subtitle",
+      "en": "I think we're going to wish we had that Super Slammer.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Winston_CEM_S_145",
+      "category": "subtitle",
+      "en": "Way to go!",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Ray_CEM_S_146",
+      "category": "subtitle",
+      "en": "Great! Those fellas turned out to be pretty helpful.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Ilyssa_CEM_F_147",
+      "category": "subtitle",
+      "en": "Help... I'm here... Help me!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Ilyssa_CEM_F_148",
+      "category": "subtitle",
+      "en": "Get me off this thing!",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Winston_CEM_F_150",
+      "category": "subtitle",
+      "en": "Wait... there's something above her.",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Egon_CEM_F_151",
+      "category": "subtitle",
+      "en": "It's Peck.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Winston_CEM_F_153",
+      "category": "subtitle",
+      "en": "Hold up, hold up!",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Ray_CEM_F_154",
+      "category": "subtitle",
+      "en": "But the guy's tied up.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Egon_CEM_F_155",
+      "category": "subtitle",
+      "en": "Villains don't generally do that to themselves.",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Egon_CEM_F_157",
+      "category": "subtitle",
+      "en": "Can't do it Peter, everything points to Peck being used.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Winston_CEM_F_159",
+      "category": "subtitle",
+      "en": "Mm hmm. With anger issues...",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Mayor_CEM_F_161",
+      "category": "subtitle",
+      "en": "I couldn't have said it better myself.",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Ray_CEM_F_162",
+      "category": "subtitle",
+      "en": "It's the Mayor.",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Mayor_CEM_F_164",
+      "category": "subtitle",
+      "en": "In the flesh. Not my flesh, but we make do where we can.",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Winston_CEM_F_165",
+      "category": "subtitle",
+      "en": "Shandor possessed the Mayor, turned Peck on us to slow us down. And when we shut down his mandala before he could get fully juiced, he hijacked our ghosts out of the containment unit as an alternate energy source.",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Mayor_CEM_F_166",
+      "category": "subtitle",
+      "en": "Very good, and they say you're the slow one.",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Winston_CEM_F_167",
+      "category": "subtitle",
+      "en": "Waaait, what? Who says that?",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Mayor_CEM_F_169",
+      "category": "subtitle",
+      "en": "Taking her was necessary. To assume my own Destructor Form, I require blood. My blood.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Ray_CEM_F_170",
+      "category": "subtitle",
+      "en": "What about Gozer? I thought you built this all for him?",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Mayor_CEM_F_171",
+      "category": "subtitle",
+      "en": "I did, but he failed me. Twice. How he earned the title \"The Destroyer\" is beyond me. Anyway, I thought to myself... why worship a god when you can actually become one?",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Shandor_CEM_F_173",
+      "category": "subtitle",
+      "en": "You think you can stop me from destroying the world? Just who do you think you are?!",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Egon_CEM_F_175",
+      "category": "subtitle",
+      "en": "I think it was a rhetorical question, Peter.",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Ilyssa_CEM_S_175",
+      "category": "subtitle",
+      "en": "And I'm still tied to this damn alter!",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Ray_CEM_S_176",
+      "category": "subtitle",
+      "en": "Beat him down! Then get a capture stream on him!",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Egon_CEM_S_177",
+      "category": "subtitle",
+      "en": "He's too powerful! It'll take all of our streams!",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Egon_CEM_S_179",
+      "category": "subtitle",
+      "en": "Forget it, Venkman. He's absorbed too much power to contain in the portable unit!",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Ray_CEM_S_181",
+      "category": "subtitle",
+      "en": "The open portal! Wrangle him into the portal!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Winston_CEM_S_182",
+      "category": "subtitle",
+      "en": "Yeah! We can seal it shut behind him!",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Ray_CEM_F_183",
+      "category": "subtitle",
+      "en": "He's through! Now de-activate your pulse and we'll cross the streams with the blast function!",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Egon_CEM_F_184",
+      "category": "subtitle",
+      "en": "I can't shut down mine, Ray!",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Winston_CEM_F_186_a",
+      "category": "subtitle",
+      "en": "Who's idea was it to attach these things to our bodies?! Yaaaahhhh!!",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Winston_CEM_F_186_b",
+      "category": "subtitle",
+      "en": "Who decided to reinforce these shoulder straps?! Yaaaahhhh!!",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Peter_CEM_F_148",
+      "category": "subtitle",
+      "en": "Wait! It's Ilyssa!",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Peter_CEM_F_149",
+      "category": "subtitle",
+      "en": "This is gravy. Cut the girl loose, close this dump up, head back downtown for sushi.",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Peter_CEM_F_156",
+      "category": "subtitle",
+      "en": "Can't we blast him anyway? Just once really hard? Nobody's gonna know!",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Peter_CEM_F_160",
+      "category": "subtitle",
+      "en": "Thank you, Winston. Peck is also a stooge.",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Peter_CEM_F_163",
+      "category": "subtitle",
+      "en": "No Ray, it's not. It's Ivo Shandor.",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Peter_CEM_F_168",
+      "category": "subtitle",
+      "en": "Everybody. What's the girl have to do with it?",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Peter_CEM_F_172",
+      "category": "subtitle",
+      "en": "Slime him.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Peter_CEM_F_174",
+      "category": "subtitle",
+      "en": "Egon, would you tell this two-bit wannabe god who we are please?",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Peter_CEM_S_178",
+      "category": "subtitle",
+      "en": "Trap is in!",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Peter_CEM_S_180",
+      "category": "subtitle",
+      "en": "So...okay! Alright, I'm drawing a blank here, Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Peter_CEM_F_185",
+      "category": "subtitle",
+      "en": "Me too! Me neither, I mean!",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Peter_CEM_F_156_c",
+      "category": "subtitle",
+      "en": "Can't we blast him? Just once really hard? Nobody's gonna know!",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Egon_CEM_F_157_e",
+      "category": "subtitle",
+      "en": "Easy Venkman everything points to Peck being a pawn.",
+      "id": ""
+    }
+  ]
+}

@@ -1,0 +1,708 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\museum2_vignette.txt",
+  "includes": [],
+  "count": 100,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "discPuzzle_tutorial",
+      "category": "tutorial",
+      "en": "The ghosts seem to be coming from the pool in the center of the room! Maybe there's some way to cover it up...",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "MU_P_S_080",
+      "category": "ui_or_other",
+      "en": "PETER: Great.",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "MU_P_C_044",
+      "category": "ui_or_other",
+      "en": "PETER: Skulls, Sure. Why not?",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "MU_P_S_044a",
+      "category": "ui_or_other",
+      "en": "PETER: I'd be lying if I told you I didn't expect that to happen.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "MU_P_S_045",
+      "category": "ui_or_other",
+      "en": "PETER: Take that Hamlet!",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "MU_P_S_048",
+      "category": "ui_or_other",
+      "en": "PETER: I really gotta find a new way to meet women. Women possessed by ghosts are so high maintenance.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "MU_I_S_002",
+      "category": "ui_or_other",
+      "en": "ILLYSA: Venkman!",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "MU_P_S_083",
+      "category": "ui_or_other",
+      "en": "PETER: Why my name? Does that mean she's gonna blame me for this?",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "MU_P_S_046",
+      "category": "ui_or_other",
+      "en": "PETER: Lucky for us we just came through that, huh? It would be terrible to get trapped on the side that doesn't  have the monsters in it.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "MU_P_C_046",
+      "category": "ui_or_other",
+      "en": "PETER: What is this? A swim meet?",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "MU_P_C_047",
+      "category": "ui_or_other",
+      "en": "PETER: Out of the pool, fellas. Lifeguard's on duty.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "MU_P_C_048",
+      "category": "ui_or_other",
+      "en": "PETER: Hit'em with the green stuff!",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "MU_P_S_050",
+      "category": "ui_or_other",
+      "en": "PETER: Stick and move, Bosco. Stick and move!",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "MU_P_S_087",
+      "category": "ui_or_other",
+      "en": "PETER: That's three down. One more and you can pick anything from the top shelf.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "MU_P_S_088",
+      "category": "ui_or_other",
+      "en": "PETER: Whew. That's all of them.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "MU_P_S_089",
+      "category": "ui_or_other",
+      "en": "PETER: Whup! Spoke too soon! There's a stray!",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "MU_P_S_090",
+      "category": "ui_or_other",
+      "en": "PETER: And another one!",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "MU_P_S_091",
+      "category": "ui_or_other",
+      "en": "PETER: That pool's leaking creeps! We're gonna have to cap it.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "MU_P_S_092",
+      "category": "ui_or_other",
+      "en": "PETER: So what's your plan?",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "MU_P_S_093",
+      "category": "ui_or_other",
+      "en": "PETER: Yeah, I don't know...",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "MU_P_S_094",
+      "category": "ui_or_other",
+      "en": "PETER: Really? Ya think?",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "MU_P_S_095",
+      "category": "ui_or_other",
+      "en": "PETER: You're sort of phoning this in...",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "MU_P_S_096",
+      "category": "ui_or_other",
+      "en": "PETER: Hey! You may be on to something!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "MU_P_S_097",
+      "category": "ui_or_other",
+      "en": "PETER: I'll handle these guys. You plug that pool.",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "MU_P_S_060",
+      "category": "ui_or_other",
+      "en": "PETER: You haul sixteen tons, and really, what do you get?",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "MU_P_S_099",
+      "category": "ui_or_other",
+      "en": "PETER: I think that's it. Nice roping, cowboy!",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "MU_P_S_99a",
+      "category": "ui_or_other",
+      "en": "PETER: Brr. Somebody turn down the heat?",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "MU_P_S_99b",
+      "category": "ui_or_other",
+      "en": "PETER: Is the museum mounting a Mexico exhibit?",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "MU_P_S_99c",
+      "category": "ui_or_other",
+      "en": "PETER: Whoa!",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "MU_P_S_044b",
+      "category": "ui_or_other",
+      "en": "PETER: And, you know, shame on me for thinking it but it's exactly this kind of behavior that gives flying skulls a bad name.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "MU_P_C_049",
+      "category": "ui_or_other",
+      "en": "PETER: Sort of a dream team.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "MU_P_S_047",
+      "category": "ui_or_other",
+      "en": "PETER: No? Just give it a minute. They're probably stuck in traffic.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "MU_P_S_049",
+      "category": "ui_or_other",
+      "en": "PETER: Those are the jerks trying to make off with my best girl!",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "MU_P_S_049alt",
+      "category": "ui_or_other",
+      "en": "PETER: They're made entirely of black slime. Should I call it in, or do you want to work this one out for ourselves...yes? No? Okay, see what you can do.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "MU_P_S_051",
+      "category": "ui_or_other",
+      "en": "PETER: That's it? Nothing left to trap? Well, I'm still invoicing the city for it. Or Louis will, when he gets back.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "MU_P_S_051alt1",
+      "category": "ui_or_other",
+      "en": "PETER: Yeah! Your plan's working great, Hopalong! Just do it again the same way. Maybe a little faster.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "MU_P_S_052",
+      "category": "ui_or_other",
+      "en": "PETER: Ray, we seem to be stuck. There's no doors out of this room.",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "MU_R_S_046",
+      "category": "ui_or_other",
+      "en": "RAY: The Egyptian main room? Check the West wall. There's a door leading through to the next exhibit.",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "MU_P_S_053",
+      "category": "ui_or_other",
+      "en": "PETER: Nope, don't see Okay, looking anything.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "MU_R_S_047",
+      "category": "ui_or_other",
+      "en": "RAY: Well, I'm looking right at the blueprints, and--",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "MU_P_S_054",
+      "category": "ui_or_other",
+      "en": "PETER: What was that?! Oh, yeah. I have one of those too. It's a signal, right? We got a signal. Hang on, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "MU_P_S_055",
+      "category": "ui_or_other",
+      "en": "PETER: No door, but we do see a glowing, orange outline of a door. Does that help?",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "MU_R_S_048",
+      "category": "ui_or_other",
+      "en": "RAY: What you're seeing is a fold in reality. The ghosts removed the door from this plane of existence.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "MU_P_S_056",
+      "category": "ui_or_other",
+      "en": "PETER: Okay. But could you please inform us what that means?",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "MU_R_S_049",
+      "category": "ui_or_other",
+      "en": "RAY: Well, this is an educated guess, but since they're gone, the ghosts' influence should fade, and eventually the door will return to its rightful place. Few hours, probably.",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "MU_P_S_057",
+      "category": "ui_or_other",
+      "en": "PETER: A few hours? But I gotta pee.",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "MU_R_S_050",
+      "category": "ui_or_other",
+      "en": "RAY: Hold it. Not sure what else to tell you. The science we're working with is largely theoretical.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "MU_P_S_058",
+      "category": "ui_or_other",
+      "en": "PETER: But the biological situation I'm experiencing is not theoretical.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "MU_W_S_033",
+      "category": "ui_or_other",
+      "en": "WINSTON: Just shoot the damn thing!",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "MU_P_S_059",
+      "category": "ui_or_other",
+      "en": "PETER: I like that approach. We're taking the Winston approach.",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "MU_P_S_061",
+      "category": "ui_or_other",
+      "en": "PETER: What do you think we could get for these slime guns on the open market?",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "MU_P_S_062",
+      "category": "ui_or_other",
+      "en": "PETER: It's funny. I hate seeing Ilyssa in her condition, but when she doesn't float by for a while, I kind of miss it. It's the trademark of a Venkman girl.",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "MU_P_S_063",
+      "category": "ui_or_other",
+      "en": "PETER: Ahh. See? Wave, new guy. Hi Ilyssa.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "MU_P_S_064",
+      "category": "ui_or_other",
+      "en": "PETER: Ray, some enormous things are shooting what appears to be ghost cannonballs at our heads. Care to enlighten us?",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "MU_R_S_051",
+      "category": "ui_or_other",
+      "en": "RAY: Wow, I've only read about those in the literature!",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "MU_P_S_065",
+      "category": "ui_or_other",
+      "en": "PETER: If only there was some way we could trade places. So you could be having all the fun. How do we kill them?",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "MU_P_S_065alt",
+      "category": "ui_or_other",
+      "en": "PETER: Well, do you have a charm, or a spell or ritual or something that would allow us to switch places, so you could experience this yourself? Something from the literature, maybe?",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "MU_R_S_052",
+      "category": "ui_or_other",
+      "en": "RAY: They can only be harmed by the explosions from their own projectiles.",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "MU_P_S_066",
+      "category": "ui_or_other",
+      "en": "PETER: We have to get them to shoot themselves? I think that's going to be a hard sell.",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "MU_R_S_053",
+      "category": "ui_or_other",
+      "en": "RAY: That would certainly work, but if you use your tether gun, you can throw cannonballs back at them yourself!",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "MU_P_S_067",
+      "category": "ui_or_other",
+      "en": "PETER: I knew that. Just wanted to let you think you were leading the charge.",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "MU_P_S_068",
+      "category": "ui_or_other",
+      "en": "PETER: Once you know the trick to it, it's all just kind of fun, right?",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "MU_P_S_069",
+      "category": "ui_or_other",
+      "en": "PETER: Black slime on the bridge.",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "MU_R_S_054",
+      "category": "ui_or_other",
+      "en": "RAY: Okay, what you do is�",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "MU_P_S_070",
+      "category": "ui_or_other",
+      "en": "PETER: No, We got it under control. Thanks. Venkman out.",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "MU_P_S_071",
+      "category": "ui_or_other",
+      "en": "PETER: They don't tell you that this is the biggest museum on the planet when you walk in. You think they'd put that in a pamphlet, or at least put some moving sidewalks in. I'm chaffing.",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "MU_P_S_072",
+      "category": "ui_or_other",
+      "en": "PETER: Ray, we're shut in again. Can you raise another security gate for us? Its gate number...",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "MU_R_S_055",
+      "category": "ui_or_other",
+      "en": "RAY: Sorry, no can do. We've left the security office.",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "MU_P_S_073",
+      "category": "ui_or_other",
+      "en": "PETER: Well then, go back to the security office.",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "MU_R_S_056",
+      "category": "ui_or_other",
+      "en": "RAY: No can do. We're following a pretty big PKE signal. Don't want to lose it.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "MU_R_S_057",
+      "category": "ui_or_other",
+      "en": "RAY: Can you find another way around?",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "MU_P_S_074",
+      "category": "ui_or_other",
+      "en": "PETER: No...anyway, I don't think so. I'm a door guy, Ray. I like to go through doors. The kind you can see all the time. Maybe an occasional window, hey, sometimes I'll go through a...",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "MU_P_S_075",
+      "category": "ui_or_other",
+      "en": "PETER: ...gate. Dr. Stantz.",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "MU_R_S_058",
+      "category": "ui_or_other",
+      "en": "RAY: Dr. Venkman.",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "MU_P_S_076",
+      "category": "ui_or_other",
+      "en": "PETER: Black slime guys again. I think they're running this joint. Just  something about that big yellow eyeball that says \"head guy.\" You know?",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "MU_P_S_077",
+      "category": "ui_or_other",
+      "en": "PETER: Ilyssa! Don't move. Fellas! Ilyssa's down there. And she's lying on the floor!",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "MU_I_S_001",
+      "category": "ui_or_other",
+      "en": "ILYSSA: Ugh. What a nightmare.",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "MU_P_S_078",
+      "category": "ui_or_other",
+      "en": "PETER: Thanks. Just the words a rescuing hero wants to hear from his damsel in distress. Ya know, your eyes are prettier when they aren't glowing.",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "MU_P_S_079",
+      "category": "ui_or_other",
+      "en": "PETER: Where the heck did you come from?",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "MU_E_S_001",
+      "category": "ui_or_other",
+      "en": "EGON: Peter, I've made an extraordinarily  frightening discovery. All my tests indicate that the Ghostworld is beginning to push through cross dimensional portals into this one.",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "MU_R_S_059",
+      "category": "ui_or_other",
+      "en": "RAY: Egon, we've got to get Ilyssa back to the firehouse for tests...",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "MU_P_S_081",
+      "category": "ui_or_other",
+      "en": "PETER: ...and some rest on a comfy couch, like the one in my office. Good call. I'll take her.",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "MU_P_S_081alt",
+      "category": "ui_or_other",
+      "en": "PETER: And we need to get her out of here. Darling? You are way too popular among the black slime crowd.",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "MU_W_S_034",
+      "category": "ui_or_other",
+      "en": "WINSTON: Look. The symbol on the frieze! The nodes are glowing.",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "MU_E_S_002",
+      "category": "ui_or_other",
+      "en": "EGON: Just like the other one. It just occurred to me: those nodes might indicate the locations of all the portals to Ghostworld.",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "MU_W_S_035",
+      "category": "ui_or_other",
+      "en": "WINSTON: They might...",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "MU_R_S_060",
+      "category": "ui_or_other",
+      "en": "RAY: ...and that one's dark because we shut it down at the library.",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "MU_P_S_082",
+      "category": "ui_or_other",
+      "en": "PETER: Okay, so we shut down the rest. Piece of cake, right?",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "MU_E_S_003",
+      "category": "ui_or_other",
+      "en": "EGON: All we have to do is find them.",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "MU_W_S_036",
+      "category": "ui_or_other",
+      "en": "WINSTON: Uh, men? There's only one light out there. So if this place is on that symbol too...",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "MU_E_S_004",
+      "category": "ui_or_other",
+      "en": "EGON: Then it's still active.",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "MU_R_S_061",
+      "category": "ui_or_other",
+      "en": "RAY: Whooaa!",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "MU_R_S_062",
+      "category": "ui_or_other",
+      "en": "RAY: Block the exits!",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "MU_E_S_005",
+      "category": "ui_or_other",
+      "en": "EGON: Don't let it escape with her!",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "MU_W_S_037",
+      "category": "ui_or_other",
+      "en": "WINSTON: You guys hit him with slime! We'll finish him with Proton torpedoes.",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "MU_P_S_084",
+      "category": "ui_or_other",
+      "en": "PETER: Huh?",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "MU_E_S_006",
+      "category": "ui_or_other",
+      "en": "EGON: Aim for the big yellow Eye!",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "MU_W_S_038",
+      "category": "ui_or_other",
+      "en": "WINSTON: Ready!",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "MU_P_S_085",
+      "category": "ui_or_other",
+      "en": "PETER: Winston, get her outta here before he goes after her again!",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "MU_P_S_086",
+      "category": "ui_or_other",
+      "en": "PETER: I hate when that happens.",
+      "id": ""
+    }
+  ]
+}

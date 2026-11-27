@@ -1,0 +1,2018 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\ui.txt",
+  "includes": [],
+  "count": 284,
+  "entries": [
+    {
+      "line_no": 2,
+      "key": "UI_Ok",
+      "category": "ui_or_other",
+      "en": "Ok",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "UI_Yes",
+      "category": "ui_or_other",
+      "en": "Yes",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "UI_No",
+      "category": "ui_or_other",
+      "en": "No",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "UI_On",
+      "category": "ui_or_other",
+      "en": "On",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "UI_Off",
+      "category": "ui_or_other",
+      "en": "Off",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "CMenu_Navigate",
+      "category": "ui_or_other",
+      "en": "Navigate",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "CMenu_Select",
+      "category": "ui_or_other",
+      "en": "Select",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "CMenu_Back",
+      "category": "ui_or_other",
+      "en": "Back",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "CMenu_Save",
+      "category": "ui_or_other",
+      "en": "Save",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "CUnderConstructionMenu_Title",
+      "category": "ui_or_other",
+      "en": "Under Construction",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "CUnderConstructionMenu_button",
+      "category": "ui_or_other",
+      "en": "This menu is under construction",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "CStartMenu_Start",
+      "category": "ui_or_other",
+      "en": "Press @@OKButtonName@@",
+      "id": "",
+      "macros": [
+        "@@OKButtonName@@"
+      ]
+    },
+    {
+      "line_no": 20,
+      "key": "CStartMenu_StartPS3",
+      "category": "ui_or_other",
+      "en": "Press START Button",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "CStartMenu_StartXB2",
+      "category": "ui_or_other",
+      "en": "Press START",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "CStartMenu_StartW32",
+      "category": "ui_or_other",
+      "en": "Press ENTER",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "CMainMenu_LoadLevel",
+      "category": "ui_or_other",
+      "en": "Load Level",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "CMainMenu_Resume",
+      "category": "ui_or_other",
+      "en": "Resume Game",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "CMainMenu_NewGame",
+      "category": "ui_or_other",
+      "en": "New Game",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "CMainMenu_StartDemo",
+      "category": "ui_or_other",
+      "en": "Start Demo",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "CMainMenu_Career",
+      "category": "ui_or_other",
+      "en": "Career",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "CMainMenu_Multiplayer",
+      "category": "ui_or_other",
+      "en": "Multiplayer",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "CMainMenu_Options",
+      "category": "ui_or_other",
+      "en": "Options",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "CMainMenu_Extras",
+      "category": "ui_or_other",
+      "en": "Extras",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "CMainMenu_Exit",
+      "category": "ui_or_other",
+      "en": "Exit",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "CMainMenu_DemoFeatureMsg",
+      "category": "ui_or_other",
+      "en": "This feature is not available in the demo.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "CMainMenu_DemoFeatureTitle",
+      "category": "ui_or_other",
+      "en": "Feature not available",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "CLevelMenu_Title",
+      "category": "ui_or_other",
+      "en": "Load A Level",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "CCareerMenu_Title",
+      "category": "ui_or_other",
+      "en": "Career",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "CCareerMenu_Resume",
+      "category": "ui_or_other",
+      "en": "Resume Career",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "CCareerMenu_Scenes",
+      "category": "ui_or_other",
+      "en": "Replay Mission",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "CCareerMenu_NewGame",
+      "category": "ui_or_other",
+      "en": "New Career",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "CLoadWidget_Hours",
+      "category": "ui_or_other",
+      "en": "Hours",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "CLoadWidget_Minutes",
+      "category": "ui_or_other",
+      "en": "Minutes",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "CLoadWidget_Autosave",
+      "category": "ui_or_other",
+      "en": "Autosave",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "CLoadMenu_TitleCheckpoint",
+      "category": "ui_or_other",
+      "en": "Resume Career",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "CLoadMenu_TitleScene",
+      "category": "ui_or_other",
+      "en": "Load A Mission",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "EDifficulty_Easy",
+      "category": "ui_or_other",
+      "en": "Casual",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "EDifficulty_Normal",
+      "category": "ui_or_other",
+      "en": "Experienced",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "EDifficulty_Hard",
+      "category": "ui_or_other",
+      "en": "Professional",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "CDifficultyMenu_Title",
+      "category": "ui_or_other",
+      "en": "Select Difficulty",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "CDifficultyMenu_EasyDesc",
+      "category": "ui_or_other",
+      "en": "Experience the story, and bust some ghosts.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "CDifficultyMenu_NormalDesc",
+      "category": "ui_or_other",
+      "en": "How about a little bit of a challenge?",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "CDifficultyMenu_HardDesc",
+      "category": "ui_or_other",
+      "en": "Bring it on!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "CScenesWidget_Artifacts",
+      "category": "ui_or_other",
+      "en": "Artifacts",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "CScenesWidget_Rescues",
+      "category": "ui_or_other",
+      "en": "Rescues",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "CScenesWidget_Scans",
+      "category": "ui_or_other",
+      "en": "Ghost Scans",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "CScenesMenu_Title",
+      "category": "ui_or_other",
+      "en": "Replay Mission",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "COptionsMenu_Title",
+      "category": "ui_or_other",
+      "en": "Options",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "COptionsMenu_Gameplay",
+      "category": "ui_or_other",
+      "en": "Gameplay",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "COptionsMenu_Controls",
+      "category": "ui_or_other",
+      "en": "Controls",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "COptionsMenu_GraphicsAudio",
+      "category": "ui_or_other",
+      "en": "Audio / Video",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "CGameplayMenu_Title",
+      "category": "ui_or_other",
+      "en": "Gameplay Options",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "CGameplayMenu_Difficulty",
+      "category": "ui_or_other",
+      "en": "Difficulty",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "CGameplayMenu_TargetAssist",
+      "category": "ui_or_other",
+      "en": "Assisted Targeting",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "CGameplayMenu_TargetAssist_OnDesc",
+      "category": "ui_or_other",
+      "en": "The player receives help hitting enemies",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "CGameplayMenu_TargetAssist_OffDesc",
+      "category": "ui_or_other",
+      "en": "The player does not receive help hitting enemies",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "CGameplayMenu_Subtitles",
+      "category": "ui_or_other",
+      "en": "Subtitles",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "CGameplayMenu_Subtitles_OnDesc",
+      "category": "ui_or_other",
+      "en": "Subtitles are displayed",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "CGameplayMenu_Subtitles_OffDesc",
+      "category": "ui_or_other",
+      "en": "Subtitles are not displayed",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "CGameplayMenu_EnglishAudio",
+      "category": "ui_or_other",
+      "en": "English Audio",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "CGameplayMenu_EnglishAudio_OnDesc",
+      "category": "ui_or_other",
+      "en": "English Audio is played",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "CGameplayMenu_EnglishAudio_OffDesc",
+      "category": "ui_or_other",
+      "en": "English Audio is not played",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "CGameplayMenu_Language",
+      "category": "ui_or_other",
+      "en": "Language",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "CGameplayMenu_DamageTally",
+      "category": "ui_or_other",
+      "en": "Damage Tally",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "CGameplayMenu_DamageTally_OnDesc",
+      "category": "ui_or_other",
+      "en": "Damage Tally is displayed",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "CGameplayMenu_DamageTally_OffDesc",
+      "category": "ui_or_other",
+      "en": "Damage Tally is not displayed",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "CGameplayMenu_ReticleOpacity",
+      "category": "ui_or_other",
+      "en": "Target Reticle",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "CGameplayMenu_ReticleOpacity_OnDesc",
+      "category": "ui_or_other",
+      "en": "Target Reticle is On",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "CGameplayMenu_ReticleOpacity_OffDesc",
+      "category": "ui_or_other",
+      "en": "Target Reticle is Off",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "CGameplayMenu_Earnings",
+      "category": "ui_or_other",
+      "en": "Earnings HUD",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "CGameplayMenu_Earnings_OffDesc",
+      "category": "ui_or_other",
+      "en": "Don't Display Earnings in the HUD",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "CGameplayMenu_Earnings_OnDesc",
+      "category": "ui_or_other",
+      "en": "Display Earnings in the HUD",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "CGameplayMenu_Damages",
+      "category": "ui_or_other",
+      "en": "Damages HUD",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "CGameplayMenu_Damages_OffDesc",
+      "category": "ui_or_other",
+      "en": "Don't Display Damages in the HUD",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "CGameplayMenu_Damages_OnDesc",
+      "category": "ui_or_other",
+      "en": "Display Damages in the HUD",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "CGameplayMenu_StorageDevice",
+      "category": "ui_or_other",
+      "en": "Select Storage Device",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "CGameplayMenu_StorageDevice_Desc",
+      "category": "ui_or_other",
+      "en": "Select a Storage Device for Saved Data",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "CGameplayMenu_Defaults",
+      "category": "ui_or_other",
+      "en": "Restore Defaults",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "CGameplayMenu_Defaults_Desc",
+      "category": "ui_or_other",
+      "en": "Are you sure you want to restore defaults?",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "CGameplayMenu_GoldPack",
+      "category": "ui_or_other",
+      "en": "Gold Proton Pack",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "CGameplayMenu_GoldPack_OnDesc",
+      "category": "ui_or_other",
+      "en": "Equip Gold Proton Pack",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "CGameplayMenu_GoldPack_OffDesc",
+      "category": "ui_or_other",
+      "en": "Remove Gold Proton Pack",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "CGameplayMenu_GraySuit",
+      "category": "ui_or_other",
+      "en": "Gray Flight Suit",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "CGameplayMenu_GraySuit_OnDesc",
+      "category": "ui_or_other",
+      "en": "Equip Gray Flight Suit",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "CGameplayMenu_GraySuit_OffDesc",
+      "category": "ui_or_other",
+      "en": "Remove Gray Flight Suit",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "CControlsMenu_Title",
+      "category": "ui_or_other",
+      "en": "Control Options",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "CControlsMenu_InvertY",
+      "category": "ui_or_other",
+      "en": "Invert Y-Axis (Camera Look)",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "CControlsMenu_InvertY_OnDesc",
+      "category": "ui_or_other",
+      "en": "Inverts stick directions for camera",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "CControlsMenu_InvertYMouse_OnDesc",
+      "category": "ui_or_other",
+      "en": "Inverts mouse directions for camera",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "CControlsMenu_InvertYX360_OnDesc",
+      "category": "ui_or_other",
+      "en": "Inverts stick directions for camera",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "CControlsMenu_InvertY_OffDesc",
+      "category": "ui_or_other",
+      "en": "Inverts stick directions for camera",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "CControlsMenu_InvertYMouse_OffDesc",
+      "category": "ui_or_other",
+      "en": "Inverts mouse directions for camera",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "CControlsMenu_InvertYX360_OffDesc",
+      "category": "ui_or_other",
+      "en": "Inverts stick directions for camera",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "CControlsMenu_InvertWrangle",
+      "category": "ui_or_other",
+      "en": "Invert Y-Axis (Capture Stream)",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "CControlsMenu_InvertWrangle_OnDesc",
+      "category": "ui_or_other",
+      "en": "Inverts stick directions while capturing ghosts",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "CControlsMenu_InvertWrangleMouse_OnDesc",
+      "category": "ui_or_other",
+      "en": "Inverts mouse directions while capturing ghosts",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "CControlsMenu_InvertWrangleX360_OnDesc",
+      "category": "ui_or_other",
+      "en": "Inverts stick directions while capturing ghosts",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "CControlsMenu_InvertWrangle_OffDesc",
+      "category": "ui_or_other",
+      "en": "Inverts stick directions while capturing ghosts",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "CControlsMenu_InvertWrangleMouse_OffDesc",
+      "category": "ui_or_other",
+      "en": "Inverts mouse directions while capturing ghosts",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "CControlsMenu_InvertWrangleX360_OffDesc",
+      "category": "ui_or_other",
+      "en": "Inverts stick directions while capturing ghosts",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "CControlsMenu_HorzSensitivity",
+      "category": "ui_or_other",
+      "en": "Horizontal Sensitivity",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "CControlsMenu_HorzSensitivity_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the controller's horizontal sensitivity",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "CControlsMenu_HorzSensitivityMouse_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the mouse's horizontal sensitivity",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "CControlsMenu_HorzSensitivityX360_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the Xbox 360 Controller's horizontal sensitivity",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "CControlsMenu_VertSensitivity",
+      "category": "ui_or_other",
+      "en": "Vertical Sensitivity",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "CControlsMenu_VertSensitivity_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the controller's vertical sensitivity",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "CControlsMenu_VertSensitivityMouse_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the mouse's vertical sensitivity",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "CControlsMenu_VertSensitivityX360_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the Xbox 360 Controller's vertical sensitivity",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "CControlsMenu_Vibration",
+      "category": "ui_or_other",
+      "en": "Vibration",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "CControlsMenu_Vibration_OnDesc",
+      "category": "ui_or_other",
+      "en": "Controller's vibration is on",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "CControlsMenu_Vibration_OffDesc",
+      "category": "ui_or_other",
+      "en": "Controller's vibration is turned off",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "CControlsMenu_VibrationX360_OnDesc",
+      "category": "ui_or_other",
+      "en": "Xbox 360 Controller's vibration is on",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "CControlsMenu_VibrationX360_OffDesc",
+      "category": "ui_or_other",
+      "en": "Xbox 360 Controller's vibration is turned off",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "CControlsMenu_SixAxis",
+      "category": "ui_or_other",
+      "en": "Motion sensor function",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "CControlsMenu_SixAxis_OnDesc",
+      "category": "ui_or_other",
+      "en": "Turn Motion sensor function Wrangling on",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "CControlsMenu_SixAxis_OffDesc",
+      "category": "ui_or_other",
+      "en": "Turn Motion sensor function Wrangling off",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "CControlsMenu_TriggerLayout",
+      "category": "ui_or_other",
+      "en": "L2, R2 Layout",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "CControlsMenu_TriggerLayout360",
+      "category": "ui_or_other",
+      "en": "LT, RT Layout",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "CControlsMenu_TriggerLayout_DefDesc",
+      "category": "ui_or_other",
+      "en": "@@ItemMode1ButtonName@@ Primary Fire, @@ItemMode2ButtonName@@ Secondary Fire",
+      "id": "",
+      "macros": [
+        "@@ItemMode1ButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 151,
+      "key": "CControlsMenu_TriggerLayout_RevDesc",
+      "category": "ui_or_other",
+      "en": "@@ItemMode1ButtonName@@ Primary Fire, @@ItemMode2ButtonName@@ Secondary Fire",
+      "id": "",
+      "macros": [
+        "@@ItemMode1ButtonName@@",
+        "@@ItemMode2ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 152,
+      "key": "CControlsMenu_StickLayout",
+      "category": "ui_or_other",
+      "en": "Stick Layout",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "CControlsMenu_StickLayoutX360",
+      "category": "ui_or_other",
+      "en": "Stick Layout",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "CControlsMenu_StickLayout_DefDesc",
+      "category": "ui_or_other",
+      "en": "@@CameraHAxisName@@ Look around, @@MoveAxisName@@ Movement",
+      "id": "",
+      "macros": [
+        "@@CameraHAxisName@@",
+        "@@MoveAxisName@@"
+      ]
+    },
+    {
+      "line_no": 155,
+      "key": "CControlsMenu_StickLayout_RevDesc",
+      "category": "ui_or_other",
+      "en": "@@CameraHAxisName@@ Look around, @@MoveAxisName@@ Movement",
+      "id": "",
+      "macros": [
+        "@@CameraHAxisName@@",
+        "@@MoveAxisName@@"
+      ]
+    },
+    {
+      "line_no": 156,
+      "key": "CControlsMenu_ReticleOpacity",
+      "category": "ui_or_other",
+      "en": "Reticle Opacity",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "CControlsMenu_ReticleOpacity_Desc",
+      "category": "ui_or_other",
+      "en": "Adjust the in-game reticle's opacity",
+      "id": ""
+    },
+    {
+      "line_no": 158,
+      "key": "CControlsMenu_ControllerType",
+      "category": "ui_or_other",
+      "en": "Controller",
+      "id": ""
+    },
+    {
+      "line_no": 159,
+      "key": "CControlsMenu_ControllerType_MouseKeyboardDesc",
+      "category": "ui_or_other",
+      "en": "Use a keyboard and mouse",
+      "id": ""
+    },
+    {
+      "line_no": 160,
+      "key": "CControlsMenu_ControllerType_GamepadDesc",
+      "category": "ui_or_other",
+      "en": "Use a gamepad",
+      "id": ""
+    },
+    {
+      "line_no": 161,
+      "key": "CControlsMenu_Mapping",
+      "category": "ui_or_other",
+      "en": "Map Controls",
+      "id": ""
+    },
+    {
+      "line_no": 162,
+      "key": "CControlsMenu_Mapping_Desc",
+      "category": "ui_or_other",
+      "en": "Customize the controller's button layout",
+      "id": ""
+    },
+    {
+      "line_no": 163,
+      "key": "CControlsMenu_MappingKeyboard_Desc",
+      "category": "ui_or_other",
+      "en": "Customize Mouse / Keyboard layout",
+      "id": ""
+    },
+    {
+      "line_no": 164,
+      "key": "CControlsMenu_Layout",
+      "category": "ui_or_other",
+      "en": "Controller Layout",
+      "id": ""
+    },
+    {
+      "line_no": 165,
+      "key": "CControlsMenu_Layout_Desc",
+      "category": "ui_or_other",
+      "en": "View the controller's button layout",
+      "id": ""
+    },
+    {
+      "line_no": 166,
+      "key": "CControlsMenu_Default",
+      "category": "ui_or_other",
+      "en": "Restore Default Controls",
+      "id": ""
+    },
+    {
+      "line_no": 167,
+      "key": "CControlsMenu_Default_Desc",
+      "category": "ui_or_other",
+      "en": "Restore controller's default button layout",
+      "id": ""
+    },
+    {
+      "line_no": 169,
+      "key": "CControlsMenu_MappingX360_Desc",
+      "category": "ui_or_other",
+      "en": "Customize the Xbox 360 Controller's button layout",
+      "id": ""
+    },
+    {
+      "line_no": 170,
+      "key": "CControlsMenu_LayoutX360",
+      "category": "ui_or_other",
+      "en": "Xbox 360 Controller Layout",
+      "id": ""
+    },
+    {
+      "line_no": 171,
+      "key": "CControlsMenu_LayoutX360_Desc",
+      "category": "ui_or_other",
+      "en": "View the Xbox 360 Controller's button layout",
+      "id": ""
+    },
+    {
+      "line_no": 172,
+      "key": "CControlsMenu_DefaultX360_Desc",
+      "category": "ui_or_other",
+      "en": "Restore Xbox 360 Controller's default button layout",
+      "id": ""
+    },
+    {
+      "line_no": 174,
+      "key": "CControlsMenu_Layout_Default",
+      "category": "ui_or_other",
+      "en": "Default",
+      "id": ""
+    },
+    {
+      "line_no": 175,
+      "key": "CControlsMenu_Layout_Reverse",
+      "category": "ui_or_other",
+      "en": "Reverse",
+      "id": ""
+    },
+    {
+      "line_no": 176,
+      "key": "CControlsMenu_ControllerType_MouseKeyboard",
+      "category": "ui_or_other",
+      "en": "Mouse / Keyboard",
+      "id": ""
+    },
+    {
+      "line_no": 177,
+      "key": "CControlsMenu_ControllerType_Gamepad",
+      "category": "ui_or_other",
+      "en": "Gamepad",
+      "id": ""
+    },
+    {
+      "line_no": 178,
+      "key": "CControlsMenu_ControllerType_XboxControllerWindows",
+      "category": "ui_or_other",
+      "en": "Xbox 360 Controller for Windows",
+      "id": ""
+    },
+    {
+      "line_no": 179,
+      "key": "CControlsMenu_ResetControlsTitle",
+      "category": "ui_or_other",
+      "en": "Reset Controls",
+      "id": ""
+    },
+    {
+      "line_no": 180,
+      "key": "CControlsMenu_ResetControlsMessage",
+      "category": "ui_or_other",
+      "en": "Your controls have been reset@@newline@@to the default configuration.",
+      "id": "",
+      "macros": [
+        "@@newline@@"
+      ]
+    },
+    {
+      "line_no": 183,
+      "key": "CMappingMenu_Title",
+      "category": "ui_or_other",
+      "en": "Controller Mapping",
+      "id": ""
+    },
+    {
+      "line_no": 184,
+      "key": "CMappingMenu_Title360",
+      "category": "ui_or_other",
+      "en": "Xbox 360 Controller Mapping",
+      "id": ""
+    },
+    {
+      "line_no": 185,
+      "key": "CMappingMenu_Accept",
+      "category": "ui_or_other",
+      "en": "Accept",
+      "id": ""
+    },
+    {
+      "line_no": 186,
+      "key": "CMappingMenu_Cancel",
+      "category": "ui_or_other",
+      "en": "Cancel",
+      "id": ""
+    },
+    {
+      "line_no": 187,
+      "key": "CMappingMenu_Reassign",
+      "category": "ui_or_other",
+      "en": "Reassign",
+      "id": ""
+    },
+    {
+      "line_no": 188,
+      "key": "CMappingMenu_PressAnyKey",
+      "category": "ui_or_other",
+      "en": "Press Any Key",
+      "id": ""
+    },
+    {
+      "line_no": 189,
+      "key": "CMappingMenu_Default",
+      "category": "ui_or_other",
+      "en": "Defaults",
+      "id": ""
+    },
+    {
+      "line_no": 190,
+      "key": "CMappingMenu_MapMessageFace",
+      "category": "ui_or_other",
+      "en": "Reassign @@",
+      "id": ""
+    },
+    {
+      "line_no": 191,
+      "key": "CMappingMenu_MapMessageDPad",
+      "category": "ui_or_other",
+      "en": "Reassign",
+      "id": ""
+    },
+    {
+      "line_no": 192,
+      "key": "CMappingMenu_ConfirmTitle",
+      "category": "ui_or_other",
+      "en": "Confirmation",
+      "id": ""
+    },
+    {
+      "line_no": 193,
+      "key": "CMappingMenu_ConfirmMessage",
+      "category": "ui_or_other",
+      "en": "Would you like to keep your changes?",
+      "id": ""
+    },
+    {
+      "line_no": 194,
+      "key": "CMappingMenu_Desc0",
+      "category": "ui_or_other",
+      "en": "Select new button",
+      "id": ""
+    },
+    {
+      "line_no": 195,
+      "key": "CMappingMenu_Desc1",
+      "category": "ui_or_other",
+      "en": "button",
+      "id": ""
+    },
+    {
+      "line_no": 198,
+      "key": "CLayoutMenu_Title",
+      "category": "ui_or_other",
+      "en": "Controller Layout",
+      "id": ""
+    },
+    {
+      "line_no": 199,
+      "key": "CLayoutMenu_Title360",
+      "category": "ui_or_other",
+      "en": "Xbox 360 Controller Layout",
+      "id": ""
+    },
+    {
+      "line_no": 200,
+      "key": "CLayoutMenu_EquipmentText",
+      "category": "ui_or_other",
+      "en": "Equipment Selection",
+      "id": ""
+    },
+    {
+      "line_no": 201,
+      "key": "CLayoutMenu_PlayerText",
+      "category": "ui_or_other",
+      "en": "Player Movement",
+      "id": ""
+    },
+    {
+      "line_no": 202,
+      "key": "CLayoutMenu_CameraText",
+      "category": "ui_or_other",
+      "en": "Camera Movement",
+      "id": ""
+    },
+    {
+      "line_no": 203,
+      "key": "CLayoutMenu_BackText",
+      "category": "ui_or_other",
+      "en": "View New Information",
+      "id": ""
+    },
+    {
+      "line_no": 204,
+      "key": "CLayoutMenu_WranglingText",
+      "category": "ui_or_other",
+      "en": "Motion sensor function",
+      "id": ""
+    },
+    {
+      "line_no": 207,
+      "key": "CGraphicsAudioMenu_Title",
+      "category": "ui_or_other",
+      "en": "Audio / Video Options",
+      "id": ""
+    },
+    {
+      "line_no": 208,
+      "key": "CGraphicsAudioMenu_Brightness",
+      "category": "ui_or_other",
+      "en": "Brightness",
+      "id": ""
+    },
+    {
+      "line_no": 209,
+      "key": "CGraphicsAudioMenu_Brightness_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the screen brightness",
+      "id": ""
+    },
+    {
+      "line_no": 210,
+      "key": "CGraphicsAudioMenu_MasterVolume",
+      "category": "ui_or_other",
+      "en": "Master Volume",
+      "id": ""
+    },
+    {
+      "line_no": 211,
+      "key": "CGraphicsAudioMenu_MasterVolume_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the master volume",
+      "id": ""
+    },
+    {
+      "line_no": 212,
+      "key": "CGraphicsAudioMenu_Gamma",
+      "category": "ui_or_other",
+      "en": "Gamma",
+      "id": ""
+    },
+    {
+      "line_no": 213,
+      "key": "CGraphicsAudioMenu_Gamma_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the screen gamma",
+      "id": ""
+    },
+    {
+      "line_no": 214,
+      "key": "CGraphicsAudioMenu_MusicVolume",
+      "category": "ui_or_other",
+      "en": "Music Volume",
+      "id": ""
+    },
+    {
+      "line_no": 215,
+      "key": "CGraphicsAudioMenu_MusicVolume_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the volume of the game's music",
+      "id": ""
+    },
+    {
+      "line_no": 216,
+      "key": "CGraphicsAudioMenu_EffectsVolume",
+      "category": "ui_or_other",
+      "en": "Effects Volume",
+      "id": ""
+    },
+    {
+      "line_no": 217,
+      "key": "CGraphicsAudioMenu_EffectsVolume_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the volume of the game's effects",
+      "id": ""
+    },
+    {
+      "line_no": 218,
+      "key": "CGraphicsAudioMenu_DialogVolume",
+      "category": "ui_or_other",
+      "en": "Dialog Volume",
+      "id": ""
+    },
+    {
+      "line_no": 219,
+      "key": "CGraphicsAudioMenu_DialogVolume_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the volume of the game's dialog",
+      "id": ""
+    },
+    {
+      "line_no": 220,
+      "key": "CGraphicsAudioMenu_AmbientVolume",
+      "category": "ui_or_other",
+      "en": "Ambience Volume",
+      "id": ""
+    },
+    {
+      "line_no": 221,
+      "key": "CGraphicsAudioMenu_AmbientVolume_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the volume of the game's ambient sounds",
+      "id": ""
+    },
+    {
+      "line_no": 222,
+      "key": "CGraphicsAudioMenu_FMVVolume",
+      "category": "ui_or_other",
+      "en": "Movie Volume",
+      "id": ""
+    },
+    {
+      "line_no": 223,
+      "key": "CGraphicsAudioMenu_FMVVolume_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts the volume of the game's cinematics",
+      "id": ""
+    },
+    {
+      "line_no": 224,
+      "key": "CGraphicsAudioMenu_Resolution",
+      "category": "ui_or_other",
+      "en": "Resolution",
+      "id": ""
+    },
+    {
+      "line_no": 225,
+      "key": "CGraphicsAudioMenu_Resolution_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts screen resolution",
+      "id": ""
+    },
+    {
+      "line_no": 226,
+      "key": "CGraphicsAudioMenu_TextureDetail",
+      "category": "ui_or_other",
+      "en": "Texture Detail",
+      "id": ""
+    },
+    {
+      "line_no": 227,
+      "key": "CGraphicsAudioMenu_TextureDetail_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts Detail on Textures",
+      "id": ""
+    },
+    {
+      "line_no": 228,
+      "key": "CGraphicsAudioMenu_ShadowDetail",
+      "category": "ui_or_other",
+      "en": "Shadow Detail",
+      "id": ""
+    },
+    {
+      "line_no": 229,
+      "key": "CGraphicsAudioMenu_ShadowDetail_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts Detail on Shadows",
+      "id": ""
+    },
+    {
+      "line_no": 230,
+      "key": "CGraphicsAudioMenu_GraphicsCard",
+      "category": "ui_or_other",
+      "en": "Graphics Card",
+      "id": ""
+    },
+    {
+      "line_no": 231,
+      "key": "CGraphicsAudioMenu_GraphicsCard_Desc",
+      "category": "ui_or_other",
+      "en": "Select which graphics card the game uses for rendering",
+      "id": ""
+    },
+    {
+      "line_no": 232,
+      "key": "CGraphicsAudioMenu_Low",
+      "category": "ui_or_other",
+      "en": "Low",
+      "id": ""
+    },
+    {
+      "line_no": 233,
+      "key": "CGraphicsAudioMenu_Medium",
+      "category": "ui_or_other",
+      "en": "Medium",
+      "id": ""
+    },
+    {
+      "line_no": 234,
+      "key": "CGraphicsAudioMenu_High",
+      "category": "ui_or_other",
+      "en": "High",
+      "id": ""
+    },
+    {
+      "line_no": 235,
+      "key": "CGraphicsAudioMenu_ConfirmTitle",
+      "category": "ui_or_other",
+      "en": "Confirm Settings",
+      "id": ""
+    },
+    {
+      "line_no": 236,
+      "key": "CGraphicsAudioMenu_ConfirmDialogue",
+      "category": "ui_or_other",
+      "en": "Do you want to keep these settings?",
+      "id": ""
+    },
+    {
+      "line_no": 237,
+      "key": "CGraphicsAudioMenu_Timer",
+      "category": "ui_or_other",
+      "en": "Changes will revert in",
+      "id": ""
+    },
+    {
+      "line_no": 238,
+      "key": "CGraphicsAudioMenu_Widescreen",
+      "category": "ui_or_other",
+      "en": "Widescreen",
+      "id": ""
+    },
+    {
+      "line_no": 239,
+      "key": "CGraphicsAudioMenu_SoftParticles",
+      "category": "ui_or_other",
+      "en": "Soft Particles",
+      "id": ""
+    },
+    {
+      "line_no": 240,
+      "key": "CGraphicsAudioMenu_SoftParticles_Desc",
+      "category": "ui_or_other",
+      "en": "Turns soft particles on (slower) or off (faster).",
+      "id": ""
+    },
+    {
+      "line_no": 241,
+      "key": "CGraphicsAudioMenu_MegaDamage",
+      "category": "ui_or_other",
+      "en": "Persistent Debris",
+      "id": ""
+    },
+    {
+      "line_no": 242,
+      "key": "CGraphicsAudioMenu_MegaDamage_Desc",
+      "category": "ui_or_other",
+      "en": "Turns persistent debris on (slower) or off (faster).",
+      "id": ""
+    },
+    {
+      "line_no": 243,
+      "key": "CGraphicsAudioMenu_SSAO",
+      "category": "ui_or_other",
+      "en": "Ambient Occlusion",
+      "id": ""
+    },
+    {
+      "line_no": 244,
+      "key": "CGraphicsAudioMenu_SSAO_Desc",
+      "category": "ui_or_other",
+      "en": "Turns ambient occlusion on (slower) or off (faster).",
+      "id": ""
+    },
+    {
+      "line_no": 245,
+      "key": "CGraphicsAudioMenu_ShadowMaps",
+      "category": "ui_or_other",
+      "en": "Shadow Maps",
+      "id": ""
+    },
+    {
+      "line_no": 246,
+      "key": "CGraphicsAudioMenu_ShadowMaps_Desc",
+      "category": "ui_or_other",
+      "en": "Turns shadow maps on (slower) or off (faster).",
+      "id": ""
+    },
+    {
+      "line_no": 247,
+      "key": "CGraphicsAudioMenu_MirrorDetail",
+      "category": "ui_or_other",
+      "en": "Mirror Detail",
+      "id": ""
+    },
+    {
+      "line_no": 248,
+      "key": "CGraphicsAudioMenu_MirrorDetail_Desc",
+      "category": "ui_or_other",
+      "en": "Adjusts Detail on Mirrors",
+      "id": ""
+    },
+    {
+      "line_no": 249,
+      "key": "CGraphicsAudioMenu_BookDetail",
+      "category": "ui_or_other",
+      "en": "Book Detail",
+      "id": ""
+    },
+    {
+      "line_no": 250,
+      "key": "CGraphicsAudioMenu_BookDetail_Desc",
+      "category": "ui_or_other",
+      "en": "Renders more books on (slower) or less when off (faster).",
+      "id": ""
+    },
+    {
+      "line_no": 251,
+      "key": "CGraphicsAudioMenu_LockTo30Hz",
+      "category": "ui_or_other",
+      "en": "Lock display to 30Hz refresh",
+      "id": ""
+    },
+    {
+      "line_no": 252,
+      "key": "CGraphicsAudioMenu_LockTo30Hz_Desc",
+      "category": "ui_or_other",
+      "en": "Turns on or off the 30Hz frame rate lock",
+      "id": ""
+    },
+    {
+      "line_no": 253,
+      "key": "CGraphicsAudioMenu_LockTo60Hz",
+      "category": "ui_or_other",
+      "en": "Lock display to 60Hz refresh",
+      "id": ""
+    },
+    {
+      "line_no": 254,
+      "key": "CGraphicsAudioMenu_LockTo60Hz_Desc",
+      "category": "ui_or_other",
+      "en": "Turns on or off the 60Hz frame rate lock",
+      "id": ""
+    },
+    {
+      "line_no": 255,
+      "key": "CGraphicsAudioMenu_Wait",
+      "category": "ui_or_other",
+      "en": "Applying graphics changes. Please wait, this may take a while.",
+      "id": ""
+    },
+    {
+      "line_no": 256,
+      "key": "CGraphicsAudioMenu_WaitSimple",
+      "category": "ui_or_other",
+      "en": "Please wait",
+      "id": ""
+    },
+    {
+      "line_no": 259,
+      "key": "CTimeoutDialogMenu_UnitOfTime",
+      "category": "ui_or_other",
+      "en": "second",
+      "id": ""
+    },
+    {
+      "line_no": 260,
+      "key": "CTimeoutDialogMenu_UnitOfTimePlural",
+      "category": "ui_or_other",
+      "en": "seconds",
+      "id": ""
+    },
+    {
+      "line_no": 263,
+      "key": "CExtrasMenu_Title",
+      "category": "ui_or_other",
+      "en": "Extras",
+      "id": ""
+    },
+    {
+      "line_no": 264,
+      "key": "CExtrasMenu_GBManual",
+      "category": "ui_or_other",
+      "en": "Ghostbusters Manual",
+      "id": ""
+    },
+    {
+      "line_no": 265,
+      "key": "CExtrasMenu_Scenes",
+      "category": "ui_or_other",
+      "en": "Replay Mission",
+      "id": ""
+    },
+    {
+      "line_no": 266,
+      "key": "CExtrasMenu_AchievementsXB2",
+      "category": "ui_or_other",
+      "en": "Achievements",
+      "id": ""
+    },
+    {
+      "line_no": 267,
+      "key": "CExtrasMenu_AchievementsPS3",
+      "category": "ui_or_other",
+      "en": "Trophies",
+      "id": ""
+    },
+    {
+      "line_no": 268,
+      "key": "CExtrasMenu_AchievementsW32",
+      "category": "ui_or_other",
+      "en": "Ghostbuster Challenges",
+      "id": ""
+    },
+    {
+      "line_no": 269,
+      "key": "CExtrasMenu_Art",
+      "category": "ui_or_other",
+      "en": "Art",
+      "id": ""
+    },
+    {
+      "line_no": 270,
+      "key": "CExtrasMenu_Videos",
+      "category": "ui_or_other",
+      "en": "Videos",
+      "id": ""
+    },
+    {
+      "line_no": 271,
+      "key": "CExtrasMenu_DLContent",
+      "category": "ui_or_other",
+      "en": "Downloadable Content",
+      "id": ""
+    },
+    {
+      "line_no": 272,
+      "key": "CExtrasMenu_Credits",
+      "category": "ui_or_other",
+      "en": "Credits",
+      "id": ""
+    },
+    {
+      "line_no": 275,
+      "key": "CAchievementsMenu_TitleXB2",
+      "category": "ui_or_other",
+      "en": "Achievements",
+      "id": ""
+    },
+    {
+      "line_no": 276,
+      "key": "CAchievementsMenu_TitlePS3",
+      "category": "ui_or_other",
+      "en": "Trophies",
+      "id": ""
+    },
+    {
+      "line_no": 277,
+      "key": "CAchievementsMenu_TitleW32",
+      "category": "ui_or_other",
+      "en": "Ghostbuster Challenges",
+      "id": ""
+    },
+    {
+      "line_no": 278,
+      "key": "CAchievementsMenu_Complete",
+      "category": "ui_or_other",
+      "en": "Complete",
+      "id": ""
+    },
+    {
+      "line_no": 279,
+      "key": "CAchievementsMenu_Incomplete",
+      "category": "ui_or_other",
+      "en": "Incomplete",
+      "id": ""
+    },
+    {
+      "line_no": 282,
+      "key": "CArtGalleryMenu_Title",
+      "category": "ui_or_other",
+      "en": "Art Galleries",
+      "id": ""
+    },
+    {
+      "line_no": 283,
+      "key": "CArtGalleryMenu_Locked",
+      "category": "ui_or_other",
+      "en": "Locked",
+      "id": ""
+    },
+    {
+      "line_no": 284,
+      "key": "CArtGalleryMenu_Firehouse",
+      "category": "ui_or_other",
+      "en": "Firehouse",
+      "id": ""
+    },
+    {
+      "line_no": 285,
+      "key": "CArtGalleryMenu_Hotel",
+      "category": "ui_or_other",
+      "en": "Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 286,
+      "key": "CArtGalleryMenu_TimesSquare",
+      "category": "ui_or_other",
+      "en": "Times Square",
+      "id": ""
+    },
+    {
+      "line_no": 287,
+      "key": "CArtGalleryMenu_Library",
+      "category": "ui_or_other",
+      "en": "Public Library",
+      "id": ""
+    },
+    {
+      "line_no": 288,
+      "key": "CArtGalleryMenu_Museum",
+      "category": "ui_or_other",
+      "en": "History Museum",
+      "id": ""
+    },
+    {
+      "line_no": 289,
+      "key": "CArtGalleryMenu_Parade",
+      "category": "ui_or_other",
+      "en": "Thanksgiving Day Parade",
+      "id": ""
+    },
+    {
+      "line_no": 290,
+      "key": "CArtGalleryMenu_HotelReturn",
+      "category": "ui_or_other",
+      "en": "Return to Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 291,
+      "key": "CArtGalleryMenu_LostIsland",
+      "category": "ui_or_other",
+      "en": "Lost Island",
+      "id": ""
+    },
+    {
+      "line_no": 292,
+      "key": "CArtGalleryMenu_Cemetery",
+      "category": "ui_or_other",
+      "en": "Central Park Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 293,
+      "key": "CArtGalleryMenu_Misc",
+      "category": "ui_or_other",
+      "en": "Miscellaneous",
+      "id": ""
+    },
+    {
+      "line_no": 296,
+      "key": "CImageGalleryMenu_Title",
+      "category": "ui_or_other",
+      "en": "Unlocked Art",
+      "id": ""
+    },
+    {
+      "line_no": 297,
+      "key": "CImageGalleryMenu_Pan",
+      "category": "ui_or_other",
+      "en": "Pan",
+      "id": ""
+    },
+    {
+      "line_no": 298,
+      "key": "CImageGalleryMenu_ZoomIn",
+      "category": "ui_or_other",
+      "en": "Zoom In",
+      "id": ""
+    },
+    {
+      "line_no": 299,
+      "key": "CImageGalleryMenu_ZoomOut",
+      "category": "ui_or_other",
+      "en": "Zoom Out",
+      "id": ""
+    },
+    {
+      "line_no": 302,
+      "key": "CVideosMenu_Title",
+      "category": "ui_or_other",
+      "en": "Unlocked Videos",
+      "id": ""
+    },
+    {
+      "line_no": 305,
+      "key": "CProfileMenu_Title",
+      "category": "ui_or_other",
+      "en": "Choose a Profile",
+      "id": ""
+    },
+    {
+      "line_no": 308,
+      "key": "XB2SignIn_Title",
+      "category": "ui_or_other",
+      "en": "No Profile",
+      "id": ""
+    },
+    {
+      "line_no": 309,
+      "key": "XB2SignIn_Text",
+      "category": "ui_or_other",
+      "en": "If you do not sign in, you will lose any unsaved progress. Would you like to sign in?",
+      "id": ""
+    },
+    {
+      "line_no": 310,
+      "key": "XB2SignIn_Yes",
+      "category": "ui_or_other",
+      "en": "Yes, sign in",
+      "id": ""
+    },
+    {
+      "line_no": 311,
+      "key": "XB2SignIn_No",
+      "category": "ui_or_other",
+      "en": "No, don't sign in",
+      "id": ""
+    },
+    {
+      "line_no": 314,
+      "key": "XB2Device_Title",
+      "category": "ui_or_other",
+      "en": "No Storage Device",
+      "id": ""
+    },
+    {
+      "line_no": 315,
+      "key": "XB2Device_Text",
+      "category": "ui_or_other",
+      "en": "If you do not choose a storage device, you will not be able to save your progress. Would you like to choose a storage device?",
+      "id": ""
+    },
+    {
+      "line_no": 316,
+      "key": "XB2Device_Yes",
+      "category": "ui_or_other",
+      "en": "Yes, choose a storage device",
+      "id": ""
+    },
+    {
+      "line_no": 317,
+      "key": "XB2Device_No",
+      "category": "ui_or_other",
+      "en": "No, don't choose a storage device",
+      "id": ""
+    },
+    {
+      "line_no": 320,
+      "key": "PS3Device_Title",
+      "category": "ui_or_other",
+      "en": "HDD Storage Device",
+      "id": ""
+    },
+    {
+      "line_no": 321,
+      "key": "PS3Device_Text",
+      "category": "ui_or_other",
+      "en": "This game saves data automatically at certain points.  Do not switch off the power when the HDD access indicator is flashing.",
+      "id": ""
+    },
+    {
+      "line_no": 324,
+      "key": "CMissionSummaryLevelMenu_Title",
+      "category": "ui_or_other",
+      "en": "Mission Summary Reports",
+      "id": ""
+    },
+    {
+      "line_no": 325,
+      "key": "CMissionSummaryLevelMenu_Firehouse",
+      "category": "ui_or_other",
+      "en": "Firehouse",
+      "id": ""
+    },
+    {
+      "line_no": 326,
+      "key": "CMissionSummaryLevelMenu_Hotel",
+      "category": "ui_or_other",
+      "en": "Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 327,
+      "key": "CMissionSummaryLevelMenu_TimesSquare",
+      "category": "ui_or_other",
+      "en": "Times Square",
+      "id": ""
+    },
+    {
+      "line_no": 328,
+      "key": "CMissionSummaryLevelMenu_Library",
+      "category": "ui_or_other",
+      "en": "Public Library",
+      "id": ""
+    },
+    {
+      "line_no": 329,
+      "key": "CMissionSummaryLevelMenu_Museum",
+      "category": "ui_or_other",
+      "en": "History Museum",
+      "id": ""
+    },
+    {
+      "line_no": 330,
+      "key": "CMissionSummaryLevelMenu_Parade",
+      "category": "ui_or_other",
+      "en": "Thanksgiving Day Parade",
+      "id": ""
+    },
+    {
+      "line_no": 331,
+      "key": "CMissionSummaryLevelMenu_HotelReturn",
+      "category": "ui_or_other",
+      "en": "Return to Hotel Sedgewick",
+      "id": ""
+    },
+    {
+      "line_no": 332,
+      "key": "CMissionSummaryLevelMenu_LostIsland",
+      "category": "ui_or_other",
+      "en": "Lost Island",
+      "id": ""
+    },
+    {
+      "line_no": 333,
+      "key": "CMissionSummaryLevelMenu_Cemetery",
+      "category": "ui_or_other",
+      "en": "Central Park Cemetery",
+      "id": ""
+    },
+    {
+      "line_no": 336,
+      "key": "CMissionSummaryMenu_EarningsTitle",
+      "category": "ui_or_other",
+      "en": "Earnings Report",
+      "id": ""
+    },
+    {
+      "line_no": 337,
+      "key": "CMissionSummaryMenu_EarningsHeader",
+      "category": "ui_or_other",
+      "en": "Top Targets",
+      "id": ""
+    },
+    {
+      "line_no": 338,
+      "key": "CMissionSummaryMenu_EarningsFooter",
+      "category": "ui_or_other",
+      "en": "page 1 of 2",
+      "id": ""
+    },
+    {
+      "line_no": 339,
+      "key": "CMissionSummaryMenu_EarningsOther",
+      "category": "ui_or_other",
+      "en": "Other Earnings",
+      "id": ""
+    },
+    {
+      "line_no": 340,
+      "key": "CMissionSummaryMenu_EarningsTotal",
+      "category": "ui_or_other",
+      "en": "Total Earnings",
+      "id": ""
+    },
+    {
+      "line_no": 341,
+      "key": "CMissionSummaryMenu_DamageTitle",
+      "category": "ui_or_other",
+      "en": "Damage Claim",
+      "id": ""
+    },
+    {
+      "line_no": 342,
+      "key": "CMissionSummaryMenu_DamageHeader",
+      "category": "ui_or_other",
+      "en": "Items",
+      "id": ""
+    },
+    {
+      "line_no": 343,
+      "key": "CMissionSummaryMenu_DamageFooter",
+      "category": "ui_or_other",
+      "en": "page 2 of 2",
+      "id": ""
+    },
+    {
+      "line_no": 344,
+      "key": "CMissionSummaryMenu_DamageTotal",
+      "category": "ui_or_other",
+      "en": "Total Damages",
+      "id": ""
+    },
+    {
+      "line_no": 347,
+      "key": "CGhostViewerMenu_Title",
+      "category": "ui_or_other",
+      "en": "Containment Manifest",
+      "id": ""
+    },
+    {
+      "line_no": 348,
+      "key": "CGhostViewerMenu_Rotate",
+      "category": "ui_or_other",
+      "en": "Rotate / Zoom",
+      "id": ""
+    },
+    {
+      "line_no": 351,
+      "key": "LegalIntro",
+      "category": "ui_or_other",
+      "en": "\"GHOSTBUSTERS\", the video game © 2008 Columbia Pictures Industries, Inc. Game Software excluding Columbia Pictures elements © 2008 Vivendi Games, Inc. All rights reserved.",
+      "id": ""
+    }
+  ]
+}

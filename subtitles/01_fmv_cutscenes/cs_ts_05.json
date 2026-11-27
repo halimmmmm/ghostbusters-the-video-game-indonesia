@@ -1,0 +1,130 @@
+{
+  "version": 3,
+  "guid_hex": "1b95fc7641ef68af14bbd4709b7a53f1",
+  "flags": 0,
+  "count": 5,
+  "entries": [
+    {
+      "index": 0,
+      "start_sec": 12.346,
+      "end_sec": 17.117,
+      "start_hex": "37894541",
+      "end_hex": "9eef8841",
+      "en": "All full. Going up. He, uh, just passed gas. Catch the next one.",
+      "id": "Sudah penuh. Mau naik. Dia, eh, baru saja buang angin. Naik lift berikutnya saja.",
+      "_orig_langs": [
+        "All full. Going up. He, uh, just passed gas. Catch the next one.",
+        "Pas de place. On monte. J'ai... euh... J'ai des gaz. Prenez le suivant.",
+        "È pieno. Sale. Ehm, ho fatto una puzzetta. Prendete il prossimo.",
+        "Lleno. Subiendo. Este acaba de, ehm, gasear. Coja el siguiente.",
+        "Alles voll! Aufwärts. Er, äh, hat einen fahren lassen. Nehmen Sie den Nächsten.",
+        "All full. Going up. He, uh, just passed gas. Catch the next one.",
+        "All full. Going up. He, uh, just passed gas. Catch the next one.",
+        "Helemaal vol. We gaan omhoog. Hij liet een scheet. Neem de volgende maar.",
+        "All full. Going up. He, uh, just passed gas. Catch the next one.",
+        "All full. Going up. He, uh, just passed gas. Catch the next one.",
+        "All full. Going up. He, uh, just passed gas. Catch the next one.",
+        "All full. Going up. He, uh, just passed gas. Catch the next one.",
+        "All full. Going up. He, uh, just passed gas. Catch the next one."
+      ]
+    },
+    {
+      "index": 1,
+      "start_sec": 17.451,
+      "end_sec": 20.287,
+      "start_hex": "a69b8b41",
+      "end_hex": "c74ba241",
+      "en": "Relax, sir. We handle foul vapors all the time.",
+      "id": "Tenang saja, Pak. Kami sudah biasa menangani uap busuk setiap saat.",
+      "_orig_langs": [
+        "Relax, sir. We handle foul vapors all the time.",
+        "Du calme, monsieur. On a l'habitude des vapeurs maléfiques.",
+        "Tranquillo. Ci occupiamo di vapori tossici tutti i giorni.",
+        "Relájese, señor. Tratamos con espíritus fétidos cada día.",
+        "Ruhig, Sir. Wir haben ständig mit üblen Nebeln zu tun.",
+        "Relax, sir. We handle foul vapors all the time.",
+        "Relax, sir. We handle foul vapors all the time.",
+        "Rustig maar. Wij zijn gewend aan vieze dampen.",
+        "Relax, sir. We handle foul vapors all the time.",
+        "Relax, sir. We handle foul vapors all the time.",
+        "Relax, sir. We handle foul vapors all the time.",
+        "Relax, sir. We handle foul vapors all the time.",
+        "Relax, sir. We handle foul vapors all the time."
+      ]
+    },
+    {
+      "index": 2,
+      "start_sec": 28.295,
+      "end_sec": 34.301,
+      "start_hex": "295ce241",
+      "end_hex": "39340942",
+      "en": "\"Let's stay in for lunch\", you said. \"Why leave the building?\", you said. \"It'll be quiet\", you said. You know you're fired?",
+      "id": "\"Makan siang di kantor saja,\" katamu. \"Untuk apa keluar gedung?\" katamu. \"Suasananya pasti tenang,\" katamu. Kamu tahu kan kamu dipecat?",
+      "_orig_langs": [
+        "\"Let's stay in for lunch\", you said. \"Why leave the building?\", you said. \"It'll be quiet\", you said. You know you're fired?",
+        "\"Restons manger\", hein ? \"Ne sortons pas, ce sera calme\". Vous savez quoi ? Vous êtes viré !",
+        "\"Non usciamo per pranzo\", hai detto. \"Restiamo in ufficio\", hai detto. \"Staremo più tranquilli\", hai detto. Sei licenziato.",
+        "Así que \"quedémonos a comer\". Sí, \"¿por qué salir del edificio?\" Claro, \"se estará tranquilo\". Estás despedido.",
+        "Sie sagten: 'Bleiben wir zum Essen da. Warum das Gebäude verlassen. Alles schön relaxed', haben Sie gesagt. Sie sind gefeuert!",
+        "\"Let's stay in for lunch\", you said. \"Why leave the building?\", you said. \"It'll be quiet\", you said. You know you're fired?",
+        "\"Let's stay in for lunch\", you said. \"Why leave the building?\", you said. \"It'll be quiet\", you said. You know you're fired?",
+        "Laten we hier lunchen, zei je. Waarom moeten we naar buiten, zei je. Lekker rustig hier, zei je. Weet je al dat je ontslagen bent?",
+        "\"Let's stay in for lunch\", you said. \"Why leave the building?\", you said. \"It'll be quiet\", you said. You know you're fired?",
+        "\"Let's stay in for lunch\", you said. \"Why leave the building?\", you said. \"It'll be quiet\", you said. You know you're fired?",
+        "\"Let's stay in for lunch\", you said. \"Why leave the building\", you said. \"It'll be quiet\", you said. You know you're fired?",
+        "\"Let's stay in for lunch\", you said. \"Why leave the building\", you said. \"It'll be quiet\", you said. You know you're fired?",
+        "\"Let's stay in for lunch\", you said. \"Why leave the building\", you said. \"It'll be quiet\", you said. You know you're fired?"
+      ]
+    },
+    {
+      "index": 3,
+      "start_sec": 35.002,
+      "end_sec": 42.809,
+      "start_hex": "0c020c42",
+      "end_hex": "6a3c2b42",
+      "en": "You're right. I secretly knew our lives would be in danger and thought \"Hey, I'll make sure I trap Mark with me inside an elevator!\".",
+      "id": "Bapak benar. Diam-diam saya memang tahu nyawa kita akan terancam lalu berpikir, \"Hei, pokoknya saya harus menjebak Mark bersama saya di dalam lift!\".",
+      "_orig_langs": [
+        "You're right. I secretly knew our lives would be in danger and thought \"Hey, I'll make sure I trap Mark with me inside an elevator!\".",
+        "Vous avez raison. Je savais qu'on serait en danger, je me suis dit \"Hé, je vais faire en sorte de bloquer Marc dans l'ascenseur avec moi !\"",
+        "Hai ragione. Sapendo che le nostre vite sarebbero state in pericolo ho pensato: \"Ehi, fa' in modo di restare intrappolato con Mark in ascensore!\"",
+        "Es verdad. Sabía que nuestras vidas correrían peligro y pensé: \"¡Que no se me olvide encerrarme con Mark en el ascensor!\"",
+        "Sie haben recht. Ich wusste insgeheim, dass wir in Gefahr sind, und dachte mir: 'He, ich sorge dafür, dass Mark mit mir im Fahrstuhl festsitzt!'",
+        "You're right. I secretly knew our lives would be in danger and thought \"Hey, I'll make sure I trap Mark with me inside an elevator!\".",
+        "You're right. I secretly knew our lives would be in danger and thought \"Hey, I'll make sure I trap Mark with me inside an elevator!\".",
+        "Je hebt gelijk. Ik wist dat we in levensgevaar waren en het leek me wel leuk om samen vast te zitten in de lift.",
+        "You're right. I secretly knew our lives would be in danger and thought \"Hey, I'll make sure I trap Mark with me inside an elevator!\".",
+        "You're right. I secretly knew our lives would be in danger and thought \"Hey, I'll make sure I trap Mark with me inside an elevator!\".",
+        "You're right. I secretly knew our lives would be in danger and thought \"Hey, I'll make sure I trap Mark with me inside an elevator!\"",
+        "You're right. I secretly knew our lives would be in danger and thought \"Hey, I'll make sure I trap Mark with me inside an elevator!\"",
+        "You're right. I secretly knew our lives would be in danger and thought \"Hey, I'll make sure I trap Mark with me inside an elevator!\""
+      ]
+    },
+    {
+      "index": 4,
+      "start_sec": 44.177,
+      "end_sec": 44.845,
+      "start_hex": "3fb53042",
+      "end_hex": "48613342",
+      "en": "Excuse us.",
+      "id": "Permisi.",
+      "_orig_langs": [
+        "Excuse us.",
+        "Excusez-nous.",
+        "Scusate!",
+        "Disculpen.",
+        "Entschuldigung.",
+        "Excuse us.",
+        "Excuse us.",
+        "Excuseer ons.",
+        "Excuse us.",
+        "Excuse us.",
+        "Excuse us.",
+        "Excuse us.",
+        "Excuse us."
+      ]
+    }
+  ],
+  "source_pod": "COMMON.POD",
+  "internal_path": "data\\subtitle\\cs_ts_05.subb"
+}

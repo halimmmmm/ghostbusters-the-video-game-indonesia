@@ -1,0 +1,2556 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\callouts_peter.txt",
+  "includes": [],
+  "count": 364,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Peter_GEN_C_001",
+      "category": "subtitle",
+      "en": "Looking good!",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Peter_GEN_C_002",
+      "category": "subtitle",
+      "en": "Look at 'em squirm!",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Peter_GEN_C_003",
+      "category": "subtitle",
+      "en": "\"Didn't expect that today, didja?\"",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Peter_GEN_C_004",
+      "category": "subtitle",
+      "en": "It's a goner...",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Peter_GEN_C_005",
+      "category": "subtitle",
+      "en": "Case closed.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Peter_GEN_C_006",
+      "category": "subtitle",
+      "en": "\"Not so fast, mon ami!\"",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Peter_GEN_C_007",
+      "category": "subtitle",
+      "en": "It's headed your way",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Peter_GEN_C_008",
+      "category": "subtitle",
+      "en": "I don't know. I don't see it anywhere. You see it anyhwere?",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Peter_GEN_C_009",
+      "category": "subtitle",
+      "en": "How'd it...?",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Peter_GEN_C_010",
+      "category": "subtitle",
+      "en": "I was just looking at it!",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Peter_GEN_C_011",
+      "category": "subtitle",
+      "en": "Ah! There it is!",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Peter_GEN_C_012",
+      "category": "subtitle",
+      "en": "And where have you been?",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Peter_GEN_C_013",
+      "category": "subtitle",
+      "en": "\"Couldn't stay away, huh?\"",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Peter_GEN_C_014",
+      "category": "subtitle",
+      "en": "There!",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Peter_GEN_C_015",
+      "category": "subtitle",
+      "en": "Take a look at this!",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Peter_GEN_C_016",
+      "category": "subtitle",
+      "en": "Okay. Here we go.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Peter_GEN_C_017",
+      "category": "subtitle",
+      "en": "Yah!",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Peter_GEN_C_018",
+      "category": "subtitle",
+      "en": "It jumped me! Did ya see? It jumped me!",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Peter_GEN_C_020",
+      "category": "subtitle",
+      "en": "Hey!",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Peter_GEN_C_021",
+      "category": "subtitle",
+      "en": "\"You have a lot of nerve, my friend. \"",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Peter_GEN_C_022",
+      "category": "subtitle",
+      "en": "Always the drama with you.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Peter_GEN_C_023",
+      "category": "subtitle",
+      "en": "How do you think that makes me feel?",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Peter_GEN_C_024",
+      "category": "subtitle",
+      "en": "\"Ganging up on us, huh?\"",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Peter_GEN_C_025",
+      "category": "subtitle",
+      "en": "It brought friends!",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Peter_GEN_C_026",
+      "category": "subtitle",
+      "en": "To the left!",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Peter_GEN_C_027",
+      "category": "subtitle",
+      "en": "Up there!",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Peter_GEN_C_028",
+      "category": "subtitle",
+      "en": "Turn around!",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Peter_GEN_C_029",
+      "category": "subtitle",
+      "en": "On your right!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Peter_GEN_C_030",
+      "category": "subtitle",
+      "en": "Hey!",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Peter_GEN_C_031",
+      "category": "subtitle",
+      "en": "Ooh!",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Peter_GEN_C_032",
+      "category": "subtitle",
+      "en": "\"Oh, man!\"",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Peter_GEN_C_033",
+      "category": "subtitle",
+      "en": "Ugh!",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Peter_GEN_C_034",
+      "category": "subtitle",
+      "en": "(groan)",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Peter_GEN_C_035",
+      "category": "subtitle",
+      "en": "Egon! You all right?",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Peter_GEN_C_036",
+      "category": "subtitle",
+      "en": "Ray! I felt that from over here!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Peter_GEN_C_037",
+      "category": "subtitle",
+      "en": "\"Ouch! You're a rock, Winston!\"",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Peter_GEN_C_038",
+      "category": "subtitle",
+      "en": "\"Stings a little, huh?\"",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Peter_GEN_C_039",
+      "category": "subtitle",
+      "en": "You're okay! Right?",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Peter_GEN_C_040",
+      "category": "subtitle",
+      "en": "Watch out!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Peter_GEN_C_041",
+      "category": "subtitle",
+      "en": "Walk it off.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Peter_GEN_C_042",
+      "category": "subtitle",
+      "en": "Again?",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Peter_GEN_C_043",
+      "category": "subtitle",
+      "en": "\"Hey, now...\"",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Peter_GEN_C_044",
+      "category": "subtitle",
+      "en": "\"I think you're a little confused, amigo.\"",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Peter_GEN_C_045",
+      "category": "subtitle",
+      "en": "\"Okay, men, no horseplay with the positron colliders!\"",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Peter_GEN_C_046",
+      "category": "subtitle",
+      "en": "We'll get a lot more accomplished by not shooting each other.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Peter_GEN_C_046_A",
+      "category": "subtitle",
+      "en": "This is gonna result in a stern office memo.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Peter_GEN_C_046_B",
+      "category": "subtitle",
+      "en": "That's not friendly!",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Peter_GEN_C_046_C",
+      "category": "subtitle",
+      "en": "Slipped. I swear.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Peter_GEN_C_047",
+      "category": "subtitle",
+      "en": "Sorry!",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Peter_GEN_C_048",
+      "category": "subtitle",
+      "en": "You ran right in the way!",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Peter_GEN_C_049",
+      "category": "subtitle",
+      "en": "Did I do that?",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Peter_GEN_C_050",
+      "category": "subtitle",
+      "en": "Oops.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Peter_GEN_C_051",
+      "category": "subtitle",
+      "en": "Slow down. Find your buddy.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Peter_GEN_C_052",
+      "category": "subtitle",
+      "en": "\"Itchy trigger, huh?\"",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Peter_GEN_C_053",
+      "category": "subtitle",
+      "en": "\"A little professionalism, please?\"",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Peter_GEN_C_054",
+      "category": "subtitle",
+      "en": "\"Technically, this is insubordination. \"",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Peter_GEN_C_055",
+      "category": "subtitle",
+      "en": "I'll get it!",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Peter_GEN_C_056",
+      "category": "subtitle",
+      "en": "You want to grab that?",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Peter_GEN_C_057",
+      "category": "subtitle",
+      "en": "\"Hey, look what you did!\"",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Peter_GEN_C_058",
+      "category": "subtitle",
+      "en": "Trap it!",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Peter_GEN_C_058_A",
+      "category": "subtitle",
+      "en": "Wrap it up!",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Peter_GEN_C_059",
+      "category": "subtitle",
+      "en": "Any questions?",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Peter_GEN_C_060",
+      "category": "subtitle",
+      "en": "And stay in there",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Peter_GEN_C_061",
+      "category": "subtitle",
+      "en": "I'll be here all week.",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Peter_GEN_C_062",
+      "category": "subtitle",
+      "en": "Not bad!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Peter_GEN_C_063",
+      "category": "subtitle",
+      "en": "Never stood a chance!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Peter_GEN_C_064",
+      "category": "subtitle",
+      "en": "Thanks!",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Peter_GEN_C_065",
+      "category": "subtitle",
+      "en": "Get it!",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Peter_GEN_C_066",
+      "category": "subtitle",
+      "en": "Give it another go.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Peter_GEN_C_067",
+      "category": "subtitle",
+      "en": "This one's slippery!",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Peter_GEN_C_068",
+      "category": "subtitle",
+      "en": "Ducked me!",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Peter_GEN_C_069",
+      "category": "subtitle",
+      "en": "",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Peter_GEN_C_070",
+      "category": "subtitle",
+      "en": "Whew!",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Peter_GEN_C_071",
+      "category": "subtitle",
+      "en": "I'm taking a shellacking over here!",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Peter_GEN_C_072",
+      "category": "subtitle",
+      "en": "I need a breather!",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Peter_GEN_C_073",
+      "category": "subtitle",
+      "en": "I don't feel so hot.",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Peter_GEN_C_073_A",
+      "category": "subtitle",
+      "en": "It's tougher than it looks.",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Peter_GEN_C_074",
+      "category": "subtitle",
+      "en": "(groans)",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Peter_GEN_C_075",
+      "category": "subtitle",
+      "en": "\"Go get Ray, would you?\"",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Peter_GEN_C_076",
+      "category": "subtitle",
+      "en": "\"Give Winston a hand up, okay?\"",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Peter_GEN_C_076_A",
+      "category": "subtitle",
+      "en": "Egon needs your help over there.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Peter_GEN_C_077",
+      "category": "subtitle",
+      "en": "\"It's all you, Hopalong. \"",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Peter_GEN_C_078",
+      "category": "subtitle",
+      "en": "Help him!",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Peter_GEN_C_079",
+      "category": "subtitle",
+      "en": "You've got some reviving to do!",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Peter_GEN_C_080",
+      "category": "subtitle",
+      "en": "Hey! When you get a minute?",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Peter_GEN_C_081",
+      "category": "subtitle",
+      "en": "Little help?",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Peter_GEN_C_082",
+      "category": "subtitle",
+      "en": "I'm over here!",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Peter_GEN_C_083",
+      "category": "subtitle",
+      "en": "This floor needs cleaning.",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Peter_GEN_C_084",
+      "category": "subtitle",
+      "en": "Hang tight!",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Peter_GEN_C_085",
+      "category": "subtitle",
+      "en": "Ol' Doc Venkman's on the way!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Peter_GEN_C_086",
+      "category": "subtitle",
+      "en": "I'm coming! Keep your jumpsuit on.",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Peter_GEN_C_087",
+      "category": "subtitle",
+      "en": "Just give me two seconds!",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Peter_GEN_C_088",
+      "category": "subtitle",
+      "en": "Trap's out!",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Peter_GEN_C_089",
+      "category": "subtitle",
+      "en": "Trap is ready!",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Peter_GEN_C_090",
+      "category": "subtitle",
+      "en": "Put 'em in here!",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Peter_GEN_C_091",
+      "category": "subtitle",
+      "en": "You got a spare trap handy?",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Peter_GEN_C_092",
+      "category": "subtitle",
+      "en": "Trap? Anybody?",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Peter_GEN_C_093",
+      "category": "subtitle",
+      "en": "Somebody roll out a trap!",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Peter_GEN_C_094",
+      "category": "subtitle",
+      "en": "That's a tough act to follow!",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Peter_GEN_C_095",
+      "category": "subtitle",
+      "en": "Nicely done!",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Peter_GEN_C_096",
+      "category": "subtitle",
+      "en": "Every show is different.",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Peter_GEN_C_097",
+      "category": "subtitle",
+      "en": "You're an artist with a Nutrona wand.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Peter_GEN_C_098",
+      "category": "subtitle",
+      "en": "I like your style.",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Peter_GEN_C_099",
+      "category": "subtitle",
+      "en": "That's that.",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Peter_GEN_C_101",
+      "category": "subtitle",
+      "en": "Bravo!",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Peter_GEN_C_102",
+      "category": "subtitle",
+      "en": "\"My friend, you are dangerous with a proton pack.  \"",
+      "id": ""
+    },
+    {
+      "line_no": 107,
+      "key": "Diag_Peter_GEN_C_103",
+      "category": "subtitle",
+      "en": "\"Beautiful work, Doctor\"",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Peter_GEN_C_104",
+      "category": "subtitle",
+      "en": "Ha!",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Peter_GEN_C_105",
+      "category": "subtitle",
+      "en": "Every show is different.",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Peter_GEN_C_106",
+      "category": "subtitle",
+      "en": "Rev 'em up!",
+      "id": ""
+    },
+    {
+      "line_no": 111,
+      "key": "Diag_Peter_GEN_C_107",
+      "category": "subtitle",
+      "en": "Hit 'em hard!",
+      "id": ""
+    },
+    {
+      "line_no": 112,
+      "key": "Diag_Peter_GEN_C_108",
+      "category": "subtitle",
+      "en": "We've got some work to do!",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Peter_GEN_C_109",
+      "category": "subtitle",
+      "en": "Looks like we're back on the clock.",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Peter_GEN_C_110",
+      "category": "subtitle",
+      "en": "Just missed me!",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Peter_GEN_C_111",
+      "category": "subtitle",
+      "en": "\"Okay, that was close. \"",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Peter_GEN_C_112",
+      "category": "subtitle",
+      "en": "Cat-like reflexes.",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Peter_GEN_C_113",
+      "category": "subtitle",
+      "en": "Scramble!",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Peter_GEN_C_114",
+      "category": "subtitle",
+      "en": "Get behind something!",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_Peter_GEN_C_115",
+      "category": "subtitle",
+      "en": "Get your head down!",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Peter_GEN_C_116",
+      "category": "subtitle",
+      "en": "\"Make a smaller target, kiddo!\"",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Peter_GEN_C_117",
+      "category": "subtitle",
+      "en": "Remind me to itemize that!",
+      "id": ""
+    },
+    {
+      "line_no": 122,
+      "key": "Diag_Peter_GEN_C_118",
+      "category": "subtitle",
+      "en": "He asked for it.",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Peter_GEN_C_119",
+      "category": "subtitle",
+      "en": "Did you try scanning yet?",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Peter_GEN_C_120",
+      "category": "subtitle",
+      "en": "Sounds close. Doesn't it?",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Peter_GEN_C_121",
+      "category": "subtitle",
+      "en": "",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Peter_GEN_C_122",
+      "category": "subtitle",
+      "en": "Warmer...",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Peter_GEN_C_123",
+      "category": "subtitle",
+      "en": "Cooler...",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Peter_GEN_C_124",
+      "category": "subtitle",
+      "en": "Hot...it's red hot!",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Peter_GEN_C_125",
+      "category": "subtitle",
+      "en": "Nope. Way cold.",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Peter_GEN_C_125_A",
+      "category": "subtitle",
+      "en": "\"That's your, uh...\"",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Peter_GEN_C_126",
+      "category": "subtitle",
+      "en": "That should help us find...whatever it is we're looking for.",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Peter_GEN_C_127",
+      "category": "subtitle",
+      "en": "There's our ticket out of here.",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Peter_GEN_C_128",
+      "category": "subtitle",
+      "en": "Maybe you won something",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Peter_GEN_C_129",
+      "category": "subtitle",
+      "en": "See what that's about.",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_Peter_GEN_C_130",
+      "category": "subtitle",
+      "en": "\"Check it out, willya?\"",
+      "id": ""
+    },
+    {
+      "line_no": 136,
+      "key": "Diag_Peter_GEN_C_131",
+      "category": "subtitle",
+      "en": "Something's hiding in here.",
+      "id": ""
+    },
+    {
+      "line_no": 137,
+      "key": "Diag_Peter_GEN_C_132",
+      "category": "subtitle",
+      "en": "\"It's spooky, isn't it?\"",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_Peter_GEN_C_133",
+      "category": "subtitle",
+      "en": "Just be careful.",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_Peter_GEN_C_134",
+      "category": "subtitle",
+      "en": "Scan that!",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "Diag_Peter_GEN_C_135",
+      "category": "subtitle",
+      "en": "Do we have a scan on that one?",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "Diag_Peter_GEN_C_136",
+      "category": "subtitle",
+      "en": "\"You can read about it on your own time, bookworm. \"",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "Diag_Peter_GEN_C_137",
+      "category": "subtitle",
+      "en": "I think you're supposed to be closer.",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Peter_GEN_C_138",
+      "category": "subtitle",
+      "en": "Too far.",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "Diag_Peter_GEN_C_140",
+      "category": "subtitle",
+      "en": "Looks okay to me.",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_Peter_GEN_C_141",
+      "category": "subtitle",
+      "en": "Is this supposed to look like that? It is? Okay.",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_Peter_GEN_C_142",
+      "category": "subtitle",
+      "en": "Just give me a minute.",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "Diag_Peter_GEN_C_143",
+      "category": "subtitle",
+      "en": "\"Well, drop something on it, then!\"",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "Diag_Peter_GEN_C_144",
+      "category": "subtitle",
+      "en": "I think you're supposed to pull the glowing part out.",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "Diag_Peter_GEN_C_145",
+      "category": "subtitle",
+      "en": "I'll take the arms! You go after the head!",
+      "id": ""
+    },
+    {
+      "line_no": 150,
+      "key": "Diag_Peter_GEN_C_146",
+      "category": "subtitle",
+      "en": "\"You see the glowing part, right? \"",
+      "id": ""
+    },
+    {
+      "line_no": 151,
+      "key": "Diag_Peter_GEN_C_147",
+      "category": "subtitle",
+      "en": "Look! That part just lit up!",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "Diag_Peter_GEN_C_148",
+      "category": "subtitle",
+      "en": "I don't think we're hurting it at all!",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "Diag_Peter_GEN_C_149",
+      "category": "subtitle",
+      "en": "Everybody take a different part!",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "Diag_Peter_GEN_C_150",
+      "category": "subtitle",
+      "en": "Get to higher ground!",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "Diag_Peter_GEN_C_151",
+      "category": "subtitle",
+      "en": "Keep climbing!",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "Diag_Peter_GEN_C_152",
+      "category": "subtitle",
+      "en": "Be careful!",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "Diag_Peter_GEN_C_153",
+      "category": "subtitle",
+      "en": "\"You're making progress. I have no idea how much, though. \"",
+      "id": ""
+    },
+    {
+      "line_no": 158,
+      "key": "Diag_Peter_GEN_C_154",
+      "category": "subtitle",
+      "en": "\"This would be the perfect tiem to go to 'Plan B,' if you happen to have one. \"",
+      "id": ""
+    },
+    {
+      "line_no": 159,
+      "key": "Diag_Peter_GEN_C_155",
+      "category": "subtitle",
+      "en": "There! Look! It's weak right there!",
+      "id": ""
+    },
+    {
+      "line_no": 160,
+      "key": "Diag_Peter_GEN_C_156",
+      "category": "subtitle",
+      "en": "Hit it there again!",
+      "id": ""
+    },
+    {
+      "line_no": 161,
+      "key": "Diag_Peter_GEN_C_157",
+      "category": "subtitle",
+      "en": "Pick up the pace! You're gonna have to time it just right!",
+      "id": ""
+    },
+    {
+      "line_no": 162,
+      "key": "Diag_Peter_GEN_C_158",
+      "category": "subtitle",
+      "en": "That's it. I like what you're doing!",
+      "id": ""
+    },
+    {
+      "line_no": 163,
+      "key": "Diag_Peter_GEN_C_159",
+      "category": "subtitle",
+      "en": "This is going to get ugly.",
+      "id": ""
+    },
+    {
+      "line_no": 164,
+      "key": "Diag_Peter_GEN_C_160",
+      "category": "subtitle",
+      "en": "Try a different stream!",
+      "id": ""
+    },
+    {
+      "line_no": 165,
+      "key": "Diag_Peter_GEN_C_161",
+      "category": "subtitle",
+      "en": "Your plan seems solid. It's your timing that's off!",
+      "id": ""
+    },
+    {
+      "line_no": 166,
+      "key": "Diag_Peter_GEN_C_164",
+      "category": "subtitle",
+      "en": "\"I know it sounds like a dare, but we seriously don't ever cross the streams!\"",
+      "id": ""
+    },
+    {
+      "line_no": 167,
+      "key": "Diag_Peter_GEN_C_165",
+      "category": "subtitle",
+      "en": "Are you trying to do what I think you're trying to do?",
+      "id": ""
+    },
+    {
+      "line_no": 168,
+      "key": "Diag_Peter_GEN_C_166",
+      "category": "subtitle",
+      "en": "Maybe I wasn't clear: Don't cross the streams!",
+      "id": ""
+    },
+    {
+      "line_no": 169,
+      "key": "Diag_Peter_GEN_C_167",
+      "category": "subtitle",
+      "en": "Watch it! Streams almost crossed!",
+      "id": ""
+    },
+    {
+      "line_no": 170,
+      "key": "Diag_Peter_GEN_C_168",
+      "category": "subtitle",
+      "en": "That was a close one. We almost crossed streams.",
+      "id": ""
+    },
+    {
+      "line_no": 171,
+      "key": "Diag_Peter_GEN_C_169",
+      "category": "subtitle",
+      "en": "\"Okay, here's your chance, kid. Cross those streams!\"",
+      "id": ""
+    },
+    {
+      "line_no": 172,
+      "key": "Diag_Peter_GEN_C_170",
+      "category": "subtitle",
+      "en": "Ilyssa!",
+      "id": ""
+    },
+    {
+      "line_no": 173,
+      "key": "Diag_Peter_GEN_C_171",
+      "category": "subtitle",
+      "en": "Ray!",
+      "id": ""
+    },
+    {
+      "line_no": 174,
+      "key": "Diag_Peter_GEN_C_172",
+      "category": "subtitle",
+      "en": "Egon!",
+      "id": ""
+    },
+    {
+      "line_no": 175,
+      "key": "Diag_Peter_GEN_C_173",
+      "category": "subtitle",
+      "en": "Winston!",
+      "id": ""
+    },
+    {
+      "line_no": 176,
+      "key": "Diag_Peter_GEN_C_174",
+      "category": "subtitle",
+      "en": "Rook!",
+      "id": ""
+    },
+    {
+      "line_no": 177,
+      "key": "Diag_Peter_GEN_C_175",
+      "category": "subtitle",
+      "en": "Jock!",
+      "id": ""
+    },
+    {
+      "line_no": 178,
+      "key": "Diag_Peter_GEN_C_176",
+      "category": "subtitle",
+      "en": "Ivo Shandor.",
+      "id": ""
+    },
+    {
+      "line_no": 179,
+      "key": "Diag_Peter_GEN_C_177",
+      "category": "subtitle",
+      "en": "Peck!",
+      "id": ""
+    },
+    {
+      "line_no": 180,
+      "key": "Diag_Peter_GEN_C_178",
+      "category": "subtitle",
+      "en": "Come on!",
+      "id": ""
+    },
+    {
+      "line_no": 181,
+      "key": "Diag_Peter_GEN_C_179",
+      "category": "subtitle",
+      "en": "\"Meter's running, Scooter. Let's roll.\"",
+      "id": ""
+    },
+    {
+      "line_no": 182,
+      "key": "Diag_Peter_GEN_C_180",
+      "category": "subtitle",
+      "en": "\"Ready when you are, Pokey.\"",
+      "id": ""
+    },
+    {
+      "line_no": 183,
+      "key": "Diag_Peter_GEN_C_181",
+      "category": "subtitle",
+      "en": "What's wrong? You need a little nap?",
+      "id": ""
+    },
+    {
+      "line_no": 184,
+      "key": "Diag_Peter_GEN_C_182",
+      "category": "subtitle",
+      "en": "You want to take the lead for a while?",
+      "id": ""
+    },
+    {
+      "line_no": 185,
+      "key": "Diag_Peter_GEN_C_183_a",
+      "category": "subtitle",
+      "en": "\"Hop to it, Buck. \"",
+      "id": ""
+    },
+    {
+      "line_no": 186,
+      "key": "Diag_Peter_GEN_C_183",
+      "category": "subtitle",
+      "en": "\"Vamanos, Senor\"",
+      "id": ""
+    },
+    {
+      "line_no": 187,
+      "key": "Diag_Peter_GEN_C_184_a",
+      "category": "subtitle",
+      "en": "\"Let's go, kid. Adventure awaits us.\"",
+      "id": ""
+    },
+    {
+      "line_no": 188,
+      "key": "Diag_Peter_GEN_C_184",
+      "category": "subtitle",
+      "en": "\"City's not gonna save itself, Champ. And I speak from experience.\"",
+      "id": ""
+    },
+    {
+      "line_no": 189,
+      "key": "Diag_Peter_GEN_C_185",
+      "category": "subtitle",
+      "en": "We're burning hard-earned taxpayer money just standing around like this.",
+      "id": ""
+    },
+    {
+      "line_no": 190,
+      "key": "Diag_Peter_GEN_C_186",
+      "category": "subtitle",
+      "en": "You coming?",
+      "id": ""
+    },
+    {
+      "line_no": 191,
+      "key": "Diag_Peter_GEN_C_187",
+      "category": "subtitle",
+      "en": "Hey. Magellan. Where do you think you're  going?",
+      "id": ""
+    },
+    {
+      "line_no": 192,
+      "key": "Diag_Peter_GEN_C_188",
+      "category": "subtitle",
+      "en": "Move out!",
+      "id": ""
+    },
+    {
+      "line_no": 193,
+      "key": "Diag_Peter_GEN_C_189",
+      "category": "subtitle",
+      "en": "\"Hey. Buttons. If we don't get going, the others will start to talk.\"",
+      "id": ""
+    },
+    {
+      "line_no": 194,
+      "key": "Diag_Peter_GEN_C_190",
+      "category": "subtitle",
+      "en": "\"You  busy thinking? Big thinker, huh. Rich inner life. \"",
+      "id": ""
+    },
+    {
+      "line_no": 195,
+      "key": "Diag_Peter_GEN_C_192",
+      "category": "subtitle",
+      "en": "\"Hey. You aren't just standing there, are you? \"",
+      "id": ""
+    },
+    {
+      "line_no": 196,
+      "key": "Diag_Peter_GEN_C_193",
+      "category": "subtitle",
+      "en": "I don't hear you making the senior partners any wealthier....",
+      "id": ""
+    },
+    {
+      "line_no": 197,
+      "key": "Diag_Peter_GEN_C_194",
+      "category": "subtitle",
+      "en": "\"Keep going, Francine. It just gets better and better.\"",
+      "id": ""
+    },
+    {
+      "line_no": 198,
+      "key": "Diag_Peter_GEN_C_195",
+      "category": "subtitle",
+      "en": "It sounds like you're just standing around. Maybe it's just bad reception.",
+      "id": ""
+    },
+    {
+      "line_no": 199,
+      "key": "Diag_Peter_GEN_C_196",
+      "category": "subtitle",
+      "en": "Over here!",
+      "id": ""
+    },
+    {
+      "line_no": 200,
+      "key": "Diag_Peter_GEN_C_197",
+      "category": "subtitle",
+      "en": "This way!",
+      "id": ""
+    },
+    {
+      "line_no": 201,
+      "key": "Diag_Peter_GEN_C_198",
+      "category": "subtitle",
+      "en": "Up high!",
+      "id": ""
+    },
+    {
+      "line_no": 202,
+      "key": "Diag_Peter_GEN_C_199",
+      "category": "subtitle",
+      "en": "Lower!",
+      "id": ""
+    },
+    {
+      "line_no": 203,
+      "key": "Diag_Peter_GEN_C_200",
+      "category": "subtitle",
+      "en": "Too high! Bring it down!",
+      "id": ""
+    },
+    {
+      "line_no": 204,
+      "key": "Diag_Peter_GEN_C_201_a",
+      "category": "subtitle",
+      "en": "More to the left.",
+      "id": ""
+    },
+    {
+      "line_no": 205,
+      "key": "Diag_Peter_GEN_C_201",
+      "category": "subtitle",
+      "en": "Right! to the right!",
+      "id": ""
+    },
+    {
+      "line_no": 206,
+      "key": "Diag_Peter_GEN_C_202_a",
+      "category": "subtitle",
+      "en": "Behind it!",
+      "id": ""
+    },
+    {
+      "line_no": 207,
+      "key": "Diag_Peter_GEN_C_202",
+      "category": "subtitle",
+      "en": "Back there!",
+      "id": ""
+    },
+    {
+      "line_no": 208,
+      "key": "Diag_Peter_GEN_C_203",
+      "category": "subtitle",
+      "en": "Behind you!",
+      "id": ""
+    },
+    {
+      "line_no": 209,
+      "key": "Diag_Peter_GEN_C_204",
+      "category": "subtitle",
+      "en": "In front!",
+      "id": ""
+    },
+    {
+      "line_no": 210,
+      "key": "Diag_Peter_GEN_C_205_a",
+      "category": "subtitle",
+      "en": "Closer!",
+      "id": ""
+    },
+    {
+      "line_no": 211,
+      "key": "Diag_Peter_GEN_C_205",
+      "category": "subtitle",
+      "en": "Back up!",
+      "id": ""
+    },
+    {
+      "line_no": 212,
+      "key": "Diag_Peter_GEN_C_206",
+      "category": "subtitle",
+      "en": "Wrong way!",
+      "id": ""
+    },
+    {
+      "line_no": 213,
+      "key": "Diag_Peter_GEN_C_207",
+      "category": "subtitle",
+      "en": "Up!",
+      "id": ""
+    },
+    {
+      "line_no": 214,
+      "key": "Diag_Peter_GEN_C_208",
+      "category": "subtitle",
+      "en": "Above you!",
+      "id": ""
+    },
+    {
+      "line_no": 215,
+      "key": "Diag_Peter_GEN_C_209",
+      "category": "subtitle",
+      "en": "Blast it!",
+      "id": ""
+    },
+    {
+      "line_no": 216,
+      "key": "Diag_Peter_GEN_C_210",
+      "category": "subtitle",
+      "en": "Full stream!",
+      "id": ""
+    },
+    {
+      "line_no": 217,
+      "key": "Diag_Peter_GEN_C_211",
+      "category": "subtitle",
+      "en": "Contain it!",
+      "id": ""
+    },
+    {
+      "line_no": 218,
+      "key": "Diag_Peter_GEN_C_212",
+      "category": "subtitle",
+      "en": "Get hold of it!",
+      "id": ""
+    },
+    {
+      "line_no": 219,
+      "key": "Diag_Peter_GEN_C_213",
+      "category": "subtitle",
+      "en": "The dart thing! Try that one!",
+      "id": ""
+    },
+    {
+      "line_no": 220,
+      "key": "Diag_Peter_GEN_C_214_a",
+      "category": "subtitle",
+      "en": "Blow it up!",
+      "id": ""
+    },
+    {
+      "line_no": 221,
+      "key": "Diag_Peter_GEN_C_214",
+      "category": "subtitle",
+      "en": "Give it both barrels!",
+      "id": ""
+    },
+    {
+      "line_no": 222,
+      "key": "Diag_Peter_GEN_C_215",
+      "category": "subtitle",
+      "en": "Unload a shockblast on it!",
+      "id": ""
+    },
+    {
+      "line_no": 223,
+      "key": "Diag_Peter_GEN_C_216",
+      "category": "subtitle",
+      "en": "It's too fast!",
+      "id": ""
+    },
+    {
+      "line_no": 224,
+      "key": "Diag_Peter_GEN_C_217",
+      "category": "subtitle",
+      "en": "Slow it down!",
+      "id": ""
+    },
+    {
+      "line_no": 225,
+      "key": "Diag_Peter_GEN_C_218",
+      "category": "subtitle",
+      "en": "Hit it with something fast and powerful!",
+      "id": ""
+    },
+    {
+      "line_no": 226,
+      "key": "Diag_Peter_GEN_C_219_a",
+      "category": "subtitle",
+      "en": "Think we need the elephant gun here.",
+      "id": ""
+    },
+    {
+      "line_no": 227,
+      "key": "Diag_Peter_GEN_C_219",
+      "category": "subtitle",
+      "en": "Bring out the big boy!",
+      "id": ""
+    },
+    {
+      "line_no": 228,
+      "key": "Diag_Peter_GEN_C_220_a",
+      "category": "subtitle",
+      "en": "What about the overload pulse!",
+      "id": ""
+    },
+    {
+      "line_no": 229,
+      "key": "Diag_Peter_GEN_C_220",
+      "category": "subtitle",
+      "en": "\"Ooh, are you gonna get slimed!\"",
+      "id": ""
+    },
+    {
+      "line_no": 230,
+      "key": "Diag_Peter_GEN_C_221",
+      "category": "subtitle",
+      "en": "Splash 'em with the green stuff",
+      "id": ""
+    },
+    {
+      "line_no": 231,
+      "key": "Diag_Peter_GEN_C_222",
+      "category": "subtitle",
+      "en": "Slime 'em down!",
+      "id": ""
+    },
+    {
+      "line_no": 232,
+      "key": "Diag_Peter_GEN_C_223",
+      "category": "subtitle",
+      "en": "Where's that slime tether Egon was so excited about?",
+      "id": ""
+    },
+    {
+      "line_no": 233,
+      "key": "Diag_Peter_GEN_C_224",
+      "category": "subtitle",
+      "en": "Raise it up!",
+      "id": ""
+    },
+    {
+      "line_no": 234,
+      "key": "Diag_Peter_GEN_C_225",
+      "category": "subtitle",
+      "en": "Pull it over there",
+      "id": ""
+    },
+    {
+      "line_no": 235,
+      "key": "Diag_Peter_GEN_C_226",
+      "category": "subtitle",
+      "en": "Lower it!",
+      "id": ""
+    },
+    {
+      "line_no": 236,
+      "key": "Diag_Peter_GEN_C_227",
+      "category": "subtitle",
+      "en": "Try tethering it!",
+      "id": ""
+    },
+    {
+      "line_no": 237,
+      "key": "Diag_Peter_GEN_C_228",
+      "category": "subtitle",
+      "en": "Attach them!",
+      "id": ""
+    },
+    {
+      "line_no": 238,
+      "key": "Diag_Peter_GEN_C_229_a",
+      "category": "subtitle",
+      "en": "\"That's a cry for help, is what that is!\"",
+      "id": ""
+    },
+    {
+      "line_no": 239,
+      "key": "Diag_Peter_GEN_C_229_b",
+      "category": "subtitle",
+      "en": "Uh-oh. Somebody's messing with a civilian. Not on my watch!",
+      "id": ""
+    },
+    {
+      "line_no": 240,
+      "key": "Diag_Peter_GEN_C_229_c",
+      "category": "subtitle",
+      "en": "Great. Because we don't already have enough haunted junk cluttering up the office.",
+      "id": ""
+    },
+    {
+      "line_no": 241,
+      "key": "Diag_Peter_GEN_C_230",
+      "category": "subtitle",
+      "en": "Wonderful. Another one of those. We almost have the complete set.",
+      "id": ""
+    },
+    {
+      "line_no": 242,
+      "key": "Diag_Peter_GEN_C_231",
+      "category": "subtitle",
+      "en": "Why isn't it ever a cursed widescreen tv?",
+      "id": ""
+    },
+    {
+      "line_no": 243,
+      "key": "Diag_Peter_GEN_C_232",
+      "category": "subtitle",
+      "en": "Good. Something to keep Vigo distracted.",
+      "id": ""
+    },
+    {
+      "line_no": 244,
+      "key": "Diag_Peter_GEN_C_233",
+      "category": "subtitle",
+      "en": "\"You know it's trying to tell you something, right?\"",
+      "id": ""
+    },
+    {
+      "line_no": 245,
+      "key": "Diag_Peter_GEN_C_234",
+      "category": "subtitle",
+      "en": "Your choice. I don't like to answer those either.",
+      "id": ""
+    },
+    {
+      "line_no": 246,
+      "key": "Diag_Peter_GEN_C_235_a",
+      "category": "subtitle",
+      "en": "(small hurt 1)",
+      "id": ""
+    },
+    {
+      "line_no": 247,
+      "key": "Diag_Peter_GEN_C_235_b",
+      "category": "subtitle",
+      "en": "(small hurt 2)",
+      "id": ""
+    },
+    {
+      "line_no": 248,
+      "key": "Diag_Peter_GEN_C_236",
+      "category": "subtitle",
+      "en": "(med hurt 1)",
+      "id": ""
+    },
+    {
+      "line_no": 249,
+      "key": "Diag_Peter_GEN_C_237_a",
+      "category": "subtitle",
+      "en": "(med hurt 2)",
+      "id": ""
+    },
+    {
+      "line_no": 250,
+      "key": "Diag_Peter_GEN_C_237_b",
+      "category": "subtitle",
+      "en": "(big hurt 1)",
+      "id": ""
+    },
+    {
+      "line_no": 251,
+      "key": "Diag_Peter_GEN_C_238_a",
+      "category": "subtitle",
+      "en": "(big hurt 2)",
+      "id": ""
+    },
+    {
+      "line_no": 252,
+      "key": "Diag_Peter_GEN_C_238_b",
+      "category": "subtitle",
+      "en": "(knock-down)",
+      "id": ""
+    },
+    {
+      "line_no": 253,
+      "key": "Diag_Peter_GEN_C_239",
+      "category": "subtitle",
+      "en": "(groaning-laying on ground)",
+      "id": ""
+    },
+    {
+      "line_no": 254,
+      "key": "Diag_Peter_GEN_C_240",
+      "category": "subtitle",
+      "en": "(light panting: tired)",
+      "id": ""
+    },
+    {
+      "line_no": 255,
+      "key": "Diag_Peter_GEN_C_241",
+      "category": "subtitle",
+      "en": "(heavy panting: exhausted)",
+      "id": ""
+    },
+    {
+      "line_no": 256,
+      "key": "Diag_Peter_GEN_C_242",
+      "category": "subtitle",
+      "en": "Whoa!",
+      "id": ""
+    },
+    {
+      "line_no": 257,
+      "key": "Diag_Peter_GEN_C_243",
+      "category": "subtitle",
+      "en": "Hey!",
+      "id": ""
+    },
+    {
+      "line_no": 258,
+      "key": "Diag_Peter_GEN_C_244",
+      "category": "subtitle",
+      "en": "Yah!!",
+      "id": ""
+    },
+    {
+      "line_no": 259,
+      "key": "Diag_Peter_GEN_C_245",
+      "category": "subtitle",
+      "en": "Nooo!!",
+      "id": ""
+    },
+    {
+      "line_no": 260,
+      "key": "Diag_Peter_GEN_C_246",
+      "category": "subtitle",
+      "en": "Hmm?",
+      "id": ""
+    },
+    {
+      "line_no": 261,
+      "key": "Diag_Peter_GEN_C_247",
+      "category": "subtitle",
+      "en": "But...",
+      "id": ""
+    },
+    {
+      "line_no": 262,
+      "key": "Diag_Peter_GEN_C_248",
+      "category": "subtitle",
+      "en": "How did...?",
+      "id": ""
+    },
+    {
+      "line_no": 263,
+      "key": "Diag_Peter_GEN_C_249",
+      "category": "subtitle",
+      "en": "Wouldja look at that?",
+      "id": ""
+    },
+    {
+      "line_no": 264,
+      "key": "Diag_Peter_GEN_C_250_a",
+      "category": "subtitle",
+      "en": "Hmm.",
+      "id": ""
+    },
+    {
+      "line_no": 265,
+      "key": "Diag_Peter_GEN_C_250_b",
+      "category": "subtitle",
+      "en": "That's interesting...",
+      "id": ""
+    },
+    {
+      "line_no": 266,
+      "key": "Diag_Peter_GEN_C_251",
+      "category": "subtitle",
+      "en": "Ahhh.",
+      "id": ""
+    },
+    {
+      "line_no": 267,
+      "key": "Diag_Peter_GEN_C_252",
+      "category": "subtitle",
+      "en": "Don't get any of that on you.",
+      "id": ""
+    },
+    {
+      "line_no": 268,
+      "key": "Diag_Peter_GEN_C_253",
+      "category": "subtitle",
+      "en": "They're coming out of the Black Slime!",
+      "id": ""
+    },
+    {
+      "line_no": 269,
+      "key": "Diag_Peter_GEN_C_254",
+      "category": "subtitle",
+      "en": "Can somebody do something about the Black Slime?",
+      "id": ""
+    },
+    {
+      "line_no": 270,
+      "key": "Diag_Peter_GEN_C_255",
+      "category": "subtitle",
+      "en": "\"That black slime is bad news, Jack.\"",
+      "id": ""
+    },
+    {
+      "line_no": 271,
+      "key": "Diag_Peter_GEN_C_256",
+      "category": "subtitle",
+      "en": "Watch your step: Black Slime.",
+      "id": ""
+    },
+    {
+      "line_no": 272,
+      "key": "Diag_Peter_GEN_C_257",
+      "category": "subtitle",
+      "en": "Great. Ray's possessed again.",
+      "id": ""
+    },
+    {
+      "line_no": 273,
+      "key": "Diag_Peter_GEN_C_258_a",
+      "category": "subtitle",
+      "en": "\"Now Egon's possessed, too. \"",
+      "id": ""
+    },
+    {
+      "line_no": 274,
+      "key": "Diag_Peter_GEN_C_258_b",
+      "category": "subtitle",
+      "en": "\"Come on, Winston. You know better!\"",
+      "id": ""
+    },
+    {
+      "line_no": 275,
+      "key": "Diag_Peter_GEN_C_259",
+      "category": "subtitle",
+      "en": "Contain it and wrangle it!",
+      "id": ""
+    },
+    {
+      "line_no": 276,
+      "key": "Diag_Peter_GEN_C_260",
+      "category": "subtitle",
+      "en": "Pull it out of there!",
+      "id": ""
+    },
+    {
+      "line_no": 277,
+      "key": "Diag_Peter_GEN_C_261",
+      "category": "subtitle",
+      "en": "Wrangle it over here!",
+      "id": ""
+    },
+    {
+      "line_no": 278,
+      "key": "Diag_Peter_GEN_C_262",
+      "category": "subtitle",
+      "en": "Quick! Wrangle that!",
+      "id": ""
+    },
+    {
+      "line_no": 279,
+      "key": "Diag_Peter_GEN_C_263",
+      "category": "subtitle",
+      "en": "Can we move that from there to there?",
+      "id": ""
+    },
+    {
+      "line_no": 280,
+      "key": "Diag_Peter_GEN_C_264",
+      "category": "subtitle",
+      "en": "This is a terrible place for you to hide.",
+      "id": ""
+    },
+    {
+      "line_no": 281,
+      "key": "Diag_Peter_GEN_C_265",
+      "category": "subtitle",
+      "en": "\"Sure, sure. \"",
+      "id": ""
+    },
+    {
+      "line_no": 282,
+      "key": "Diag_Peter_GEN_C_266",
+      "category": "subtitle",
+      "en": "That ghost won't bother you again.",
+      "id": ""
+    },
+    {
+      "line_no": 283,
+      "key": "Diag_Peter_GEN_C_267",
+      "category": "subtitle",
+      "en": "Remember to vote for Mayor Mulligan in the next election.",
+      "id": ""
+    },
+    {
+      "line_no": 284,
+      "key": "Diag_Peter_GEN_C_268",
+      "category": "subtitle",
+      "en": "\"Aw, no need to thank us. It's what we do. \"",
+      "id": ""
+    },
+    {
+      "line_no": 285,
+      "key": "Diag_Peter_GEN_C_269_a",
+      "category": "subtitle",
+      "en": "You get a new toy?",
+      "id": ""
+    },
+    {
+      "line_no": 286,
+      "key": "Diag_Peter_GEN_C_269_b",
+      "category": "subtitle",
+      "en": "Very nice. It''s so shiny!",
+      "id": ""
+    },
+    {
+      "line_no": 287,
+      "key": "Diag_Peter_GEN_C_270",
+      "category": "subtitle",
+      "en": "\"Glutch franeech! Derro votchim scue reen! Garpalla Garpenga, twarma des volkim!\"",
+      "id": ""
+    },
+    {
+      "line_no": 288,
+      "key": "Diag_Peter_GEN_C_271_a",
+      "category": "subtitle",
+      "en": "You guys really need to help those people out. There only in this mess because the big giuy's mad at you.",
+      "id": ""
+    },
+    {
+      "line_no": 289,
+      "key": "Diag_Peter_GEN_C_271_b",
+      "category": "subtitle",
+      "en": "\"My advice? Don't get stomped on. Okay, that was a gimme. Find a way to get those people out of there. \"",
+      "id": ""
+    },
+    {
+      "line_no": 290,
+      "key": "Diag_Peter_GEN_C_272",
+      "category": "subtitle",
+      "en": "Watch out! He's on the move!",
+      "id": ""
+    },
+    {
+      "line_no": 291,
+      "key": "Diag_Peter_GEN_C_273",
+      "category": "subtitle",
+      "en": "You guys say something to upset him?",
+      "id": ""
+    },
+    {
+      "line_no": 292,
+      "key": "Diag_Peter_GEN_C_274",
+      "category": "subtitle",
+      "en": "Heads up!",
+      "id": ""
+    },
+    {
+      "line_no": 293,
+      "key": "Diag_Peter_GEN_C_275",
+      "category": "subtitle",
+      "en": "Open up a new section!",
+      "id": ""
+    },
+    {
+      "line_no": 294,
+      "key": "Diag_Peter_GEN_C_276",
+      "category": "subtitle",
+      "en": "Uh-oh! He's getting mad again!",
+      "id": ""
+    },
+    {
+      "line_no": 295,
+      "key": "Diag_Peter_GEN_C_277",
+      "category": "subtitle",
+      "en": "I don't think you're hurting him at all!",
+      "id": ""
+    },
+    {
+      "line_no": 296,
+      "key": "Diag_Peter_GEN_C_278_a",
+      "category": "subtitle",
+      "en": "That's it! He didn't like that at all!",
+      "id": ""
+    },
+    {
+      "line_no": 297,
+      "key": "Diag_Peter_GEN_C_278_b",
+      "category": "subtitle",
+      "en": "\"From what I can see, you're about halfway there. \"",
+      "id": ""
+    },
+    {
+      "line_no": 298,
+      "key": "Diag_Peter_GEN_C_279_a",
+      "category": "subtitle",
+      "en": "Hey! He can't treat you guys like that!",
+      "id": ""
+    },
+    {
+      "line_no": 299,
+      "key": "Diag_Peter_GEN_C_279_b",
+      "category": "subtitle",
+      "en": "\"Did you see that? He's healing himself! You have to admit, that's pretty impressive. \"",
+      "id": ""
+    },
+    {
+      "line_no": 300,
+      "key": "Diag_Peter_GEN_C_280",
+      "category": "subtitle",
+      "en": "Grab it! Throw it!",
+      "id": ""
+    },
+    {
+      "line_no": 301,
+      "key": "Diag_Peter_GEN_C_281",
+      "category": "subtitle",
+      "en": "Now's your chance! Let him have it!",
+      "id": ""
+    },
+    {
+      "line_no": 302,
+      "key": "Diag_Peter_GEN_C_282",
+      "category": "subtitle",
+      "en": "Oh! He's faster than he was before!",
+      "id": ""
+    },
+    {
+      "line_no": 303,
+      "key": "Diag_Peter_GEN_C_283",
+      "category": "subtitle",
+      "en": "Don't let him get too close!",
+      "id": ""
+    },
+    {
+      "line_no": 304,
+      "key": "Diag_Peter_GEN_C_284",
+      "category": "subtitle",
+      "en": "Yes sir! That's the reaction we were hoping for!",
+      "id": ""
+    },
+    {
+      "line_no": 305,
+      "key": "Diag_Peter_GEN_C_285_a",
+      "category": "subtitle",
+      "en": "You're tearing him up!",
+      "id": ""
+    },
+    {
+      "line_no": 306,
+      "key": "Diag_Peter_GEN_C_285_b",
+      "category": "subtitle",
+      "en": "\"You don't have to go home, people, but you can't stay here.\"",
+      "id": ""
+    },
+    {
+      "line_no": 307,
+      "key": "Diag_Peter_GEN_C_286",
+      "category": "subtitle",
+      "en": "\"An announcement: if anyone sees a lovely young lady floating by overhead, please notify the management.\"",
+      "id": ""
+    },
+    {
+      "line_no": 308,
+      "key": "Diag_Peter_GEN_C_287",
+      "category": "subtitle",
+      "en": "\" Evil ladies line up on the left, terrified rich people on the right. It's a dance-off!\"",
+      "id": ""
+    },
+    {
+      "line_no": 309,
+      "key": "Diag_Peter_GEN_C_288_a",
+      "category": "subtitle",
+      "en": "She's got to be around here somewhere.",
+      "id": ""
+    },
+    {
+      "line_no": 310,
+      "key": "Diag_Peter_GEN_C_288_b",
+      "category": "subtitle",
+      "en": "Keep your eyes peeled. There's a lot going on in here tonight.",
+      "id": ""
+    },
+    {
+      "line_no": 311,
+      "key": "Diag_Peter_GEN_C_289",
+      "category": "subtitle",
+      "en": "We've got to get Ilyssa back.Those black slime guys aren't planning to take her out for ice cream.",
+      "id": ""
+    },
+    {
+      "line_no": 312,
+      "key": "Diag_Peter_GEN_C_290",
+      "category": "subtitle",
+      "en": "\"Egyptology. You know, I may have a Masters degree in this stuff.\"",
+      "id": ""
+    },
+    {
+      "line_no": 313,
+      "key": "Diag_Peter_GEN_C_291_a",
+      "category": "subtitle",
+      "en": "\"No...you know, I think it was in entymology. That's a different wing of the museum. \"",
+      "id": ""
+    },
+    {
+      "line_no": 314,
+      "key": "Diag_Peter_GEN_C_291_b",
+      "category": "subtitle",
+      "en": "Hey! Ilyssa! Wait up!",
+      "id": ""
+    },
+    {
+      "line_no": 315,
+      "key": "Diag_Peter_GEN_C_292",
+      "category": "subtitle",
+      "en": "Remember to tip your possessed waiters and bartenders.",
+      "id": ""
+    },
+    {
+      "line_no": 316,
+      "key": "Diag_Peter_GEN_C_293",
+      "category": "subtitle",
+      "en": "Looks like Tutankhamen's looks sort of cranky.",
+      "id": ""
+    },
+    {
+      "line_no": 317,
+      "key": "Diag_Peter_GEN_C_294",
+      "category": "subtitle",
+      "en": "\"Hey, I'm kind OF A Civil War buff. Which is to say that I occasionally watch \"Glory\" in the nude.\"",
+      "id": ""
+    },
+    {
+      "line_no": 318,
+      "key": "Diag_Peter_GEN_C_295",
+      "category": "subtitle",
+      "en": "Okay. Civil War exhibit. They might have her stashed in here.",
+      "id": ""
+    },
+    {
+      "line_no": 319,
+      "key": "Diag_Peter_GEN_C_296",
+      "category": "subtitle",
+      "en": "\"Beat those swords into plowshares, boys! The war is over!\"",
+      "id": ""
+    },
+    {
+      "line_no": 320,
+      "key": "Diag_Peter_GEN_C_297",
+      "category": "subtitle",
+      "en": "\"Which ones did the U.S. fight for, again? \"",
+      "id": ""
+    },
+    {
+      "line_no": 321,
+      "key": "Diag_Peter_GEN_C_298",
+      "category": "subtitle",
+      "en": "\"Shot that one right in the Dixie!\"",
+      "id": ""
+    },
+    {
+      "line_no": 322,
+      "key": "Diag_Peter_GEN_C_299",
+      "category": "subtitle",
+      "en": "\"Aw, come on. You guys aren't being civil at all!\"",
+      "id": ""
+    },
+    {
+      "line_no": 323,
+      "key": "Diag_Peter_GEN_C_300",
+      "category": "subtitle",
+      "en": "\"Alright. Like the truth, we're marching on.\"",
+      "id": ""
+    },
+    {
+      "line_no": 324,
+      "key": "Diag_Peter_GEN_C_301",
+      "category": "subtitle",
+      "en": "Gozer worshippers!",
+      "id": ""
+    },
+    {
+      "line_no": 325,
+      "key": "Diag_Peter_GEN_C_302_a",
+      "category": "subtitle",
+      "en": "\"Hey, how many of those guys are crammed in there, anyway?\"",
+      "id": ""
+    },
+    {
+      "line_no": 326,
+      "key": "Diag_Peter_GEN_C_302_b",
+      "category": "subtitle",
+      "en": "They just keep coming out of there.",
+      "id": ""
+    },
+    {
+      "line_no": 327,
+      "key": "Diag_Peter_GEN_C_303",
+      "category": "subtitle",
+      "en": "Can't bust that pool. There's too much slime to neutronize...don't know how to drain it...can't get Ray on the horn...",
+      "id": ""
+    },
+    {
+      "line_no": 328,
+      "key": "Diag_Peter_GEN_C_304",
+      "category": "subtitle",
+      "en": "If we could cap it...",
+      "id": ""
+    },
+    {
+      "line_no": 329,
+      "key": "Diag_Peter_GEN_C_305",
+      "category": "subtitle",
+      "en": "\"Yeah, that might work!\"",
+      "id": ""
+    },
+    {
+      "line_no": 330,
+      "key": "Diag_Peter_GEN_C_306_a",
+      "category": "subtitle",
+      "en": "Slap a lid on that thing",
+      "id": ""
+    },
+    {
+      "line_no": 331,
+      "key": "Diag_Peter_GEN_C_306_b",
+      "category": "subtitle",
+      "en": "\"Hey, not bad. Using your head. I like that. \"",
+      "id": ""
+    },
+    {
+      "line_no": 332,
+      "key": "Diag_Peter_GEN_C_307",
+      "category": "subtitle",
+      "en": "\"That big one must be the Chairman of the Board, then. \"",
+      "id": ""
+    },
+    {
+      "line_no": 333,
+      "key": "Diag_Peter_GEN_C_308",
+      "category": "subtitle",
+      "en": "I wouldn't read a stop sign to prevent a head-on collision. I'm just a  good guesser.",
+      "id": ""
+    },
+    {
+      "line_no": 334,
+      "key": "Diag_Peter_GEN_C_309",
+      "category": "subtitle",
+      "en": "\"I think that's technically called 'cronyism,' Ray.\"",
+      "id": ""
+    },
+    {
+      "line_no": 335,
+      "key": "Diag_Peter_GEN_C_310",
+      "category": "subtitle",
+      "en": "\"Yeah, I don't really know the technical term for that. \"",
+      "id": ""
+    },
+    {
+      "line_no": 336,
+      "key": "Diag_Peter_GEN_C_311",
+      "category": "subtitle",
+      "en": "\"Uh, guys? Time to back away slowly...\"",
+      "id": ""
+    },
+    {
+      "line_no": 337,
+      "key": "Diag_Peter_GEN_C_312",
+      "category": "subtitle",
+      "en": "Check that...RUN!",
+      "id": ""
+    },
+    {
+      "line_no": 338,
+      "key": "Diag_Peter_GEN_C_313",
+      "category": "subtitle",
+      "en": "You heard the man: Let's try pulling it to pieces!",
+      "id": ""
+    },
+    {
+      "line_no": 339,
+      "key": "Diag_Peter_GEN_C_314",
+      "category": "subtitle",
+      "en": "Did that walking appliance showroom just shoot a turkey at me?",
+      "id": ""
+    },
+    {
+      "line_no": 340,
+      "key": "Diag_Peter_GEN_C_316",
+      "category": "subtitle",
+      "en": "\"I'm starving, by the way. You think it might shoot some gravy and cranberry sauce, too?\"",
+      "id": ""
+    },
+    {
+      "line_no": 341,
+      "key": "Diag_Peter_GEN_C_317",
+      "category": "subtitle",
+      "en": "Get it while it's lit up!",
+      "id": ""
+    },
+    {
+      "line_no": 342,
+      "key": "Diag_Peter_GEN_C_318",
+      "category": "subtitle",
+      "en": "",
+      "id": ""
+    },
+    {
+      "line_no": 343,
+      "key": "Diag_Peter_GEN_C_319",
+      "category": "subtitle",
+      "en": "What are we rescuing her for? She's ready for the Olympics!",
+      "id": ""
+    },
+    {
+      "line_no": 344,
+      "key": "Diag_Peter_GEN_C_320",
+      "category": "subtitle",
+      "en": "\"C'mon, guys, what do ya say we knock off early? I'm buying.\"",
+      "id": ""
+    },
+    {
+      "line_no": 345,
+      "key": "Diag_Peter_GEN_C_321",
+      "category": "subtitle",
+      "en": "\"Heads up, fellas! OSHA inspector's coming!\"",
+      "id": ""
+    },
+    {
+      "line_no": 346,
+      "key": "Diag_Peter_GEN_C_322_a",
+      "category": "subtitle",
+      "en": "Okay. Rookie takes point.",
+      "id": ""
+    },
+    {
+      "line_no": 347,
+      "key": "Diag_Peter_GEN_C_322_b",
+      "category": "subtitle",
+      "en": "Your truth machine didn't even blink.",
+      "id": ""
+    },
+    {
+      "line_no": 348,
+      "key": "Diag_Peter_GEN_C_323",
+      "category": "subtitle",
+      "en": "\"Those handlers are possessed, right? Let's give 'em a nice exorcism. \"",
+      "id": ""
+    },
+    {
+      "line_no": 349,
+      "key": "Diag_Peter_GEN_C_324",
+      "category": "subtitle",
+      "en": "Hmm. What's the most vulnerable spot on a balloon?",
+      "id": ""
+    },
+    {
+      "line_no": 350,
+      "key": "Diag_Peter_GEN_C_325",
+      "category": "subtitle",
+      "en": "Pull the plug! But where's the plug?",
+      "id": ""
+    },
+    {
+      "line_no": 351,
+      "key": "Diag_Peter_GEN_C_326",
+      "category": "subtitle",
+      "en": "Aha!",
+      "id": ""
+    },
+    {
+      "line_no": 352,
+      "key": "Diag_Peter_GEN_C_327",
+      "category": "subtitle",
+      "en": "\"One row at a time, Chief. \"",
+      "id": ""
+    },
+    {
+      "line_no": 353,
+      "key": "Diag_Peter_GEN_C_328",
+      "category": "subtitle",
+      "en": "Where's all the Black Slime coming from?",
+      "id": ""
+    },
+    {
+      "line_no": 354,
+      "key": "Diag_Peter_GEN_C_329",
+      "category": "subtitle",
+      "en": "\"Egon, what are the chances this island will stay afloat long enough for us to shut down the mandala node?\"",
+      "id": ""
+    },
+    {
+      "line_no": 355,
+      "key": "Diag_Peter_GEN_C_331",
+      "category": "subtitle",
+      "en": "\"Well, no. Not the real answer. Gussy it up for me. \"",
+      "id": ""
+    },
+    {
+      "line_no": 356,
+      "key": "Diag_Peter_GEN_C_332",
+      "category": "subtitle",
+      "en": "...Says the guy leaving safely on the boat.",
+      "id": ""
+    },
+    {
+      "line_no": 357,
+      "key": "Diag_Peter_GEN_C_333",
+      "category": "subtitle",
+      "en": "There goes Ray. I miss him already.",
+      "id": ""
+    },
+    {
+      "line_no": 358,
+      "key": "Diag_Peter_GEN_C_334",
+      "category": "subtitle",
+      "en": "\"Nice placement! If this gig doesn't work out, there's a place for you in the construction arts. \"",
+      "id": ""
+    },
+    {
+      "line_no": 359,
+      "key": "Diag_Peter_GEN_C_335",
+      "category": "subtitle",
+      "en": "I'll bet we have to take that ramp to the top.",
+      "id": ""
+    },
+    {
+      "line_no": 360,
+      "key": "Diag_Peter_GEN_C_336_a",
+      "category": "subtitle",
+      "en": "What's creating his shield?",
+      "id": ""
+    },
+    {
+      "line_no": 361,
+      "key": "Diag_Peter_GEN_C_336_b",
+      "category": "subtitle",
+      "en": "Take out those generators!",
+      "id": ""
+    },
+    {
+      "line_no": 362,
+      "key": "Diag_Peter_GEN_C_337_a",
+      "category": "subtitle",
+      "en": "Throw them right back at him!",
+      "id": ""
+    },
+    {
+      "line_no": 363,
+      "key": "Diag_Peter_GEN_C_337_b",
+      "category": "subtitle",
+      "en": "Now!",
+      "id": ""
+    },
+    {
+      "line_no": 364,
+      "key": "Diag_Peter_GEN_C_338_a",
+      "category": "subtitle",
+      "en": "I'm gonna say it: that is a big architect!",
+      "id": ""
+    }
+  ]
+}

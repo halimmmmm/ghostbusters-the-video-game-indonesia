@@ -1,0 +1,44 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\tether_vignette.txt",
+  "includes": [],
+  "count": 4,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "tether_vignette_01",
+      "category": "ui_or_other",
+      "en": "To initiate a tether, hold @@ItemMode2ButtonName@@ and then press @@ItemMode1ButtonName@@ to fire the first node.",
+      "id": "",
+      "macros": [
+        "@@ItemMode2ButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 2,
+      "key": "tether_vignette_02",
+      "category": "ui_or_other",
+      "en": "While still holding @@ItemMode2ButtonName@@, fire again (@@ItemMode1ButtonName@@) on another object or location to create the tether strand.",
+      "id": "",
+      "macros": [
+        "@@ItemMode2ButtonName@@",
+        "@@ItemMode1ButtonName@@"
+      ]
+    },
+    {
+      "line_no": 3,
+      "key": "tether_vignette_03",
+      "category": "ui_or_other",
+      "en": "Multiple objects can be tethered together, or use multiple strands to increase the pull on a single object.",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "tether_vignette_04",
+      "category": "ui_or_other",
+      "en": "Great! Now see if you can tether the two bodies together.",
+      "id": ""
+    }
+  ]
+}

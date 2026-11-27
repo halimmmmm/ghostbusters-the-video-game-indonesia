@@ -1,0 +1,218 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\hotel1b_diag.txt",
+  "includes": [],
+  "count": 30,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Egon_HT1_S_149",
+      "category": "subtitle",
+      "en": "This way. Looks like he's drifting upstairs.",
+      "id": "Lewat sini. Sepertinya dia melayang ke lantai atas."
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Ray_HT1_S_150",
+      "category": "subtitle",
+      "en": "Wrong way, Slugger. You've gotta support Egon! Go! Upstairs!",
+      "id": "Salah arah, Jagoan. Kau harus membantu Egon! Ayo! Ke lantai atas!"
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Egon_HT1_S_151_a",
+      "category": "subtitle",
+      "en": "Can't get across there! Move! Take the lead! Here, take this!",
+      "id": "Tidak bisa menyeberang lewat sana! Ayo bergerak! Pimpin di depan! Ini, ambil ini!"
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Egon_HT1_S_151_b",
+      "category": "subtitle",
+      "en": "Can't get across there! Move! Take the lead! Take this trap!",
+      "id": "Tidak bisa menyeberang lewat sana! Ayo bergerak! Pimpin di depan! Ambil perangkap ini!"
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Egon_HT1_S_152",
+      "category": "subtitle",
+      "en": "Be careful. The psychonic vibrations seem to be amplifying their energy! Their manifestations are becoming more powerful and dangerous by the second! But don't be afraid, because...uhh...no, go ahead and be afraid.",
+      "id": "Hati-hati. Getaran psikonik ini tampaknya memperkuat energi mereka! Manifestasi mereka menjadi semakin kuat dan berbahaya setiap detiknya! Tapi jangan takut, karena... eh... tidak jadi, silakan saja takut."
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Egon_HT1_S_153",
+      "category": "subtitle",
+      "en": "Good work. Are you alright?",
+      "id": "Kerja bagus. Kau baik-baik saja?"
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Ray_HT1_S_154",
+      "category": "subtitle",
+      "en": "Nice going! You might really be the right person for this job.",
+      "id": "Hebat sekali! Kau mungkin memang orang yang tepat untuk pekerjaan ini."
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Egon_HT1_S_156",
+      "category": "subtitle",
+      "en": "He's got something! Let's track it down!",
+      "id": "Dia mendeteksi sesuatu! Ayo kita lacak!"
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Ray_HT1_S_162",
+      "category": "subtitle",
+      "en": "First one I've ever seen! It's some type of highly focused anthropomorphic animator: an entity which attracts familiar objects to itself so it can materially manifest its rage!",
+      "id": "Ini pertama kalinya aku melihat yang seperti ini! Ini semacam penggerak antropomorfik berfokus tinggi: entitas yang menarik benda-benda di sekitarnya untuk mewujudkan amarahnya secara fisik!"
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Egon_HT1_S_164",
+      "category": "subtitle",
+      "en": "No, Peter, I think it's trying to make us into pancakes!",
+      "id": "Tidak, Peter, kurasa dia justru berusaha menjadikan kita panekuk!"
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Egon_HT1_S_166",
+      "category": "subtitle",
+      "en": "It's generating a field of attraction so strong that it's able to reassemble its component parts!",
+      "id": "Dia menghasilkan medan tarik yang begitu kuat sampai mampu menyusun kembali bagian-bagian tubuhnya!"
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Ray_HT1_S_168",
+      "category": "subtitle",
+      "en": "Take it apart faster than it can put itself back together!",
+      "id": "Hancurkan bagian-bagiannya lebih cepat daripada kemampuannya menyusun diri kembali!"
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Ray_HT1_S_170",
+      "category": "subtitle",
+      "en": "Happens everyday, right?",
+      "id": "Kejadian sehari-hari, bukan?"
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Ray_HT1_F_171",
+      "category": "subtitle",
+      "en": "Anybody hear from Zeddemore?",
+      "id": "Ada yang sudah mendengar kabar dari Zeddemore?"
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Winston_HT1_F_172",
+      "category": "subtitle",
+      "en": "Uh, guys? I'm right outside. And so is something else.",
+      "id": "Eh, teman-teman? Aku tepat di luar. Begitu juga sesuatu yang lain."
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Winston_HT1_F_175",
+      "category": "subtitle",
+      "en": "I've been trying to get here for over four hours, Peter! Traffic is a little blocked right now!",
+      "id": "Aku sudah berusaha ke sini selama lebih dari empat jam, Peter! Lalu lintas sedang sedikit terhalang sekarang!"
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Ray_HT1_F_176",
+      "category": "subtitle",
+      "en": "Wait...I know that thud...",
+      "id": "Tunggu... aku kenal suara dentuman itu..."
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Egon_HT1_F_177",
+      "category": "subtitle",
+      "en": "Winston, what do you see out there?",
+      "id": "Winston, apa yang kau lihat di luar sana?"
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Winston_HT1_F_178",
+      "category": "subtitle",
+      "en": "It's big, it's clean and soft and white. And you all aren't gonna like it.",
+      "id": "Ukurannya besar, bersih, empuk, dan putih. Dan kalian semua tidak akan menyukainya."
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Ray_HT1_F_180",
+      "category": "subtitle",
+      "en": "No... this is not possible. Not here. Not now. Not again!",
+      "id": "Tidak... ini tidak mungkin. Jangan di sini. Jangan sekarang. Jangan lagi!"
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Peter_HT1_S_155",
+      "category": "subtitle",
+      "en": "Yes, you have destroyed a significant section of a five-star New York hotel in just under three hours. Your mother and I are so proud. Aren't we, Egon?",
+      "id": "Ya, kau telah menghancurkan sebagian besar hotel bintang lima di New York dalam waktu kurang dari tiga jam. Ibumu dan aku sungguh bangga. Bukan begitu, Egon?"
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Peter_HT1_S_157",
+      "category": "subtitle",
+      "en": "I've witnessed this type of behavior before.",
+      "id": "Aku sudah pernah menyaksikan perilaku semacam ini sebelumnya."
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Peter_HT1_S_159",
+      "category": "subtitle",
+      "en": "Uh, guys? Time to back away slowly",
+      "id": "Eh, teman-teman? Saatnya mundur perlahan."
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Peter_HT1_S_161",
+      "category": "subtitle",
+      "en": "Egon? Ray? This is something new for us, isn't it?",
+      "id": "Egon? Ray? Ini sesuatu yang baru bagi kita, bukan?"
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Peter_HT1_S_163",
+      "category": "subtitle",
+      "en": "Hey, you think he'd make us some pancakes?",
+      "id": "Hei, menurut kalian dia mau membuatkan kita panekuk?"
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Peter_HT1_S_165",
+      "category": "subtitle",
+      "en": "Whoa! Nice breath control.",
+      "id": "Whoa! Pengaturan napas yang bagus."
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Peter_HT1_S_167",
+      "category": "subtitle",
+      "en": "Okay, if it's allowed to do THAT?! Then what's our plan?",
+      "id": "Oke, kalau dia bisa melakukan ITU?! Lalu apa rencana kita?"
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Peter_HT1_S_169",
+      "category": "subtitle",
+      "en": "I thought I didn't like knives and forks flying at me. But, when knives and forks become a big angry giant, that's really me not liking it. A lot.",
+      "id": "Kukira aku sudah benci saat pisau dan garpu beterbangan ke arahku. Tapi saat pisau dan garpu berubah menjadi raksasa pemarah yang besar, itu benar-benar sangat tidak kusukai. Sama sekali."
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Peter_HT1_F_173",
+      "category": "subtitle",
+      "en": "Gosh we've missed you, partner. Glad you could make it. But first, how was Aida? Mhmm.",
+      "id": "Ya ampun, kami merindukanmu, Kawan. Senang kau bisa datang. Tapi sebelumnya, bagaimana pertunjukan Aida-nya? Mhmm."
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Peter_HT1_F_174",
+      "category": "subtitle",
+      "en": "Well, we had to make do with, uh, this new specimen here.",
+      "id": "Yah, kami terpaksa mengandalkan, eh, spesimen baru yang satu ini."
+    }
+  ]
+}

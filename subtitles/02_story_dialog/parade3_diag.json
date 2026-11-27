@@ -1,0 +1,582 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\parade3_diag.txt",
+  "includes": [],
+  "count": 82,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Ray_PAR_S_109",
+      "category": "subtitle",
+      "en": "Ah, we've been so busy lately, I haven't had time to do much housekeeping.",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Ray_PAR_S_111",
+      "category": "subtitle",
+      "en": "Yeah, well...I like to see us all up there like that. Makes me feel good.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Egon_PAR_S_113",
+      "category": "subtitle",
+      "en": "I'd advise against that. Ray is sensitive about his books.",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Egon_PAR_S_115",
+      "category": "subtitle",
+      "en": "Ray, do you have that item we were working on a few weeks ago?",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Ray_PAR_S_116",
+      "category": "subtitle",
+      "en": "I tinkered with it a little. Accuracy is about 25% improved from before.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Ray_PAR_S_118",
+      "category": "subtitle",
+      "en": "Let's take it up to the roof. Show you there.",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Egon_PAR_S_119",
+      "category": "subtitle",
+      "en": "How do we get to the roof?",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Ray_PAR_S_120",
+      "category": "subtitle",
+      "en": "This way.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Ray_PAR_S_122",
+      "category": "subtitle",
+      "en": "As many as it takes. Keep moving.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Egon_PAR_S_124",
+      "category": "subtitle",
+      "en": "They're behind us!",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Ray_PAR_S_125",
+      "category": "subtitle",
+      "en": "Try to pivot them to get around their shields!",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Egon_PAR_S_126",
+      "category": "subtitle",
+      "en": "I can't do it!",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Egon_PAR_S_129_a",
+      "category": "subtitle",
+      "en": "This is a prototype for a dual-effect composite particle system. The first component is the meson collier. It releases a hyper-collided...",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Egon_PAR_S_129_b",
+      "category": "subtitle",
+      "en": "This is a prototype for a dual-effect composite particle system. The first component is the meson collier. It releases a hyper-collided...",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Egon_PAR_S_131_c",
+      "category": "subtitle",
+      "en": "Okay, you can show it to him.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Egon_PAR_S_131_a",
+      "category": "subtitle",
+      "en": "...long-range stream of particles that will vaporize any material in its trajectory.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Egon_PAR_S_131_b",
+      "category": "subtitle",
+      "en": "...long-range stream of particles that will vaporize any material in its trajectory.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Ray_PAR_S_132",
+      "category": "subtitle",
+      "en": "The spread is limited but intensely focused. It's great for dead-eye accuracy. Long distance, medium distance.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Egon_PAR_S_133",
+      "category": "subtitle",
+      "en": "However, in close quarters against agile targets, I expect it may be a little unwieldy.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Ray_PAR_S_134",
+      "category": "subtitle",
+      "en": "Here's how you use it.",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Ray_PAR_S_136",
+      "category": "subtitle",
+      "en": "Whooops! Ran out of roof!",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Egon_PAR_S_137_b",
+      "category": "subtitle",
+      "en": "There's an open door!",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Egon_PAR_S_137_a",
+      "category": "subtitle",
+      "en": "There's an open window!",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Ray_PAR_S_138",
+      "category": "subtitle",
+      "en": "That door's not open!",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Ray_PAR_S_139",
+      "category": "subtitle",
+      "en": "I think that's your cue, rookie!",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Ray_PAR_S_141",
+      "category": "subtitle",
+      "en": "Yes, there certainly is. In the 1930's, a famous Russian Circus toured New England.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Egon_PAR_S_142",
+      "category": "subtitle",
+      "en": "Yes, Buryshkin's Moscow Circus. But I think \"Infamous\" would be more accurate.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Ray_PAR_S_143",
+      "category": "subtitle",
+      "en": "Right. Bursyshkin couldn't compete directly with the bigger shows, so he billed his as the 'Deadliest Show on Earth'.",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Egon_PAR_S_144",
+      "category": "subtitle",
+      "en": "And he lived up to that.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Ray_PAR_S_145",
+      "category": "subtitle",
+      "en": "He sure did. His performers died regularly...and the crowds just got bigger.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Egon_PAR_S_146",
+      "category": "subtitle",
+      "en": "They used to perform at this parade every Thanksgiving.",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Ray_PAR_S_148",
+      "category": "subtitle",
+      "en": "Heads up! Here they come!",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Egon_PAR_S_149",
+      "category": "subtitle",
+      "en": "Slime them first!",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Ray_PAR_S_150",
+      "category": "subtitle",
+      "en": "Then hit the toggle for your Meson Spread to capture them.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Egon_PAR_S_151",
+      "category": "subtitle",
+      "en": "The parade ends right down there.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Egon_PAR_S_153",
+      "category": "subtitle",
+      "en": "There's the Mayor!",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Ray_PAR_S_154",
+      "category": "subtitle",
+      "en": "We've got to get to the Mayor before Blinkers does!",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Peck_PAR_F_157",
+      "category": "subtitle",
+      "en": "Aaagh!",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Mayor_PAR_F_158",
+      "category": "subtitle",
+      "en": "Get the hell away from me!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Mayor_PAR_F_159",
+      "category": "subtitle",
+      "en": "Care to tell me why my library, museum and parade are all going down the toilet?!",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Peck_PAR_F_160",
+      "category": "subtitle",
+      "en": "I keep telling you, sir, the Ghostbusters are nothing but scam artists determined to throw a negative light on you and the City... and extort you for more money!",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Mayor_PAR_F_162",
+      "category": "subtitle",
+      "en": "Both of you! Pipe down!",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Egon_PAR_F_163",
+      "category": "subtitle",
+      "en": "Mr. Mayor, an enormous event is on the horizon.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Ray_PAR_F_164",
+      "category": "subtitle",
+      "en": "Something at the Museum exhibit triggered a systemized psychic occurence. Some mechanism we don't know the nature of yet.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Peck_PAR_F_165",
+      "category": "subtitle",
+      "en": "No. Of course you don't.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Egon_PAR_F_166",
+      "category": "subtitle",
+      "en": "But it's feeding enormous energy somewhere.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Ray_PAR_F_167",
+      "category": "subtitle",
+      "en": "Something that's now in the process of breaking down the walls between our world...and another one.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Egon_PAR_F_168",
+      "category": "subtitle",
+      "en": "This other world is crossing through into ours. It started with simple ghosts and animated monsters.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Ray_PAR_F_169",
+      "category": "subtitle",
+      "en": "Now it's getting bigger. We don't know exactly what's next. But there's only room for one city here in this dimension.",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Egon_PAR_F_170",
+      "category": "subtitle",
+      "en": "Two physical worlds can't exist in the same space. That's just elementary particle physics.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Egon_PAR_F_172",
+      "category": "subtitle",
+      "en": "...whole city blocks sinking into a fifth dimensional abyss!",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Ray_PAR_F_173",
+      "category": "subtitle",
+      "en": "Cockroaches the size of polo ponies.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Egon_PAR_F_175",
+      "category": "subtitle",
+      "en": "Panic in the streets!",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Mayor_PAR_F_177",
+      "category": "subtitle",
+      "en": "I get it. We're in trouble. So what am I supposed to do?!",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Ray_PAR_F_178",
+      "category": "subtitle",
+      "en": "We need to prepare the city for the worst.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Mayor_PAR_F_179",
+      "category": "subtitle",
+      "en": "The city's my responsibility, not yours! Now go do your job and stop that thing!",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Egon_PAR_S_180",
+      "category": "subtitle",
+      "en": "Hit the handlers first!",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Ray_PAR_S_181",
+      "category": "subtitle",
+      "en": "Take out the small ones!",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Egon_PAR_S_182",
+      "category": "subtitle",
+      "en": "Looks like it's helpless!",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Ray_PAR_S_184",
+      "category": "subtitle",
+      "en": "It's got to have a weak spot somewhere!",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Egon_PAR_S_185",
+      "category": "subtitle",
+      "en": "Try to flip it around with the streams!",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Egon_PAR_S_186",
+      "category": "subtitle",
+      "en": "Almost there! Come on, keep it coming!",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Ray_PAR_S_187",
+      "category": "subtitle",
+      "en": "I'll teach you to posses a childhood friend!",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Ray_PAR_F_189",
+      "category": "subtitle",
+      "en": "That's it! He's ours!",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Peck_PAR_F_190",
+      "category": "subtitle",
+      "en": "I should've shuttered you fraudulent gangsters forever when I had the chance! You know what? I'm going to put an end to this madness now! Right now! I'm shutting down your containment grid for good! You can kiss off a permanent license, not to mention any chance for more government contracts! You did this to me, and you're going to pay!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Ray_RTK_S_034",
+      "category": "subtitle",
+      "en": "You're welcome, you Peck.",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Peck_PAR_F_192",
+      "category": "subtitle",
+      "en": "Alright! That's it! That's it, you're done, smart guys! You are done, smart, cool guys! I have the authority and I am shutting you and your phony containment grid down NOW! The whole city will have to pay because of your shenanigans. The whole city!",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Peck_PAR_F_194",
+      "category": "subtitle",
+      "en": "Well, so be it! I have bigger fish to fry.",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Peck_PAR_F_195",
+      "category": "subtitle",
+      "en": "And get him off me!",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Egon_PAR_F_196",
+      "category": "subtitle",
+      "en": "I think we need to keep an eye on him.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Egon_PAR_F_198",
+      "category": "subtitle",
+      "en": "No. I mean, we really need to keep an eye on him.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Peter_PAR_F_156",
+      "category": "subtitle",
+      "en": "Ok, who's got a fire hydrant or a safety pin?",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Peter_PAR_F_161",
+      "category": "subtitle",
+      "en": "Hello Peck. I own that suit in blue.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Peter_PAR_F_171",
+      "category": "subtitle",
+      "en": "We got a glimpse of the other world, Jock. It ain't pretty. It's like Brooklyn and the Bronx with no Queens in the middle.",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Peter_PAR_F_174",
+      "category": "subtitle",
+      "en": "Pal, you've been there. You wanna pipe in?...No?...Alright, you go ahead, Egon.",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Peter_PAR_F_176_a",
+      "category": "subtitle",
+      "en": "Yeah, Studio 54 reopens",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Peter_PAR_F_176_b",
+      "category": "subtitle",
+      "en": "yeah, OJ Simpson moves here.",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Peter_PAR_F_176_c",
+      "category": "subtitle",
+      "en": "How'd you like disco to come back? Bigger than ever.",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Peter_PAR_S_183",
+      "category": "subtitle",
+      "en": "Now what?",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Peter_PAR_S_188",
+      "category": "subtitle",
+      "en": "It's one thing to SPAM, but this is too much.",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Peter_PAR_F_193",
+      "category": "subtitle",
+      "en": "What? But that shuts you down, too.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Peter_PAR_F_197",
+      "category": "subtitle",
+      "en": "Ya think?",
+      "id": ""
+    }
+  ]
+}

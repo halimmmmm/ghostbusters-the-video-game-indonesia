@@ -1,0 +1,246 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\m00_hotel_b.txt",
+  "includes": [],
+  "count": 34,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "MissionDescription",
+      "category": "ui_or_other",
+      "en": "Proton Prototype",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "m00_03_egon_01",
+      "category": "ui_or_other",
+      "en": "Egon: Hmmm. Strange. Tobin’s guide does describe a type of phantasm that uses psychically charged mirrors as portals...",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "m00_03_egon_02",
+      "category": "ui_or_other",
+      "en": "Egon: Those phantasms can only use mirrors as portals to other charged mirrors. A single mirror isn’t much cause for concern. Now if we were to walk into a hall of mirrors...",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "m00_03_egon_03",
+      "category": "ui_or_other",
+      "en": "Egon: I think I’ve seen this guy in Tobin’s Spirit Guide! Azarael, The Warden, Lord of Suffering and Pain...",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "m00_03_egon_04",
+      "category": "ui_or_other",
+      "en": "Egon: First edition.",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "m00_03_egon_05",
+      "category": "ui_or_other",
+      "en": "Egon: Its still too strong! We need to weaken it further!",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "m00_03_egon_06",
+      "category": "ui_or_other",
+      "en": "Egon: Hold it! Hold it!",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "m00_03_egon_07",
+      "category": "ui_or_other",
+      "en": "Egon: can it with your PKE Meter! Unless you identify a vulnerability I fear the outcome of this endeavor may be... disappointing.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "m00_03_egon_08",
+      "category": "ui_or_other",
+      "en": "Egon: We need to capture that elemental! Unfortunatly the trap needed to hold it hasn’t been invented yet!",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "m00_03_egon_09",
+      "category": "ui_or_other",
+      "en": "Egon: Right. Rook, fire a proton stream into the center of that portal. We'll take care of the rest.",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "m00_03_egon_10",
+      "category": "ui_or_other",
+      "en": "Egon: Now! Everyone cross the streams!",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "m00_03_egon_11",
+      "category": "ui_or_other",
+      "en": "Egon: Good thing he didn’t ask if you were a God...",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "m00_03_egon_12",
+      "category": "ui_or_other",
+      "en": "Egon: Yeah. Well, I think the damage bill on this one is going to be steep...",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "m00_03_egon_13",
+      "category": "ui_or_other",
+      "en": "Egon: Ray...",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "m00_03_ray_01",
+      "category": "ui_or_other",
+      "en": "Ray: Better safe than sorry. Am I right?",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "m00_03_ray_02",
+      "category": "ui_or_other",
+      "en": "Ray: You know, this is a good opportunity to explain some of the transdimentional properties of charged ectoplasm... under no circumstance do you ever and I mean ever...",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "m00_03_ray_03",
+      "category": "ui_or_other",
+      "en": "Ray: This guy sounds pissed!",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "m00_03_ray_04",
+      "category": "ui_or_other",
+      "en": "Ray: First edition or the collectors pack with pictures?",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "m00_03_ray_05",
+      "category": "ui_or_other",
+      "en": "Ray: I don’t think I like the sound of that!",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "m00_03_ray_06",
+      "category": "ui_or_other",
+      "en": "Ray: I think this guy's getting a lot of his power from that sword! See if you can pull it out of his hand or something!",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "m00_03_ray_07",
+      "category": "ui_or_other",
+      "en": "Ray: Blast it!",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "m00_03_ray_08",
+      "category": "ui_or_other",
+      "en": "Ray: Egon! Its arms! Try to hold its arms!",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "m00_03_ray_09",
+      "category": "ui_or_other",
+      "en": "Ray: We can't hold this guy open forever! Blast him!",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "m00_03_ray_10",
+      "category": "ui_or_other",
+      "en": "Ray: I’ve got it!",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "m00_03_ray_11",
+      "category": "ui_or_other",
+      "en": "Ray: Yeah, hurry! Our 'shoot it and see what happens approach doesn't seem to be working!",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "m00_03_ray_12",
+      "category": "ui_or_other",
+      "en": "Ray: It seems to be trying to stay out of that portal! I say we put it in there! You know, use our capture beams on it!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "m00_03_ray_13",
+      "category": "ui_or_other",
+      "en": "Ray: I know... Cross the streams!!",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "m00_03_ray_14",
+      "category": "ui_or_other",
+      "en": "Ray: At least I know the answer... now!",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "m00_03_ray_15",
+      "category": "ui_or_other",
+      "en": "Ray: Great job! Not many can say they've closed a trans-dimensional portal with a full protonic reversal. Last time we did this left a pretty gooey mess of marshmallow. Remember, Spengler?",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "temp_exp1",
+      "category": "ui_or_other",
+      "en": "Ray and Egon get sucked down the hallway. You are alone.",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "temp_exp2",
+      "category": "ui_or_other",
+      "en": "The trap on the floor gets pulled into the crypt.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "temp_exp3",
+      "category": "ui_or_other",
+      "en": "Find the last nightmare ghost!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "temp_exp4",
+      "category": "ui_or_other",
+      "en": "Ray and Egon are fighting the boss. Help them out!",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "temp_exp5",
+      "category": "ui_or_other",
+      "en": "Stay-Puft Marshmallow Man peeks in through broken ceiling...",
+      "id": ""
+    }
+  ]
+}

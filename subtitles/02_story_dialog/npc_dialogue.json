@@ -1,0 +1,15 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\npc_dialogue.txt",
+  "includes": [],
+  "count": 1,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Rescue_GEN_E_005",
+      "category": "subtitle",
+      "en": "Oh man, what a rush!",
+      "id": ""
+    }
+  ]
+}

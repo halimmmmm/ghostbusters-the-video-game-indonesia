@@ -1,0 +1,1177 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\cinemat.txt",
+  "includes": [],
+  "count": 167,
+  "entries": [
+    {
+      "line_no": 7,
+      "key": "Diag_Egon_HT2_S_187",
+      "category": "subtitle",
+      "en": "Bugs. Lots and lots of bugs.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Peter_TSQ_S_205",
+      "category": "subtitle",
+      "en": "There he goes. The big evil sailor all the way to the street- ...nope, not quite. Hey Ray, say three guys the size of your fingers knocked you almost all the way to the bottom of a thirty story building and you had to climb all the way back up. How mad would you be at those guys?",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Ray_TSQ_S_206",
+      "category": "subtitle",
+      "en": "I'd go with mighty pissed!",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Peter_TSQ_S_207",
+      "category": "subtitle",
+      "en": "That would start to cover it!",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Ilyssa_TSQ_S_208",
+      "category": "subtitle",
+      "en": "That giant blue and white toy... man...thing...or whatever...is still coming! It's climbing the building!",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Peter_TSQ_S_209",
+      "category": "subtitle",
+      "en": "Looks that way, doesn't it. Surprising how nimble he is, considering his complete lack of bones.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Egon_TSQ_S_210",
+      "category": "subtitle",
+      "en": "Good news. We've got the Super Slammer back on pulse and Ecto-1 is rolling. We're repositioning now. Can you hold the Stay Puft there for a few minutes?",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Ray_TSQ_S_211",
+      "category": "subtitle",
+      "en": "If by 'few' you mean less than one, then sure, we can do that.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Peter_TSQ_S_212",
+      "category": "subtitle",
+      "en": "Cancel his time card.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Ray_TSQ_S_213",
+      "category": "subtitle",
+      "en": "No sweat, kid! We've got you!",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Peter_TSQ_S_214",
+      "category": "subtitle",
+      "en": "But while you're down there, you wanna see if you can knock that sugarball off the side again?",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Ilyssa_TSQ_F_250",
+      "category": "subtitle",
+      "en": "I guess I owe you guys my life.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Egon_TSQ_F_251",
+      "category": "subtitle",
+      "en": "She's clean.",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Ray_TSQ_F_252",
+      "category": "subtitle",
+      "en": "How do you feel?",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Ilyssa_TSQ_F_253",
+      "category": "subtitle",
+      "en": "Pretty good, all extremely weird things considered.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Peter_TSQ_F_254",
+      "category": "subtitle",
+      "en": "We're pros. We've dealt with his kind before.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Peter_TSQ_F_255",
+      "category": "subtitle",
+      "en": "Hey, you know, I never forget a...",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Peter_TSQ_F_256",
+      "category": "subtitle",
+      "en": "...face. And we met earlier tonight...at the Sedgewick Hotel. You gave me the sideshow chickendrop.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Ilyssa_TSQ_F_257",
+      "category": "subtitle",
+      "en": "My name's Ilyssa. Dr. Ilyssa Selwyn. And...",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Peter_TSQ_F_258",
+      "category": "subtitle",
+      "en": "There you go! We've all got something in common: I'm DR. Peter Venkman, he's Dr. Egon, Dr. Ray, Dr. Winston.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Peter_TSQ_F_259",
+      "category": "subtitle",
+      "en": "The cadet you already met.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Ilyssa_TSQ_F_259",
+      "category": "subtitle",
+      "en": "Uh huh. The Ghostbusters.",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Egon_TSQ_F_260",
+      "category": "subtitle",
+      "en": "Have you ever been involved in this type of quantum temporal rift event before?",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Ilyssa_TSQ_F_261",
+      "category": "subtitle",
+      "en": "\"A quantum what?\"",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Ray_TSQ_F_262",
+      "category": "subtitle",
+      "en": "It's called 'arcing'; a large pulse of psychic energy.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Ilyssa_TSQ_F_263",
+      "category": "subtitle",
+      "en": "Actually, yes. I was at the museum... a pulse of blue light surged through the building... and then I was standing outside a room on the thirteenth-floor of an old hotel.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Winston_TSQ_F_264_a",
+      "category": "subtitle",
+      "en": "The Sedgewick.",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Winston_TSQ_F_264_b",
+      "category": "subtitle",
+      "en": "Why are you here?",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Ilyssa_TSQ_F_265",
+      "category": "subtitle",
+      "en": "It was pulling me, like a magnet. I felt as though I was in a deep dream. I came to and ran over here.",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Ray_TSQ_F_266",
+      "category": "subtitle",
+      "en": "Here? The Sedgewick doesn't have a thirteenth-floor. Why are you here?",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Ilyssa_TSQ_F_267",
+      "category": "subtitle",
+      "en": "It's a temporary office while I'm in town. I came to do some research after I... woke up.",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Egon_TSQ_F_268",
+      "category": "subtitle",
+      "en": "We'd like you to come to our lab so we can run some brief tests and ask you more questions.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Peter_TSQ_F_269",
+      "category": "subtitle",
+      "en": "The first of which is: should we go for Thai or Mexican tonight? We usually don't let clients make those kinds of calls, but in your case, we're gonna make an exception.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Ilyssa_TSQ_F_270",
+      "category": "subtitle",
+      "en": "Wow, Dr. Venkman. That time you almost went 45 seconds without saying something abrasive. Wanna try for a whole minute next time?",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Peter_TSQ_F_271",
+      "category": "subtitle",
+      "en": "A doctor. And fiery too. A fiery doctor. Do I like that?",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Egon_CEM_S_068",
+      "category": "subtitle",
+      "en": "Ray, come in! Portals are opening and closing everywhere! The Ghostworld is pushing through!",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Ray_CEM_S_069",
+      "category": "subtitle",
+      "en": "Look...up there. It's getting worse.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Ray_CEM_S_070",
+      "category": "subtitle",
+      "en": "That means one of two things: either we're in trouble or we're dinner.",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Ray_CEM_S_071",
+      "category": "subtitle",
+      "en": "They're coming out of the ground!",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Ilyssa_CEM_F_147",
+      "category": "subtitle",
+      "en": "Help... I'm here... Help me!",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Peter_CEM_F_148",
+      "category": "subtitle",
+      "en": "Wait, It's Ilyssa.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Ilyssa_CEM_F_148",
+      "category": "subtitle",
+      "en": "Get me off this thing!",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Peter_CEM_F_149",
+      "category": "subtitle",
+      "en": "This is gravy. Cut the girl loose, close this dump up, head back downtown for sushi.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Winston_CEM_F_150",
+      "category": "subtitle",
+      "en": "Wait... there's something above her.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Egon_CEM_F_151",
+      "category": "subtitle",
+      "en": "It's Peck.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Peter_CEM_F_152",
+      "category": "subtitle",
+      "en": "Let's blast him! Really hard!",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Winston_CEM_F_153",
+      "category": "subtitle",
+      "en": "Hold up, hold up!",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Ray_CEM_F_154",
+      "category": "subtitle",
+      "en": "But the guy's tied up.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Egon_CEM_F_155",
+      "category": "subtitle",
+      "en": "Villains don't generally do that to themselves.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Peter_CEM_F_156",
+      "category": "subtitle",
+      "en": "Let's blast him anyway! Really hard! Nobody would ever know.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Egon_CEM_F_157",
+      "category": "subtitle",
+      "en": "Can't do it, Peter. Everything points to Peck being used.",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Peter_CEM_F_158",
+      "category": "subtitle",
+      "en": "So, in addition to being a moronic, lilly-livered, petty bureaucrat...",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Winston_CEM_F_159",
+      "category": "subtitle",
+      "en": "Mm hmm. With anger issues...",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Peter_CEM_F_160",
+      "category": "subtitle",
+      "en": "Thank you, Winston...Peck is also a stooge?",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Mayor_CEM_F_161",
+      "category": "subtitle",
+      "en": "I couldn't have said it better myself.",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Ray_CEM_F_162",
+      "category": "subtitle",
+      "en": "It's the Mayor.",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Peter_CEM_F_163",
+      "category": "subtitle",
+      "en": "No, Ray...it's not. It's Ivo Shandor. Right?",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Mayor_CEM_F_164",
+      "category": "subtitle",
+      "en": "In the flesh. Not my flesh, but we make do where we can.",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Winston_CEM_F_165",
+      "category": "subtitle",
+      "en": "Ahhh...Shandor possessed the Mayor, turned Peck on us to slow us down. And when we shut down his mandala before he could get fully juiced, he hi-jacked our ghosts out of the containment unit as an alternate energy source.",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Mayor_CEM_F_166",
+      "category": "subtitle",
+      "en": "Very good, and they say you're the slow one.",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Winston_CEM_F_167",
+      "category": "subtitle",
+      "en": "Waaait, what? Who says that?",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Peter_CEM_F_168",
+      "category": "subtitle",
+      "en": "What's the girl have to do with it?",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Mayor_CEM_F_169",
+      "category": "subtitle",
+      "en": "Taking her was necessary. To assume my own Destructor Form, I require blood. My blood. Which is hard to come by when you've been a ghost for seventy years.",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Ray_CEM_F_170",
+      "category": "subtitle",
+      "en": "What about Gozer? I thought you built this all for him?",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Mayor_CEM_F_171",
+      "category": "subtitle",
+      "en": "I did, but he failed me. Twice. How he earned the title \"The Detroyer\" is beyond me. Gozer \"The Bonehead\" is more like it. Anyway, I thought to myself... why worship a god when you can actually become one?",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Peter_CEM_F_172",
+      "category": "subtitle",
+      "en": "Slime him!",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Shandor_CEM_F_173",
+      "category": "subtitle",
+      "en": "You think you can stop me from destroying the world? Just who do you think you are?!",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Peter_CEM_F_174",
+      "category": "subtitle",
+      "en": "Egon, tell this two-bit wannabe god who we are.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Egon_CEM_F_175",
+      "category": "subtitle",
+      "en": "I think it was a rhetorical question, Peter.",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Ray_HT1_F_013",
+      "category": "subtitle",
+      "en": "Alright ace, get ready.",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Peter_HT1_F_016",
+      "category": "subtitle",
+      "en": "Dr. Stantz, if you'd do the honors?",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Ray_HT1_F_017",
+      "category": "subtitle",
+      "en": "Proud to, Dr. Venkman.",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Peter_HT1_F_018",
+      "category": "subtitle",
+      "en": "Part of our new contract with the city: proton packs must remain off in heavily populated public areas.",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Ray_HT1_F_019",
+      "category": "subtitle",
+      "en": "And in close quarters. It minimizes the city's liabilities and satisfies the restraining order the maid here had put on us.",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Peter_HT1_F_020_a",
+      "category": "subtitle",
+      "en": "World we live in today. You shoot a proton stream of highly charged particles at someone...they get all sue-happy.",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Peter_HT1_F_020_b",
+      "category": "subtitle",
+      "en": "World we live in today. You shoot a proton stream of highly charged particles at someone...they get all sue-happy! We didn't even burn her! I mean, there was redness! There was some redness!",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Peter_HT1_F_021",
+      "category": "subtitle",
+      "en": "It's him!",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Male_HT1_F_022",
+      "category": "subtitle",
+      "en": "You lunatics!",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Ray_HT1_F_023",
+      "category": "subtitle",
+      "en": "Sorry! Our mistake!",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Peter_HT1_F_024",
+      "category": "subtitle",
+      "en": "Nice. Now we got another plaintiff.",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Ray_HT1_S_049",
+      "category": "subtitle",
+      "en": "Alright, Slimer! You've had your fun! The elevator's off-limits!",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Peter_HT1_S_050",
+      "category": "subtitle",
+      "en": "Pretty please?",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Ray_HT1_S_051",
+      "category": "subtitle",
+      "en": "Egon, come in. I think we're stuck in the elevator. We need some HELP!",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Peter_HT1_S_052_a",
+      "category": "subtitle",
+      "en": "Think we're stuck? Well, let's see...",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Peter_HT1_S_052_b",
+      "category": "subtitle",
+      "en": "Think we're stuck, think we're stuck, think we're stuck...",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Peter_HT1_S_053",
+      "category": "subtitle",
+      "en": "Yeah, no, I'm going with 'officially' stuck, Ray. You guys good with 'officially stuck' in the elevator? Show of hands?",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Ray_HT1_S_054",
+      "category": "subtitle",
+      "en": "Here it comes...",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Peter_HT1_S_055",
+      "category": "subtitle",
+      "en": "Get it, Ray!",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Egon_HT1_S_056",
+      "category": "subtitle",
+      "en": "Need a hand?",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Peter_HT1_S_057",
+      "category": "subtitle",
+      "en": "Every time there's a call to action, you fail me, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 108,
+      "key": "Diag_Peter_HT1_S_158",
+      "category": "subtitle",
+      "en": "This is why I never send food back.",
+      "id": ""
+    },
+    {
+      "line_no": 109,
+      "key": "Diag_Peter_HT1_S_159",
+      "category": "subtitle",
+      "en": "Uh, guys? Time to back away slowly...",
+      "id": ""
+    },
+    {
+      "line_no": 110,
+      "key": "Diag_Peter_HT1_S_160",
+      "category": "subtitle",
+      "en": "Check that...RUN!",
+      "id": ""
+    },
+    {
+      "line_no": 113,
+      "key": "Diag_Manager_HT2_S_063",
+      "category": "subtitle",
+      "en": "My God!",
+      "id": ""
+    },
+    {
+      "line_no": 114,
+      "key": "Diag_Winston_HT2_S_064",
+      "category": "subtitle",
+      "en": "Someone you know?",
+      "id": ""
+    },
+    {
+      "line_no": 115,
+      "key": "Diag_Manager_HT2_S_065",
+      "category": "subtitle",
+      "en": "I... don't know. Most of the old staff knows the story of the Spider Witch, a professional widow who did unimaginable things in a room on the 12th floor back in the 1920's.",
+      "id": ""
+    },
+    {
+      "line_no": 116,
+      "key": "Diag_Winston_HT2_S_066",
+      "category": "subtitle",
+      "en": "And you think that woman we just saw...",
+      "id": ""
+    },
+    {
+      "line_no": 117,
+      "key": "Diag_Manager_HT2_S_067",
+      "category": "subtitle",
+      "en": "I don't think any photos of her exist. But I would swear on my life that was her.",
+      "id": ""
+    },
+    {
+      "line_no": 118,
+      "key": "Diag_Ray_HT2_S_068",
+      "category": "subtitle",
+      "en": "Amazing! How often does she manifest inside the hotel? Has she ever made physical contact? I can't believe I've never heard of her before!",
+      "id": ""
+    },
+    {
+      "line_no": 119,
+      "key": "Diag_Manager_HT2_S_069",
+      "category": "subtitle",
+      "en": "Why are you so giddy?",
+      "id": ""
+    },
+    {
+      "line_no": 120,
+      "key": "Diag_Winston_HT2_S_070",
+      "category": "subtitle",
+      "en": "Don't mind him. He's passionate about his work.",
+      "id": ""
+    },
+    {
+      "line_no": 121,
+      "key": "Diag_Egon_HT2_S_071",
+      "category": "subtitle",
+      "en": "Ray, I have a feeling we're about to have as much contact with her as we'd ever want. The fluxes around her were at max. She may very well be the focal point for all this activity.",
+      "id": ""
+    },
+    {
+      "line_no": 123,
+      "key": "Diag_Egon_HT2_S_196",
+      "category": "subtitle",
+      "en": "Look...the Mandala Map!",
+      "id": ""
+    },
+    {
+      "line_no": 124,
+      "key": "Diag_Egon_HT2_S_197",
+      "category": "subtitle",
+      "en": "Ray, Winston, come in. You there?",
+      "id": ""
+    },
+    {
+      "line_no": 125,
+      "key": "Diag_Ray_HT2_S_198",
+      "category": "subtitle",
+      "en": "(Radio) Egon! What happened? Are you alright?",
+      "id": ""
+    },
+    {
+      "line_no": 126,
+      "key": "Diag_Egon_HT2_S_199",
+      "category": "subtitle",
+      "en": "The Recruit found the 13th Floor and we shut it down. PKE levels are back to acceptable parameters. This node of the mandala is fully neutronized.",
+      "id": ""
+    },
+    {
+      "line_no": 127,
+      "key": "Diag_Winston_HT2_S_200",
+      "category": "subtitle",
+      "en": "(Radio) All right!",
+      "id": ""
+    },
+    {
+      "line_no": 128,
+      "key": "Diag_Ray_HT2_S_201",
+      "category": "subtitle",
+      "en": "(Radio) Where are you? We went back down to the 12th floor and couldn't find anything. Everything seems pretty normal.",
+      "id": ""
+    },
+    {
+      "line_no": 129,
+      "key": "Diag_Egon_HT2_S_202_a",
+      "category": "subtitle",
+      "en": "Looks like we're back in the Ruby Ballroom. We'll meet you at Ecto-1.",
+      "id": ""
+    },
+    {
+      "line_no": 130,
+      "key": "Diag_Egon_HT2_S_202_b",
+      "category": "subtitle",
+      "en": "Looks like we're back in the Alhambra Ballroom. We'll meet you back at Ecto-1.",
+      "id": ""
+    },
+    {
+      "line_no": 131,
+      "key": "Diag_Peter_HT2_S_203",
+      "category": "subtitle",
+      "en": "(Radio) Yeah, get out here, will ya? I got this sled double parked.",
+      "id": ""
+    },
+    {
+      "line_no": 132,
+      "key": "Diag_Egon_HT2_S_204",
+      "category": "subtitle",
+      "en": "Venkman, did you find anything at Peck's?",
+      "id": ""
+    },
+    {
+      "line_no": 133,
+      "key": "Diag_Peter_HT2_S_205",
+      "category": "subtitle",
+      "en": "(Radio) Only that the poor sap lives with his mother and his aunt and is unloved by both...very sad.",
+      "id": ""
+    },
+    {
+      "line_no": 134,
+      "key": "Diag_Winston_HT2_S_206",
+      "category": "subtitle",
+      "en": "(Radio) I don't think any self-respecting Destructor Form would live with his mother! Do you?",
+      "id": ""
+    },
+    {
+      "line_no": 135,
+      "key": "Diag_Peter_HT2_S_207",
+      "category": "subtitle",
+      "en": "(Radio) I got an idea...let's talk about it in the car. Get out here!",
+      "id": ""
+    },
+    {
+      "line_no": 138,
+      "key": "Diag_Janine_LIB_F_001",
+      "category": "subtitle",
+      "en": "Hey Guys, you need to make a detour. Something big is going down. It's on 1010 WINS now.",
+      "id": ""
+    },
+    {
+      "line_no": 139,
+      "key": "Diag_Ray_LIB_F_002",
+      "category": "subtitle",
+      "en": "Tune it in.",
+      "id": ""
+    },
+    {
+      "line_no": 140,
+      "key": "Diag_News_LIB_F_003",
+      "category": "subtitle",
+      "en": "...and another ghostly sighting has staff at the New York Public Library scrambling for answers.",
+      "id": ""
+    },
+    {
+      "line_no": 141,
+      "key": "Diag_Egon_LIB_F_004",
+      "category": "subtitle",
+      "en": "The Gray lady.",
+      "id": ""
+    },
+    {
+      "line_no": 142,
+      "key": "Diag_Ray_LIB_F_005",
+      "category": "subtitle",
+      "en": "Let's get her for real this time ...go!",
+      "id": ""
+    },
+    {
+      "line_no": 143,
+      "key": "Diag_Winston_LIB_F_006",
+      "category": "subtitle",
+      "en": "Well, what about the Museum?",
+      "id": ""
+    },
+    {
+      "line_no": 144,
+      "key": "Diag_Ray_LIB_F_007",
+      "category": "subtitle",
+      "en": "It's been there for a hundred and four years. Where's it gonna go today?",
+      "id": ""
+    },
+    {
+      "line_no": 145,
+      "key": "Diag_Winston_LIB_F_008",
+      "category": "subtitle",
+      "en": "Uh, this thing you guys have for the Gray Lady borders on the weird. You know that, right?",
+      "id": ""
+    },
+    {
+      "line_no": 146,
+      "key": "Diag_Ray_LIB_F_009",
+      "category": "subtitle",
+      "en": "She made us look like schmucks. Not this time.",
+      "id": ""
+    },
+    {
+      "line_no": 147,
+      "key": "Diag_Janine_LIB_F_010",
+      "category": "subtitle",
+      "en": "Oh, and another thing, Peck called and says that I'm required to tell him where you are and what you are up to.",
+      "id": ""
+    },
+    {
+      "line_no": 148,
+      "key": "Diag_Egon_LIB_F_011",
+      "category": "subtitle",
+      "en": "Tell him we went shopping at an occult book store in... Poughkeepsie.",
+      "id": ""
+    },
+    {
+      "line_no": 149,
+      "key": "Diag_Egon_LIB_F_012",
+      "category": "subtitle",
+      "en": "Tell him he can meet us at the Museum. We'll be there... eventually.",
+      "id": ""
+    },
+    {
+      "line_no": 151,
+      "key": "Diag_Winston_LIB_S_050",
+      "category": "subtitle",
+      "en": "Says here that this Collector used the Gray Lady to get to the rare books in her care - specifically a book called, get this, the Gozerian Codex.",
+      "id": ""
+    },
+    {
+      "line_no": 152,
+      "key": "Diag_Ray_LIB_S_051",
+      "category": "subtitle",
+      "en": "Great!",
+      "id": ""
+    },
+    {
+      "line_no": 153,
+      "key": "Diag_Winston_LIB_S_052",
+      "category": "subtitle",
+      "en": "Yeah. And when she found out what he was up to, she dumped him.",
+      "id": ""
+    },
+    {
+      "line_no": 154,
+      "key": "Diag_Egon_LIB_S_053",
+      "category": "subtitle",
+      "en": "Smart lady.",
+      "id": ""
+    },
+    {
+      "line_no": 155,
+      "key": "Diag_Winston_LIB_S_054",
+      "category": "subtitle",
+      "en": "Not really. Evidently he murdered her for it.",
+      "id": ""
+    },
+    {
+      "line_no": 156,
+      "key": "Diag_Ray_LIB_S_055",
+      "category": "subtitle",
+      "en": "Uh-oh.",
+      "id": ""
+    },
+    {
+      "line_no": 157,
+      "key": "Diag_Ray_LIB_S_056",
+      "category": "subtitle",
+      "en": "Tell us more about this \"Collector\", Winston.",
+      "id": ""
+    },
+    {
+      "line_no": 158,
+      "key": "Diag_Winston_LIB_S_057",
+      "category": "subtitle",
+      "en": "The Gray Lady was his first victim, but he killed a bunch more.",
+      "id": ""
+    },
+    {
+      "line_no": 159,
+      "key": "Diag_Ray_LIB_S_058",
+      "category": "subtitle",
+      "en": "And let me guess, he collected their bodies, just like he collected books?",
+      "id": ""
+    },
+    {
+      "line_no": 160,
+      "key": "Diag_Winston_LIB_S_059",
+      "category": "subtitle",
+      "en": "Bingo. Ray, you get to buy me dinner.",
+      "id": ""
+    },
+    {
+      "line_no": 161,
+      "key": "Diag_Winston_LIB_S_060",
+      "category": "subtitle",
+      "en": "And here's the last on The Collector. Seconds before he was hanged, he said he would return as Azetlor, some sort of god, to keep watch over the library and every rare book in its collection.",
+      "id": ""
+    },
+    {
+      "line_no": 162,
+      "key": "Diag_Ray_LIB_S_061",
+      "category": "subtitle",
+      "en": "Sounds like quite the bookworm.",
+      "id": ""
+    },
+    {
+      "line_no": 163,
+      "key": "Diag_Winston_LIB_S_062",
+      "category": "subtitle",
+      "en": "Sounds like the kind we run into all the time.",
+      "id": ""
+    },
+    {
+      "line_no": 166,
+      "key": "Diag_Ray_LIB_S_181",
+      "category": "subtitle",
+      "en": "Eerie place. I wonder if this is where the Collector killed The Librarian?",
+      "id": ""
+    },
+    {
+      "line_no": 169,
+      "key": "Diag_Peter_LOS_S_109",
+      "category": "subtitle",
+      "en": "Shh. Hear comes the big finale.",
+      "id": ""
+    },
+    {
+      "line_no": 172,
+      "key": "Diag_Ray_EXT_S_001",
+      "category": "subtitle",
+      "en": "Ok, we made it to the security office. I can see you guys on the cameras. No sign of Ilyssa or her kidnappers though.",
+      "id": ""
+    },
+    {
+      "line_no": 173,
+      "key": "Diag_Peter_MUS_S_161",
+      "category": "subtitle",
+      "en": "These black slime guys. There's something special about them. I can't put my finger on it yet...",
+      "id": ""
+    },
+    {
+      "line_no": 174,
+      "key": "Diag_Ray_EXT_S_002",
+      "category": "subtitle",
+      "en": "I've been working on that too. In the early 1900s, the museum was run by a board of trustees. Powerful guys, tycoons, captain's of industry. The chairman of the board was Cornelius Wellsley of International Steel.",
+      "id": ""
+    },
+    {
+      "line_no": 175,
+      "key": "Diag_Ray_EXT_S_003",
+      "category": "subtitle",
+      "en": "The board used the museum as a respectable front for all kinds of dubious activities.  Mainly though, they were part of a club run by our favorite evil architect.",
+      "id": ""
+    },
+    {
+      "line_no": 178,
+      "key": "Diag_Ray_EXT_S_004",
+      "category": "subtitle",
+      "en": "Yep!  They hired women from the St. Nicholas Rehabilitation  Mission for Wayward Angels.  Rumor has it, the board conducted all kinds of nasty rituals using these women.",
+      "id": ""
+    },
+    {
+      "line_no": 179,
+      "key": "Diag_Winston_MUS_S_203_a",
+      "category": "subtitle",
+      "en": "How could you know that?",
+      "id": ""
+    },
+    {
+      "line_no": 180,
+      "key": "Diag_Ray_EXT_S_005",
+      "category": "subtitle",
+      "en": "I don't know, I read a lot of this stuff.  Most of it comes from Spade's Catalog.",
+      "id": ""
+    },
+    {
+      "line_no": 181,
+      "key": "Diag_Ray_EXT_S_006",
+      "category": "subtitle",
+      "en": "The possessor ghosts were formerly the girls from the Mission. We got that scan during that fight.",
+      "id": ""
+    },
+    {
+      "line_no": 182,
+      "key": "Diag_Ray_EXT_S_007",
+      "category": "subtitle",
+      "en": "Anyway, sometimes those women never came back to the Mission, or anywhere else.",
+      "id": ""
+    },
+    {
+      "line_no": 185,
+      "key": "Diag_Ray_EXT_S_008",
+      "category": "subtitle",
+      "en": "That's my guess.  Anyway, one night the Mission mysteriously went up in flames, and all the Wayward Angels went with it.  My guess is that the board wanted their secret activities to stay that way.",
+      "id": ""
+    },
+    {
+      "line_no": 186,
+      "key": "Diag_Ray_EXT_S_009",
+      "category": "subtitle",
+      "en": "Peter, if these black slime ghosts are the same Board of trustees, they had a bad habit of misusing women for black rituals, and now they're back and they've got...",
+      "id": ""
+    },
+    {
+      "line_no": 189,
+      "key": "Diag_Ray_EXT_S_010",
+      "category": "subtitle",
+      "en": "You better catch up to her fast!",
+      "id": ""
+    },
+    {
+      "line_no": 192,
+      "key": "Diag_Egon_PAR_S_107",
+      "category": "subtitle",
+      "en": "I didn't realize you meant that literally.",
+      "id": ""
+    },
+    {
+      "line_no": 193,
+      "key": "Diag_Ray_PAR_S_109",
+      "category": "subtitle",
+      "en": "Ah, we've been so busy lately, I haven't had time to do much housekeeping.",
+      "id": ""
+    },
+    {
+      "line_no": 194,
+      "key": "Diag_Ray_PAR_S_111",
+      "category": "subtitle",
+      "en": "Yeah, well...I like to see us all up there like that. Makes me feel good.",
+      "id": ""
+    },
+    {
+      "line_no": 197,
+      "key": "Diag_Winston_TSQ_S_051",
+      "category": "subtitle",
+      "en": "What is that? Am I hearing wings?",
+      "id": ""
+    },
+    {
+      "line_no": 198,
+      "key": "Diag_Peter_TSQ_S_052",
+      "category": "subtitle",
+      "en": "Ghosts don't need...",
+      "id": ""
+    },
+    {
+      "line_no": 199,
+      "key": "Diag_Peter_TSQ_S_053",
+      "category": "subtitle",
+      "en": "...wings? Wings!!",
+      "id": ""
+    },
+    {
+      "line_no": 200,
+      "key": "Diag_Egon_TSQ_S_054",
+      "category": "subtitle",
+      "en": "Class six!...kinetic animators! Multiple contacts!",
+      "id": ""
+    },
+    {
+      "line_no": 203,
+      "key": "Diag_Exec1_TS_S_001",
+      "category": "subtitle",
+      "en": "All full. Going up. He, uh, just passed gas. Catch the next one.",
+      "id": ""
+    },
+    {
+      "line_no": 204,
+      "key": "Diag_Ray_TSQ_S_165",
+      "category": "subtitle",
+      "en": "Relax, sir. We handle foul vapors all the time.",
+      "id": ""
+    },
+    {
+      "line_no": 205,
+      "key": "Diag_Exec1_TS_S_002",
+      "category": "subtitle",
+      "en": "\"Let's stay in for lunch\", you said. \"Why leave the building?\", you said. \"It'll be quiet\", you said. You know you're fired?",
+      "id": ""
+    },
+    {
+      "line_no": 206,
+      "key": "Diag_Exec2_TS2_S_001",
+      "category": "subtitle",
+      "en": "You're right. I secretly knew our lives would be in danger and thought \"Hey, I'll make sure I trap Mark with me inside an elevator!\".",
+      "id": ""
+    },
+    {
+      "line_no": 207,
+      "key": "Diag_Exec1_TS_S_003",
+      "category": "subtitle",
+      "en": "If we survive this, you are very fired.",
+      "id": ""
+    },
+    {
+      "line_no": 208,
+      "key": "Diag_Ray_TSQ_S_168",
+      "category": "subtitle",
+      "en": "Excuse us.",
+      "id": ""
+    }
+  ]
+}

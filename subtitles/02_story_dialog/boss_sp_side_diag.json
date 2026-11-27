@@ -1,0 +1,428 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\boss_sp_side_diag.txt",
+  "includes": [],
+  "count": 60,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Peter_TSQ_S_205",
+      "category": "subtitle",
+      "en": "There he goes! The big evil sailor all the way to the...ohhh! Not quite! Didn't make it! Hey, Ray. Say three guys the size of your finger knocked you off the side of a thirty story building and you had to climb all the way back up to tear 'em apart. H...how mad would you be at those three little dinky types?",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Ray_TSQ_S_206",
+      "category": "subtitle",
+      "en": "I'd go with mighty pissed!",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Ilyssa_TSQ_S_208",
+      "category": "subtitle",
+      "en": "That giant blue and white toy... man...thing...or whatever...is still coming! It's climbing the building!",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Peter_TSQ_S_209_a",
+      "category": "subtitle",
+      "en": "I'm impressed with his agility, considering his complete lack of bones.",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Egon_TSQ_S_210",
+      "category": "subtitle",
+      "en": "Good news. We've got the Super Slammer back on pulse and Ecto-1 is rolling. We're repositioning now. Can you hold the Stay Puft there for a few minutes?",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Ray_TSQ_S_211",
+      "category": "subtitle",
+      "en": "If by 'few' you mean less than one, then sure, we can do that.",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Peter_TSQ_S_209_b",
+      "category": "subtitle",
+      "en": "For a creature with no bones, he's extremely nimble.",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Ray_TSQ_S_213",
+      "category": "subtitle",
+      "en": "No sweat, kid! We've got you!",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Peter_TSQ_S_214",
+      "category": "subtitle",
+      "en": "Well, as long as you're down there, would you see if you can knock off Mr. Sweetness?",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Peter_TSQ_F_215",
+      "category": "subtitle",
+      "en": "He appears to be after something specific.",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Ray_TSQ_F_216",
+      "category": "subtitle",
+      "en": "Or someone.",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Ilyssa_TSQ_F_217",
+      "category": "subtitle",
+      "en": "Why are you looking at me?",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Peter_TSQ_F_218",
+      "category": "subtitle",
+      "en": "Well, you look a lot better than the others, really.",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Peter_TSQ_F_219",
+      "category": "subtitle",
+      "en": "Kid, kick your throwers to maxi-stream and roast him! Please. We're right behind you. Literally.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Egon_TSQ_S_220",
+      "category": "subtitle",
+      "en": "We've got the engine running ...and I've almost fixed the trap. We're minutes away.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Winston_TSQ_S_221",
+      "category": "subtitle",
+      "en": "I did my part: the Ecto-1 is fixed, and Egon said the trap is almost ready.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Peter_TSQ_S_222",
+      "category": "subtitle",
+      "en": "Take your time, guys. We're just twiddling our ribs.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Ray_TSQ_S_223",
+      "category": "subtitle",
+      "en": "More of those minis. How many can he generate?",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Peter_TSQ_S_224",
+      "category": "subtitle",
+      "en": "From two hundred thousand square feet of solid marshmallow? Mm-hmm. Probably sixty.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Winston_TSQ_S_225",
+      "category": "subtitle",
+      "en": "Just tell him to look over and count!",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Ray_TSQ_S_226",
+      "category": "subtitle",
+      "en": "All right there, sunshine. Are you okay? You're all strapped in, we've got a good tight grip on your belt! Here he comes! The Big Daddy manifestation himself! A raging blob of densely packed marshmallow!",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Peter_TSQ_S_227",
+      "category": "subtitle",
+      "en": "Is that his upset look? What do you think, Ray?",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Peter_TSQ_S_229",
+      "category": "subtitle",
+      "en": "Yo! New guy! Theeese are the good times!",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Ray_TSQ_S_230",
+      "category": "subtitle",
+      "en": "Look! Inbound! You're going to want to avoid those! Or take care of them!",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Egon_TSQ_S_231",
+      "category": "subtitle",
+      "en": "He's right, rookie. Your health insurance doesn't begin for another 89 days.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Ray_TSQ_S_232",
+      "category": "subtitle",
+      "en": "He's not liking that very much.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Peter_TSQ_S_233",
+      "category": "subtitle",
+      "en": "Well, you're not hurting him much but you are making him a lot madder.",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Ray_TSQ_S_234",
+      "category": "subtitle",
+      "en": "Grab that one! The flaming one! Throw a capture stream on it!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Ray_TSQ_S_235",
+      "category": "subtitle",
+      "en": "Ya know something? You're a real sport, volunteering to step up on this one. Thanks cadet.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Peter_TSQ_S_236",
+      "category": "subtitle",
+      "en": "That's exactly the attitude that will take you to the second tier of this exciting industry.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Ray_TSQ_S_237",
+      "category": "subtitle",
+      "en": "How's your grip holding up, Dr. Venkman?",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Peter_TSQ_S_238",
+      "category": "subtitle",
+      "en": "Well, I don't have time for a high-five, Dr. Stantz but I'm alright.",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Ray_TSQ_S_239",
+      "category": "subtitle",
+      "en": "Yeah, fine. For now. But all that rising heat is producing sweat in your palm. And sweat, in turn, leads to slickness...",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Ray_TSQ_S_241",
+      "category": "subtitle",
+      "en": "You're cutting this pretty close, rookie!",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Ray_TSQ_S_242",
+      "category": "subtitle",
+      "en": "You've got him on the ropes, whapster! Land the last one so we can go home!",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Peter_TSQ_S_243",
+      "category": "subtitle",
+      "en": "You've killed my dessert!",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Ray_TSQ_S_244",
+      "category": "subtitle",
+      "en": "Scoreboard reads: Ghostbusters: two! Gozer the Gozerian: zero! Lookin' like a real big-leaguer out there, champ!",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Winston_TSQ_S_245",
+      "category": "subtitle",
+      "en": "Ugh! What a mess down here!",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Egon_TSQ_S_246",
+      "category": "subtitle",
+      "en": "Ray, Peter. We're in position, the trap is set. We are prepared to capture Stay Puft.",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Egon_TSQ_S_247",
+      "category": "subtitle",
+      "en": "Where is he?",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Peter_TSQ_S_248",
+      "category": "subtitle",
+      "en": "He's that white puddle you're driving through.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Ray_TSQ_S_249",
+      "category": "subtitle",
+      "en": "Timing's off by just a hair, Egon. But we're glad the trap is working again.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Ilyssa_TSQ_F_250",
+      "category": "subtitle",
+      "en": "I guess I owe you guys my life.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Egon_TSQ_F_251",
+      "category": "subtitle",
+      "en": "She's clean.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Ray_TSQ_F_252",
+      "category": "subtitle",
+      "en": "How do you feel?",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Ilyssa_TSQ_F_253",
+      "category": "subtitle",
+      "en": "Pretty good, all extremely weird things considered.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Ilyssa_TSQ_F_257",
+      "category": "subtitle",
+      "en": "My name's Ilyssa. Dr. Ilyssa Selwyn. And...",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Ilyssa_TSQ_F_259",
+      "category": "subtitle",
+      "en": "Uh huh. The Ghostbusters.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Egon_TSQ_F_260",
+      "category": "subtitle",
+      "en": "Have you ever been involved in this type of quantum temporal rift event before?",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Ilyssa_TSQ_F_261",
+      "category": "subtitle",
+      "en": "A quantum what?",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Ray_TSQ_F_262",
+      "category": "subtitle",
+      "en": "It's called 'arcing'; a large pulse of psychic energy.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Ilyssa_TSQ_F_263",
+      "category": "subtitle",
+      "en": "Actually, yes. I was at the museum... a pulse of blue light surged through the building... and then I was standing outside a room on the thirteenth-floor of an old hotel.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Winston_TSQ_F_264_a",
+      "category": "subtitle",
+      "en": "The Sedgewick.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Ray_TSQ_F_266_a",
+      "category": "subtitle",
+      "en": "The Sedgewick doesn't have a thirteenth-floor.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Ilyssa_TSQ_F_265",
+      "category": "subtitle",
+      "en": "It was pulling me, like a magnet. I felt as though I was in a deep dream. I came to and ran over here.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Ray_TSQ_F_266_b",
+      "category": "subtitle",
+      "en": "Here?",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Ilyssa_TSQ_F_267",
+      "category": "subtitle",
+      "en": "It's a temporary office while I'm in town. I came to do some research after I... woke up.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Egon_TSQ_F_268",
+      "category": "subtitle",
+      "en": "We'd like you to come to our lab so we can run some brief tests and ask you more questions.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Ilyssa_TSQ_F_270",
+      "category": "subtitle",
+      "en": "Wow, Dr. Venkman. That time you almost went 45 seconds without saying something abrasive. Wanna try for a whole minute next time?",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Peter_TSQ_F_271",
+      "category": "subtitle",
+      "en": "A doctor. And fiery one too! Charming. So charming.",
+      "id": ""
+    }
+  ]
+}

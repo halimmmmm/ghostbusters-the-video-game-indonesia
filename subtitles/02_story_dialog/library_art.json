@@ -1,0 +1,64 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\library_art.txt",
+  "includes": [],
+  "count": 8,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "m00_s04_egon01",
+      "category": "ui_or_other",
+      "en": "Egon: I'm getting multiple PKE signals. There's a lot of activity down here.",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "m00_s04_ray01",
+      "category": "ui_or_other",
+      "en": "Ray: Alright, let's split up. I'll head into the reference section. Egon, you take the rookie with you into the fiction stacks.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "m00_s04_egon02",
+      "category": "ui_or_other",
+      "en": "Egon: Be careful Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "m00_s04_egon03",
+      "category": "ui_or_other",
+      "en": "Egon: Tight corridors down here. Its a good place for an ambush. Keep your PKE Meter ready and watch for lurking Class I's.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "m00_s04_egon04",
+      "category": "ui_or_other",
+      "en": "Egon: We have something's attention...",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "m00_s04_egon05",
+      "category": "ui_or_other",
+      "en": "Egon: There must be a Class One Fright in there. If you get too close, it could throw a drawer at you. Once you get it scanned with your PKE meter, a flash from the Ghostlight should scare it enough to move along.",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "m00_s04_egon06",
+      "category": "ui_or_other",
+      "en": "Egon: Get going, I'll keep up.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "m00_s05_ray01",
+      "category": "ui_or_other",
+      "en": "Ray: AAAAAAAAaaaaaaaa........oof!",
+      "id": ""
+    }
+  ]
+}

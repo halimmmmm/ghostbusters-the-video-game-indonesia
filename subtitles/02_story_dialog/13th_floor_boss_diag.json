@@ -1,0 +1,393 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\13th_floor_boss_diag.txt",
+  "includes": [],
+  "count": 55,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Spider_GEN_E_001",
+      "category": "subtitle",
+      "en": "Which ones are these? These are not mine.",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Spider_GEN_E_002",
+      "category": "subtitle",
+      "en": "Mmmmm, this is the 13th floor.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Spider_GEN_E_003",
+      "category": "subtitle",
+      "en": "You can't be here! This place is mine! These little spirits are mine!",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Spider_GEN_E_004",
+      "category": "subtitle",
+      "en": "The architect built this all for me!",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Spider_GEN_E_005",
+      "category": "subtitle",
+      "en": "The builder built this all for me. He gave it to me. It's a gift!",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Spider_GEN_E_006",
+      "category": "subtitle",
+      "en": "The Chairman sends the little spirits to me. They love me. They make me strong.",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Spider_GEN_E_007_a",
+      "category": "subtitle",
+      "en": "Oh, you're trying to take them from me. Well...",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Spider_GEN_E_007_b",
+      "category": "subtitle",
+      "en": "Oh, you're trying to take them from me. Ha ha ha...",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Spider_GEN_E_008",
+      "category": "subtitle",
+      "en": "Aragh! Give them back! Give them back to me!",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Spider_GEN_E_009",
+      "category": "subtitle",
+      "en": "The quiet men come to me. They make me strong and I send them on their way.",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Spider_GEN_E_010",
+      "category": "subtitle",
+      "en": "Everyone here is mine. The quiet men, the angry men, the hungry men, the scuttling ones... Yes!",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Spider_GEN_E_011",
+      "category": "subtitle",
+      "en": "Now you are here and that means you are mine.",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Spider_GEN_E_012",
+      "category": "subtitle",
+      "en": "Oh, but I won't send you on your way. I'm going to keep you here with me... forever.",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Spider_GEN_E_013",
+      "category": "subtitle",
+      "en": "Take them!",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Spider_GEN_E_014",
+      "category": "subtitle",
+      "en": "Bring the men to me, ha ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Spider_GEN_E_015",
+      "category": "subtitle",
+      "en": "These are some of my friends.",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Spider_GEN_E_016",
+      "category": "subtitle",
+      "en": "Oh, greet our visitors.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Spider_GEN_E_017",
+      "category": "subtitle",
+      "en": "Ah, I want my little spirits back.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Spider_GEN_E_018",
+      "category": "subtitle",
+      "en": "Oh, make our guests feel at home.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Spider_GEN_E_019",
+      "category": "subtitle",
+      "en": "Come play with my friends.",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Spider_GEN_E_020",
+      "category": "subtitle",
+      "en": "Oh, tear them apart!",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Spider_GEN_E_021",
+      "category": "subtitle",
+      "en": "(spewing)",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Spider_GEN_E_022",
+      "category": "subtitle",
+      "en": "(spewing)",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Spider_GEN_E_023_a",
+      "category": "subtitle",
+      "en": "There...",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Spider_GEN_E_023_b",
+      "category": "subtitle",
+      "en": "There!",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Spider_GEN_E_024",
+      "category": "subtitle",
+      "en": "This is for you!",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Spider_GEN_E_025",
+      "category": "subtitle",
+      "en": "I made this special, for you!",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Spider_GEN_E_026",
+      "category": "subtitle",
+      "en": "Look!",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Spider_GEN_E_027",
+      "category": "subtitle",
+      "en": "Oh no, that won't do at all.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Spider_GEN_E_028",
+      "category": "subtitle",
+      "en": "And what do you think you're doing?",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Spider_GEN_E_029_a",
+      "category": "subtitle",
+      "en": "Ha ha ha ha ha ha ha ha ha ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Spider_GEN_E_029_b",
+      "category": "subtitle",
+      "en": "Ha ha ha ha ha ha ha ha ha ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Spider_GEN_E_029_c",
+      "category": "subtitle",
+      "en": "Ha ha ha ha ha ha ha ha ha ha ha!",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Spider_GEN_E_030",
+      "category": "subtitle",
+      "en": "Oh, you've come to play games? Oh, I know lots of games.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Spider_GEN_E_031",
+      "category": "subtitle",
+      "en": "Oh, I don't think so.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Spider_GEN_E_032",
+      "category": "subtitle",
+      "en": "Oh, are you flirting with me?",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Spider_GEN_E_033",
+      "category": "subtitle",
+      "en": "Silly men.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Spider_GEN_E_034",
+      "category": "subtitle",
+      "en": "You. Hurt me?",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Spider_GEN_E_035",
+      "category": "subtitle",
+      "en": "It hurts! It HURTS!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Spider_GEN_E_036",
+      "category": "subtitle",
+      "en": "I'm so weak...",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Spider_GEN_E_037",
+      "category": "subtitle",
+      "en": "Why did you come here?",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Spider_GEN_E_038",
+      "category": "subtitle",
+      "en": "You don't love me at all.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Spider_GEN_E_039",
+      "category": "subtitle",
+      "en": "And I pick you!",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Spider_GEN_E_040",
+      "category": "subtitle",
+      "en": "Come to me, little man.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Spider_GEN_E_041",
+      "category": "subtitle",
+      "en": "This won't hurt a bit. You're going to feel a tiny prick.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Spider_GEN_E_042",
+      "category": "subtitle",
+      "en": "Oh, you're going to feel a tiny prick.",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Spider_GEN_E_043",
+      "category": "subtitle",
+      "en": "I see you! You're mine!",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Spider_GEN_E_044",
+      "category": "subtitle",
+      "en": "You first! Then the other one.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Spider_GEN_E_045",
+      "category": "subtitle",
+      "en": "Why don't you come a little closer?",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Spider_GEN_E_046",
+      "category": "subtitle",
+      "en": "I'll come to you then.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Spider_GEN_E_047_a",
+      "category": "subtitle",
+      "en": "Oh, but where will you run?",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Spider_GEN_E_047_b",
+      "category": "subtitle",
+      "en": "But where will you run?",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Spider_GEN_E_048_a",
+      "category": "subtitle",
+      "en": "Ready or not, little man!",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Spider_GEN_E_048_b",
+      "category": "subtitle",
+      "en": "Ready or not, little man.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Spider_GEN_E_049",
+      "category": "subtitle",
+      "en": "Don't be afraid.",
+      "id": ""
+    }
+  ]
+}

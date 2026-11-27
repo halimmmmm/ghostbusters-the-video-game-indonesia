@@ -1,0 +1,575 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\library2_diag.txt",
+  "includes": [],
+  "count": 81,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Ray_LIB_S_181",
+      "category": "subtitle",
+      "en": "Eerie place. I wonder if this is where the Collector killed The Librarian?",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Egon_LIB_S_182_a",
+      "category": "subtitle",
+      "en": "I think that's a safe assumption. The book she's reading is emitting massive energy.",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Ray_LIB_S_183",
+      "category": "subtitle",
+      "en": "Ah, that's your cue, Killer. Go get 'em.",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Egon_LIB_S_182_b",
+      "category": "subtitle",
+      "en": "I think that would be a safe assumption. That book she's reading is emitting massive energy.",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Egon_LIB_S_185",
+      "category": "subtitle",
+      "en": "She took that pretty well; better than I expected.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Ray_LIB_S_186",
+      "category": "subtitle",
+      "en": "It makes perfect sense if her residual spirit energy is tied to the book. The Gozerian Codex, right? Now that we have it, her echo must have been released. She's gone. I think we helped her cross over.",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Egon_LIB_S_187",
+      "category": "subtitle",
+      "en": "And she just crossed right back.",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Ray_LIB_S_188",
+      "category": "subtitle",
+      "en": "Oh, no.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Egon_LIB_S_189",
+      "category": "subtitle",
+      "en": "The book stands are generating her shield.",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Ray_LIB_S_190",
+      "category": "subtitle",
+      "en": "Buddy, the podiums - soak 'em! Soak 'em!",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Egon_LIB_S_191",
+      "category": "subtitle",
+      "en": "That's it! She can't regenerate the cage! Keep hitting the book stands!",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Ray_LIB_S_192",
+      "category": "subtitle",
+      "en": "Throw a capture stream on her!",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Egon_LIB_S_193",
+      "category": "subtitle",
+      "en": "That's good! Throw out the trap!",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Ray_LIB_F_194",
+      "category": "subtitle",
+      "en": "Weird. That wasn't as tough as it should have been.",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Egon_LIB_F_195",
+      "category": "subtitle",
+      "en": "I was just thinking of the same thing.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Ray_LIB_F_196",
+      "category": "subtitle",
+      "en": "It was almost too easy...like she wants us to have the Codex...",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Egon_LIB_F_197",
+      "category": "subtitle",
+      "en": "Yes, like she wanted us to blast this room apart.",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Ray_LIB_F_198",
+      "category": "subtitle",
+      "en": "But why?",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Egon_LIB_F_199",
+      "category": "subtitle",
+      "en": "All the energy from our proton packs and traps have weakened the membrane between this world and...",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Ray_LIB_F_200",
+      "category": "subtitle",
+      "en": "Cross-dimensional portal. From the fifth to the fourth. A whole world of ghosts. Something I've dreamt about since College. It's all in the Monarchia Daemonum. Fantastic! Ghostworld.",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Egon_LIB_F_201",
+      "category": "subtitle",
+      "en": "I wouldn't get too excited, Ray. I have a feeling she did it so we could meet an old friend of hers.",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Ray_LIB_F_202",
+      "category": "subtitle",
+      "en": "Well, if we're going...",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Egon_LIB_F_203",
+      "category": "subtitle",
+      "en": "Not much choice, is there? It's the only way out.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Egon_LIB_F_204",
+      "category": "subtitle",
+      "en": "You. Take the lead. Don't worry, we do this all the time.",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Ray_LIB_F_205",
+      "category": "subtitle",
+      "en": "Oh, sure. We enter the next dimension all the time.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Ray_LIB_F_206",
+      "category": "subtitle",
+      "en": "Well, we've talked about it, anyway.",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Ray_LIB_S_207",
+      "category": "subtitle",
+      "en": "OH NO, LOOK OUT!",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Egon_LIB_S_208",
+      "category": "subtitle",
+      "en": "Hm. So this is what the Public Library looks like on the far side of a cross-dimensional portal.",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Ray_LIB_S_209",
+      "category": "subtitle",
+      "en": "It's one of infinite potential configurations. You know ...theoretically.",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Egon_LIB_S_210",
+      "category": "subtitle",
+      "en": "Yes, well this looks like the Gozerian configuration.",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Ray_LIB_S_211",
+      "category": "subtitle",
+      "en": "Alright, keep your head down and keep hitting these portals! One of them has gotta lead out!",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Egon_LIB_S_212",
+      "category": "subtitle",
+      "en": "Eh, the scientific method, Ray?",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Ray_LIB_S_213",
+      "category": "subtitle",
+      "en": "Okay, I've tried this one twice already. So it's gotta be another one.",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Ray_LIB_S_214",
+      "category": "subtitle",
+      "en": "Nope... nope... not that one. I got a better idea. This one!",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Egon_LIB_S_215",
+      "category": "subtitle",
+      "en": "Ray, it occurs to me that these events are interrelated.",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Ray_LIB_S_216",
+      "category": "subtitle",
+      "en": "The Gozerian Exhibit, the huge energy pulse, the Sedgewick Hotel, the return of Stay Puft... yeah...",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Egon_LIB_S_217",
+      "category": "subtitle",
+      "en": "Yes, even this. All pointing back to a single point of origin.",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Ray_LIB_S_218",
+      "category": "subtitle",
+      "en": "Ilyssa?",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Egon_LIB_S_219",
+      "category": "subtitle",
+      "en": "Ilyssa.",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Ray_LIB_S_220",
+      "category": "subtitle",
+      "en": "You think she's a factor in this?",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Egon_LIB_S_221",
+      "category": "subtitle",
+      "en": "Maybe not intentionally, but almost definitely.",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Egon_LIB_S_222",
+      "category": "subtitle",
+      "en": "This dimension is extremely volatile. It seems to be tearing itself apart.",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Ray_LIB_S_223",
+      "category": "subtitle",
+      "en": "We need to get out of here.",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Egon_LIB_S_224",
+      "category": "subtitle",
+      "en": "The pattern is starting to make sense. I think I'm close to finding the exit.",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Ray_LIB_S_225",
+      "category": "subtitle",
+      "en": "Oh-oh! I've got bogeys. Heads up, boys - wherever you are.",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Egon_LIB_S_226",
+      "category": "subtitle",
+      "en": "Okay, I'm through!",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Ray_LIB_S_227",
+      "category": "subtitle",
+      "en": "Send a signal we can track you with.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Egon_LIB_S_228",
+      "category": "subtitle",
+      "en": "I'll try but it might not work!",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Egon_LIB_S_229",
+      "category": "subtitle",
+      "en": "The last portal I entered was at the top of a long flight of steps.",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Ray_LIB_S_230",
+      "category": "subtitle",
+      "en": "Made it out, too. Hey, champ, we won't leave until you find us.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Egon_LIB_S_231",
+      "category": "subtitle",
+      "en": "Look for the long staircase. The exit portal is at the very top.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Ray_LIB_S_232",
+      "category": "subtitle",
+      "en": "Keep movin, Sport. We sure don't wanna be trapped in here.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Ray_LIB_S_233",
+      "category": "subtitle",
+      "en": "I do like what they've done with the place here - but I hoped that portal would have taken us back to the Library.",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Egon_LIB_S_234",
+      "category": "subtitle",
+      "en": "Actually, we are back in the Public Library. The dimensional membrane must be extremely thin here.",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Ray_LIB_S_235",
+      "category": "subtitle",
+      "en": "Someone's holding us here. The Collector.",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Egon_LIB_S_236",
+      "category": "subtitle",
+      "en": "Yes, Azetlor wants to add to his collection. And he's probably not too happy about us taking the Gozerian Codex with us.",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Ray_LIB_S_237",
+      "category": "subtitle",
+      "en": "Oh yeah? What can a twisted little bookworm do to scare us?",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Egon_LIB_S_238",
+      "category": "subtitle",
+      "en": "He murdered Eleanor Twitty for it when he was alive. And a dozen others just to cover it up.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Ray_LIB_S_239",
+      "category": "subtitle",
+      "en": "Hey, Collector! We're taking your book! Whaddya think about THAT?!",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Ray_LIB_S_240",
+      "category": "subtitle",
+      "en": "Uh, he's right behind me, isn't he?",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Egon_LIB_S_241",
+      "category": "subtitle",
+      "en": "Yes, I think you got his attention, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Ray_LIB_S_242",
+      "category": "subtitle",
+      "en": "Ho boy.",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Egon_LIB_S_243",
+      "category": "subtitle",
+      "en": "Yeah.",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Azetlor_LIB_S_244",
+      "category": "subtitle",
+      "en": "Nowumba AZETLOR machachan!",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Ray_LIB_S_245",
+      "category": "subtitle",
+      "en": "Well, you're gonna have to take it, then!",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Winston_LIB_F_246",
+      "category": "subtitle",
+      "en": "Where the hell were you guys?! I've been runnin' all over this library, calling you, looking for you ...nothing!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Egon_LIB_F_247",
+      "category": "subtitle",
+      "en": "We passed through a cross-dimensional portal into an alternate version of the New York Public Library, and fought a forty foot monster made out of priceless antiques to steal an ancient magical book.",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Winston_LIB_F_248",
+      "category": "subtitle",
+      "en": "Oh...well...that would explain it, then. Next time leave a note.",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Egon_LIB_F_249",
+      "category": "subtitle",
+      "en": "Ray, does this mean anything to you?",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Ray_LIB_F_250",
+      "category": "subtitle",
+      "en": "Nope, it wasn't here the first time we came through.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Winston_LIB_F_251",
+      "category": "subtitle",
+      "en": "What is it?",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Egon_LIB_F_252",
+      "category": "subtitle",
+      "en": "Not entirely sure. But whatever it is, I think we just turned it off.",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Ray_LIB_F_254",
+      "category": "subtitle",
+      "en": "That's great, Venkman. Did you ask her anything useful?",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Egon_LIB_F_256",
+      "category": "subtitle",
+      "en": "We got a little sidetracked.",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Ray_LIB_F_259",
+      "category": "subtitle",
+      "en": "You thinking what I'm thinking?",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Winston_LIB_F_260",
+      "category": "subtitle",
+      "en": "Thin crust New York style with no visible anchovies?",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Ray_LIB_F_261",
+      "category": "subtitle",
+      "en": "Maybe later. Right now I need to go back to the lab and take a look at this Codex.",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Egon_LIB_F_262",
+      "category": "subtitle",
+      "en": "And analyze the data we've collected. It could help us when we go to the museum.",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Winston_LIB_F_263",
+      "category": "subtitle",
+      "en": "Slice to go on the way? Rookie's treat?",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Ray_LIB_F_264",
+      "category": "subtitle",
+      "en": "And we need to know what this is.",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Winston_LIB_F_265",
+      "category": "subtitle",
+      "en": "I'll call for a delivery. Again.",
+      "id": ""
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "source_pod": "LANGUAGE.POD",
+  "internal_path": "world\\en\\timessquare1_diag.txt",
+  "includes": [],
+  "count": 106,
+  "entries": [
+    {
+      "line_no": 1,
+      "key": "Diag_Ray_TSQ_F_001",
+      "category": "subtitle",
+      "en": "Wasn't me this time, I swear it.",
+      "id": ""
+    },
+    {
+      "line_no": 2,
+      "key": "Diag_Winston_TSQ_F_002",
+      "category": "subtitle",
+      "en": "Who's this?",
+      "id": ""
+    },
+    {
+      "line_no": 3,
+      "key": "Diag_Winston_TSQ_F_004",
+      "category": "subtitle",
+      "en": "Oh, our new pack mule, huh? Your first day is starting to look like mine.",
+      "id": ""
+    },
+    {
+      "line_no": 4,
+      "key": "Diag_Winston_TSQ_F_005",
+      "category": "subtitle",
+      "en": "Is it a re-manifestation of Gozer?",
+      "id": ""
+    },
+    {
+      "line_no": 5,
+      "key": "Diag_Egon_TSQ_F_006",
+      "category": "subtitle",
+      "en": "A PKE signature of Gozer's magnitude is definitely present, but the flux is weak...for the moment.",
+      "id": ""
+    },
+    {
+      "line_no": 6,
+      "key": "Diag_Ray_TSQ_F_007",
+      "category": "subtitle",
+      "en": "So, it could actually be a revisitation...",
+      "id": ""
+    },
+    {
+      "line_no": 7,
+      "key": "Diag_Winston_TSQ_F_009",
+      "category": "subtitle",
+      "en": "Ray, weren't you gonna finish up the install of the Super Slammer today?",
+      "id": ""
+    },
+    {
+      "line_no": 8,
+      "key": "Diag_Egon_TSQ_F_011",
+      "category": "subtitle",
+      "en": "Against the minions of a god? That was never the intent, but in theory I suppose it could. But a Muon trap of this capacity has never been used, or even tried before.",
+      "id": ""
+    },
+    {
+      "line_no": 9,
+      "key": "Diag_Winston_TSQ_F_013",
+      "category": "subtitle",
+      "en": "Yeah, man. What are we? The FDA?",
+      "id": ""
+    },
+    {
+      "line_no": 10,
+      "key": "Diag_Egon_TSQ_F_014",
+      "category": "subtitle",
+      "en": "We'll have to clear a path through this mess first.",
+      "id": ""
+    },
+    {
+      "line_no": 11,
+      "key": "Diag_Winston_TSQ_F_015",
+      "category": "subtitle",
+      "en": "Ray, you drive. Come on, Ghostbusters! Let's go get him!",
+      "id": ""
+    },
+    {
+      "line_no": 12,
+      "key": "Diag_Winston_TSQ_S_016",
+      "category": "subtitle",
+      "en": "Multiple class 5 FRV's! Inbound!",
+      "id": ""
+    },
+    {
+      "line_no": 13,
+      "key": "Diag_Egon_TSQ_S_017",
+      "category": "subtitle",
+      "en": "Ray, prepare the Muon trap.",
+      "id": ""
+    },
+    {
+      "line_no": 14,
+      "key": "Diag_Winston_TSQ_S_018",
+      "category": "subtitle",
+      "en": "Oh yeah! I'm LIKING the Super Slammer!",
+      "id": ""
+    },
+    {
+      "line_no": 15,
+      "key": "Diag_Egon_TSQ_S_019",
+      "category": "subtitle",
+      "en": "Throw all the ghosts you capture at the Slammer. You can relinquish your handheld unit.",
+      "id": ""
+    },
+    {
+      "line_no": 16,
+      "key": "Diag_Winston_TSQ_S_023",
+      "category": "subtitle",
+      "en": "Venkman, we need to have a talk about tolerance!",
+      "id": ""
+    },
+    {
+      "line_no": 17,
+      "key": "Diag_Egon_TSQ_S_025",
+      "category": "subtitle",
+      "en": "It's a prototype, Peter. Do you recall the memo from you about you getting too many memos on prototypes?",
+      "id": ""
+    },
+    {
+      "line_no": 18,
+      "key": "Diag_Egon_TSQ_S_027",
+      "category": "subtitle",
+      "en": "We've mounted a high-expansion, rapid cycle multiple ghost absorber. It's faster and larger than our portable units.",
+      "id": ""
+    },
+    {
+      "line_no": 19,
+      "key": "Diag_Egon_TSQ_S_029",
+      "category": "subtitle",
+      "en": "Potentially. But our exposure to inter-dimensional deities has been only marginal to date, so it would be wise to anticipate some error.",
+      "id": ""
+    },
+    {
+      "line_no": 20,
+      "key": "Diag_Egon_TSQ_S_031",
+      "category": "subtitle",
+      "en": "I wanted to test these first, but since we're waiving that safety step today anyway, you should be aware that I modified the Neutrona Wand which normally releases the particle stream.",
+      "id": ""
+    },
+    {
+      "line_no": 21,
+      "key": "Diag_Winston_TSQ_S_032",
+      "category": "subtitle",
+      "en": "Wow! It's like Christmas came early!",
+      "id": ""
+    },
+    {
+      "line_no": 22,
+      "key": "Diag_Ray_TSQ_S_033",
+      "category": "subtitle",
+      "en": "Earlier than what? They started Christmas before Halloween this year! Santa came to my house dressed as Dracula!",
+      "id": ""
+    },
+    {
+      "line_no": 23,
+      "key": "Diag_Egon_TSQ_S_035",
+      "category": "subtitle",
+      "en": "Boson Darts. Super de-polarized bursts of boson particles. Extremely volatile. They're very effective, but can easily overheat your pack...so, use them sparingly.",
+      "id": ""
+    },
+    {
+      "line_no": 24,
+      "key": "Diag_Winston_TSQ_S_036",
+      "category": "subtitle",
+      "en": "Uh, Ray? Can you stop the car for a minute?",
+      "id": ""
+    },
+    {
+      "line_no": 25,
+      "key": "Diag_Egon_TSQ_S_037",
+      "category": "subtitle",
+      "en": "No. Not if we're going to catch up to our old friend.",
+      "id": ""
+    },
+    {
+      "line_no": 26,
+      "key": "Diag_Ray_TSQ_S_038",
+      "category": "subtitle",
+      "en": "I think I can push this one aside! Stand back!",
+      "id": ""
+    },
+    {
+      "line_no": 27,
+      "key": "Diag_Ray_TSQ_S_039",
+      "category": "subtitle",
+      "en": "That's as far as she goes! Hey, recruit? Little help here, please!",
+      "id": ""
+    },
+    {
+      "line_no": 28,
+      "key": "Diag_Winston_TSQ_S_040",
+      "category": "subtitle",
+      "en": "How have we lived without these handy little Boson Darts?",
+      "id": ""
+    },
+    {
+      "line_no": 29,
+      "key": "Diag_Ray_TSQ_S_041",
+      "category": "subtitle",
+      "en": "Now that's what I'm talkin' about!",
+      "id": ""
+    },
+    {
+      "line_no": 30,
+      "key": "Diag_Winston_TSQ_S_042",
+      "category": "subtitle",
+      "en": "Egon provides the tools and we supply the muscle!",
+      "id": ""
+    },
+    {
+      "line_no": 31,
+      "key": "Diag_Winston_TSQ_S_043",
+      "category": "subtitle",
+      "en": "Check this! Looks like something large and sugary took this corner too quick.",
+      "id": ""
+    },
+    {
+      "line_no": 32,
+      "key": "Diag_Ray_TSQ_S_045",
+      "category": "subtitle",
+      "en": "Heads up, cadet!",
+      "id": ""
+    },
+    {
+      "line_no": 33,
+      "key": "Diag_Egon_TSQ_S_046",
+      "category": "subtitle",
+      "en": "Well, we're not getting through that way now!",
+      "id": ""
+    },
+    {
+      "line_no": 34,
+      "key": "Diag_Winston_TSQ_S_047",
+      "category": "subtitle",
+      "en": "Damn! We were starting to make good time, too.",
+      "id": ""
+    },
+    {
+      "line_no": 35,
+      "key": "Diag_Egon_TSQ_S_048",
+      "category": "subtitle",
+      "en": "I'm detecting something...significant...",
+      "id": ""
+    },
+    {
+      "line_no": 36,
+      "key": "Diag_Egon_TSQ_S_049",
+      "category": "subtitle",
+      "en": "...behind us.",
+      "id": ""
+    },
+    {
+      "line_no": 37,
+      "key": "Diag_Winston_TSQ_S_051",
+      "category": "subtitle",
+      "en": "What is that? Am I hearing wings?",
+      "id": ""
+    },
+    {
+      "line_no": 38,
+      "key": "Diag_Egon_TSQ_S_054",
+      "category": "subtitle",
+      "en": "Class six!...kinetic animators! Multiple contacts!",
+      "id": ""
+    },
+    {
+      "line_no": 39,
+      "key": "Diag_Winston_TSQ_S_055",
+      "category": "subtitle",
+      "en": "They're targeting Ecto-1!",
+      "id": ""
+    },
+    {
+      "line_no": 40,
+      "key": "Diag_Ray_TSQ_S_056",
+      "category": "subtitle",
+      "en": "Say again! They're targeting what?!",
+      "id": ""
+    },
+    {
+      "line_no": 41,
+      "key": "Diag_Egon_TSQ_S_057",
+      "category": "subtitle",
+      "en": "Ray, the Muon trap's not working on the gargoyles. Too much stone, not enough plasm!",
+      "id": ""
+    },
+    {
+      "line_no": 42,
+      "key": "Diag_Ray_TSQ_S_059",
+      "category": "subtitle",
+      "en": "Try Streams! Darts! The particle collision will send the slime in them back where it came from!",
+      "id": ""
+    },
+    {
+      "line_no": 43,
+      "key": "Diag_Ray_TSQ_S_061",
+      "category": "subtitle",
+      "en": "They aren't targeting YOU, Venkman! Plus we have our entire research budget in this thing - approved by you!",
+      "id": ""
+    },
+    {
+      "line_no": 44,
+      "key": "Diag_Winston_TSQ_S_062",
+      "category": "subtitle",
+      "en": "Lets just roll the Ghostbusters way!",
+      "id": ""
+    },
+    {
+      "line_no": 45,
+      "key": "Diag_Egon_TSQ_S_064",
+      "category": "subtitle",
+      "en": "What way is that?",
+      "id": ""
+    },
+    {
+      "line_no": 46,
+      "key": "Diag_Ray_TSQ_S_065",
+      "category": "subtitle",
+      "en": "What way is that?",
+      "id": ""
+    },
+    {
+      "line_no": 47,
+      "key": "Diag_Winston_TSQ_S_066",
+      "category": "subtitle",
+      "en": "Make it up as we go...and pray.",
+      "id": ""
+    },
+    {
+      "line_no": 48,
+      "key": "Diag_Egon_TSQ_S_069",
+      "category": "subtitle",
+      "en": "It's not vaporizing fast enough. There's too much of it.",
+      "id": ""
+    },
+    {
+      "line_no": 49,
+      "key": "Diag_Ray_TSQ_S_070",
+      "category": "subtitle",
+      "en": "And I thought it couldn't become any harder to get around Manhattan. Any ideas?",
+      "id": ""
+    },
+    {
+      "line_no": 50,
+      "key": "Diag_Winston_TSQ_S_071",
+      "category": "subtitle",
+      "en": "Hey, cut through this alley. We might be able to head off Stay Puft.",
+      "id": ""
+    },
+    {
+      "line_no": 51,
+      "key": "Diag_Ray_TSQ_S_073",
+      "category": "subtitle",
+      "en": "We need to find a way around this mess.",
+      "id": ""
+    },
+    {
+      "line_no": 52,
+      "key": "Diag_Winston_TSQ_S_075",
+      "category": "subtitle",
+      "en": "Go. Scout ahead and see what you can find. We'll stay with Ecto-1 in case those stone gargoyles come back.",
+      "id": ""
+    },
+    {
+      "line_no": 53,
+      "key": "Diag_Egon_TSQ_S_076",
+      "category": "subtitle",
+      "en": "There's a doorway behind this mound!",
+      "id": ""
+    },
+    {
+      "line_no": 54,
+      "key": "Diag_Winston_TSQ_S_079",
+      "category": "subtitle",
+      "en": "Which way?",
+      "id": ""
+    },
+    {
+      "line_no": 55,
+      "key": "Diag_Winston_TSQ_S_080",
+      "category": "subtitle",
+      "en": "Keep your head down, Rookie!",
+      "id": ""
+    },
+    {
+      "line_no": 56,
+      "key": "Diag_Winston_TSQ_S_081",
+      "category": "subtitle",
+      "en": "You still have a handheld trap don't you? Come on! Let's bag this jerk!",
+      "id": ""
+    },
+    {
+      "line_no": 57,
+      "key": "Diag_Winston_TSQ_S_082",
+      "category": "subtitle",
+      "en": "That looks like our ticket.",
+      "id": ""
+    },
+    {
+      "line_no": 58,
+      "key": "Diag_Winston_TSQ_S_083",
+      "category": "subtitle",
+      "en": "You guys might wanna stand back.",
+      "id": ""
+    },
+    {
+      "line_no": 59,
+      "key": "Diag_Egon_TSQ_S_084",
+      "category": "subtitle",
+      "en": "How far, exactly?",
+      "id": ""
+    },
+    {
+      "line_no": 60,
+      "key": "Diag_Winston_TSQ_S_085",
+      "category": "subtitle",
+      "en": "Back...WAY back.",
+      "id": ""
+    },
+    {
+      "line_no": 61,
+      "key": "Diag_Egon_TSQ_S_086",
+      "category": "subtitle",
+      "en": "Do I still have eyebrows?",
+      "id": ""
+    },
+    {
+      "line_no": 62,
+      "key": "Diag_Winston_TSQ_S_087",
+      "category": "subtitle",
+      "en": "I said \"way back.\"",
+      "id": ""
+    },
+    {
+      "line_no": 63,
+      "key": "Diag_Ray_TSQ_S_089",
+      "category": "subtitle",
+      "en": "Nicely done. Great job, kid!",
+      "id": ""
+    },
+    {
+      "line_no": 64,
+      "key": "Diag_Egon_TSQ_S_091",
+      "category": "subtitle",
+      "en": "Interesting. Ghosts and gargoyles.",
+      "id": ""
+    },
+    {
+      "line_no": 65,
+      "key": "Diag_Ray_TSQ_S_092",
+      "category": "subtitle",
+      "en": "Hey! That was a game: 'Ghosts and Gargoyles', a game we played when I was in the Seminary.",
+      "id": ""
+    },
+    {
+      "line_no": 66,
+      "key": "Diag_Ray_TSQ_S_094",
+      "category": "subtitle",
+      "en": "It's no use. There's too many! I'm getting us outta here!",
+      "id": ""
+    },
+    {
+      "line_no": 67,
+      "key": "Diag_Winston_TSQ_S_095",
+      "category": "subtitle",
+      "en": "Spengler, lets take out the bunker! Venkman, you and the kid keep thinning the herd!",
+      "id": ""
+    },
+    {
+      "line_no": 68,
+      "key": "Diag_Ray_TSQ_S_098",
+      "category": "subtitle",
+      "en": "On it!",
+      "id": ""
+    },
+    {
+      "line_no": 69,
+      "key": "Diag_Winston_TSQ_S_099",
+      "category": "subtitle",
+      "en": "Lean on it, Ray! Give it the juice!",
+      "id": ""
+    },
+    {
+      "line_no": 70,
+      "key": "Diag_Ray_TSQ_S_100",
+      "category": "subtitle",
+      "en": "No. This isn't going to work.",
+      "id": ""
+    },
+    {
+      "line_no": 71,
+      "key": "Diag_Winston_TSQ_S_102",
+      "category": "subtitle",
+      "en": "Give it some juice the OTHER way!",
+      "id": ""
+    },
+    {
+      "line_no": 72,
+      "key": "Diag_Winston_TSQ_S_103",
+      "category": "subtitle",
+      "en": "Other way, Ray! Give it some BACKWARDS juice!",
+      "id": ""
+    },
+    {
+      "line_no": 73,
+      "key": "Diag_Egon_TSQ_S_104",
+      "category": "subtitle",
+      "en": "Yahh!",
+      "id": ""
+    },
+    {
+      "line_no": 74,
+      "key": "Diag_Ray_TSQ_S_106",
+      "category": "subtitle",
+      "en": "Guys, we can't punch through! It ain't working!",
+      "id": ""
+    },
+    {
+      "line_no": 75,
+      "key": "Diag_Egon_TSQ_S_108",
+      "category": "subtitle",
+      "en": "We need to find another way out of here!",
+      "id": ""
+    },
+    {
+      "line_no": 76,
+      "key": "Diag_Winston_TSQ_S_112",
+      "category": "subtitle",
+      "en": "Drive, Ray! Before the next horrible thing happens!",
+      "id": ""
+    },
+    {
+      "line_no": 77,
+      "key": "Diag_Ray_TSQ_S_113",
+      "category": "subtitle",
+      "en": "'Hindenburg: The Opera'? Wasn't that show shut down when the stage caught fire and killed the cast?",
+      "id": ""
+    },
+    {
+      "line_no": 78,
+      "key": "Diag_Winston_TSQ_S_116",
+      "category": "subtitle",
+      "en": "That's right. Ruthless producers. They just reopened it last week.",
+      "id": ""
+    },
+    {
+      "line_no": 79,
+      "key": "Diag_Ray_TSQ_S_117",
+      "category": "subtitle",
+      "en": "Looks like an opera singer, and a hefty one at that. Peter, you better take her.",
+      "id": ""
+    },
+    {
+      "line_no": 80,
+      "key": "Diag_Egon_TSQ_S_119",
+      "category": "subtitle",
+      "en": "Look out! The Fat Lady's singing!",
+      "id": ""
+    },
+    {
+      "line_no": 81,
+      "key": "Diag_Peter_TSQ_F_003",
+      "category": "subtitle",
+      "en": "Oh. Winston, cadet. Cadet, Winston Zeddemore.",
+      "id": ""
+    },
+    {
+      "line_no": 82,
+      "key": "Diag_Peter_TSQ_F_008",
+      "category": "subtitle",
+      "en": "Pull it together, Ray. What do we have that can stop that cheap confection?",
+      "id": ""
+    },
+    {
+      "line_no": 83,
+      "key": "Diag_Peter_TSQ_F_010",
+      "category": "subtitle",
+      "en": "The Super Slammer? Sounds untested, tacky and exciting. I'm in. But will it work?",
+      "id": ""
+    },
+    {
+      "line_no": 84,
+      "key": "Diag_Peter_TSQ_F_012",
+      "category": "subtitle",
+      "en": "Uh-huh and why would that stop guys that don't know any better?",
+      "id": ""
+    },
+    {
+      "line_no": 85,
+      "key": "Diag_Peter_TSQ_S_020",
+      "category": "subtitle",
+      "en": "I dreaded you when you were alive. You're worse!",
+      "id": ""
+    },
+    {
+      "line_no": 86,
+      "key": "Diag_Peter_TSQ_S_021",
+      "category": "subtitle",
+      "en": "And whoa! Ohh! What, big soap shortage in the afterlife, guys?!",
+      "id": ""
+    },
+    {
+      "line_no": 87,
+      "key": "Diag_Peter_TSQ_S_022",
+      "category": "subtitle",
+      "en": "Don't give them change! You're only encouraging them.",
+      "id": ""
+    },
+    {
+      "line_no": 88,
+      "key": "Diag_Peter_TSQ_S_024",
+      "category": "subtitle",
+      "en": "Egon, once again on the Super Slammer. I, uh...dog ate my homework.",
+      "id": ""
+    },
+    {
+      "line_no": 89,
+      "key": "Diag_Peter_TSQ_S_026",
+      "category": "subtitle",
+      "en": "Well, I did write that memo.",
+      "id": ""
+    },
+    {
+      "line_no": 90,
+      "key": "Diag_Peter_TSQ_S_028",
+      "category": "subtitle",
+      "en": "Am I in jeopardy? Is this a big enough stick to roast this guy? Okay, okay!",
+      "id": ""
+    },
+    {
+      "line_no": 91,
+      "key": "Diag_Peter_TSQ_S_030",
+      "category": "subtitle",
+      "en": "So far, just another Monday morning for us. Maybe it isn't Gozer.",
+      "id": ""
+    },
+    {
+      "line_no": 92,
+      "key": "Diag_Peter_TSQ_S_088_a",
+      "category": "subtitle",
+      "en": "Wagons Ho!",
+      "id": ""
+    },
+    {
+      "line_no": 93,
+      "key": "Diag_Peter_TSQ_S_088_b",
+      "category": "subtitle",
+      "en": "Wagons Hooooooooo!",
+      "id": ""
+    },
+    {
+      "line_no": 94,
+      "key": "Diag_Peter_TSQ_S_090",
+      "category": "subtitle",
+      "en": "Yeah, combustible gasoline. It's the future.",
+      "id": ""
+    },
+    {
+      "line_no": 95,
+      "key": "Diag_Peter_TSQ_S_093",
+      "category": "subtitle",
+      "en": "Ghosts and Gargoyles. What dink game didn't you play? Do you have your eight-sided dice with you?",
+      "id": ""
+    },
+    {
+      "line_no": 96,
+      "key": "Diag_Peter_TSQ_S_096",
+      "category": "subtitle",
+      "en": "Hey Kid. Winston's been working double shifts lately. He's exhausted. Keep an eye on him. Okay?",
+      "id": ""
+    },
+    {
+      "line_no": 97,
+      "key": "Diag_Peter_TSQ_S_097",
+      "category": "subtitle",
+      "en": "Once again, Ray. It's the pedal on the right. Thank you.",
+      "id": ""
+    },
+    {
+      "line_no": 98,
+      "key": "Diag_Peter_TSQ_S_101",
+      "category": "subtitle",
+      "en": "Uh, pardon me. Incoming!",
+      "id": ""
+    },
+    {
+      "line_no": 99,
+      "key": "Diag_Peter_TSQ_S_105",
+      "category": "subtitle",
+      "en": "You know, for a big guy, he fights awfully sneaky. You should tie a bell around his neck.",
+      "id": ""
+    },
+    {
+      "line_no": 100,
+      "key": "Diag_Peter_TSQ_S_107",
+      "category": "subtitle",
+      "en": "Well, your saying it makes it true now. Thanks, Ray.",
+      "id": ""
+    },
+    {
+      "line_no": 101,
+      "key": "Diag_Peter_TSQ_S_109",
+      "category": "subtitle",
+      "en": "Yo! Hotrod! That's it? Hey, we...we're dead wood. Don't expect any clues out of us.",
+      "id": ""
+    },
+    {
+      "line_no": 102,
+      "key": "Diag_Peter_TSQ_S_111",
+      "category": "subtitle",
+      "en": "Well, you want something done, ask a busy person. Thank you.",
+      "id": ""
+    },
+    {
+      "line_no": 103,
+      "key": "Diag_Peter_TSQ_S_114",
+      "category": "subtitle",
+      "en": "I read the reviews. Oh the humanity!",
+      "id": ""
+    },
+    {
+      "line_no": 104,
+      "key": "Diag_Peter_TSQ_S_115",
+      "category": "subtitle",
+      "en": "I had to say that.",
+      "id": ""
+    },
+    {
+      "line_no": 105,
+      "key": "Diag_Peter_TSQ_S_118",
+      "category": "subtitle",
+      "en": "What's that supposed to mean? I'm a chubby chaser? I take out one plump girl on a blind date, like her personality and you guys can't let it go.",
+      "id": ""
+    },
+    {
+      "line_no": 106,
+      "key": "Diag_Peter_TSQ_S_120",
+      "category": "subtitle",
+      "en": "She is so over.",
+      "id": ""
+    }
+  ]
+}

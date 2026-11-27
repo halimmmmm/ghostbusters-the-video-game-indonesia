@@ -1,0 +1,82 @@
+{
+  "version": 3,
+  "guid_hex": "2b1b2acb6eece0d77ed975b3f5f586bc",
+  "flags": 0,
+  "count": 3,
+  "entries": [
+    {
+      "index": 0,
+      "start_sec": 17.818,
+      "end_sec": 18.952,
+      "start_hex": "448b8e41",
+      "end_hex": "b29d9741",
+      "en": "My God!",
+      "id": "Ya Tuhan!",
+      "_orig_langs": [
+        "My God!",
+        "Mon Dieu !",
+        "Mio Dio!",
+        "¡Dios mío!",
+        "Mein Gott!",
+        "My God!",
+        "My God!",
+        "Mijn hemel!",
+        "My God!",
+        "My God!",
+        "My God!",
+        "My God!",
+        "My God!"
+      ]
+    },
+    {
+      "index": 1,
+      "start_sec": 19.086,
+      "end_sec": 20.053,
+      "start_hex": "21b09841",
+      "end_hex": "8b6ca041",
+      "en": "Someone you know?",
+      "id": "Seseorang yang Anda kenal?",
+      "_orig_langs": [
+        "Someone you know?",
+        "Vous la connaissez ?",
+        "Qualcuno che conosce?",
+        "¿Es alguien que conozca?",
+        "Jemand Bekanntes?",
+        "Someone you know?",
+        "Someone you know?",
+        "Kent u haar?",
+        "Someone you know?",
+        "Someone you know?",
+        "Someone you know?",
+        "Someone you know?",
+        "Someone you know?"
+      ]
+    },
+    {
+      "index": 2,
+      "start_sec": 20.32,
+      "end_sec": 31.298,
+      "start_hex": "5c8fa241",
+      "end_hex": "4e62fa41",
+      "en": "I... don't know. Most of the old staff knows the story of the Spider Witch, a professional widow who did unimaginable things in a room on the 12th floor back in the 1920's.",
+      "id": "Saya... kurang tahu. Sebagian besar staf lama tahu kisah tentang Spider Witch, seorang janda profesional yang melakukan hal-hal tak terbayangkan di salah satu kamar lantai 12 pada era 1920-an.",
+      "_orig_langs": [
+        "I... don't know. Most of the old staff knows the story of the Spider Witch, a professional widow who did unimaginable things in a room on the 12th floor back in the 1920's.",
+        "Je... Je ne sais pas. La plupart des anciens ici connaissent l'histoire de la sorcière araignée, une veuve qui a fait des choses terribles dans une des chambres du 12e étage. Ca remonte aux années vingt.",
+        "Io... non so. I più anziani del personale conoscono la Strega dei Ragni, una vedova di professione che negli anni '20 commise atrocità inimmaginabili in una stanza al 12° piano.",
+        "No... No lo sé. Casi todo el personal antiguo conoce la historia de la Bruja araña, una viuda profesional que en los años 20 hizo cosas inimaginables en la planta 12.",
+        "Ich ... weiß nicht. Das alte Personal kennt die Story von der Spinnenhexe. Eine professionelle Witwe, die in den 1920ern unvorstellbare Dinge in einem Zimmer auf der Zwölften tat.",
+        "I... don't know. Most of the old staff knows the story of the Spider Witch, a professional widow who did unimaginable things in a room on the 12th floor back in the 1920's.",
+        "I... don't know. Most of the old staff knows the story of the Spider Witch, a professional widow who did unimaginable things in a room on the 12th floor back in the 1920's.",
+        "Weet ik niet. De oudere personeelsleden kennen het verhaal van de Spinnenheks, een beroepsweduwe die in de jaren twintig onvoorstelbare dingen deed in een kamer op de 12e verdieping.",
+        "I... don't know. Most of the old staff knows the story of the Spider Witch, a professional widow who did unimaginable things in a room on the 12th floor back in the 1920's.",
+        "I... don't know. Most of the old staff knows the story of the Spider Witch, a professional widow who did unimaginable things in a room on the 12th floor back in the 1920's.",
+        "I... don't know. Most of the old staff knows the story of the Spider Witch, a professional widow who did unimaginable things in a room on the 12th floor back in the 1920's.",
+        "I... don't know. Most of the old staff knows the story of the Spider Witch, a professional widow who did unimaginable things in a room on the 12th floor back in the 1920's.",
+        "I... don't know. Most of the old staff knows the story of the Spider Witch, a professional widow who did unimaginable things in a room on the 12th floor back in the 1920's."
+      ]
+    }
+  ],
+  "source_pod": "COMMON.POD",
+  "internal_path": "data\\subtitle\\cs_h2_01.subb"
+}

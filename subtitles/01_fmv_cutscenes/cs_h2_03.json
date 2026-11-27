@@ -1,0 +1,34 @@
+{
+  "version": 3,
+  "guid_hex": "b34291c179d51e6edad673fc7a4b5cf3",
+  "flags": 0,
+  "count": 1,
+  "entries": [
+    {
+      "index": 0,
+      "start_sec": 27.561,
+      "end_sec": 29.329,
+      "start_hex": "ee7cdc41",
+      "end_hex": "cba1ea41",
+      "en": "Look...the Mandala Map!",
+      "id": "Lihat... Peta Mandala!",
+      "_orig_langs": [
+        "Look...the Mandala Map!",
+        "Regarde... La Carte du mandala !",
+        "Guarda... La Mappa del mandala!",
+        "Mira... ¡el mapa del mándala!",
+        "Da ... die Mandala-Karte!",
+        "Look...the Mandala Map!",
+        "Look...the Mandala Map!",
+        "Kijk. De mandalakaart!",
+        "Look...the Mandala Map!",
+        "Look...the Mandala Map!",
+        "Look...the Mandala Map!",
+        "Look...the Mandala Map!",
+        "Look...the Mandala Map!"
+      ]
+    }
+  ],
+  "source_pod": "COMMON.POD",
+  "internal_path": "data\\subtitle\\cs_h2_03.subb"
+}
