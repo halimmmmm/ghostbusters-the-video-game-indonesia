@@ -23,7 +23,7 @@
       "key": "Diag_Egon_SPLIT_003",
       "category": "subtitle",
       "en": "Move! Take the lead!",
-      "id": "Ayo! Pimpin!"
+      "id": "Bergerak! Pimpin di depan!"
     },
     {
       "line_no": 4,
@@ -37,7 +37,7 @@
       "key": "Diag_Egon_SPLIT_005",
       "category": "subtitle",
       "en": "Recruit, you okay? Let's keep moving.",
-      "id": "Rookie, kamu baik-baik saja? Ayo terus bergerak."
+      "id": "Cadet, kau baik-baik saja? Ayo terus bergerak."
     },
     {
       "line_no": 6,
@@ -51,14 +51,14 @@
       "key": "Diag_Egon_SPLIT_007",
       "category": "subtitle",
       "en": "You. Take the lead. Don't worry, we do this all the time",
-      "id": "Kamu. Pimpin. Jangan khawatir, kami sering melakukan ini."
+      "id": "Kau. Pimpin di depan. Jangan khawatir, kami selalu melakukan ini."
     },
     {
       "line_no": 8,
       "key": "Diag_Egon_SPLIT_008",
       "category": "subtitle",
       "en": "You. Take the lead.",
-      "id": "Kamu. Pimpin."
+      "id": "Kau. Pimpin di depan."
     },
     {
       "line_no": 9,
@@ -79,28 +79,28 @@
       "key": "Diag_Egon_SPLIT_011",
       "category": "subtitle",
       "en": "Okay, cadet. You first...I've got your back.",
-      "id": "Oke, Cadet. Kamu duluan... aku jaga belakangmu."
+      "id": "Baiklah, Cadet. Kau duluan... aku melindungimu dari belakang."
     },
     {
       "line_no": 12,
       "key": "Diag_Egon_SPLIT_012",
       "category": "subtitle",
       "en": "Okay, cadet. You take the point.",
-      "id": "Oke, Cadet. Kamu yang memimpin."
+      "id": "Baiklah, Cadet. Kau ambil posisi terdepan."
     },
     {
       "line_no": 13,
       "key": "Diag_Egon_SPLIT_013",
       "category": "subtitle",
       "en": "We need to go through here.",
-      "id": "Kita harus lewat sini."
+      "id": "Kita harus melewati ini."
     },
     {
       "line_no": 14,
       "key": "Diag_Egon_SPLIT_014",
       "category": "subtitle",
       "en": "Are you ready?",
-      "id": "Kamu siap?"
+      "id": "Apakah kau siap?"
     },
     {
       "line_no": 15,
@@ -114,28 +114,28 @@
       "key": "Diag_Egon_SPLIT_016",
       "category": "subtitle",
       "en": "We need to find another way out of here.",
-      "id": "Kita perlu mencari jalan keluar lain dari sini."
+      "id": "Kita harus mencari jalan keluar lain dari sini."
     },
     {
       "line_no": 17,
       "key": "Diag_Egon_SPLIT_017",
       "category": "subtitle",
       "en": "Well, this looks inviting.",
-      "id": "ya, ini terlihat mengundang."
+      "id": "Yah, tempat ini tampak mengundang."
     },
     {
       "line_no": 18,
       "key": "Diag_Ray_SPLIT_001",
       "category": "subtitle",
       "en": "Ah, by the way cadet. We get paid by the job, not by the hour.",
-      "id": "Ah, ngomong-ngomong Cadet. Kita dibayar berdasarkan pekerjaan, bukan per jam."
+      "id": "Ah, omong-omong Cadet. Kita dibayar per tugas, bukan per jam."
     },
     {
       "line_no": 19,
       "key": "Diag_Ray_SPLIT_002",
       "category": "subtitle",
       "en": "Let's go.",
-      "id": "Ayo pergi."
+      "id": "Ayo jalan."
     },
     {
       "line_no": 20,
@@ -149,49 +149,49 @@
       "key": "Diag_Ray_SPLIT_004",
       "category": "subtitle",
       "en": "Come on! Let's go!",
-      "id": "Ayo! Ayo pergi!"
+      "id": "Ayo! Jalan!"
     },
     {
       "line_no": 22,
       "key": "Diag_Ray_SPLIT_005",
       "category": "subtitle",
       "en": "Send the cadet.",
-      "id": "Kirim Cadet."
+      "id": "Kirim Cadet ke depan."
     },
     {
       "line_no": 23,
       "key": "Diag_Ray_SPLIT_006",
       "category": "subtitle",
       "en": "Go! Go! Go!",
-      "id": "Pergi! Pergi! Pergi!"
+      "id": "Maju! Maju! Maju!"
     },
     {
       "line_no": 24,
       "key": "Diag_Ray_SPLIT_007",
       "category": "subtitle",
       "en": "You're cutting this pretty close, rookie!",
-      "id": "Kamu memotongnya cukup dekat, Rookie!"
+      "id": "Hampir saja terlambat, Rookie!"
     },
     {
       "line_no": 25,
       "key": "Diag_Ray_SPLIT_008",
       "category": "subtitle",
       "en": "Come on, kid. The half life on a proton pack is only 5,000 years.",
-      "id": "Ayolah, Nak. Waktu paruh Proton Pack hanya 5.000 tahun."
+      "id": "Ayo, Nak. Masa paruh Proton Pack hanya 5.000 tahun."
     },
     {
       "line_no": 26,
       "key": "Diag_Ray_SPLIT_009",
       "category": "subtitle",
       "en": "Come on, kid.",
-      "id": "Ayolah, Nak."
+      "id": "Ayo, Nak."
     },
     {
       "line_no": 27,
       "key": "Diag_Ray_SPLIT_010",
       "category": "subtitle",
       "en": "Hey, cadet. You need to see this.",
-      "id": "Hei, Cadet. Kamu perlu melihat ini."
+      "id": "Hei, Cadet. Kau harus melihat ini."
     },
     {
       "line_no": 28,
@@ -205,7 +205,7 @@
       "key": "Diag_Ray_SPLIT_012",
       "category": "subtitle",
       "en": "Hey! Here! Come on!",
-      "id": "Hai! Di Sini! Ayo!"
+      "id": "Hei! Sini! Ayo!"
     },
     {
       "line_no": 30,
@@ -219,28 +219,28 @@
       "key": "Diag_Ray_SPLIT_014",
       "category": "subtitle",
       "en": "Let's go!",
-      "id": "Ayo pergi!"
+      "id": "Ayo jalan!"
     },
     {
       "line_no": 32,
       "key": "Diag_Ray_SPLIT_015",
       "category": "subtitle",
       "en": "Well, if we're going...",
-      "id": "Nah, jika kita pergi..."
+      "id": "Yah, jika kita memang mau berangkat..."
     },
     {
       "line_no": 33,
       "key": "Diag_Ray_SPLIT_016",
       "category": "subtitle",
       "en": "Keep moving, sport. We sure don't wanna be trapped in here.",
-      "id": "Terus bergerak, olahraga. Kami tentu tidak ingin terjebak di sini."
+      "id": "Terus bergerak, Jagoan. Kita tentu tidak ingin terjebak di sini."
     },
     {
       "line_no": 34,
       "key": "Diag_Ray_SPLIT_017",
       "category": "subtitle",
       "en": "Keep moving, sport.",
-      "id": "Terus bergerak, olahraga."
+      "id": "Terus bergerak, Jagoan."
     },
     {
       "line_no": 35,
@@ -261,98 +261,98 @@
       "key": "Diag_Ray_SPLIT_020",
       "category": "subtitle",
       "en": "Keep moving!",
-      "id": "Jalan terus!"
+      "id": "Terus bergerak!"
     },
     {
       "line_no": 38,
       "key": "Diag_Ray_SPLIT_021",
       "category": "subtitle",
       "en": "That's your cue, rookie!",
-      "id": "Itu isyaratmu, Rookie!"
+      "id": "Itu giliranmu, Rookie!"
     },
     {
       "line_no": 39,
       "key": "Diag_Ray_SPLIT_022",
       "category": "subtitle",
       "en": "Speed it up there, tiger.",
-      "id": "Percepat ke sana, harimau."
+      "id": "Percepat langkahmu, Jagoan."
     },
     {
       "line_no": 40,
       "key": "Diag_Ray_SPLIT_023",
       "category": "subtitle",
       "en": "Alright, youngblood. It's all you.",
-      "id": "Baiklah, darah muda. Itu semua karena kamu."
+      "id": "Baiklah, anak muda. Semua di tanganmu."
     },
     {
       "line_no": 41,
       "key": "Diag_Ray_SPLIT_024",
       "category": "subtitle",
       "en": "Let's go.",
-      "id": "Ayo pergi."
+      "id": "Ayo jalan."
     },
     {
       "line_no": 42,
       "key": "Diag_Ray_SPLIT_025",
       "category": "subtitle",
       "en": "Thanks for joining the party!",
-      "id": "Terima kasih telah bergabung dengan pestanya!"
+      "id": "Terima kasih sudah ikut meramaikan!"
     },
     {
       "line_no": 43,
       "key": "Diag_Ray_SPLIT_026",
       "category": "subtitle",
       "en": "This way, gentleman.",
-      "id": "Lewat sini, Tuan-tuan."
+      "id": "Lewat sini, rekan-rekan."
     },
     {
       "line_no": 44,
       "key": "Diag_Ray_SPLIT_027",
       "category": "subtitle",
       "en": "Come on, let's go!",
-      "id": "Ayo pergi!"
+      "id": "Ayo, kita jalan!"
     },
     {
       "line_no": 45,
       "key": "Diag_Ray_SPLIT_028",
       "category": "subtitle",
       "en": "Call the elevator, junior.",
-      "id": "Panggil lift, junior."
+      "id": "Panggil liftnya, Junior."
     },
     {
       "line_no": 46,
       "key": "Diag_Ray_SPLIT_029",
       "category": "subtitle",
       "en": "Alright. Showtime!",
-      "id": "Baiklah. Waktu pertunjukan!"
+      "id": "Baiklah. Saatnya beraksi!"
     },
     {
       "line_no": 47,
       "key": "Diag_Ray_SPLIT_030",
       "category": "subtitle",
       "en": "Check it out, kid.",
-      "id": "Coba lihat, Nak."
+      "id": "Lihat ini, Nak."
     },
     {
       "line_no": 48,
       "key": "Diag_Ray_SPLIT_031",
       "category": "subtitle",
       "en": "Heads up, cadet!",
-      "id": "Perhatian, Cadet!"
+      "id": "Awas, Cadet!"
     },
     {
       "line_no": 49,
       "key": "Diag_Ray_SPLIT_032",
       "category": "subtitle",
       "en": "You're a real sport volunteeting to step up on this one. Thanks, cadet!",
-      "id": "Kamu benar-benar olahragawan yang sukarela untuk melakukan hal ini. Terima kasih, Cadet!"
+      "id": "Kau sungguh berjiwa besar karena sukarela maju kali ini. Terima kasih, Cadet!"
     },
     {
       "line_no": 50,
       "key": "Diag_Ray_SPLIT_033",
       "category": "subtitle",
       "en": "Everybody stick close together.",
-      "id": "Semua tetap dekat."
+      "id": "Semuanya tetap berdekatan."
     },
     {
       "line_no": 51,
@@ -366,14 +366,14 @@
       "key": "Diag_Ray_SPLIT_035",
       "category": "subtitle",
       "en": "Go! Go! Go!",
-      "id": "Pergi! Pergi! Pergi!"
+      "id": "Maju! Maju! Maju!"
     },
     {
       "line_no": 53,
       "key": "Diag_Ray_SPLIT_036",
       "category": "subtitle",
       "en": "What's your take on this?",
-      "id": "Apa pendapat kamu tentang ini?"
+      "id": "Bagaimana pendapatmu tentang ini?"
     },
     {
       "line_no": 54,
@@ -387,77 +387,77 @@
       "key": "Diag_Winston_SPLIT_002",
       "category": "subtitle",
       "en": "Let's go get him!",
-      "id": "Ayo tangkap dia!"
+      "id": "Ayo kita tangkap dia!"
     },
     {
       "line_no": 56,
       "key": "Diag_Winston_SPLIT_003",
       "category": "subtitle",
       "en": "Scout ahead, see what you can find.",
-      "id": "Pramuka ke depan, lihat apa yang dapat kamu temukan."
+      "id": "Intai di depan, lihat apa yang bisa kau temukan."
     },
     {
       "line_no": 57,
       "key": "Diag_Winston_SPLIT_004",
       "category": "subtitle",
       "en": "Be my guest.",
-      "id": "Jadilah tamuku."
+      "id": "Silakan saja."
     },
     {
       "line_no": 58,
       "key": "Diag_Winston_SPLIT_005",
       "category": "subtitle",
       "en": "After you.",
-      "id": "Setelah kamu."
+      "id": "Kau duluan."
     },
     {
       "line_no": 59,
       "key": "Diag_Winston_SPLIT_006",
       "category": "subtitle",
       "en": "After you.",
-      "id": "Setelah kamu."
+      "id": "Kau duluan."
     },
     {
       "line_no": 60,
       "key": "Diag_Winston_SPLIT_007",
       "category": "subtitle",
       "en": "We don't wanna stand here all day.",
-      "id": "Kami tidak ingin berdiri di sini sepanjang hari."
+      "id": "Kita tidak mau berdiri di sini seharian."
     },
     {
       "line_no": 61,
       "key": "Diag_Winston_SPLIT_008",
       "category": "subtitle",
       "en": "Hey, guys! A little help?!",
-      "id": "Hai teman-teman! Sedikit bantuan?!"
+      "id": "Hei, teman-teman! Sedikit bantuan?!"
     },
     {
       "line_no": 62,
       "key": "Diag_Winston_SPLIT_009",
       "category": "subtitle",
       "en": "We were starting to make good time, too.",
-      "id": "Kami juga mulai memanfaatkan waktu dengan baik."
+      "id": "Padahal langkah kita tadi sudah cukup cepat."
     },
     {
       "line_no": 63,
       "key": "Diag_Winston_SPLIT_010",
       "category": "subtitle",
       "en": "Kid! You know what to do!",
-      "id": "Anak! Kamu tahu apa yang harus dilakukan!"
+      "id": "Nak! Kau tahu apa yang harus dilakukan!"
     },
     {
       "line_no": 64,
       "key": "Diag_Winston_SPLIT_011",
       "category": "subtitle",
       "en": "That's as far as I can go.",
-      "id": "Itu sejauh yang aku bisa lakukan."
+      "id": "Hanya sampai di sini aku bisa melangkah."
     },
     {
       "line_no": 65,
       "key": "Diag_Winston_SPLIT_012",
       "category": "subtitle",
       "en": "It is officially time for us to go.",
-      "id": "Secara resmi sudah waktunya bagi kita untuk pergi."
+      "id": "Secara resmi sudah waktunya kita pergi."
     },
     {
       "line_no": 66,
@@ -471,14 +471,14 @@
       "key": "Diag_Peter_SPLIT_002",
       "category": "subtitle",
       "en": "This is gravy.",
-      "id": "Ini kuahnya."
+      "id": "Ini urusan mudah."
     },
     {
       "line_no": 68,
       "key": "Diag_Peter_SPLIT_003",
       "category": "subtitle",
       "en": "What an opportunity.",
-      "id": "Kesempatan yang luar biasa."
+      "id": "Sungguh sebuah kesempatan emas."
     },
     {
       "line_no": 69,
@@ -499,35 +499,35 @@
       "key": "Diag_Peter_SPLIT_006",
       "category": "subtitle",
       "en": "No, Ray. It's not.",
-      "id": "Tidak, Ray. Bukan itu."
+      "id": "Bukan, Ray. Bukan itu."
     },
     {
       "line_no": 72,
       "key": "Diag_Peter_SPLIT_007",
       "category": "subtitle",
       "en": "No, Ray.",
-      "id": "Tidak, Ray."
+      "id": "Bukan, Ray."
     },
     {
       "line_no": 73,
       "key": "Diag_Peter_SPLIT_008",
       "category": "subtitle",
       "en": "Everybody!",
-      "id": "Semua orang!"
+      "id": "Semuanya!"
     },
     {
       "line_no": 74,
       "key": "Diag_Peter_SPLIT_009",
       "category": "subtitle",
       "en": "Slime him!",
-      "id": "Lumuri dia dengan lendir!"
+      "id": "Semprot dia dengan lendir!"
     },
     {
       "line_no": 75,
       "key": "Diag_Peter_SPLIT_010",
       "category": "subtitle",
       "en": "Slime you, pal.",
-      "id": "lendir kamu, sobat."
+      "id": "Kena lendir juga kau, Bung."
     },
     {
       "line_no": 76,
@@ -555,7 +555,7 @@
       "key": "Diag_Peter_SPLIT_014",
       "category": "subtitle",
       "en": "That's our cue.",
-      "id": "Itu isyarat kita."
+      "id": "Itu tanda giliran kita."
     },
     {
       "line_no": 80,
@@ -576,56 +576,56 @@
       "key": "Diag_Peter_SPLIT_017",
       "category": "subtitle",
       "en": "Nada.",
-      "id": "Nada."
+      "id": "Nihil."
     },
     {
       "line_no": 83,
       "key": "Diag_Peter_SPLIT_018",
       "category": "subtitle",
       "en": "Pshew...okay.",
-      "id": "Psih... oke."
+      "id": "Huh... baiklah."
     },
     {
       "line_no": 84,
       "key": "Diag_Peter_SPLIT_019",
       "category": "subtitle",
       "en": "New guy.",
-      "id": "Orang baru."
+      "id": "Anak baru."
     },
     {
       "line_no": 85,
       "key": "Diag_Peter_SPLIT_020",
       "category": "subtitle",
       "en": "New guy, you decide.",
-      "id": "Orang baru, kamu yang memutuskan."
+      "id": "Anak baru, kau yang putuskan."
     },
     {
       "line_no": 86,
       "key": "Diag_Peter_SPLIT_021",
       "category": "subtitle",
       "en": "Shotgun!",
-      "id": "Senapan!"
+      "id": "Aku duduk di depan!"
     },
     {
       "line_no": 87,
       "key": "Diag_Peter_SPLIT_022",
       "category": "subtitle",
       "en": "No, of course not.",
-      "id": "Tidak, tentu saja tidak."
+      "id": "Tentu saja tidak."
     },
     {
       "line_no": 88,
       "key": "Diag_Peter_SPLIT_023",
       "category": "subtitle",
       "en": "So...okay!",
-      "id": "Jadi... oke!"
+      "id": "Jadi... baiklah!"
     },
     {
       "line_no": 89,
       "key": "Diag_Peter_SPLIT_024",
       "category": "subtitle",
       "en": "That's not so scary.",
-      "id": "Itu tidak terlalu menakutkan."
+      "id": "Tidak terlalu menakutkan."
     },
     {
       "line_no": 90,
@@ -639,14 +639,14 @@
       "key": "Diag_Peter_SPLIT_026",
       "category": "subtitle",
       "en": "I ...uh....(exasperated breath)",
-      "id": "Aku...uh....(nafas jengkel)"
+      "id": "Aku... eh... (menghela napas kesal)"
     },
     {
       "line_no": 92,
       "key": "Diag_Peter_SPLIT_027",
       "category": "subtitle",
       "en": "Take a break!",
-      "id": "Istirahatlah!"
+      "id": "Istirahatlah dulu!"
     },
     {
       "line_no": 93,
@@ -660,14 +660,14 @@
       "key": "Diag_Peter_SPLIT_029",
       "category": "subtitle",
       "en": "Do you ever shut up?!",
-      "id": "Apakah kamu pernah diam?!"
+      "id": "Bisakah kau diam sebentar saja?!"
     },
     {
       "line_no": 95,
       "key": "Diag_Peter_SPLIT_030",
       "category": "subtitle",
       "en": "Yeah, ok...ok.",
-      "id": "Ya, oke... oke."
+      "id": "Ya, baiklah... baiklah."
     },
     {
       "line_no": 96,
@@ -702,49 +702,49 @@
       "key": "Diag_Peter_SPLIT_035",
       "category": "subtitle",
       "en": "It is a great one.",
-      "id": "Itu bagus sekali."
+      "id": "Itu memang luar biasa."
     },
     {
       "line_no": 101,
       "key": "Diag_Peter_SPLIT_036",
       "category": "subtitle",
       "en": "Hey you. You're up, buddy!",
-      "id": "Hai kamu. Kamu sudah bangun, sobat!"
+      "id": "Hei kau. Giliranmu, Sobat!"
     },
     {
       "line_no": 102,
       "key": "Diag_Peter_SPLIT_037",
       "category": "subtitle",
       "en": "That's our job.",
-      "id": "Itu tugas kami."
+      "id": "Itu tugas kita."
     },
     {
       "line_no": 103,
       "key": "Diag_Peter_SPLIT_038",
       "category": "subtitle",
       "en": "Oh, this knuckle-head.",
-      "id": "Oh, si bodoh ini."
+      "id": "Oh, si kepala batu ini."
     },
     {
       "line_no": 104,
       "key": "Diag_Peter_SPLIT_039",
       "category": "subtitle",
       "en": "Ok. I'll take one for the team.",
-      "id": "Oke. Aku akan mengambil satu untuk tim."
+      "id": "Baiklah. Aku berkorban demi tim."
     },
     {
       "line_no": 105,
       "key": "Diag_Peter_SPLIT_040",
       "category": "subtitle",
       "en": "Ahh....heh.",
-      "id": "Ahh....heh."
+      "id": "Ah... heh."
     },
     {
       "line_no": 106,
       "key": "Diag_Peter_SPLIT_041",
       "category": "subtitle",
       "en": "Just an oversight, right?",
-      "id": "Hanya kekhilafan, bukan?"
+      "id": "Cuma kelalaian kecil, kan?"
     },
     {
       "line_no": 107,
@@ -758,49 +758,49 @@
       "key": "Diag_Peter_SPLIT_043",
       "category": "subtitle",
       "en": "Way to be a top lookout.",
-      "id": "Cara untuk menjadi pengintai terbaik."
+      "id": "Hebat sekali penjagaanmu."
     },
     {
       "line_no": 109,
       "key": "Diag_Peter_SPLIT_044",
       "category": "subtitle",
       "en": "Wwwwhat?",
-      "id": "Apa?"
+      "id": "Aaaapa?"
     },
     {
       "line_no": 110,
       "key": "Diag_Peter_SPLIT_045",
       "category": "subtitle",
       "en": "Uuuugggghhh.",
-      "id": "Uuugggghhh."
+      "id": "Uuuugggghhh."
     },
     {
       "line_no": 111,
       "key": "Diag_Peter_SPLIT_046",
       "category": "subtitle",
       "en": "Eewwwuuuughhhh.",
-      "id": "Eewuuuuughhhh."
+      "id": "Iiiihhh..."
     },
     {
       "line_no": 112,
       "key": "Diag_Peter_SPLIT_047",
       "category": "subtitle",
       "en": "Whhat?!",
-      "id": "Apa?!"
+      "id": "Apaaa?!"
     },
     {
       "line_no": 113,
       "key": "Diag_Peter_SPLIT_048",
       "category": "subtitle",
       "en": "Whhhaaattt?",
-      "id": "Whhhaattt?"
+      "id": "Apaaaa?"
     },
     {
       "line_no": 114,
       "key": "Diag_Peter_SPLIT_049",
       "category": "subtitle",
       "en": "Come on!",
-      "id": "Ayo!"
+      "id": "Ayolah!"
     },
     {
       "line_no": 115,
@@ -814,7 +814,7 @@
       "key": "Diag_Peter_SPLIT_051",
       "category": "subtitle",
       "en": "Rather routine.",
-      "id": "Agak rutin."
+      "id": "Cukup rutin."
     },
     {
       "line_no": 117,
@@ -828,70 +828,70 @@
       "key": "Diag_Peter_SPLIT_053",
       "category": "subtitle",
       "en": "Ok, you need to stay here where's it's safe.",
-      "id": "Oke, kamu harus tetap di sini di tempat yang aman."
+      "id": "Baiklah, kau harus tetap di sini di tempat yang aman."
     },
     {
       "line_no": 119,
       "key": "Diag_Peter_SPLIT_054",
       "category": "subtitle",
       "en": "No offense.",
-      "id": "Tidak bermaksud menyinggung."
+      "id": "Jangan tersinggung."
     },
     {
       "line_no": 120,
       "key": "Diag_Peter_SPLIT_055",
       "category": "subtitle",
       "en": "Mmmmmove it.",
-      "id": "Mmm, pindahkan."
+      "id": "Ceeepat bergerak."
     },
     {
       "line_no": 121,
       "key": "Diag_Peter_SPLIT_056",
       "category": "subtitle",
       "en": "Let's make some noise.",
-      "id": "Mari kita membuat keributan."
+      "id": "Ayo kita buat keributan."
     },
     {
       "line_no": 122,
       "key": "Diag_Peter_SPLIT_057",
       "category": "subtitle",
       "en": "Funny.",
-      "id": "Lucu."
+      "id": "Lucu sekali."
     },
     {
       "line_no": 123,
       "key": "Diag_Peter_SPLIT_058",
       "category": "subtitle",
       "en": "No, the other right.",
-      "id": "Tidak, yang lainnya benar."
+      "id": "Bukan, kanan yang satunya lagi."
     },
     {
       "line_no": 124,
       "key": "Diag_Peter_SPLIT_059",
       "category": "subtitle",
       "en": "To your right.",
-      "id": "Di sebelah kananmu."
+      "id": "Ke kananmu."
     },
     {
       "line_no": 125,
       "key": "Diag_Peter_SPLIT_060",
       "category": "subtitle",
       "en": "Okay.",
-      "id": "Oke."
+      "id": "Baiklah."
     },
     {
       "line_no": 126,
       "key": "Diag_Peter_SPLIT_061",
       "category": "subtitle",
       "en": "Ghostbuster down!",
-      "id": "Ghostbuster turun!"
+      "id": "Ghostbuster tumbang!"
     },
     {
       "line_no": 127,
       "key": "Diag_Peter_SPLIT_062",
       "category": "subtitle",
       "en": "It's all you!",
-      "id": "Itu semua kamu!"
+      "id": "Semua di tanganmu!"
     },
     {
       "line_no": 128,
@@ -905,49 +905,49 @@
       "key": "Diag_Peter_SPLIT_064",
       "category": "subtitle",
       "en": "Hey! Over here.",
-      "id": "Hai! Di sini."
+      "id": "Hei! Di sebelah sini."
     },
     {
       "line_no": 130,
       "key": "Diag_Peter_SPLIT_065",
       "category": "subtitle",
       "en": "Yo, a little help!",
-      "id": "Yo, sedikit bantuan!"
+      "id": "Hei, sedikit bantuan!"
     },
     {
       "line_no": 131,
       "key": "Diag_Peter_SPLIT_066",
       "category": "subtitle",
       "en": "Somebody'll show up.",
-      "id": "Seseorang akan muncul."
+      "id": "Pasti ada yang akan datang."
     },
     {
       "line_no": 132,
       "key": "Diag_Peter_SPLIT_067",
       "category": "subtitle",
       "en": "Here's a trap.",
-      "id": "Ini jebakan."
+      "id": "Ini Ghost Trap-nya."
     },
     {
       "line_no": 133,
       "key": "Diag_Peter_SPLIT_068",
       "category": "subtitle",
       "en": "Put him in here.",
-      "id": "Tempatkan dia di sini."
+      "id": "Masukkan dia ke sini."
     },
     {
       "line_no": 134,
       "key": "Diag_Peter_SPLIT_069",
       "category": "subtitle",
       "en": "Ooohh.",
-      "id": "Ooohh."
+      "id": "Oooh."
     },
     {
       "line_no": 135,
       "key": "Diag_Peter_SPLIT_070",
       "category": "subtitle",
       "en": "That was nowhere near fatal.",
-      "id": "Itu sama sekali tidak fatal."
+      "id": "Itu sama sekali tidak mematikan."
     },
     {
       "line_no": 136,
@@ -968,28 +968,28 @@
       "key": "Diag_Peter_SPLIT_073",
       "category": "subtitle",
       "en": "Can we get outta here?",
-      "id": "Bisakah kita keluar dari sini?"
+      "id": "Bisa kita pergi dari sini?"
     },
     {
       "line_no": 139,
       "key": "Diag_Peter_SPLIT_074",
       "category": "subtitle",
       "en": "Oh, I'm sorry.",
-      "id": "Maafkan aku."
+      "id": "Oh, aku minta maaf."
     },
     {
       "line_no": 140,
       "key": "Diag_Peter_SPLIT_075",
       "category": "subtitle",
       "en": "You gonna move?!",
-      "id": "Kamu akan pindah?!"
+      "id": "Kau mau minggir tidak?!"
     },
     {
       "line_no": 141,
       "key": "Diag_Peter_SPLIT_076",
       "category": "subtitle",
       "en": "Would you move, please?",
-      "id": "Tolong, maukah kamu pindah?"
+      "id": "Bisa tolong minggir?"
     },
     {
       "line_no": 142,
@@ -1003,35 +1003,35 @@
       "key": "Diag_Peter_SPLIT_078",
       "category": "subtitle",
       "en": "Well...",
-      "id": "Ya..."
+      "id": "Yah..."
     },
     {
       "line_no": 144,
       "key": "Diag_Peter_SPLIT_079",
       "category": "subtitle",
       "en": "Hey! What about the slime tether?",
-      "id": "Hei! Bagaimana dengan lendir Tether?"
+      "id": "Hei! Bagaimana dengan Slime Tether?"
     },
     {
       "line_no": 145,
       "key": "Diag_Peter_SPLIT_080",
       "category": "subtitle",
       "en": "Please.",
-      "id": "Silakan."
+      "id": "Tolonglah."
     },
     {
       "line_no": 146,
       "key": "Diag_Peter_SPLIT_081",
       "category": "subtitle",
       "en": "Nothing to worry about, folks.",
-      "id": "Tidak ada yang perlu dikhawatirkan, teman-teman."
+      "id": "Tidak ada yang perlu dikhawatirkan, semuanya."
     },
     {
       "line_no": 147,
       "key": "Diag_Peter_SPLIT_082",
       "category": "subtitle",
       "en": "Haha...right.",
-      "id": "Haha...benar."
+      "id": "Haha... benar sekali."
     },
     {
       "line_no": 148,
@@ -1066,35 +1066,35 @@
       "key": "Diag_Peter_SPLIT_087",
       "category": "subtitle",
       "en": "Oh, come on, Ray!",
-      "id": "Ayolah, Ray!"
+      "id": "Oh, ayolah, Ray!"
     },
     {
       "line_no": 153,
       "key": "Diag_Peter_SPLIT_088",
       "category": "subtitle",
       "en": "You'd think the guy hates me.",
-      "id": "Kamu akan mengira pria itu membenci aku."
+      "id": "Sepertinya orang itu membenciku."
     },
     {
       "line_no": 154,
       "key": "Diag_Peter_SPLIT_089",
       "category": "subtitle",
       "en": "Oh. Glad you could make it.",
-      "id": "Oh. Senang kamu bisa berhasil."
+      "id": "Oh. Senang kau bisa datang."
     },
     {
       "line_no": 155,
       "key": "Diag_Peter_SPLIT_090",
       "category": "subtitle",
       "en": "Tear 'em up, slick!",
-      "id": "Robek, licin!"
+      "id": "Hajar mereka, Jagoan!"
     },
     {
       "line_no": 156,
       "key": "Diag_Peter_SPLIT_091",
       "category": "subtitle",
       "en": "Sssstop staring at me!",
-      "id": "Berhenti menatapku!"
+      "id": "Bbbberhenti menatapku!"
     },
     {
       "line_no": 157,
@@ -1108,14 +1108,14 @@
       "key": "Diag_Peter_SPLIT_093",
       "category": "subtitle",
       "en": "What about pretty please?",
-      "id": "Tolong bagaimana dengan cantik?"
+      "id": "Bagaimana kalau aku memohon dengan manis?"
     },
     {
       "line_no": 159,
       "key": "Diag_Peter_SPLIT_094",
       "category": "subtitle",
       "en": "Kill it!",
-      "id": "Bunuh itu!"
+      "id": "Habisi dia!"
     },
     {
       "line_no": 160,
@@ -1129,7 +1129,7 @@
       "key": "Diag_Peter_SPLIT_096",
       "category": "subtitle",
       "en": "That's all we needed to hear.",
-      "id": "Hanya itu yang perlu kami dengar."
+      "id": "Cukup itu saja yang perlu kami dengar."
     },
     {
       "line_no": 162,
@@ -1143,21 +1143,21 @@
       "key": "Diag_Peter_SPLIT_098",
       "category": "subtitle",
       "en": "My apartment used to look like this.",
-      "id": "Apartemenku dulu terlihat seperti ini."
+      "id": "Apartemenku dulu tampak persis seperti ini."
     },
     {
       "line_no": 164,
       "key": "Diag_Peter_SPLIT_099",
       "category": "subtitle",
       "en": "Just make up your mind!",
-      "id": "Ambil keputusan!"
+      "id": "Cepat putuskan saja!"
     },
     {
       "line_no": 165,
       "key": "Diag_Peter_SPLIT_100",
       "category": "subtitle",
       "en": "Yep. They took some casualities.",
-      "id": "Ya. Mereka memakan beberapa korban."
+      "id": "Ya. Mereka menelan beberapa korban."
     },
     {
       "line_no": 166,
@@ -1171,28 +1171,28 @@
       "key": "Diag_Peter_SPLIT_102",
       "category": "subtitle",
       "en": "You're a pretty quick study.",
-      "id": "Kamu belajar dengan cukup cepat."
+      "id": "Kau cepat sekali belajar."
     },
     {
       "line_no": 168,
       "key": "Diag_Peter_SPLIT_103",
       "category": "subtitle",
       "en": "Gooood, good!",
-      "id": "Bagus, bagus!"
+      "id": "Baaagus, bagus!"
     },
     {
       "line_no": 169,
       "key": "Diag_Peter_SPLIT_104",
       "category": "subtitle",
       "en": "Nyhaahh ha ha!",
-      "id": "Nyhaahh ha ha!"
+      "id": "Nyahaha!"
     },
     {
       "line_no": 170,
       "key": "Diag_Peter_SPLIT_105",
       "category": "subtitle",
       "en": "You're almost there.",
-      "id": "Kamu hampir sampai."
+      "id": "Sedikit lagi berhasil."
     },
     {
       "line_no": 171,
@@ -1213,21 +1213,21 @@
       "key": "Diag_Peter_SPLIT_108",
       "category": "subtitle",
       "en": "Let me have my rage.",
-      "id": "Biarkan aku melampiaskan amarahku."
+      "id": "Biarkan aku meluapkan amarahku."
     },
     {
       "line_no": 174,
       "key": "Diag_Peter_SPLIT_109",
       "category": "subtitle",
       "en": "Please.",
-      "id": "Silakan."
+      "id": "Tolonglah."
     },
     {
       "line_no": 175,
       "key": "Diag_Peter_SPLIT_110",
       "category": "subtitle",
       "en": "Ahh...guys.",
-      "id": "Ahh... teman-teman."
+      "id": "Ah... teman-teman."
     },
     {
       "line_no": 176,
@@ -1248,21 +1248,21 @@
       "key": "Diag_Peter_SPLIT_113",
       "category": "subtitle",
       "en": "What a...what a...what's uh...what a...wh...what do we do?",
-      "id": "Apa...apa...apa uh...apa...ap...apa yang harus kita lakukan?"
+      "id": "Apa... apa... apa eh... apa... ap... apa yang kita lakukan?"
     },
     {
       "line_no": 179,
       "key": "Diag_Peter_SPLIT_114",
       "category": "subtitle",
       "en": "I think I misunderstood.",
-      "id": "Aku pikir aku salah paham."
+      "id": "Kurasa aku salah paham."
     },
     {
       "line_no": 180,
       "key": "Diag_Peter_SPLIT_115",
       "category": "subtitle",
       "en": "Psh...okay. Fine. I'm coming.",
-      "id": "Psh... oke. Bagus. aku datang."
+      "id": "Huh... baiklah. Ya sudah. Aku datang."
     },
     {
       "line_no": 181,
@@ -1276,21 +1276,21 @@
       "key": "Diag_Peter_SPLIT_117",
       "category": "subtitle",
       "en": "Why does this always happen to me?",
-      "id": "Mengapa hal ini selalu terjadi padaku?"
+      "id": "Kenapa ini selalu terjadi padaku?"
     },
     {
       "line_no": 183,
       "key": "Diag_Peter_SPLIT_118",
       "category": "subtitle",
       "en": "And that's that.",
-      "id": "Dan itu saja."
+      "id": "Dan selesai sudah."
     },
     {
       "line_no": 184,
       "key": "Diag_Peter_SPLIT_119",
       "category": "subtitle",
       "en": "Shhhhh!",
-      "id": "Ssst!"
+      "id": "Sssst!"
     },
     {
       "line_no": 185,
@@ -1304,21 +1304,21 @@
       "key": "Diag_Peter_SPLIT_121",
       "category": "subtitle",
       "en": "Yeah, ok.",
-      "id": "Ya baiklah."
+      "id": "Ya, baiklah."
     },
     {
       "line_no": 187,
       "key": "Diag_Peter_SPLIT_122",
       "category": "subtitle",
       "en": "Now that I'd like to be able to do every once in a while.",
-      "id": "Sekarang aku ingin dapat melakukannya sesekali."
+      "id": "Nah, itu yang ingin sesekali bisa kulakukan."
     },
     {
       "line_no": 188,
       "key": "Diag_Peter_SPLIT_123",
       "category": "subtitle",
       "en": "What can I say?",
-      "id": "Apa yang bisa aku katakan?"
+      "id": "Apa lagi yang bisa kukatakan?"
     },
     {
       "line_no": 189,
@@ -1339,21 +1339,21 @@
       "key": "Diag_Peter_SPLIT_126",
       "category": "subtitle",
       "en": "Ahhh....that'll work.",
-      "id": "Ahhh....itu akan berhasil."
+      "id": "Ah... itu bisa berhasil."
     },
     {
       "line_no": 192,
       "key": "Diag_Peter_SPLIT_127",
       "category": "subtitle",
       "en": "And next time, think about what you're doing.",
-      "id": "Dan lain kali, pikirkan tentang apa yang kamu lakukan."
+      "id": "Dan lain kali, pikirkan baik-baik apa yang kaulakukan."
     },
     {
       "line_no": 193,
       "key": "Diag_Peter_SPLIT_128",
       "category": "subtitle",
       "en": "And be a little more careful out there in the world.",
-      "id": "Dan menjadi sedikit lebih berhati-hati di dunia ini."
+      "id": "Dan berhati-hatilah sedikit di luar sana."
     },
     {
       "line_no": 194,
@@ -1367,14 +1367,14 @@
       "key": "Diag_Peter_SPLIT_130",
       "category": "subtitle",
       "en": "Ahh...he didn't look too good.",
-      "id": "Ahh...dia tidak terlihat terlalu baik."
+      "id": "Ah... dia tampak tidak sehat."
     },
     {
       "line_no": 196,
       "key": "Diag_Peter_SPLIT_131",
       "category": "subtitle",
       "en": "You sittin' down?",
-      "id": "Kamu duduk?"
+      "id": "Kau sedang duduk?"
     },
     {
       "line_no": 197,
@@ -1395,7 +1395,7 @@
       "key": "Diag_Peter_SPLIT_134",
       "category": "subtitle",
       "en": "But this is too much!",
-      "id": "Tapi ini keterlaluan!"
+      "id": "Tapi ini sudah keterlaluan!"
     },
     {
       "line_no": 200,
@@ -1416,42 +1416,42 @@
       "key": "Diag_Peter_SPLIT_137",
       "category": "subtitle",
       "en": "Exciting! And somehow risky!",
-      "id": "Seru! Dan entah bagaimana berisiko!"
+      "id": "Menegangkan! Dan agak berisiko!"
     },
     {
       "line_no": 203,
       "key": "Diag_Peter_SPLIT_138",
       "category": "subtitle",
       "en": "Uh huh.",
-      "id": "Eh ya."
+      "id": "Ya, ya."
     },
     {
       "line_no": 204,
       "key": "Diag_Peter_SPLIT_139",
       "category": "subtitle",
       "en": "Well I have my reasons.",
-      "id": "Ya, aku punya alasan tersendiri."
+      "id": "Yah, aku punya alasanku sendiri."
     },
     {
       "line_no": 205,
       "key": "Diag_Peter_SPLIT_140",
       "category": "subtitle",
       "en": "Same old, same old.",
-      "id": "Sama lamanya, sama lamanya."
+      "id": "Seperti biasa saja."
     },
     {
       "line_no": 206,
       "key": "Diag_Peter_SPLIT_141",
       "category": "subtitle",
       "en": "See, it's either you or...Egon, Ray or Winston.",
-      "id": "Lihat, itu kamu atau...Egon, Ray atau Winston."
+      "id": "Begini, pilihannya cuma kau atau... Egon, Ray, atau Winston."
     },
     {
       "line_no": 207,
       "key": "Diag_Peter_SPLIT_142",
       "category": "subtitle",
       "en": "Well, there's probably six reasons...maybe eight...that come right off the top of my head.",
-      "id": "ya, mungkin ada enam alasan...mungkin delapan...yang muncul di benak aku."
+      "id": "Yah, mungkin ada enam alasan... atau delapan... yang langsung terlintas di kepalaku."
     },
     {
       "line_no": 208,
@@ -1465,7 +1465,7 @@
       "key": "Diag_Peter_SPLIT_144",
       "category": "subtitle",
       "en": "You deadbeats are more annoying than when you were alive.",
-      "id": "Kalian para pecundang lebih menyebalkan daripada saat kalian masih hidup."
+      "id": "Kalian para pemalas ini lebih menyebalkan daripada saat masih hidup."
     },
     {
       "line_no": 210,
@@ -1479,49 +1479,49 @@
       "key": "Diag_Peter_SPLIT_146",
       "category": "subtitle",
       "en": "Can it hold this thing or what?",
-      "id": "Bisakah itu menampung benda ini atau apa?"
+      "id": "Alat itu sanggup menahan benda ini atau tidak?"
     },
     {
       "line_no": 212,
       "key": "Diag_Peter_SPLIT_147",
       "category": "subtitle",
       "en": "That's all I care about.",
-      "id": "Hanya itu yang aku pedulikan."
+      "id": "Hanya itu yang kupedulikan."
     },
     {
       "line_no": 213,
       "key": "Diag_Peter_SPLIT_148",
       "category": "subtitle",
       "en": "So far, just another Monday morning for us.",
-      "id": "Sejauh ini, hanya Senin pagi yang biasa bagi kami."
+      "id": "Sejauh ini, hanya Senin pagi biasa bagi kita."
     },
     {
       "line_no": 214,
       "key": "Diag_Peter_SPLIT_149",
       "category": "subtitle",
       "en": "Just another screwed up day at the office.",
-      "id": "Hanya hari yang kacau di kantor."
+      "id": "Hanya satu lagi hari kacau di kantor."
     },
     {
       "line_no": 215,
       "key": "Diag_Peter_SPLIT_150",
       "category": "subtitle",
       "en": "Pardon me. Incoming.",
-      "id": "Maafkan aku. Masuk."
+      "id": "Permisi. Awas melintas."
     },
     {
       "line_no": 216,
       "key": "Diag_Peter_SPLIT_151",
       "category": "subtitle",
       "en": "Come on. Today.",
-      "id": "Ayo. Hari ini."
+      "id": "Ayolah. Hari ini juga."
     },
     {
       "line_no": 217,
       "key": "Diag_Peter_SPLIT_152",
       "category": "subtitle",
       "en": "Well, thank you!",
-      "id": "Terima kasih!"
+      "id": "Wah, terima kasih!"
     },
     {
       "line_no": 218,
@@ -1542,35 +1542,35 @@
       "key": "Diag_Peter_SPLIT_155",
       "category": "subtitle",
       "en": "Say. Is...is that he?",
-      "id": "Mengatakan. Apakah... apakah itu dia?"
+      "id": "Katakan. Apa... apakah itu dia?"
     },
     {
       "line_no": 221,
       "key": "Diag_Peter_SPLIT_156",
       "category": "subtitle",
       "en": "I'll be right there.",
-      "id": "Aku akan segera ke sana."
+      "id": "Aku segera ke sana."
     },
     {
       "line_no": 222,
       "key": "Diag_Peter_SPLIT_157",
       "category": "subtitle",
       "en": "You're gonna be okay.",
-      "id": "Kamu akan baik-baik saja."
+      "id": "Kau akan baik-baik saja."
     },
     {
       "line_no": 223,
       "key": "Diag_Peter_SPLIT_158",
       "category": "subtitle",
       "en": "I think that we should destroy them and send them back someplace.",
-      "id": "Aku pikir kita harus menghancurkan mereka dan mengirim mereka kembali ke suatu tempat."
+      "id": "Kurasa kita harus menghancurkan mereka dan mengirim mereka pulang ke tempat asalnya."
     },
     {
       "line_no": 224,
       "key": "Diag_Peter_SPLIT_159",
       "category": "subtitle",
       "en": "No, not quite.",
-      "id": "Tidak, kurang tepat."
+      "id": "Tidak, belum tepat."
     },
     {
       "line_no": 225,
@@ -1584,21 +1584,21 @@
       "key": "Diag_Peter_SPLIT_161",
       "category": "subtitle",
       "en": "Did somebody call a break?",
-      "id": "Ada yang meminta istirahat?"
+      "id": "Apakah ada yang meminta istirahat?"
     },
     {
       "line_no": 227,
       "key": "Diag_Peter_SPLIT_162",
       "category": "subtitle",
       "en": "Does he look upset to you, Ray?",
-      "id": "Dia terlihat kesal padamu, Ray?"
+      "id": "Apakah dia tampak kesal menurutmu, Ray?"
     },
     {
       "line_no": 228,
       "key": "Diag_Peter_SPLIT_163",
       "category": "subtitle",
       "en": "Yo! New guy!",
-      "id": "Hai! Orang baru!"
+      "id": "Hei! Anak baru!"
     },
     {
       "line_no": 229,
