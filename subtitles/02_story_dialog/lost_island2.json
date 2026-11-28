@@ -284,756 +284,756 @@
       "key": "Diag_Winston_LOS_S_060_a",
       "category": "subtitle",
       "en": "Stop goofing around and spring me outta here!",
-      "id": ""
+      "id": "Berhentilah bermain-main dan keluarkan aku dari sini!"
     },
     {
       "line_no": 82,
       "key": "Diag_Peter_GEN_C_178_c",
       "category": "subtitle",
       "en": "Hey. I got places to go, people to meet. Can we move outta here?",
-      "id": ""
+      "id": "Hai. Aku punya tempat untuk dikunjungi, orang-orang untuk ditemui. Bisakah kita keluar dari sini?"
     },
     {
       "line_no": 84,
       "key": "Diag_Egon_GEN_C_405",
       "category": "subtitle",
       "en": "Looks like a good place for slime tethering!",
-      "id": ""
+      "id": "Sepertinya tempat yang bagus untuk menambatkan lendir!"
     },
     {
       "line_no": 85,
       "key": "Diag_Winston_GEN_C_573",
       "category": "subtitle",
       "en": "How about some slime tethering?!",
-      "id": ""
+      "id": "Bagaimana dengan penambatan lendir?!"
     },
     {
       "line_no": 86,
       "key": "Diag_Ray_GEN_E_592",
       "category": "subtitle",
       "en": "Looks like a good place for Slime Tether.",
-      "id": ""
+      "id": "Sepertinya tempat yang bagus untuk lendir Tether."
     },
     {
       "line_no": 87,
       "key": "Diag_Ray_GEN_E_593",
       "category": "subtitle",
       "en": "Howabout some Slime Tethering?",
-      "id": ""
+      "id": "Bagaimana dengan lendir Tethering?"
     },
     {
       "line_no": 89,
       "key": "Diag_Egon_Gen_C_465",
       "category": "subtitle",
       "en": "Phew!",
-      "id": ""
+      "id": "Fiuh!"
     },
     {
       "line_no": 90,
       "key": "Diag_Egon_SPLIT_006",
       "category": "subtitle",
       "en": "Let's keep moving.",
-      "id": ""
+      "id": "Ayo terus bergerak."
     },
     {
       "line_no": 92,
       "key": "Diag_Peter_SPLIT_063",
       "category": "subtitle",
       "en": "Help!",
-      "id": ""
+      "id": "Tolong!"
     },
     {
       "line_no": 93,
       "key": "Diag_Peter_SPLIT_065",
       "category": "subtitle",
       "en": "Yo, a little help!",
-      "id": ""
+      "id": "Yo, sedikit bantuan!"
     },
     {
       "line_no": 94,
       "key": "Diag_Peter_SPLIT_161",
       "category": "subtitle",
       "en": "Did somebody call a break?",
-      "id": ""
+      "id": "Ada yang meminta istirahat?"
     },
     {
       "line_no": 99,
       "key": "Diag_Winston_LOS_PU_034",
       "category": "subtitle",
       "en": "Hey, Rook! I'm trapped in a dark place. Can barely move my arms. Can you find me?",
-      "id": ""
+      "id": "Hei, Benteng! Aku terjebak di tempat yang gelap. Hampir tidak bisa menggerakkan tanganku. Bisakah kamu menemukanku?"
     },
     {
       "line_no": 101,
       "key": "Diag_Winston_LOS_PU_035",
       "category": "subtitle",
       "en": "Keep looking, man. I've got to be around somewhere in here!",
-      "id": ""
+      "id": "Teruslah mencari, kawan. Aku harus berada di suatu tempat di sini!"
     },
     {
       "line_no": 102,
       "key": "Diag_Winston_LOS_PU_036",
       "category": "subtitle",
       "en": "Hey! In here! Give me a hand!",
-      "id": ""
+      "id": "Hai! Di sini! Bantu aku!"
     },
     {
       "line_no": 103,
       "key": "Diag_Winston_LOS_PU_037",
       "category": "subtitle",
       "en": "Hey, thanks, man! I was seriously cramping up in there.",
-      "id": ""
+      "id": "Hei, terima kasih kawan! Aku benar-benar kram di sana."
     },
     {
       "line_no": 104,
       "key": "Diag_Winston_LOS_PU_038",
       "category": "subtitle",
       "en": "Let's go find Egon...then we'll think about finding Peter.",
-      "id": ""
+      "id": "Ayo cari Egon...lalu kita pikirkan untuk mencari Peter."
     },
     {
       "line_no": 105,
       "key": "Diag_Winston_LOS_PU_039",
       "category": "subtitle",
       "en": "What IS this place?",
-      "id": ""
+      "id": "Tempat apa ini?"
     },
     {
       "line_no": 106,
       "key": "Diag_Winston_LOS_PU_040",
       "category": "subtitle",
       "en": "Shandor's cult was working some crazy experiments in here.",
-      "id": ""
+      "id": "Kultus Shandor sedang melakukan beberapa eksperimen gila di sini."
     },
     {
       "line_no": 108,
       "key": "Diag_Winston_LOS_PU_041",
       "category": "subtitle",
       "en": "Being dead for 80 years sure hasn't improved these guys' disposition any.",
-      "id": ""
+      "id": "Meninggal selama 80 tahun tentu saja tidak memperbaiki watak orang-orang ini."
     },
     {
       "line_no": 109,
       "key": "Diag_Winston_LOS_PU_042",
       "category": "subtitle",
       "en": "I'm not sure which one of you shoved me in that crate, but you all owe me a big apology!",
-      "id": ""
+      "id": "Aku tidak yakin siapa di antara kalian yang mendorongku ke dalam peti itu, tapi kalian semua harus meminta maaf sebesar-besarnya padaku!"
     },
     {
       "line_no": 110,
       "key": "Diag_Winston_LOS_PU_043",
       "category": "subtitle",
       "en": "You picked the wrong side, ghost. Shandor isn't here to help you now, is he?!",
-      "id": ""
+      "id": "Kamu memilih sisi yang salah, hantu. Shandor tidak di sini untuk membantumu sekarang, kan?!"
     },
     {
       "line_no": 111,
       "key": "Diag_Winston_LOS_PU_044",
       "category": "subtitle",
       "en": "Let's see how you like living in a tiny little box, amigo!",
-      "id": ""
+      "id": "Mari kita lihat bagaimana kamu suka tinggal di dalam kotak kecil, amigo!"
     },
     {
       "line_no": 113,
       "key": "Diag_Winston_LOS_PU_045",
       "category": "subtitle",
       "en": "It's gotta work somehow. How'd you get that crane to move?",
-      "id": ""
+      "id": "Ini pasti berhasil. Bagaimana caramu menggerakkan derek itu?"
     },
     {
       "line_no": 114,
       "key": "Diag_Winston_LOS_PU_046",
       "category": "subtitle",
       "en": "This is the only way through. Can you do anything to move it around?",
-      "id": ""
+      "id": "Ini satu-satunya jalan keluar. Bisakah kamu melakukan sesuatu untuk memindahkannya?"
     },
     {
       "line_no": 115,
       "key": "Diag_Winston_LOS_PU_047",
       "category": "subtitle",
       "en": "Maybe it folds up, like some kind of metal origami.",
-      "id": ""
+      "id": "Mungkin bisa dilipat, seperti origami logam."
     },
     {
       "line_no": 116,
       "key": "Diag_Winston_LOS_PU_048",
       "category": "subtitle",
       "en": "What about the slime tether?",
-      "id": ""
+      "id": "Bagaimana dengan lendir Tether?"
     },
     {
       "line_no": 117,
       "key": "Diag_Winston_LOS_PU_049",
       "category": "subtitle",
       "en": "That looks like the right idea, but not quite the right execution. You know?",
-      "id": ""
+      "id": "Tampaknya ini ide yang tepat, namun eksekusinya kurang tepat. Kamu tahu?"
     },
     {
       "line_no": 118,
       "key": "Diag_Winston_LOS_PU_050",
       "category": "subtitle",
       "en": "Maybe try it again. Different direction.",
-      "id": ""
+      "id": "Mungkin mencobanya lagi. Arah yang berbeda."
     },
     {
       "line_no": 120,
       "key": "Diag_Winston_LOS_PU_051",
       "category": "subtitle",
       "en": "There's blue slime, pink slime, yellow slime. But every ghost in here is coated with black slime.",
-      "id": ""
+      "id": "Ada lendir biru, lendir pink, lendir kuning. Tapi setiap hantu di sini dilapisi dengan Black Slime."
     },
     {
       "line_no": 121,
       "key": "Diag_Winston_LOS_PU_052",
       "category": "subtitle",
       "en": "What's generating it all? Where's it all coming from?",
-      "id": ""
+      "id": "Apa yang menyebabkan semuanya? Dari mana semua itu berasal?"
     },
     {
       "line_no": 122,
       "key": "Diag_Winston_LOS_PU_053",
       "category": "subtitle",
       "en": "Ah. This island has got to be sitting directly on a cross-dimensional portal.",
-      "id": ""
+      "id": "Ah. Pulau ini pasti berada tepat di atas Portal lintas dimensi."
     },
     {
       "line_no": 123,
       "key": "Diag_Winston_LOS_PU_054",
       "category": "subtitle",
       "en": "Hey, kid. You're blocking my forward progress.",
-      "id": ""
+      "id": "Hei nak. Kamu menghalangi kemajuan aku ke depan."
     },
     {
       "line_no": 124,
       "key": "Diag_Winston_LOS_PU_055",
       "category": "subtitle",
       "en": "You make a better wall than a door, rook.",
-      "id": ""
+      "id": "Kamu membuat tembok yang lebih baik dari pada pintu, benteng."
     },
     {
       "line_no": 125,
       "key": "Diag_Winston_LOS_PU_056",
       "category": "subtitle",
       "en": "Say, suppose you were to take three steps in any direction?",
-      "id": ""
+      "id": "Katakanlah, bagaimana jika kamu mengambil tiga langkah ke segala arah?"
     },
     {
       "line_no": 126,
       "key": "Diag_Winston_LOS_PU_057",
       "category": "subtitle",
       "en": "Shove over, there, man.",
-      "id": ""
+      "id": "Mendorong ke sana, kawan."
     },
     {
       "line_no": 128,
       "key": "Diag_Egon_LOS_PU_012",
       "category": "subtitle",
       "en": "Winston! Recruit! I'm in here!",
-      "id": ""
+      "id": "Winston! Rookie! aku di sini!"
     },
     {
       "line_no": 129,
       "key": "Diag_Egon_LOS_PU_013",
       "category": "subtitle",
       "en": "Look, I'm not a ventriloquist. Just follow the sound of my voice?",
-      "id": ""
+      "id": "Dengar, aku bukan ahli bicara perut. Ikuti saja suaraku?"
     },
     {
       "line_no": 130,
       "key": "Diag_Egon_LOS_PU_014",
       "category": "subtitle",
       "en": "In most cases I find close proximity to mildew stimulating. That was a little much, though.",
-      "id": ""
+      "id": "Dalam kebanyakan kasus, aku menemukan kedekatan dengan jamur merangsang. Tapi itu sedikit berlebihan."
     },
     {
       "line_no": 131,
       "key": "Diag_Egon_LOS_PU_015",
       "category": "subtitle",
       "en": "Thank you. This is going to reflect well on your performance review.",
-      "id": ""
+      "id": "Terima kasih. Ini akan mencerminkan tinjauan kinerja kamu dengan baik."
     },
     {
       "line_no": 132,
       "key": "Diag_Egon_LOS_PU_016",
       "category": "subtitle",
       "en": "Have you seen Venkman?",
-      "id": ""
+      "id": "Pernahkah kamu melihat Venkman?"
     },
     {
       "line_no": 134,
       "key": "Diag_Egon_LOS_PU_017",
       "category": "subtitle",
       "en": "Have you looked for him?",
-      "id": ""
+      "id": "Kamu sudah mencarinya?"
     },
     {
       "line_no": 135,
       "key": "Diag_Winston_LOS_PU_059_a",
       "category": "subtitle",
       "en": "Well..you know...",
-      "id": ""
+      "id": "ya..kau tahu..."
     },
     {
       "line_no": 136,
       "key": "Diag_Winston_LOS_PU_059_c",
       "category": "subtitle",
       "en": "Well..you know...",
-      "id": ""
+      "id": "ya..kau tahu..."
     },
     {
       "line_no": 137,
       "key": "Diag_Egon_LOS_PU_018",
       "category": "subtitle",
       "en": "The meter seems to indicate that he's somewhere in this direction.",
-      "id": ""
+      "id": "Meterannya sepertinya menunjukkan bahwa dia ada di suatu tempat di arah ini."
     },
     {
       "line_no": 138,
       "key": "Diag_Egon_LOS_PU_019",
       "category": "subtitle",
       "en": "This machinery indicates an astounding level of sophistication.",
-      "id": ""
+      "id": "Mesin ini menunjukkan tingkat kecanggihan yang luar biasa."
     },
     {
       "line_no": 139,
       "key": "Diag_Egon_LOS_PU_020",
       "category": "subtitle",
       "en": "Pure evil notwithstanding, Ivo Shandor was far ahead of his time.",
-      "id": ""
+      "id": "Meskipun benar-benar jahat, Ivo Shandor jauh lebih maju dari zamannya."
     },
     {
       "line_no": 140,
       "key": "Diag_Winston_LOS_PU_060",
       "category": "subtitle",
       "en": "Stay in the light, Egon.",
-      "id": ""
+      "id": "Tetap dalam terang, Egon."
     },
     {
       "line_no": 141,
       "key": "Diag_Egon_LOS_PU_021",
       "category": "subtitle",
       "en": "I'm trying, Winston.",
-      "id": ""
+      "id": "Aku mencoba, Winston."
     },
     {
       "line_no": 143,
       "key": "Diag_Winston_LOS_PU_061",
       "category": "subtitle",
       "en": "Should we try to find Peter, or...?",
-      "id": ""
+      "id": "Haruskah kita mencoba mencari Peter, atau...?"
     },
     {
       "line_no": 144,
       "key": "Diag_Egon_LOS_PU_023",
       "category": "subtitle",
       "en": "They probably stashed him around here somewhere.",
-      "id": ""
+      "id": "Mereka mungkin menyembunyikannya di suatu tempat di sini."
     },
     {
       "line_no": 145,
       "key": "Diag_Winston_LOS_PU_062",
       "category": "subtitle",
       "en": "Shh! I think I hear him!",
-      "id": ""
+      "id": "Ssst! Sepertinya aku mendengarnya!"
     },
     {
       "line_no": 146,
       "key": "Diag_Winston_LOS_PU_063",
       "category": "subtitle",
       "en": "Yeah, that's Venkman, all right.",
-      "id": ""
+      "id": "Ya, itu Venkman, oke."
     },
     {
       "line_no": 147,
       "key": "Diag_Winston_LOS_PU_064",
       "category": "subtitle",
       "en": "Now. We're sure about this, right?",
-      "id": ""
+      "id": "Sekarang. Kami yakin tentang ini, bukan?"
     },
     {
       "line_no": 148,
       "key": "Diag_Egon_LOS_PU_024",
       "category": "subtitle",
       "en": "We need to be at full strength to shut down this Node.",
-      "id": ""
+      "id": "Kita harus memiliki kekuatan penuh untuk mematikan Node ini."
     },
     {
       "line_no": 149,
       "key": "Diag_Egon_LOS_PU_022",
       "category": "subtitle",
       "en": "Makes you wonder what you could really accomplish with limitless funds, hordes of zealous followers, and a manic disregard for human wellbeing.",
-      "id": ""
+      "id": "Membuat kamu bertanya-tanya apa yang sebenarnya bisa kamu capai dengan dana tak terbatas, gerombolan pengikut yang bersemangat, dan sikap acuh tak acuh terhadap kesejahteraan manusia."
     },
     {
       "line_no": 151,
       "key": "Diag_Egon_LOS_PU_025",
       "category": "subtitle",
       "en": "It's an orrery; a device typically used for predicting planetary alignment. In this case it appears to actually be aligning dimensions.",
-      "id": ""
+      "id": "Ini sebuah kesalahan; perangkat yang biasanya digunakan untuk memprediksi keselarasan planet. Dalam hal ini tampaknya benar-benar menyelaraskan dimensi."
     },
     {
       "line_no": 152,
       "key": "Diag_Winston_LOS_PU_065",
       "category": "subtitle",
       "en": "I for one do not want the dimensions to align. Not this close to Christmas.",
-      "id": ""
+      "id": "Aku sendiri tidak ingin dimensinya sejajar. Tidak sedekat ini dengan Natal."
     },
     {
       "line_no": 153,
       "key": "Diag_Egon_LOS_PU_026",
       "category": "subtitle",
       "en": "That would put a damper on the holidays.",
-      "id": ""
+      "id": "Hal ini akan menghambat liburan."
     },
     {
       "line_no": 155,
       "key": "Diag_Egon_LOS_PU_027",
       "category": "subtitle",
       "en": "The motion of those devices seems to be generating some sort of energy. Hard to tell, though.",
-      "id": ""
+      "id": "Pergerakan perangkat tersebut tampaknya menghasilkan semacam energi. Namun sulit untuk mengatakannya."
     },
     {
       "line_no": 156,
       "key": "Diag_Winston_LOS_PU_066",
       "category": "subtitle",
       "en": "What if we tried locking those things down?",
-      "id": ""
+      "id": "Bagaimana jika kita mencoba menguncinya?"
     },
     {
       "line_no": 157,
       "key": "Diag_Egon_LOS_PU_028",
       "category": "subtitle",
       "en": "I can calculate 54 likely outcomes. We'd survive 3 of them.",
-      "id": ""
+      "id": "Aku dapat menghitung 54 kemungkinan hasil. Kami akan selamat dari 3 dari mereka."
     },
     {
       "line_no": 158,
       "key": "Diag_Winston_LOS_PU_067",
       "category": "subtitle",
       "en": "That beats our usual odds.",
-      "id": ""
+      "id": "Itu mengalahkan peluang kami yang biasa."
     },
     {
       "line_no": 159,
       "key": "Diag_Egon_LOS_PU_029",
       "category": "subtitle",
       "en": "Unfortunately, you're correct. Let's do it.",
-      "id": ""
+      "id": "Sayangnya, kamu benar. Mari kita lakukan."
     },
     {
       "line_no": 160,
       "key": "Diag_Winston_LOS_PU_068",
       "category": "subtitle",
       "en": "It looks like the movement of those spheres is stabilizing the interior structure. What if they stopped moving?",
-      "id": ""
+      "id": "Sepertinya pergerakan bola-bola tersebut menstabilkan struktur interior. Bagaimana jika mereka berhenti bergerak?"
     },
     {
       "line_no": 161,
       "key": "Diag_Winston_LOS_PU_069",
       "category": "subtitle",
       "en": "So far this goofy island has been a slime tether amusement park. Why should that change now?",
-      "id": ""
+      "id": "Sejauh ini pulau konyol ini telah menjadi taman hiburan lendir Tether. Mengapa hal itu harus berubah sekarang?"
     },
     {
       "line_no": 163,
       "key": "Diag_Winston_LOS_PU_070",
       "category": "subtitle",
       "en": "Lock those sphere's down, man!",
-      "id": ""
+      "id": "Kunci bola itu, kawan!"
     },
     {
       "line_no": 164,
       "key": "Diag_Winston_LOS_PU_071",
       "category": "subtitle",
       "en": "We gotta stop those balls from moving!",
-      "id": ""
+      "id": "Kita harus menghentikan pergerakan bola itu!"
     },
     {
       "line_no": 165,
       "key": "Diag_Winston_LOS_PU_072",
       "category": "subtitle",
       "en": "I mean...aw, you know what I mean.",
-      "id": ""
+      "id": "Maksudku... ah, kamu tahu maksudku."
     },
     {
       "line_no": 167,
       "key": "Diag_Egon_LOS_PU_030",
       "category": "subtitle",
       "en": "I think we found the source of the black slime, Winston.",
-      "id": ""
+      "id": "Aku rasa kami menemukan sumber Black Slime, Winston."
     },
     {
       "line_no": 168,
       "key": "Diag_Winston_LOS_PU_073",
       "category": "subtitle",
       "en": "I wasn't that curious! The whole room's filling up! Get to higher ground!",
-      "id": ""
+      "id": "Aku tidak terlalu penasaran! Seluruh ruangan terisi! Pergilah ke tempat yang lebih tinggi!"
     },
     {
       "line_no": 170,
       "key": "Diag_Winston_LOS_PU_074",
       "category": "subtitle",
       "en": "It's got to be vulnerable somewhere!",
-      "id": ""
+      "id": "Itu pasti rentan di suatu tempat!"
     },
     {
       "line_no": 171,
       "key": "Diag_Egon_LOS_PU_031",
       "category": "subtitle",
       "en": "Statistically speaking, that's not entirely accurate!",
-      "id": ""
+      "id": "Secara statistik, hal itu tidak sepenuhnya akurat!"
     },
     {
       "line_no": 172,
       "key": "Diag_Winston_LOS_PU_075",
       "category": "subtitle",
       "en": "Statistically speaking, we better hope it is!",
-      "id": ""
+      "id": "Secara statistik, kita sebaiknya berharap demikian!"
     },
     {
       "line_no": 173,
       "key": "Diag_Egon_LOS_PU_032",
       "category": "subtitle",
       "en": "Okay! Fair enough! What about that that inaccessible anterior nodule?",
-      "id": ""
+      "id": "Oke! Cukup adil! Bagaimana dengan nodul anterior yang tidak dapat diakses itu?"
     },
     {
       "line_no": 174,
       "key": "Diag_Winston_LOS_PU_076",
       "category": "subtitle",
       "en": "The glowy thing on its head? That is its head, isn't it?",
-      "id": ""
+      "id": "Benda bercahaya di kepalanya? Itu kepalanya, bukan?"
     },
     {
       "line_no": 175,
       "key": "Diag_Egon_LOS_PU_033",
       "category": "subtitle",
       "en": "I'm not sure that matters! How can we get to it?",
-      "id": ""
+      "id": "Aku tidak yakin itu penting! Bagaimana kita bisa mencapainya?"
     },
     {
       "line_no": 176,
       "key": "Diag_Winston_LOS_PU_077",
       "category": "subtitle",
       "en": "Hey! Rookie! Run around and look delicious, will you?",
-      "id": ""
+      "id": "Hai! Rookie! Berlari berkeliling dan terlihat lezat, ya?"
     },
     {
       "line_no": 177,
       "key": "Diag_Winston_LOS_PU_078",
       "category": "subtitle",
       "en": "He's taking the bait!",
-      "id": ""
+      "id": "Dia mengambil umpannya!"
     },
     {
       "line_no": 178,
       "key": "Diag_Egon_LOS_PU_034",
       "category": "subtitle",
       "en": "There it is! Concentrate your fire at that node!",
-      "id": ""
+      "id": "Itu ada! Pusatkan tembakanmu pada Node itu!"
     },
     {
       "line_no": 179,
       "key": "Diag_Winston_LOS_PU_079",
       "category": "subtitle",
       "en": "Hit it right there! It doesn't like that at all!",
-      "id": ""
+      "id": "Pukul di sana! Sama sekali tidak seperti itu!"
     },
     {
       "line_no": 180,
       "key": "Diag_Winston_LOS_PU_080",
       "category": "subtitle",
       "en": "Why are you shooting everything BUT the glowy thing on its head?!",
-      "id": ""
+      "id": "Kenapa kamu menembak semuanya TETAPI benda bercahaya di kepalanya?!"
     },
     {
       "line_no": 182,
       "key": "Diag_Winston_LOS_PU_081",
       "category": "subtitle",
       "en": "Run, rookie! RUN!!",
-      "id": ""
+      "id": "Jalankan, Rookie! BERLARI!!"
     },
     {
       "line_no": 183,
       "key": "Diag_Winston_LOS_PU_082",
       "category": "subtitle",
       "en": "Ray, keep the motor running! We are coming at you fast!",
-      "id": ""
+      "id": "Ray, jaga motor tetap berjalan! Kami mendatangimu dengan cepat!"
     },
     {
       "line_no": 184,
       "key": "Diag_Ray_LOS_PU_006",
       "category": "subtitle",
       "en": "Roger. What's your position, Winston?",
-      "id": ""
+      "id": "baiklah. Apa posisimu, Winston?"
     },
     {
       "line_no": 185,
       "key": "Diag_Winston_LOS_PU_086",
       "category": "subtitle",
       "en": "I'm taking the strong position that we get the hell off this sinking island, NOW,  Ray!",
-      "id": ""
+      "id": "Aku mengambil posisi kuat bahwa kita harus keluar dari pulau yang tenggelam ini, SEKARANG, Ray!"
     },
     {
       "line_no": 186,
       "key": "Diag_Winston_LOS_PU_084",
       "category": "subtitle",
       "en": "This whole cursed island is going under!",
-      "id": ""
+      "id": "Seluruh pulau terkutuk ini akan tenggelam!"
     },
     {
       "line_no": 187,
       "key": "Diag_Winston_LOS_PU_085",
       "category": "subtitle",
       "en": "The water's getting higher!!",
-      "id": ""
+      "id": "Airnya semakin tinggi!!"
     },
     {
       "line_no": 188,
       "key": "Diag_Ray_LOS_PU_007",
       "category": "subtitle",
       "en": "I'm not gonna be able to keep Marine Ecto 8 docked much longer!",
-      "id": ""
+      "id": "Aku tidak akan bisa membiarkan Marine Ecto 8 berlabuh lebih lama lagi!"
     },
     {
       "line_no": 189,
       "key": "Diag_Ray_LOS_PU_008",
       "category": "subtitle",
       "en": "Come on, guys, I can't wait another second!",
-      "id": ""
+      "id": "Ayo teman-teman, aku tidak sabar menunggu lagi!"
     },
     {
       "line_no": 190,
       "key": "Diag_Ray_LOS_PU_009",
       "category": "subtitle",
       "en": "Go, Peter! Go!",
-      "id": ""
+      "id": "Ayo, Peter! Pergi!"
     },
     {
       "line_no": 191,
       "key": "Diag_Ray_LOS_PU_010",
       "category": "subtitle",
       "en": "Jump! Cadet! you have to jump!",
-      "id": ""
+      "id": "Melompat! Cadet! Kamu harus melompat!"
     },
     {
       "line_no": 194,
       "key": "Diag_Winston_LOS_C_281",
       "category": "subtitle",
       "en": "Peter!",
-      "id": ""
+      "id": "Peter!"
     },
     {
       "line_no": 195,
       "key": "Diag_Winston_LOS_C_308",
       "category": "subtitle",
       "en": "Get out of there!",
-      "id": ""
+      "id": "Keluar dari sana!"
     },
     {
       "line_no": 196,
       "key": "Diag_Ray_LOS_F_149_a",
       "category": "subtitle",
       "en": "How was it!? Was it cool!? What did it look like!? Did you get any samples?! Did it have multiple eyes!?",
-      "id": ""
+      "id": "Bagaimana tadi!? Apakah itu keren!? Seperti apa bentuknya!? Apakah kamu mendapatkan sampel?! Apa dia punya banyak mata!?"
     },
     {
       "line_no": 199,
       "key": "Diag_Ray_RF_PU_060",
       "category": "subtitle",
       "en": "Okay you need to get to the others so they can help you, please be careful we don't know what we are dealing with yet, but it sounds big and when big things attack it hurts.",
-      "id": ""
+      "id": "Oke, kamu perlu menghubungi yang lain agar mereka dapat membantu kamu, harap berhati-hati, kami belum tahu apa yang sedang kami hadapi, tetapi kedengarannya besar dan ketika hal-hal besar menyerang, itu menyakitkan."
     },
     {
       "line_no": 200,
       "key": "Diag_Ray_RF_PU_061",
       "category": "subtitle",
       "en": "Great job kid, glad to hear Peter is okay!",
-      "id": ""
+      "id": "Kerja bagus, Nak, senang mendengar Peter baik-baik saja!"
     },
     {
       "line_no": 201,
       "key": "Diag_Ray_RF_PU_062_a",
       "category": "subtitle",
       "en": "Way to go! I feel a momentum swing here in our favor, get out there and find the mandala node and shut it down. That should really piss someone off.",
-      "id": ""
+      "id": "Bagus sekali! Aku merasakan momentum berayun di sini menguntungkan kita, keluarlah dan temukan Mandala Node dan matikan. Itu seharusnya membuat seseorang kesal."
     },
     {
       "line_no": 202,
       "key": "Diag_Winston_RF_PU_137",
       "category": "subtitle",
       "en": "I think you're getting closer to me, the sounds are getting louder. You know, I always did like you more than the others did.",
-      "id": ""
+      "id": "Aku pikir kamu semakin dekat dengan aku, suaranya semakin keras. Kau tahu, aku selalu menyukaimu lebih dari yang lain."
     },
     {
       "line_no": 203,
       "key": "Diag_Winston_RF_PU_138",
       "category": "subtitle",
       "en": "Egon, hang on, we are almost to you!",
-      "id": ""
+      "id": "Egon, tunggu sebentar, kami hampir sampai!"
     },
     {
       "line_no": 204,
       "key": "Diag_Winston_RF_PU_141",
       "category": "subtitle",
       "en": "Man, what are these spooks up to in here? I get the whole Mandala-immortality-and-power thing, but what's up with all the slime science?",
-      "id": ""
+      "id": "Astaga, apa yang dilakukan hantu-hantu ini di sini? Aku paham tentang keabadian dan kekuatan Mandala, tapi ada apa dengan ilmu lendir?"
     },
     {
       "line_no": 205,
       "key": "Diag_Winston_RF_PU_162",
       "category": "subtitle",
       "en": "How come people smart enough to use science always try to take over the Universe? Huh? Egon? Ray? Anyone..didn't think so.",
-      "id": ""
+      "id": "Mengapa orang-orang yang cukup pintar menggunakan ilmu pengetahuan selalu berusaha mengambil alih alam semesta? Hah? Egon? Ray? Siapapun..tidak berpikir begitu."
     },
     {
       "line_no": 206,
       "key": "Diag_Winston_RF_PU_163",
       "category": "subtitle",
       "en": "This is the kind of stuff that really shows well on your review. I think you are really turning some heads back at headquarters.",
-      "id": ""
+      "id": "Hal-hal inilah yang benar-benar terlihat bagus di ulasan kamu. Aku rasa kamu benar-benar membuat orang menoleh ke belakang di kantor pusat."
     },
     {
       "line_no": 207,
       "key": "Diag_Egon_RF_PU_013",
       "category": "subtitle",
       "en": "I can't see much. Looks like I'm in some kind of container, inside what appears to be some sort of laboratory.",
-      "id": ""
+      "id": "Aku tidak bisa melihat banyak. Sepertinya aku berada di dalam semacam wadah, di dalam sesuatu yang terlihat seperti laboratorium."
     },
     {
       "line_no": 208,
       "key": "Diag_Egon_RF_PU_027",
       "category": "subtitle",
       "en": "I think I hear you guys. Yes, that sounds like my equipment. You are getting close.",
-      "id": ""
+      "id": "Sepertinya aku mendengar kalian. Ya, itu terdengar seperti peralatan aku. Kamu semakin dekat."
     },
     {
       "line_no": 209,
       "key": "Diag_Egon_RF_PU_035",
       "category": "subtitle",
       "en": "This is incredible! I always theorized there were several kinds of slime but I had no idea that this many variations were possible! Shandor must have some incredible tools or power to be able to collect and harness this many! (crying a little) It's almost like Christmas morning must be for normal people.",
-      "id": ""
+      "id": "Ini luar biasa! Aku selalu berteori bahwa ada beberapa jenis lendir, tetapi aku tidak menyangka bahwa variasi sebanyak ini mungkin terjadi! Shandor harus memiliki alat atau kekuatan luar biasa untuk dapat mengumpulkan dan memanfaatkan sebanyak ini! (sedikit menangis) Ini hampir seperti pagi Natal bagi orang normal."
     },
     {
       "line_no": 210,
       "key": "Diag_Egon_RF_PU_052",
       "category": "subtitle",
       "en": "You know, I have to take my hat off to Shandor. This lab was built how many years ago? It's truly impressive. It's likely Shandor was THE parapsychology expert of his time.",
-      "id": ""
+      "id": "Kamu tahu, aku harus angkat topi untuk Shandor. Lab ini dibangun berapa tahun yang lalu? Sungguh mengesankan. Kemungkinan besar Shandor adalah pakar parapsikologi pada masanya."
     },
     {
       "line_no": 211,
       "key": "Diag_Egon_RF_PU_071",
       "category": "subtitle",
       "en": "I wish I had a camera! This place is incredible! Shandor was tracking everything: planets, dimensions, portals, the living, and the dead!",
-      "id": ""
+      "id": "Aku berharap aku punya kamera! Tempat ini luar biasa! Shandor melacak semuanya: planet, dimensi, portal, yang hidup, dan yang mati!"
     },
     {
       "line_no": 212,
       "key": "Diag_Egon_RF_PU_073",
       "category": "subtitle",
       "en": "Thank you for getting to me. I'm the one usually left behind. Ask Ray about the Hell's Kitchen incident of '89. I didn't speak to anyone for a month after that.",
-      "id": ""
+      "id": "Terima kasih telah menghubungi aku. Biasanya akulah yang tertinggal. Tanyakan Ray tentang insiden Hell's Kitchen tahun '89. Aku tidak berbicara dengan siapa pun selama sebulan setelah itu."
     }
   ]
 }

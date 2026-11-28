@@ -102,63 +102,63 @@
       "key": "Diag_Egon_GEN_C_022",
       "category": "subtitle",
       "en": "Where'd it go?",
-      "id": ""
+      "id": "Ke mana perginya?"
     },
     {
       "line_no": 28,
       "key": "Diag_Egon_GEN_C_026",
       "category": "subtitle",
       "en": "It's trying a new angle",
-      "id": ""
+      "id": "Dia mencoba cara baru."
     },
     {
       "line_no": 29,
       "key": "Diag_Egon_GEN_C_027",
       "category": "subtitle",
       "en": "Where'd it go?",
-      "id": ""
+      "id": "Ke mana perginya?"
     },
     {
       "line_no": 30,
       "key": "Diag_Egon_GEN_C_028",
       "category": "subtitle",
       "en": "Lost it!",
-      "id": ""
+      "id": "Kehilangan jejak!"
     },
     {
       "line_no": 31,
       "key": "Diag_Egon_GEN_C_029",
       "category": "subtitle",
       "en": "It's hiding",
-      "id": ""
+      "id": "Itu bersembunyi"
     },
     {
       "line_no": 32,
       "key": "Diag_Egon_GEN_C_030",
       "category": "subtitle",
       "en": "Keep your eyes open!",
-      "id": ""
+      "id": "Tetap waspada!"
     },
     {
       "line_no": 35,
       "key": "Diag_Egon_GEN_C_047",
       "category": "subtitle",
       "en": "It's a whole swarm",
-      "id": ""
+      "id": "Itu segerombolan besar."
     },
     {
       "line_no": 36,
       "key": "Diag_Egon_GEN_C_048",
       "category": "subtitle",
       "en": "Here they come!",
-      "id": ""
+      "id": "Mereka datang!"
     },
     {
       "line_no": 37,
       "key": "Diag_Egon_GEN_C_050",
       "category": "subtitle",
       "en": "Multiple contacts!",
-      "id": ""
+      "id": "Banyak kontak!"
     },
     {
       "line_no": 39,
@@ -186,42 +186,42 @@
       "key": "Diag_Egon_HT2_S_197",
       "category": "subtitle",
       "en": "Ray, Winston, come in. You there?",
-      "id": ""
+      "id": "Ray, Winston, jawab. Kalian di sana?"
     },
     {
       "line_no": 44,
       "key": "Diag_Ray_HT2_S_198",
       "category": "subtitle",
       "en": "Egon! What happened? You alright?",
-      "id": ""
+      "id": "Egon! Apa yang terjadi? Kau baik-baik saja?"
     },
     {
       "line_no": 45,
       "key": "Diag_Egon_HT2_S_199",
       "category": "subtitle",
       "en": "The Recruit found the 13th Floor and we shut it down. PKE levels are back to acceptable parameters. This node of the mandala is fully neutronized.",
-      "id": ""
+      "id": "Rookie menemukan Lantai 13 dan kami menutupnya. Level PKE kembali normal. Node Mandala ini sudah sepenuhnya ternetralkan."
     },
     {
       "line_no": 46,
       "key": "Diag_Winston_HT2_S_200",
       "category": "subtitle",
       "en": "Alright!",
-      "id": ""
+      "id": "Baiklah!"
     },
     {
       "line_no": 47,
       "key": "Diag_Ray_HT2_S_201",
       "category": "subtitle",
       "en": "Where are you? We went back down to the 12th floor and couldn't find anything. Everything seems pretty normal.",
-      "id": ""
+      "id": "Kamu di mana? Kami turun lagi ke lantai 12 dan tidak menemukan apa pun. Semuanya tampak normal."
     },
     {
       "line_no": 48,
       "key": "Diag_Egon_HT2_S_202_a",
       "category": "subtitle",
       "en": "Looks like we're back in the Ruby Ballroom. We'll meet you at Ecto-1.",
-      "id": ""
+      "id": "Sepertinya kita sudah kembali di Ruby Ballroom. Kami temui kamu di Ecto-1."
     }
   ]
 }

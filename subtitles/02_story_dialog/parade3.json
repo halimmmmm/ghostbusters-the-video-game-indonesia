@@ -137,84 +137,84 @@
       "key": "Diag_Rescue_GEN_E_009",
       "category": "subtitle",
       "en": "Thanks!  I got ghost-jacked!",
-      "id": ""
+      "id": "Terima kasih! Aku kena hantu!"
     },
     {
       "line_no": 36,
       "key": "Diag_Peter_SPLIT_161",
       "category": "subtitle",
       "en": "Did somebody call a break?",
-      "id": ""
+      "id": "Ada yang meminta istirahat?"
     },
     {
       "line_no": 37,
       "key": "Diag_Ray_GEN_E_696",
       "category": "subtitle",
       "en": "No!",
-      "id": ""
+      "id": "TIDAK!"
     },
     {
       "line_no": 38,
       "key": "Diag_Peter_SPLIT_018",
       "category": "subtitle",
       "en": "Pshew....okay.",
-      "id": ""
+      "id": "Psih.... oke."
     },
     {
       "line_no": 40,
       "key": "Diag_Peter_SPLIT_098",
       "category": "subtitle",
       "en": "My apartment used to look like this.",
-      "id": ""
+      "id": "Apartemenku dulu terlihat seperti ini."
     },
     {
       "line_no": 41,
       "key": "Diag_Peter_SPLIT_123",
       "category": "subtitle",
       "en": "What can I say?",
-      "id": ""
+      "id": "Apa yang bisa aku katakan?"
     },
     {
       "line_no": 42,
       "key": "Diag_Peter_SPLIT_138",
       "category": "subtitle",
       "en": "Uh huh.",
-      "id": ""
+      "id": "Eh ya."
     },
     {
       "line_no": 43,
       "key": "Diag_Peter_SPLIT_107",
       "category": "subtitle",
       "en": "What?",
-      "id": ""
+      "id": "Apa?"
     },
     {
       "line_no": 45,
       "key": "Diag_Peter_GEN_C_092_a",
       "category": "subtitle",
       "en": "Spare parts?",
-      "id": ""
+      "id": "Suku cadang?"
     },
     {
       "line_no": 46,
       "key": "Diag_Peter_GEN_C_084_b",
       "category": "subtitle",
       "en": "'kay, keep your shirt on.",
-      "id": ""
+      "id": "'baiklah, tetap pakai bajumu."
     },
     {
       "line_no": 48,
       "key": "Diag_Egon_PAR_S_107",
       "category": "subtitle",
       "en": "I didn't realize you meant that literally.",
-      "id": ""
+      "id": "Aku tidak menyadari bahwa kamu bermaksud demikian secara harfiah."
     },
     {
       "line_no": 50,
       "key": "Diag_Egon_CEM_S_081_B",
       "category": "subtitle",
       "en": "Alright. I'm going to unlock the pulse inhibitor on your Nutrona Wand. Now, using its alternative release mode, you should be able to throw an overloaded pulse. It won't move too fast, but it will cause a lot of damage when it gets where it's going.",
-      "id": ""
+      "id": "Baiklah. Aku akan membuka kunci penghambat denyut di Tongkat Nutrona kamu. Sekarang, dengan menggunakan mode pelepasan alternatifnya, kamu seharusnya bisa membuang pulsa yang kelebihan beban. Ia tidak akan bergerak terlalu cepat, namun akan menimbulkan banyak kerusakan saat sampai di tempat yang dituju."
     }
   ]
 }

@@ -11,49 +11,49 @@
       "key": "Diag_Egon_LOS_PU_011",
       "category": "subtitle",
       "en": "Unless my sensory array is malfunctioning, that is definitely the place we're looking for.",
-      "id": ""
+      "id": "Kecuali susunan sensorikku tidak berfungsi, itu pasti tempat yang kami cari."
     },
     {
       "line_no": 9,
       "key": "Diag_Winston_LOS_PU_026",
       "category": "subtitle",
       "en": "They're making a break for it, head after them!",
-      "id": ""
+      "id": "Mereka sedang istirahat, kejar mereka!"
     },
     {
       "line_no": 10,
       "key": "Diag_Winston_LOS_PU_027",
       "category": "subtitle",
       "en": "Look! A Mandala!",
-      "id": ""
+      "id": "Lihat! Sebuah Mandala!"
     },
     {
       "line_no": 11,
       "key": "Diag_Winston_LOS_PU_028",
       "category": "subtitle",
       "en": "The node for the island is still on.",
-      "id": ""
+      "id": "Node untuk pulau itu masih menyala."
     },
     {
       "line_no": 12,
       "key": "Diag_Winston_LOS_PU_029_a",
       "category": "subtitle",
       "en": "Egon!! Bring him back you!",
-      "id": ""
+      "id": "Egon!! Bawa dia kembali padamu!"
     },
     {
       "line_no": 13,
       "key": "Diag_Winston_LOS_PU_031",
       "category": "subtitle",
       "en": "Me! They're getting me!",
-      "id": ""
+      "id": "Aku! Mereka menangkapku!"
     },
     {
       "line_no": 14,
       "key": "Diag_Winston_LOS_PU_032",
       "category": "subtitle",
       "en": "They got me!",
-      "id": ""
+      "id": "Mereka menangkapku!"
     }
   ]
 }

@@ -646,105 +646,105 @@
       "key": "HBCategoryMsg",
       "category": "ui_or_other",
       "en": "Category",
-      "id": ""
+      "id": "Kategori"
     },
     {
       "line_no": 112,
       "key": "HBEncounteredMsg",
       "category": "ui_or_other",
       "en": "Scanned",
-      "id": ""
+      "id": "Dipindai"
     },
     {
       "line_no": 113,
       "key": "HBCapturedMsg",
       "category": "ui_or_other",
       "en": "Captured",
-      "id": ""
+      "id": "Ditangkap"
     },
     {
       "line_no": 114,
       "key": "HBKilledMsg",
       "category": "ui_or_other",
       "en": "Killed:",
-      "id": ""
+      "id": "Dimusnahkan:"
     },
     {
       "line_no": 115,
       "key": "HBKnownBehaviorsMsg",
       "category": "ui_or_other",
       "en": "Behaviors",
-      "id": ""
+      "id": "Perilaku"
     },
     {
       "line_no": 117,
       "key": "HBNoSpiritPagesMsg",
       "category": "ui_or_other",
       "en": "No spirit pages have been unlocked",
-      "id": ""
+      "id": "Belum ada halaman hantu yang terbuka"
     },
     {
       "line_no": 118,
       "key": "HBNoEnvironmentPagesMsg",
       "category": "ui_or_other",
       "en": "No Cursed Artifact pages have been unlocked",
-      "id": ""
+      "id": "Belum ada halaman Artefak Terkutuk yang terbuka"
     },
     {
       "line_no": 119,
       "key": "HBNoEquipmentAvailableMsg",
       "category": "ui_or_other",
       "en": "No equipment is currently available",
-      "id": ""
+      "id": "Belum ada peralatan yang tersedia saat ini"
     },
     {
       "line_no": 120,
       "key": "HBNoUpgradesAvailableMsg",
       "category": "ui_or_other",
       "en": "No upgrades are currently available",
-      "id": ""
+      "id": "Belum ada Upgrade yang tersedia saat ini"
     },
     {
       "line_no": 123,
       "key": "HBControlsMsg",
       "category": "ui_or_other",
       "en": "Controls",
-      "id": ""
+      "id": "Kendali"
     },
     {
       "line_no": 124,
       "key": "HBUpgradeSynopsisMsg",
       "category": "ui_or_other",
       "en": "Upgrade Effect",
-      "id": ""
+      "id": "Efek Upgrade"
     },
     {
       "line_no": 125,
       "key": "HBPriceMsg",
       "category": "ui_or_other",
       "en": "Price",
-      "id": ""
+      "id": "Harga"
     },
     {
       "line_no": 129,
       "key": "HBLevelMsg",
       "category": "ui_or_other",
       "en": "Level",
-      "id": ""
+      "id": "Lokasi"
     },
     {
       "line_no": 131,
       "key": "HBDazedDurationMsg",
       "category": "ui_or_other",
       "en": "Dazed Duration",
-      "id": ""
+      "id": "Durasi Pusing"
     },
     {
       "line_no": 132,
       "key": "HBTrapResistanceMsg",
       "category": "ui_or_other",
       "en": "Trap Resistance",
-      "id": ""
+      "id": "Ketahanan Perangkap"
     },
     {
       "line_no": 135,
@@ -856,7 +856,7 @@
       "key": "blaststream_b1_desc",
       "category": "ui_or_other",
       "en": "An unlicensed nuclear accelerator on your back that functions by concentrating protons through the Neutrona Wand; your main tool against negatively charged ectoplasmic entities.",
-      "id": ""
+      "id": "Akselerator nuklir tanpa izin di punggungmu yang bekerja dengan memusatkan aliran proton melalui Neutrona Wand; senjata utamamu untuk menghadapi entitas ektoplasma bermuatan negatif."
     },
     {
       "line_no": 161,
@@ -877,14 +877,14 @@
       "key": "blaststream_b2_desc",
       "category": "ui_or_other",
       "en": "Using the Proton Pack's particle accelerator, the Neutrona Wand releases a concentrated stream of protons that fluctuates as it reaches its target. The fluctuations of the Blast Stream tend to cause extensive property damage.",
-      "id": ""
+      "id": "Menggunakan akselerator partikel pada Proton Pack, Neutrona Wand melepaskan pancaran proton terpusat yang berfluktuasi saat mencapai sasarannya. Fluktuasi dari Blast Stream ini cenderung menyebabkan kerusakan properti yang cukup parah."
     },
     {
       "line_no": 164,
       "key": "blaststream_b2_control1",
       "category": "ui_or_other",
       "en": "@@EquipUpButtonName@@, @@ItemMode1ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipUpButtonName@@, @@ItemMode1ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipUpButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -909,7 +909,7 @@
       "key": "blaststream_u1_control1",
       "category": "ui_or_other",
       "en": "@@EquipUpButtonName@@, @@ItemMode1ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipUpButtonName@@, @@ItemMode1ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipUpButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -920,14 +920,14 @@
       "key": "blaststream_u1_upgrade1",
       "category": "ui_or_other",
       "en": "Reduces Beam Wandering",
-      "id": ""
+      "id": "Mengurangi Liarnya Pancaran"
     },
     {
       "line_no": 171,
       "key": "blaststream_u1_desc",
       "category": "ui_or_other",
       "en": "Utilizing a series of charged nucleon jackets, the Blast Stream Focuser increases the proton stream's stability, greatly reducing the amount of beam perturbation or 'wander'.",
-      "id": ""
+      "id": "Memanfaatkan serangkaian selubung nukleon bermuatan, Blast Stream Focuser meningkatkan stabilitas aliran proton sehingga secara signifikan mengurangi guncangan atau 'liarnya' pancaran."
     },
     {
       "line_no": 174,
@@ -948,7 +948,7 @@
       "key": "blaststream_u2_control1",
       "category": "ui_or_other",
       "en": "@@EquipUpButtonName@@, @@ItemMode1ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipUpButtonName@@, @@ItemMode1ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipUpButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -959,14 +959,14 @@
       "key": "blaststream_u2_upgrade1",
       "category": "ui_or_other",
       "en": "Removes Movement Restrictions",
-      "id": ""
+      "id": "Menghilangkan Hambatan Gerak"
     },
     {
       "line_no": 178,
       "key": "blaststream_u2_desc",
       "category": "ui_or_other",
       "en": "Increasing the pack's number of nucleon jackets as well as adding a second proton buffer reduces the Proton Stream's negative energy kick back allowing the user to move more quickly while firing his weapons. Note: Smoking emitter coils are considered normal and should not cause undue concern.",
-      "id": ""
+      "id": "Menambah jumlah selubung nukleon pada Proton Pack serta memasang penyangga proton kedua akan mengurangi hentakan balik energi negatif dari Proton Stream, sehingga pengguna dapat bergerak lebih cepat saat menembakkan senjatanya. Catatan: Kumparan pemancar yang berasap adalah hal wajar dan tidak perlu dikhawatirkan secara berlebihan."
     },
     {
       "line_no": 181,
@@ -987,14 +987,14 @@
       "key": "boson_b1_desc",
       "category": "ui_or_other",
       "en": "Boson Darts are super de-polarized bursts of extremely volatile, but very effective, boson particles. Boson particles quickly overheat the Proton pack so sparse usage is recommended. Accidental Neutrona Wand blockage could vaporize the surrounding 3 square miles.",
-      "id": ""
+      "id": "Boson Dart adalah lontaran super-terdepolarisasi dari partikel boson yang luar biasa tidak stabil, tetapi sangat efektif. Partikel boson membuat Proton Pack cepat mengalami Overheat, sehingga disarankan untuk menggunakannya seperlunya saja. Penyumbatan yang tidak disengaja pada Neutrona Wand dapat menguapkan area seluas 3 mil persegi di sekitarnya."
     },
     {
       "line_no": 184,
       "key": "boson_b1_control1",
       "category": "ui_or_other",
       "en": "@@ItemMode2ButtonName@@ while firing Blast Stream",
-      "id": "",
+      "id": "@@ItemMode2ButtonName@@ saat menembakkan Blast Stream",
       "macros": [
         "@@ItemMode2ButtonName@@"
       ]
@@ -1018,7 +1018,7 @@
       "key": "boson_u1_control1",
       "category": "ui_or_other",
       "en": "@@ItemMode2ButtonName@@ while firing Blast Stream",
-      "id": "",
+      "id": "@@ItemMode2ButtonName@@ saat menembakkan Blast Stream",
       "macros": [
         "@@ItemMode2ButtonName@@"
       ]
@@ -1028,14 +1028,14 @@
       "key": "boson_u1_upgrade1",
       "category": "ui_or_other",
       "en": "Heat Cost Reduction and Damage Increase",
-      "id": ""
+      "id": "Pengurangan Beban Panas dan Peningkatan Daya Hancur"
     },
     {
       "line_no": 191,
       "key": "boson_u1_desc",
       "category": "ui_or_other",
       "en": "It has been discovered that the addition of a fermion absorption ring to the Proton Pack's Neutrona Wand substantially reduces boson particle overheating allowing more Boson Darts to be fired before causing pack shutdown. Boson Dart impact damage is also increased. Also, accidental Neutrona Wand blockage vaporization damage is reduced to only 1 mile!",
-      "id": ""
+      "id": "Telah ditemukan bahwa penambahan cincin penyerap fermion pada Neutrona Wand milik Proton Pack secara drastis mengurangi lonjakan panas partikel boson, sehingga lebih banyak Boson Dart dapat ditembakkan sebelum memicu pemadaman otomatis. Daya hancur ledakan Boson Dart juga meningkat. Selain itu, radius penguapan akibat penyumbatan tidak sengaja pada Neutrona Wand kini berkurang menjadi hanya 1 mil saja!"
     },
     {
       "line_no": 194,
@@ -1056,7 +1056,7 @@
       "key": "boson_u2_control1",
       "category": "ui_or_other",
       "en": "@@ItemMode2ButtonName@@ while firing Blast Stream",
-      "id": "",
+      "id": "@@ItemMode2ButtonName@@ saat menembakkan Blast Stream",
       "macros": [
         "@@ItemMode2ButtonName@@"
       ]
@@ -1066,14 +1066,14 @@
       "key": "boson_u2_upgrade1",
       "category": "ui_or_other",
       "en": "User Damage Reduction",
-      "id": ""
+      "id": "Pengurangan Cedera pada Pengguna"
     },
     {
       "line_no": 198,
       "key": "boson_u2_desc",
       "category": "ui_or_other",
       "en": "In addition to the installation of a secondary fermion absorption ring, extensive modifications to the Boson emitter's integer field have led to the absorption of close range boson particles. This dramatically reduces the amount of damage taken by point-blank and close proximity Boson Dart impacts. Please note that these Z-based modifications in no way compromise the dart's Bose-Einstein statistics!",
-      "id": ""
+      "id": "Selain pemasangan cincin penyerap fermion sekunder, modifikasi menyeluruh pada medan bilangan bulat pemancar boson telah memungkinkan penyerapan partikel boson jarak dekat. Hal ini secara drastis mengurangi cedera akibat ledakan Boson Dart dari jarak sangat dekat. Harap dicatat bahwa modifikasi berbasis-Z ini sama sekali tidak mengganggu statistik Bose-Einstein pada proyektil tersebut!"
     },
     {
       "line_no": 201,
@@ -1094,14 +1094,14 @@
       "key": "capstream_b1_desc",
       "category": "ui_or_other",
       "en": "The Capture Stream allows for the containment of ghosts. The Capture Stream can be used to contain Ghosts over a trap and to manipulate ethereal objects away from specters. Once contained in a Capture Stream, ghosts can be thrown against walls causing damage or even complete neutronization.",
-      "id": ""
+      "id": "Capture Stream memungkinkan penahanan hantu. Capture Stream dapat digunakan untuk menahan hantu tepat di atas perangkap serta menjauhkan benda-benda gaib dari jangkauan para Specter. Begitu tertahan di dalam Capture Stream, hantu dapat dibanting ke dinding untuk melukainya atau bahkan menyebabkan neutronisasi total."
     },
     {
       "line_no": 204,
       "key": "capstream_b1_control1",
       "category": "ui_or_other",
       "en": "@@DeployCaptBeamButtonName@@ while firing Blast Stream, Automatic for dazed ghosts",
-      "id": "",
+      "id": "@@DeployCaptBeamButtonName@@ saat menembakkan Blast Stream, Otomatis untuk hantu yang pusing",
       "macros": [
         "@@DeployCaptBeamButtonName@@"
       ]
@@ -1125,14 +1125,14 @@
       "key": "slimeblow_b1_desc",
       "category": "ui_or_other",
       "en": "The Plasm Distribution System is an integration of the Proton Pack that uses a self-regulating strain of ectoplasm to impair entities, neutralize caustic black slime, and reveal otherwise invisible structures that reside on the ethereal plane.",
-      "id": ""
+      "id": "Plasm Distribution System adalah sistem terintegrasi pada Proton Pack yang menggunakan galur ektoplasma swa-regulasi untuk melumpuhkan entitas, menetralkan Black Slime yang korosif, serta menampakkan struktur tak kasatmata yang berada di alam gaib."
     },
     {
       "line_no": 210,
       "key": "slimeblow_b1_control1",
       "category": "ui_or_other",
       "en": "Automatic for wounded ghosts.",
-      "id": ""
+      "id": "Otomatis untuk hantu yang terluka."
     },
     {
       "line_no": 213,
@@ -1153,7 +1153,7 @@
       "key": "slimeblow_u1_control1",
       "category": "ui_or_other",
       "en": "@@EquipDownButtonName@@, @@ItemMode1ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipDownButtonName@@, @@ItemMode1ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipDownButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -1164,14 +1164,14 @@
       "key": "slimeblow_u1_upgrade1",
       "category": "ui_or_other",
       "en": "Range and Damage Increases",
-      "id": ""
+      "id": "Peningkatan Jarak Jangkau dan Daya Rusak"
     },
     {
       "line_no": 217,
       "key": "slimeblow_u1_desc",
       "category": "ui_or_other",
       "en": "Channeling a low-level stream from the pack's proton emitters directly into the Plasm Containment Vessel has nearly tripled the ectoplasm's replication rate providing the Slime Blower with a range and damage increase. Take note that the impressive amount of pressure exerted by this super-agitated ectoplasm will most likely not result in a Plasm Tank rupture.",
-      "id": ""
+      "id": "Menyalurkan aliran berdaya rendah dari pemancar proton langsung ke dalam tabung penampung plasma telah melipatgandakan laju replikasi ektoplasma hingga hampir tiga kali lipat, memberikan peningkatan jarak jangkau dan daya rusak pada Slime Blower. Perlu dicatat bahwa tekanan luar biasa besar yang dihasilkan oleh ektoplasma super-bergolak ini kemungkinan besar tidak akan membuat tangki plasma meledak."
     },
     {
       "line_no": 220,
@@ -1192,7 +1192,7 @@
       "key": "slimeblow_u2_control1",
       "category": "ui_or_other",
       "en": "@@EquipDownButtonName@@, @@ItemMode1ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipDownButtonName@@, @@ItemMode1ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipDownButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -1203,14 +1203,14 @@
       "key": "slimeblow_u2_upgrade1",
       "category": "ui_or_other",
       "en": "Reduced Slime Consumption per Shot",
-      "id": ""
+      "id": "Mengurangi Konsumsi Lendir per Tembakan"
     },
     {
       "line_no": 224,
       "key": "slimeblow_u2_desc",
       "category": "ui_or_other",
       "en": "A more energetic ectoplasm growth medium has been developed. Initially discovered among Dr. Spengler's collection of spores, molds and fungus, the addition of this growth medium to the Proton Pack's plasm tank causes the ectoplasm to replicate more vigorously which greatly increases the slime's replication rate. This allows the Slime Blower to be fired for longer periods before emptying the tank and forcing a shutdown until ectoplasm again replicates to usable levels. It has been reported that this new growth medium does, on rare occasions, restore some of the slime's previous 'emotive' characteristics so it is highly encouraged to put the Slime Blower away when entering areas where punk, heavy metal or hip hop music is being played very loudly.",
-      "id": ""
+      "id": "Media pembiakan ektoplasma yang lebih berenergi telah berhasil dikembangkan. Awalnya ditemukan di antara koleksi spora, kapang, dan jamur milik Dr. Spengler, penambahan media biakan ini ke dalam tangki plasma Proton Pack memicu ektoplasma berkembang biak jauh lebih aktif sehingga meningkatkan laju replikasi lendir secara pesat. Hal ini memungkinkan Slime Blower ditembakkan lebih lama sebelum menguras isi tangki dan memaksa sistem berhenti sementara hingga ektoplasma bereplikasi kembali ke batas pakai. Dilaporkan bahwa dalam kasus langka, media biakan baru ini dapat memulihkan sebagian sifat 'emosional' lama dari lendir tersebut, sehingga sangat disarankan untuk menyimpan Slime Blower saat memasuki area yang sedang memutar musik punk, heavy metal, atau hip-hop dengan volume sangat keras."
     },
     {
       "line_no": 227,
@@ -1231,14 +1231,14 @@
       "key": "slimetether_b1_desc",
       "category": "ui_or_other",
       "en": "Once your Neutrona Wand is equipped for Traction-Levitation, the Slime Tether allows for the discharge of plasmic slime strands between two points. These plasmic strands contract and pull on whatever is on the two ends. The Slime Tether works great for moving heavy objects and even making webs.",
-      "id": ""
+      "id": "Setelah Neutrona Wand dilengkapi modul traksi-levitasi, Slime Tether memungkinkan penembakan untaian lendir plasma di antara dua titik. Untaian plasma ini akan mengerut dan menarik apa pun yang tertambat di kedua ujungnya. Slime Tether sangat ampuh untuk memindahkan benda-benda berat dan bahkan merajut jaring."
     },
     {
       "line_no": 230,
       "key": "slimetether_b1_control1",
       "category": "ui_or_other",
       "en": "@@EquipDownButtonName@@ to Select Slime Blower, @@ItemMode2ButtonName@@ to enter Tether Mode, @@ItemMode1ButtonName@@ to launch tether anchor points.",
-      "id": "",
+      "id": "@@EquipDownButtonName@@ untuk Memilih Slime Blower, @@ItemMode2ButtonName@@ untuk masuk ke Mode Slime Tether, @@ItemMode1ButtonName@@ untuk menembakkan titik jangkar tali.",
       "macros": [
         "@@EquipDownButtonName@@",
         "@@ItemMode2ButtonName@@",
@@ -1264,7 +1264,7 @@
       "key": "slimetether_u1_control1",
       "category": "ui_or_other",
       "en": "@@EquipDownButtonName@@, @@ItemMode2ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipDownButtonName@@, @@ItemMode2ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipDownButtonName@@",
         "@@ItemMode2ButtonName@@"
@@ -1275,14 +1275,14 @@
       "key": "slimetether_u1_upgrade1",
       "category": "ui_or_other",
       "en": "Creates Longer Lasting Slime Tethers",
-      "id": ""
+      "id": "Menghasilkan Slime Tether yang Bertahan Lebih Lama"
     },
     {
       "line_no": 237,
       "key": "slimetether_u1_desc",
       "category": "ui_or_other",
       "en": "Increasing the rotation speed of the Slime Tether's emitter 'spinnerets' substantially increases ectoplasm strand cohesion which results in longer lasting slime tethers. It should be noted that on rare occasions a mini-strand launched by a spinneret misfire has been known to suddenly (and inopportunely) tether a Ghostbuster's legs together. Stride accordingly.",
-      "id": ""
+      "id": "Meningkatkan kecepatan putar pemintal pemancar pada Slime Tether secara drastis memperkuat daya ikat untaian ektoplasma sehingga menghasilkan Slime Tether yang bertahan lebih lama. Perlu dicatat bahwa pada kejadian langka, untaian mini akibat salah tembak dari pemintal diketahui dapat secara tiba-tiba (dan di saat yang paling tidak tepat) mengikat kedua kaki seorang Ghostbuster menjadi satu. Melangkahlah dengan waspada."
     },
     {
       "line_no": 240,
@@ -1303,7 +1303,7 @@
       "key": "slimetether_u2_control1",
       "category": "ui_or_other",
       "en": "@@EquipDownButtonName@@, @@ItemMode2ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipDownButtonName@@, @@ItemMode2ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipDownButtonName@@",
         "@@ItemMode2ButtonName@@"
@@ -1314,14 +1314,14 @@
       "key": "slimetether_u2_upgrade1",
       "category": "ui_or_other",
       "en": "Tether Slime Cost Reduction",
-      "id": ""
+      "id": "Mengurangi Konsumsi Lendir Slime Tether"
     },
     {
       "line_no": 244,
       "key": "slimetether_u2_desc",
       "category": "ui_or_other",
       "en": "It has been discovered that flash heating ectoplasm immediately before it enters the Slime Tether's compression chamber results in a tether strand that requires fewer ectoplasm linkages. This reduces the amount of slime needed for each tether allowing the user to fire more slime tethers before a pack shutdown is triggered. It has also been reported that this flash heating substantially improves a tether strand's taste, though it is suggested you don't attempt to verify this for yourself.",
-      "id": ""
+      "id": "Telah ditemukan bahwa pemanasan kilat pada ektoplasma sesaat sebelum memasuki ruang kompresi Slime Tether menghasilkan untaian tali yang membutuhkan lebih sedikit ikatan ektoplasma. Hal ini mengurangi jumlah lendir yang dibutuhkan untuk setiap tali, sehingga pengguna dapat menembakkan lebih banyak Slime Tether sebelum sistem berhenti sementara. Dilaporkan pula bahwa pemanasan kilat ini membuat cita rasa untaian lendir menjadi jauh lebih nikmat, meski Anda sangat disarankan untuk tidak mencoba membuktikannya sendiri."
     },
     {
       "line_no": 247,
@@ -1342,14 +1342,14 @@
       "key": "shockblast_b1_desc",
       "category": "ui_or_other",
       "en": "The Shock Blast expels a conical pattern of stripped dark matter particles that diffuse quickly in atmosphere. It is very powerful at close range but less accurate and less potent the further you are from your target. It works well on inbound ghosts and vapor swarms or near-proximity entities.",
-      "id": ""
+      "id": "Shock Blast menyemburkan pola kerucut partikel materi gelap terlucuti yang cepat menyebar di udara. Senjata ini sangat mematikan dari jarak dekat, tetapi akurasi dan daya hancurnya berkurang semakin jauh jarakmu dari sasaran. Sangat cocok untuk menghalau hantu yang menerjang, kawanan uap gaib, atau entitas di jarak dekat."
     },
     {
       "line_no": 250,
       "key": "shockblast_b1_control1",
       "category": "ui_or_other",
       "en": "@@EquipLeftButtonName@@, @@ItemMode1ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipLeftButtonName@@, @@ItemMode1ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipLeftButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -1374,7 +1374,7 @@
       "key": "shockblast_u1_control1",
       "category": "ui_or_other",
       "en": "@@EquipLeftButtonName@@, @@ItemMode1ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipLeftButtonName@@, @@ItemMode1ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipLeftButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -1385,14 +1385,14 @@
       "key": "shockblast_u1_upgrade1",
       "category": "ui_or_other",
       "en": "Rate of Fire Increase",
-      "id": ""
+      "id": "Peningkatan Kecepatan Tembak"
     },
     {
       "line_no": 257,
       "key": "shockblast_u1_desc",
       "category": "ui_or_other",
       "en": "Experimenting with the Shock Blast's baryon condenser ring has resulted in a substantial increase in the recharge rate of dark matter particles without a corresponding heating rate increase. This results in a dramatic increase in the Shock Blast's rate of fire. Condenser ring leakage has been known to affect the wearer's neuro-electric state resulting in an elevated intemperance and an increase in general wantonness. User discretion is advised.",
-      "id": ""
+      "id": "Eksperimen pada cincin kondensor barion Shock Blast berhasil meningkatkan laju pengisian ulang partikel materi gelap secara signifikan tanpa memicu kenaikan suhu yang sebanding. Hasilnya adalah peningkatan kecepatan tembak Shock Blast yang drastis. Kebocoran pada cincin kondensor diketahui dapat memengaruhi kondisi neuro-elektrik pemakainya, menyebabkan hilangnya kendali diri serta meningkatnya perilaku ugal-ugalan secara umum. Kebijaksanaan pengguna sangat disarankan."
     },
     {
       "line_no": 260,
@@ -1413,7 +1413,7 @@
       "key": "shockblast_u2_control1",
       "category": "ui_or_other",
       "en": "@@EquipLeftButtonName@@, @@ItemMode1ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipLeftButtonName@@, @@ItemMode1ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipLeftButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -1424,14 +1424,14 @@
       "key": "shockblast_u2_upgrade1",
       "category": "ui_or_other",
       "en": "Reduces Shock Blast Heat Cost",
-      "id": ""
+      "id": "Mengurangi Beban Panas Shock Blast"
     },
     {
       "line_no": 264,
       "key": "shockblast_u2_desc",
       "category": "ui_or_other",
       "en": "It has been found that adding a positive graviton filter to the Shock Blast's condenser ring decreases the heat cost for each generated pulse of high density, stripped dark matter particles. This reduces the heating cost of each blast allowing the device to be fired more before risking overheating. Because the glare from the graviton filter's vent array can cause temporary blindness, please refrain from looking directly down into the Neutrona Wand when a blast is triggered.",
-      "id": ""
+      "id": "Telah ditemukan bahwa penambahan filter graviton positif pada cincin kondensor Shock Blast menurunkan beban panas untuk setiap denyut partikel materi gelap berdensitas tinggi yang dihasilkan. Hal ini mengurangi panas dari setiap tembakan sehingga alat ini dapat ditembakkan lebih sering sebelum berisiko mengalami Overheat. Karena kilatan cahaya dari celah pembuangan filter graviton dapat menyebabkan kebutaan sementara, mohon jangan menatap langsung ke dalam moncong Neutrona Wand saat tembakan dilepaskan."
     },
     {
       "line_no": 267,
@@ -1452,14 +1452,14 @@
       "key": "stasis_b1_desc",
       "category": "ui_or_other",
       "en": "The Stasis Stream emits a high capacity stream of order-reversing particles that hypobond to extoplasmic matter, effectively immobilizing ghosts. The Stasis Stream has nothing to do with cold, but the end result is similar.",
-      "id": ""
+      "id": "Stasis Stream memancarkan aliran berkapasitas tinggi dari partikel pembalik keteraturan yang membentuk ikatan hipo dengan materi ektoplasma, sehingga melumpuhkan gerak hantu secara efektif. Stasis Stream sama sekali tidak berkaitan dengan suhu dingin, tetapi hasil akhirnya kurang lebih serupa."
     },
     {
       "line_no": 270,
       "key": "stasis_b1_control1",
       "category": "ui_or_other",
       "en": "@@EquipLeftButtonName@@, @@ItemMode2ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipLeftButtonName@@, @@ItemMode2ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipLeftButtonName@@",
         "@@ItemMode2ButtonName@@"
@@ -1484,7 +1484,7 @@
       "key": "stasis_u1_control1",
       "category": "ui_or_other",
       "en": "@@EquipLeftButtonName@@, @@ItemMode2ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipLeftButtonName@@, @@ItemMode2ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipLeftButtonName@@",
         "@@ItemMode2ButtonName@@"
@@ -1495,14 +1495,14 @@
       "key": "stasis_u1_upgrade1",
       "category": "ui_or_other",
       "en": "Immobilization Rate Increase",
-      "id": ""
+      "id": "Peningkatan Kecepatan Pelumpuhan"
     },
     {
       "line_no": 277,
       "key": "stasis_u1_desc",
       "category": "ui_or_other",
       "en": "Oscillating the Stasis Stream's particle flow at precisely 3.14159 GHz has substantially amplified the order-reversing particles' hypobonding capacity leading to an increased enemy immobilization speed. To pre-answer a commonly asked question: Being exposed to these order-reversing particles affects the user's gender in no discernable way.",
-      "id": ""
+      "id": "Mengosilasikan aliran partikel Stasis Stream tepat pada frekuensi 3.14159 GHz secara drastis memperkuat kapasitas ikatan hipo dari partikel pembalik keteraturan, sehingga mempercepat proses pelumpuhan musuh. Untuk menjawab pertanyaan yang paling sering diajukan: Terpapar partikel pembalik keteraturan ini sama sekali tidak mengubah jenis kelamin penggunanya dalam bentuk apa pun yang kasatmata."
     },
     {
       "line_no": 280,
@@ -1523,7 +1523,7 @@
       "key": "stasis_u2_control1",
       "category": "ui_or_other",
       "en": "@@EquipLeftButtonName@@, @@ItemMode2ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipLeftButtonName@@, @@ItemMode2ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipLeftButtonName@@",
         "@@ItemMode2ButtonName@@"
@@ -1534,14 +1534,14 @@
       "key": "stasis_u2_upgrade1",
       "category": "ui_or_other",
       "en": "Reduces Stasis Stream Heat Cost",
-      "id": ""
+      "id": "Mengurangi Beban Panas Stasis Stream"
     },
     {
       "line_no": 284,
       "key": "stasis_u2_desc",
       "category": "ui_or_other",
       "en": "Adding a secondary particle inhibitor to the device's accumulator core decreases the Stasis Stream's heat accumulation rate allowing the device to be fired for much longer periods before risking an automatic overheating shutdown. Please note that O-R particle back flow can result in numb fingers and hands. Also, avoid undue wand contact or risk experiencing fleeting feelings of ennui, angst and boredom-laced paranoia.",
-      "id": ""
+      "id": "Penambahan penghambat partikel sekunder pada inti akumulator alat ini menurunkan laju penumpukan panas Stasis Stream, sehingga dapat ditembakkan jauh lebih lama sebelum berisiko memicu pemadaman otomatis akibat Overheat. Harap dicatat bahwa arus balik partikel pembalik keteraturan dapat menyebabkan mati rasa pada jari dan tangan. Selain itu, hindari kontak langsung yang tidak perlu dengan tongkat tembak atau bersiaplah mengalami perasaan hampa sesaat, kecemasan eksistensial, dan paranoia yang dibumbui rasa bosan."
     },
     {
       "line_no": 287,
@@ -1562,7 +1562,7 @@
       "key": "meson_b1_desc",
       "category": "ui_or_other",
       "en": "The Meson Collider releases a hyper-collided, long-range stream of particles that will vaporize any ectoplasmic material in its trajectory. The spread is limited but intensely focused, making it great for long and medium distance creatures. When a target is hit with the Meson Collider a temporary targeting indicator is left behind. As long as it lasts, this indicator will serve as a homing target for projectiles launched using the Meson Collider's secondary fire mode, the Overload Pulse. @@newline@@ Please avoid tagging yourself with a homing target. Though it is funny when it happens to someone else, being the recipient of boomeranging Overload Pulse particles is not nearly as amusing when it happens to you.",
-      "id": "",
+      "id": "Meson Collider melepaskan pancaran partikel jarak jauh hasil tumbukan hiper yang akan menguapkan materi ektoplasma apa pun di jalurnya. Sebarannya sempit namun sangat terfokus, menjadikannya pilihan tepat untuk menghadapi makhluk pada jarak menengah hingga jauh. Saat sasaran terkena tembakan Meson Collider, sebuah penanda bidikan sementara akan tertinggal. Selama masih aktif, penanda ini berfungsi sebagai pengunci sasaran bagi proyektil yang diluncurkan lewat mode tembak sekunder Meson Collider, yaitu Overload Pulse. @@newline@@ Mohon jangan menandai dirimu sendiri dengan pengunci sasaran. Meski tampak lucu saat menimpa orang lain, menjadi sasaran empuk partikel Overload Pulse yang memutar balik layaknya bumerang sama sekali tidak menghibur jika terjadi pada dirimu sendiri.",
       "macros": [
         "@@newline@@"
       ]
@@ -1572,7 +1572,7 @@
       "key": "meson_b1_control1",
       "category": "ui_or_other",
       "en": "@@EquipRightButtonName@@, @@ItemMode1ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipRightButtonName@@, @@ItemMode1ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipRightButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -1597,7 +1597,7 @@
       "key": "meson_u1_control1",
       "category": "ui_or_other",
       "en": "@@EquipRightButtonName@@, @@ItemMode1ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipRightButtonName@@, @@ItemMode1ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipRightButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -1608,14 +1608,14 @@
       "key": "meson_u1_upgrade1",
       "category": "ui_or_other",
       "en": "Adds Shot Penetration",
-      "id": ""
+      "id": "Menambahkan Daya Tembus Tembakan"
     },
     {
       "line_no": 297,
       "key": "meson_u1_desc",
       "category": "ui_or_other",
       "en": "It's been determined possible to vent excess bosons from the pack's fermion absorption ring directly into the meson particle stream.  The resulting increase in the angular momentum of the stream's meson flow substantially increases the Meson Collider's shot penetration potential allowing the careful user to damage more than one target at a time. While extended proximity to this 'enriched' meson stream has resulted in the sterility of laboratory mice, its impact on humans remains debatable.",
-      "id": ""
+      "id": "Telah dipastikan bahwa kelebihan partikel boson dari cincin penyerap fermion pada Proton Pack dapat disalurkan langsung ke dalam aliran partikel meson. Peningkatan momentum sudut aliran meson yang dihasilkan secara drastis memperkuat daya tembus tembakan Meson Collider, memungkinkan pengguna yang cermat melukai lebih dari satu sasaran sekaligus. Meskipun paparan berkepanjangan di dekat aliran meson 'diperkaya' ini terbukti menyebabkan kemandulan pada tikus laboratorium, dampaknya terhadap manusia masih dapat diperdebatkan."
     },
     {
       "line_no": 300,
@@ -1636,7 +1636,7 @@
       "key": "meson_u2_control1",
       "category": "ui_or_other",
       "en": "@@EquipRightButtonName@@, @@ItemMode1ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipRightButtonName@@, @@ItemMode1ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipRightButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -1647,14 +1647,14 @@
       "key": "meson_u2_upgrade1",
       "category": "ui_or_other",
       "en": "Rate of Fire Increase",
-      "id": ""
+      "id": "Peningkatan Kecepatan Tembak"
     },
     {
       "line_no": 304,
       "key": "meson_u2_desc",
       "category": "ui_or_other",
       "en": "Extending the Proton Pack's ring accelerator helix increases the surface area of the collider's radiator. Though a secondary stabilizer is required to maintain quark/anti quark balance, the resulting meson stream recharge acceleration provides a noticeable rate of fire increase.",
-      "id": ""
+      "id": "Memperpanjang heliks akselerator cincin pada Proton Pack akan memperluas penampang radiator penumbuk partikel. Meskipun penstabil sekunder diperlukan untuk menjaga keseimbangan kuark/antikuark, percepatan pengisian ulang aliran meson yang dihasilkan memberikan peningkatan kecepatan tembak yang sangat terasa."
     },
     {
       "line_no": 307,
@@ -1675,14 +1675,14 @@
       "key": "pulse_b1_desc",
       "category": "ui_or_other",
       "en": "An alternate release mode of the Neutrona Wand, the Overload Pulse launches a rapid-fire stream of projectiles that will home in on a target indicator left by the Meson Collider. If no target indicator exists the Overload Pulse's projectile stream will fire in a less contained, non-homing linear path.",
-      "id": ""
+      "id": "Sebagai mode pelepasan alternatif pada Neutrona Wand, Overload Pulse meluncurkan rentetan proyektil cepat yang akan mengejar penanda sasaran yang ditinggalkan oleh Meson Collider. Jika tidak ada penanda sasaran yang aktif, rentetan proyektil Overload Pulse akan melesat lurus tanpa pengunci arah dengan sebaran yang kurang terkendali."
     },
     {
       "line_no": 310,
       "key": "pulse_b1_control1",
       "category": "ui_or_other",
       "en": "@@EquipRightButtonName@@, Tap @@ItemMode2ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipRightButtonName@@, Tekan @@ItemMode2ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipRightButtonName@@",
         "@@ItemMode2ButtonName@@"
@@ -1707,7 +1707,7 @@
       "key": "pulse_u1_control1",
       "category": "ui_or_other",
       "en": "@@EquipRightButtonName@@, Tap @@ItemMode2ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipRightButtonName@@, Tekan @@ItemMode2ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipRightButtonName@@",
         "@@ItemMode2ButtonName@@"
@@ -1718,14 +1718,14 @@
       "key": "pulse_u1_upgrade1",
       "category": "ui_or_other",
       "en": "Rate of Fire Increase",
-      "id": ""
+      "id": "Peningkatan Kecepatan Tembak"
     },
     {
       "line_no": 317,
       "key": "pulse_u1_desc",
       "category": "ui_or_other",
       "en": "Pulsing the Meson Collider's primary field coil and shunting the generated overflow through the Boson Dart's boson absorption matrix dramatically decreases the recharge interval between the generation of each Overload Pulse projectile resulting in a substantially increased rate of fire.",
-      "id": ""
+      "id": "Menggetarkan kumparan medan utama Meson Collider dan mengalihkan luapan energinya melalui matriks penyerap boson milik Boson Dart secara drastis memangkas jeda pengisian ulang di antara tiap proyektil Overload Pulse, sehingga menghasilkan peningkatan kecepatan tembak yang signifikan."
     },
     {
       "line_no": 320,
@@ -1746,7 +1746,7 @@
       "key": "pulse_u2_control1",
       "category": "ui_or_other",
       "en": "@@EquipRightButtonName@@, Tap @@ItemMode2ButtonName@@ to Fire",
-      "id": "",
+      "id": "@@EquipRightButtonName@@, Tekan @@ItemMode2ButtonName@@ untuk Menembak",
       "macros": [
         "@@EquipRightButtonName@@",
         "@@ItemMode2ButtonName@@"
@@ -1757,14 +1757,14 @@
       "key": "pulse_u2_upgrade1",
       "category": "ui_or_other",
       "en": "Damage Increase",
-      "id": ""
+      "id": "Peningkatan Daya Hancur"
     },
     {
       "line_no": 324,
       "key": "pulse_u2_desc",
       "category": "ui_or_other",
       "en": "The addition of a bleeder line to the Proton Pack's neutron sump creates additional capacitor storage. This increases the maximum pressure load of each Overload Pulse projectile yielding a substantial damage increase. Note: though this damage increase is strong enough to penetrate the membrane that separates this reality from the next it has been proven unadvisable to use this dimensional rip for storage, spot cleaning or as a trash receptacle.",
-      "id": ""
+      "id": "Penambahan saluran pembuangan pada penampung neutron Proton Pack menciptakan kapasitas penyimpanan kapasitor tambahan. Hal ini meningkatkan beban tekanan maksimum tiap proyektil Overload Pulse dan menghasilkan peningkatan daya hancur yang besar. Catatan: meskipun peningkatan daya hancur ini cukup kuat untuk merobek membran pemisah antara realitas kita dengan dimensi sebelah, terbukti sangat tidak disarankan untuk memanfaatkan robekan dimensi tersebut sebagai gudang barang, pembersih noda instan, ataupun tempat sampah."
     },
     {
       "line_no": 327,
@@ -1785,7 +1785,7 @@
       "key": "pke_b1_control1",
       "category": "pke_scan",
       "en": "@@EquipMeterButtonName@@, Tap @@ItemMode1ButtonName@@ to Scan",
-      "id": "",
+      "id": "@@EquipMeterButtonName@@, Tekan @@ItemMode1ButtonName@@ untuk Memindai",
       "macros": [
         "@@EquipMeterButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -1796,7 +1796,7 @@
       "key": "pke_b1_desc",
       "category": "pke_scan",
       "en": "The PKE Meter measures electro-magnetic fluctuations like a divining rod: Point it at psychokinetic energy and it heats up.  Point it away and it goes cold. Just follow the signal to your target. Scan ghosts to add their paranormal information to your electronic Tobin's Spirit Guide.",
-      "id": ""
+      "id": "PKE Meter mengukur fluktuasi elektromagnetik layaknya tongkat pelacak sumber air: arahkan ke sumber energi psikokinetik dan sinyalnya akan menguat; arahkan menjauh dan sinyalnya akan melemah. Ikuti saja sinyalnya menuju sasaranmu. Pindai hantu untuk menambahkan data paranormal mereka ke dalam Tobin's Spirit Guide elektronik milikmu."
     },
     {
       "line_no": 333,
@@ -1817,7 +1817,7 @@
       "key": "pke_u1_control1",
       "category": "pke_scan",
       "en": "@@EquipMeterButtonName@@, Tap @@ItemMode1ButtonName@@ to Scan",
-      "id": "",
+      "id": "@@EquipMeterButtonName@@, Tekan @@ItemMode1ButtonName@@ untuk Memindai",
       "macros": [
         "@@EquipMeterButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -1828,14 +1828,14 @@
       "key": "pke_u1_upgrade1",
       "category": "pke_scan",
       "en": "Increase Scan Target Size",
-      "id": ""
+      "id": "Memperbesar Area Bidikan Pemindaian"
     },
     {
       "line_no": 337,
       "key": "pke_u1_desc",
       "category": "pke_scan",
       "en": "Substituting the platinum core of the PKE Meter's detector assembly with a rhodium replacement increases the sensitivity of the PKE Meter's neutron flux level detectors. This expands the PKE Meter's active scan area making it easier to 'frame' good scans of erratically moving entities. Please be aware that rhodium strongly stains human skin so tampering with the PKE Meter's detector assembly in the hopes of liberating this highly valuable exotic metal core for personal use will be noticed and is grounds for a harshly-worded and very sarcastic verbal warning.",
-      "id": ""
+      "id": "Mengganti inti platina pada rangkaian detektor PKE Meter dengan rodium akan meningkatkan kepekaan detektor tingkat fluks neutron pada PKE Meter. Hal ini memperluas area pemindaian aktif PKE Meter sehingga mempermudah membidik hasil pindaian yang baik pada entitas yang bergerak liar. Harap maklum bahwa rodium meninggalkan noda pekat pada kulit manusia; jadi upaya mengutak-atik rangkaian detektor PKE Meter demi menggondol inti logam eksotis bernilai tinggi ini untuk kepentingan pribadi pasti akan ketahuan, dan akan diganjar teguran lisan yang tajam nan penuh sarkasme."
     },
     {
       "line_no": 340,
@@ -1856,7 +1856,7 @@
       "key": "pke_u2_control1",
       "category": "pke_scan",
       "en": "@@EquipMeterButtonName@@, Tap @@ItemMode1ButtonName@@ to Scan",
-      "id": "",
+      "id": "@@EquipMeterButtonName@@, Tekan @@ItemMode1ButtonName@@ untuk Memindai",
       "macros": [
         "@@EquipMeterButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -1867,14 +1867,14 @@
       "key": "pke_u2_upgrade1",
       "category": "pke_scan",
       "en": "Decrease Scan Recharge Time",
-      "id": ""
+      "id": "Mempercepat Waktu Pengisian Ulang Pemindaian"
     },
     {
       "line_no": 344,
       "key": "pke_u2_desc",
       "category": "pke_scan",
       "en": "Replacing the PKE Meter's magnetron with a miniaturized klystron amplifier not only improves the received scan signal strength but also reduces the intra-scan reset pause resulting in a substantial decrease in the scan recharge time. Also, scanning now releases the refreshing scent of lilacs.",
-      "id": ""
+      "id": "Mengganti magnetron pada PKE Meter dengan penguat klistron mini tidak hanya memperkuat sinyal pemindaian yang diterima, tetapi juga memangkas jeda pemulihan antar-pemindaian sehingga mempercepat waktu pengisian ulang pemindaian secara drastis. Selain itu, proses pemindaian kini menebarkan aroma bunga lilac yang menyegarkan."
     },
     {
       "line_no": 347,
@@ -1895,7 +1895,7 @@
       "key": "paragoggles_b1_desc",
       "category": "ui_or_other",
       "en": "The ParaGoggles are enabled whenever you use your P.K.E. Meter. They allow you to view otherwise invisible ectoplasmic activity.",
-      "id": ""
+      "id": "ParaGoggles otomatis aktif setiap kali kamu menggunakan PKE Meter. Kacamata ini memungkinkanmu melihat aktivitas ektoplasma yang normalnya tak kasatmata."
     },
     {
       "line_no": 352,
@@ -1916,7 +1916,7 @@
       "key": "muontrap_b1_desc",
       "category": "ui_or_other",
       "en": "A portable containment unit used for the temporary storage of ghosts. Don't look directly into the trap!",
-      "id": ""
+      "id": "Unit penampung portabel yang digunakan untuk menyimpan hantu secara sementara. Jangan menatap langsung ke dalam perangkap!"
     },
     {
       "line_no": 357,
@@ -1937,21 +1937,21 @@
       "key": "muontrap_u1_control1",
       "category": "ui_or_other",
       "en": "A ghost slammed directly onto the Ghost Trap is automatically trapped.",
-      "id": ""
+      "id": "Hantu yang dibanting langsung ke atas Ghost Trap akan langsung terjebak secara otomatis."
     },
     {
       "line_no": 360,
       "key": "muontrap_u1_upgrade1",
       "category": "ui_or_other",
       "en": "Enables Slam Dunking",
-      "id": ""
+      "id": "Mengaktifkan Teknik Slam Dunk"
     },
     {
       "line_no": 361,
       "key": "muontrap_u1_desc",
       "category": "ui_or_other",
       "en": "Loosening the Ghost Trap's magnetic buffer plate allows a greater surplus charge accumulation in the secondary containment coils which greatly decreases the trap's close range triggering threshold. If a dazed ghost is slammed to the ground near a trap, it can be drawn down instantly, completely bypassing the trap's containment cone deployment phase. The occasional venting of plasma through the pack's primary intake vent is nothing to worry about (though minor carpet singeing has been reported).",
-      "id": ""
+      "id": "Melonggarkan pelat penyangga magnetik pada Ghost Trap memungkinkan penumpukan muatan berlebih yang lebih besar di dalam kumparan penahan sekunder, sehingga menurunkan ambang batas pemicu jarak dekat perangkap secara drastis. Jika hantu yang pusing dibanting ke lantai di dekat perangkap, hantu tersebut akan langsung tersedot masuk tanpa perlu melewati tahap pelepasan Trap Cone sama sekali. Semburan plasma sesekali melalui celah hisap utama bukanlah hal yang perlu dikhawatirkan (meski sempat dilaporkan adanya sedikit insiden karpet hangus)."
     },
     {
       "line_no": 364,
@@ -1972,21 +1972,21 @@
       "key": "muontrap_u2_control1",
       "category": "ui_or_other",
       "en": "None (automatic).",
-      "id": ""
+      "id": "Tidak ada (otomatis)."
     },
     {
       "line_no": 367,
       "key": "muontrap_u2_upgrade1",
       "category": "ui_or_other",
       "en": "Increases Ghost Trap Draw Down Rate.",
-      "id": ""
+      "id": "Mempercepat Daya Sedot Ghost Trap."
     },
     {
       "line_no": 368,
       "key": "muontrap_u2_desc",
       "category": "ui_or_other",
       "en": "Extensive tinkering has revealed that removing the Ghost Trap's magnetic buffer plate and its attached shield panels maximizes charge accumulation and yields the maximum ghost draw down rate possible. Rest assured that the removal of this buffer plate and shield assembly probably doesn't compromise user safety in any way.",
-      "id": ""
+      "id": "Hasil utak-atik mendalam mengungkap bahwa melepas seluruh pelat penyangga magnetik Ghost Trap beserta panel pelindungnya akan memaksimalkan penumpukan muatan dan menghasilkan kecepatan sedot hantu tertinggi yang dimungkinkan. Yakinlah bahwa pelepasan pelat penyangga dan rangkaian pelindung ini kemungkinan besar tidak akan membahayakan keselamatan pengguna sama sekali."
     },
     {
       "line_no": 371,
@@ -2007,21 +2007,21 @@
       "key": "superslammer_b1_desc",
       "category": "ui_or_other",
       "en": "Larger and faster than portable containment units, this vehicle-mounted, high-expansion, rapid-cycle trap is capable of containing multiple ghosts.",
-      "id": ""
+      "id": "Lebih besar dan lebih cepat daripada unit penampung portabel, perangkap berdaya tampung tinggi dan bersiklus cepat yang dipasang pada kendaraan ini mampu menampung banyak hantu sekaligus."
     },
     {
       "line_no": 380,
       "key": "tutorial_pke_signals_name",
       "category": "tutorial",
       "en": "PKE Meter: Locating Signals",
-      "id": ""
+      "id": "PKE Meter: Melacak Sinyal"
     },
     {
       "line_no": 381,
       "key": "tutorial_pke_signals_desc",
       "category": "tutorial",
       "en": "The PKE Meter is the cornerstone of any supernatural investigation. It functions like a divining rod: just point it toward a PK energy source and it will heat up. Point it away, it goes cold. @@newline@@ Use the PKE Meter to 'follow' a PKE signal to your target. As you get closer the PKE Meter's 'wings' will rise higher and higher until you are within scanning range. @@newline@@ PKE Signals are divided into three types, each identified by its own PKE Meter screen color: @@newline@@ Red = Hidden ghosts and other entities @@newline@@ Green = Environmental Phenomena @@newline@@ Blue = Cursed Artifacts @@newline@@ Your Ecto-Goggles are linked to autofunction whenever you use your PKE Meter in order to provide additional feedback.",
-      "id": "",
+      "id": "PKE Meter adalah fondasi utama dari setiap penyelidikan supranatural. Alat ini bekerja layaknya tongkat pelacak sumber air: cukup arahkan ke sumber energi PK dan sinyalnya akan menguat. Arahkan menjauh, sinyalnya akan melemah. @@newline@@ Gunakan PKE Meter untuk 'mengikuti' sinyal PKE menuju sasaranmu. Semakin dekat posisimu, 'sayap' pada PKE Meter akan terangkat semakin tinggi hingga kamu berada dalam jangkauan pemindaian. @@newline@@ Sinyal PKE terbagi menjadi tiga jenis yang masing-masing ditandai oleh warna layar PKE Meter: @@newline@@ Merah = Hantu tersembunyi dan entitas lainnya @@newline@@ Hijau = Fenomena Lingkungan @@newline@@ Biru = Artefak Terkutuk @@newline@@ Ecto-Goggles milikmu terhubung secara otomatis setiap kali kamu menggunakan PKE Meter untuk memberikan informasi visual tambahan.",
       "macros": [
         "@@newline@@",
         "@@newline@@",
@@ -2036,7 +2036,7 @@
       "key": "tutorial_pke_signals_control",
       "category": "tutorial",
       "en": "Press @@EquipMeterButtonName@@ to equip PKE Meter. Use @@CameraPAxisName@@ and @@MoveAxisName@@ to turn and move toward the detected signal.",
-      "id": "",
+      "id": "Tekan @@EquipMeterButtonName@@ untuk menggunakan PKE Meter. Gunakan @@CameraPAxisName@@ dan @@MoveAxisName@@ untuk berbalik dan bergerak menuju sinyal yang terdeteksi.",
       "macros": [
         "@@EquipMeterButtonName@@",
         "@@CameraPAxisName@@",
@@ -2048,14 +2048,14 @@
       "key": "tutorial_pke_scan_name",
       "category": "tutorial",
       "en": "PKE Meter: Scanning",
-      "id": ""
+      "id": "PKE Meter: Pemindaian"
     },
     {
       "line_no": 385,
       "key": "tutorial_pke_scan_desc",
       "category": "tutorial",
       "en": "Using the PKE Meter for tracking is helpful but you can also use it to perform a full target scan on a variety of paranormally-tainted entities and objects. @@newline@@ At the center of the PKE Meter/paragoggles screen are three nested circles that act as a scanning target.  Ghosts scanned while within the outer ring receive a 25% scan.  Those scanned within the second ring receive a 50% scan and those scanned within the center ring receive a 100% scan. @@newline@@ Information on each creature is progressively unlocked based on its current scan level. Creatures can be scanned multiple times until a 100% scan rating has been reached. @@newline@@ A completed scan initiates a cross-referenced query to all digitally available material and instantly updates the appropriate entry in your onboard Ghostbuster Manual and Tobin's Spirit Guide.",
-      "id": "",
+      "id": "Menggunakan PKE Meter untuk melacak memang sangat membantu, tetapi kamu juga dapat menggunakannya untuk memindai penuh berbagai entitas maupun benda yang terkontaminasi energi paranormal. @@newline@@ Di tengah layar PKE Meter/ParaGoggles terdapat tiga lingkaran bersusun yang berfungsi sebagai bidikan pemindaian. Hantu yang dipindai di dalam lingkaran terluar menghasilkan data pindaian 25%. Hantu di lingkaran kedua menghasilkan 50%, dan hantu di lingkaran tengah menghasilkan pindaian 100%. @@newline@@ Informasi mengenai tiap makhluk akan terbuka secara bertahap sesuai persentase pemindaiannya saat ini. Makhluk dapat dipindai berkali-kali hingga mencapai tingkat pemindaian 100%. @@newline@@ Pemindaian yang tuntas akan menjalankan pencarian referensi silang ke seluruh arsip digital yang tersedia, lalu seketika memperbarui entri terkait di dalam Buku Panduan Ghostbusters dan Tobin's Spirit Guide milikmu.",
       "macros": [
         "@@newline@@",
         "@@newline@@",
@@ -2067,7 +2067,7 @@
       "key": "tutorial_pke_scan_control",
       "category": "tutorial",
       "en": "Press @@EquipMeterButtonName@@ to Equip the PKE Meter, Press and hold @@ItemMode1ButtonName@@ to scan.",
-      "id": "",
+      "id": "Tekan @@EquipMeterButtonName@@ untuk menggunakan PKE Meter, lalu tekan dan tahan @@ItemMode1ButtonName@@ untuk memindai.",
       "macros": [
         "@@EquipMeterButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -2078,14 +2078,14 @@
       "key": "tutorial_trapping_name",
       "category": "tutorial",
       "en": "Ghost Trapping",
-      "id": ""
+      "id": "Menjebak Hantu"
     },
     {
       "line_no": 389,
       "key": "tutorial_trapping_desc",
       "category": "tutorial",
       "en": "When a ghost is placed over a deployed trap, the trap will automatically open releasing a containment cone that will begin to drag the ghost down into the trap. Though some ghosts will be drawn quickly down into the trap, more powerful ghosts will notice the trap's opening and will do everything they can to escape.  @@newline@@ Use the capture stream to keep struggling ghosts in the center of the trap's capture cone until they have been drawn into the ghost trap. If a ghost leaves the cone it will be able to escape, and you will have to subdue them and restart the trapping sequence from the beginning. @@newline@@ Oh, and please remember to always gather your trap before leaving the area!",
-      "id": "",
+      "id": "Saat hantu diarahkan tepat ke atas perangkap yang telah dilempar, perangkap akan terbuka secara otomatis dan memancarkan Trap Cone yang mulai menyedot hantu masuk ke dalamnya. Meski sebagian hantu dapat tersedot dengan cepat, hantu yang lebih kuat akan menyadari terbukanya perangkap dan berontak sekuat tenaga untuk meloloskan diri. @@newline@@ Gunakan Capture Stream untuk menahan hantu yang meronta agar tetap berada di tengah Trap Cone hingga tersedot sepenuhnya ke dalam Ghost Trap. Jika hantu keluar dari sorotan kerucut tersebut, ia akan lepas dan kamu harus melumpuhkannya kembali serta mengulangi proses penjebakan dari awal. @@newline@@ Oh, dan mohon selalu ingat untuk memungut kembali perangkapmu sebelum meninggalkan lokasi!",
       "macros": [
         "@@newline@@",
         "@@newline@@"
@@ -2096,7 +2096,7 @@
       "key": "tutorial_trapping_control",
       "category": "tutorial",
       "en": "Press @@DeployTrapButtonName@@ to deploy a ghost trap. Control the Capture Stream with @@CameraPAxisName@@ to bring the dazed ghost above a deployed Ghost Trap. When the trap opens, use @@CameraPAxisName@@ to keep the struggling ghost inside the trap's containment cone.",
-      "id": "",
+      "id": "Tekan @@DeployTrapButtonName@@ untuk melempar Ghost Trap. Kendalikan Capture Stream dengan @@CameraPAxisName@@ untuk menyeret hantu yang pusing ke atas Ghost Trap yang telah dipasang. Saat perangkap terbuka, gunakan @@CameraPAxisName@@ untuk menahan hantu yang meronta agar tetap berada di dalam Trap Cone.",
       "macros": [
         "@@DeployTrapButtonName@@",
         "@@CameraPAxisName@@",
@@ -2108,14 +2108,14 @@
       "key": "tutorial_revival_name",
       "category": "tutorial",
       "en": "Teammate Revival",
-      "id": ""
+      "id": "Memulihkan Rekan Tim"
     },
     {
       "line_no": 393,
       "key": "tutorial_revival_desc",
       "category": "tutorial",
       "en": "The Portable Proton Field Emitter (or PFE) emits a low-level, Proton-saturated energy field that can immediately revive those incapacitated due to paranormal attacks. Simply get close to your downed teammate and activate the device and they'll be back into the fight in no time. @@newline@@ When a Ghostbuster goes down, his pack will trigger an emergency pack venting that acts as an eye-catching emergency beacon.  Downed Ghostbuster portraits will also appear on screen with an arrow that points toward their location.",
-      "id": "",
+      "id": "Portable Proton Field Emitter (atau PFE) memancarkan medan energi jenuh-proton berdaya rendah yang dapat langsung memulihkan rekan yang tumbang akibat serangan paranormal. Cukup dekati rekan timmu yang tumbang lalu aktifkan alat tersebut, dan mereka akan kembali bertempur dalam sekejap. @@newline@@ Saat seorang Ghostbuster tumbang, Proton Pack miliknya akan memicu pembuangan uap darurat yang berfungsi sebagai suar penanda mencolok. Potret Ghostbuster yang tumbang juga akan muncul di layar lengkap dengan panah penunjuk arah menuju lokasi mereka.",
       "macros": [
         "@@newline@@"
       ]
@@ -2125,7 +2125,7 @@
       "key": "tutorial_revival_control",
       "category": "tutorial",
       "en": "Get close to an incapacitated teammate. Press @@InteractButtonName@@ when prompted.",
-      "id": "",
+      "id": "Dekati rekan tim yang tumbang. Tekan @@InteractButtonName@@ saat petunjuk muncul.",
       "macros": [
         "@@InteractButtonName@@"
       ]
@@ -2135,14 +2135,14 @@
       "key": "tutorial_venting_name",
       "category": "tutorial",
       "en": "Pack Overheating & Venting",
-      "id": ""
+      "id": "Overheat & Pendinginan Proton Pack"
     },
     {
       "line_no": 397,
       "key": "tutorial_venting_desc",
       "category": "tutorial",
       "en": "Containing and accelerating subatomic particles generates a lot of heat - heat that, if left unregulated, could lead to a particle containment failure. In order to prevent the... unpleasantness... that would result from a loss of containment, the Proton Pack has an automatic purge system that forcibly cools the pack when its heat levels get too high. This 'overheating' system prevents the pack from exploding with the force of several atomic bombs at the cost of interrupting normal pack operations for several seconds. @@newline@@ Because the Proton Pack's overheating system is automatic, the pack tends to shut down at inopportune moments. Fortunately, the pack's heat can be manually dumped allowing for more tactical flexibility. @@newline@@ Manually venting the Proton Pack cools it down more rapidly than the automatic overheating shutdown system so it is in the user's best interest to vent the pack manually whenever possible.",
-      "id": "",
+      "id": "Menampung dan mempercepat partikel subatomik menghasilkan panas yang luar biasa besar - panas yang, jika dibiarkan tanpa kendali, dapat memicu kegagalan penahanan partikel. Demi mencegah... ketidaknyamanan... yang akan timbul akibat lepasnya penahanan tersebut, Proton Pack dilengkapi sistem pembuangan otomatis yang mendinginkan paksa ransel saat suhunya terlalu tinggi. Sistem pengaman 'Overheat' ini mencegah Proton Pack meledak dengan kekuatan setara beberapa bom atom, meski harus menghentikan pengoperasian normal selama beberapa detik. @@newline@@ Karena sistem pengaman Overheat bekerja secara otomatis, Proton Pack cenderung mati sendiri di saat-saat yang paling tidak menguntungkan. Untungnya, uap panas ransel dapat dibuang secara manual untuk memberikan keleluasaan taktis yang lebih baik. @@newline@@ Membuang uap panas Proton Pack secara manual mendinginkannya lebih cepat daripada sistem pemadaman otomatis, sehingga pengguna sangat disarankan untuk membuang panasnya secara manual kapan pun memungkinkan.",
       "macros": [
         "@@newline@@",
         "@@newline@@"
@@ -2153,7 +2153,7 @@
       "key": "tutorial_venting_control",
       "category": "tutorial",
       "en": "When the Proton Pack's heat level rises, press @@ManualVentButtonName@@ to manually vent the pack.",
-      "id": "",
+      "id": "Saat suhu Proton Pack meningkat, tekan @@ManualVentButtonName@@ untuk membuang uap panasnya secara manual.",
       "macros": [
         "@@ManualVentButtonName@@"
       ]
@@ -2163,14 +2163,14 @@
       "key": "tutorial_blast_stream_name",
       "category": "tutorial",
       "en": "Blast Stream Use",
-      "id": ""
+      "id": "Penggunaan Blast Stream"
     },
     {
       "line_no": 401,
       "key": "tutorial_blast_stream_desc",
       "category": "tutorial",
       "en": "The Blast Stream is a Ghosbuster's most fundamental piece of equipment. Its concentrated stream of protons is highly effective against most paranormal entities. Less fortunately, this 'blast' stream is also very effective against non paranormal objects as well. @@newline@@ Firing the Blast Stream is easy! Simply point at what you want to shoot and then fire away! The Blast Stream will fire as long as you let it or until the Proton Pack overheats resulting in an auto shutdown (don't worry - the pack will auto-cycle back on in a few seconds). Watch your aim or you will end up causing more damage to your surroundings than to any ghost. Be careful! It's very easy to get carried away!",
-      "id": "",
+      "id": "Blast Stream adalah persenjataan paling mendasar bagi seorang Ghostbuster. Pancaran proton terpusatnya sangat efektif melawan sebagian besar entitas paranormal. Sayangnya, pancaran ini juga sama efektifnya dalam menghancurkan benda-benda non-paranormal. @@newline@@ Menembakkan Blast Stream sangatlah mudah! Cukup arahkan ke sasaran yang ingin kamu bidik lalu tembakkan! Blast Stream akan terus menyembur selama kamu menahannya atau hingga Proton Pack mengalami Overheat dan mati otomatis (jangan khawatir - ransel akan menyala kembali dalam beberapa detik). Jaga bidikanmu atau kamu justru akan merusak seisi ruangan ketimbang melukai hantunya. Hati-hati! Sangat mudah untuk terbawa suasana!",
       "macros": [
         "@@newline@@"
       ]
@@ -2180,7 +2180,7 @@
       "key": "tutorial_blast_stream_control",
       "category": "tutorial",
       "en": "Use @@EquipUpButtonName@@ to equip Proton Equipment, aim at your target and press @@ItemMode1ButtonName@@ to fire.",
-      "id": "",
+      "id": "Gunakan @@EquipUpButtonName@@ untuk memilih Proton Equipment, bidik sasaranmu, lalu tekan @@ItemMode1ButtonName@@ untuk menembak.",
       "macros": [
         "@@EquipUpButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -2191,14 +2191,14 @@
       "key": "tutorial_boson_dart_name",
       "category": "tutorial",
       "en": "Boson Dart Use",
-      "id": ""
+      "id": "Penggunaan Boson Dart"
     },
     {
       "line_no": 405,
       "key": "tutorial_boson_dart_desc",
       "category": "tutorial",
       "en": "With the Proton Pack equipped you can launch a harder-hitting boson surge. A Boson Dart can be fired independently or while the Blast Stream is in use. @@newline@@ Caution! Firing a Boson Dart will quickly overheat your Proton Pack triggering an auto-shutdown.",
-      "id": "",
+      "id": "Saat menggunakan Proton Pack, kamu dapat meluncurkan lontaran energi boson berdaya hancur lebih tinggi. Boson Dart dapat ditembakkan secara terpisah maupun sembari menembakkan Blast Stream. @@newline@@ Perhatian! Menembakkan Boson Dart akan membuat Proton Pack cepat mengalami Overheat dan memicu pemadaman otomatis.",
       "macros": [
         "@@newline@@"
       ]
@@ -2208,7 +2208,7 @@
       "key": "tutorial_boson_dart_control",
       "category": "tutorial",
       "en": "Use @@EquipUpButtonName@@ to equip Proton Equipment, press @@ItemMode2ButtonName@@ to launch a Boson Dart.",
-      "id": "",
+      "id": "Gunakan @@EquipUpButtonName@@ untuk memilih Proton Equipment, lalu tekan @@ItemMode2ButtonName@@ untuk meluncurkan Boson Dart.",
       "macros": [
         "@@EquipUpButtonName@@",
         "@@ItemMode2ButtonName@@"
@@ -2219,14 +2219,14 @@
       "key": "tutorial_capture_stream_name",
       "category": "tutorial",
       "en": "Capture Stream & Slamming",
-      "id": ""
+      "id": "Capture Stream & Teknik Slam"
     },
     {
       "line_no": 409,
       "key": "tutorial_capture_stream_desc",
       "category": "tutorial",
       "en": "In order to trap a ghost, you've got to first be able to grab him. When a ghost is blasted enough it becomes 'dazed' at which point your blast stream will automatically change into a capture stream which will quickly contain the ghost. You can also manually fire a capture stream to capture wounded ghosts, though this could take some practice to master. @@newline@@ Captured ghosts will struggle against the capture stream and must be 'wrangled' into submission. To successfully wrangle a captured ghost, direct your Capture Stream to pull or tug the ghost in the direction opposite of where it is trying to go. Each time you get a good wrangle-tug, your Capture Stream's slam meter will gain some slam.  The slam also trickles into the meter over time but successfully wrangling a ghost is the fastest way to accumulate it.  @@newline@@ Blasting a ghost is effective, but you can wear him out much faster by overloading your capture stream and slamming him around the room a bit. While a ghost is held in your capture stream, overload the stream and bash the little spook around the area. Note that each slam drains the slam meter a bit. If the meter is empty, your capture stream won't overload, and you won't be able to slam anything. @@newline@@ Once the ghost is wounded, use the capture stream to move him over a live ghost trap (see the Training Entry on Ghost Trapping for details). @@newline@@ Skilled Ghostbusters can even slam a ghost directly into a ghost trap! @@newline@@ Besides ghosts, some objects can be grabbed by the capture stream and moved around the environment to clear a path or to just engage in some 'active' redecoration.",
-      "id": "",
+      "id": "Untuk menjebak hantu, kamu harus bisa mencengkeramnya terlebih dahulu. Saat hantu ditembaki hingga cukup lemah, ia akan menjadi 'pusing', dan pada saat itulah Blast Stream milikmu otomatis berubah menjadi Capture Stream yang langsung mengikat hantu tersebut. Kamu juga dapat menembakkan Capture Stream secara manual untuk mengikat hantu yang sudah terluka, meski butuh sedikit latihan untuk menguasainya. @@newline@@ Hantu yang terikat akan meronta melawan Capture Stream dan harus ditaklukkan dengan teknik 'Wrangle'. Untuk melakukan Wrangle pada hantu yang terikat, arahkan Capture Stream untuk menarik atau menyentak hantu ke arah berlawanan dari arah kaburnya. Setiap kali kamu berhasil melakukan tarikan Wrangle yang tepat, Slam Meter pada Capture Stream akan terisi. Tenaga Slam juga terisi perlahan seiring waktu, tetapi melakukan Wrangle adalah cara tercepat untuk mengumpulkannya. @@newline@@ Menembaki hantu memang efektif, tetapi kamu dapat menguras tenaganya jauh lebih cepat dengan memberi muatan berlebih pada Capture Stream dan membantingnya ke sekeliling ruangan. Selagi hantu tertahan di dalam Capture Stream, picu hentakan Slam dan banting hantu nakal itu ke sekitar area. Perhatikan bahwa setiap bantingan Slam akan menguras Slam Meter sedikit demi sedikit. Jika indikator tersebut kosong, Capture Stream tidak dapat memicu hentakan dan kamu tidak akan bisa membanting apa pun. @@newline@@ Setelah hantu melemah, gunakan Capture Stream untuk menyeretnya ke atas Ghost Trap yang aktif (lihat halaman Pelatihan tentang Menjebak Hantu untuk rinciannya). @@newline@@ Ghostbuster yang mahir bahkan dapat langsung membanting hantu tepat ke dalam Ghost Trap! @@newline@@ Selain hantu, sejumlah benda juga dapat dicengkeram menggunakan Capture Stream dan dipindahkan untuk membuka jalan atau sekadar melakukan 'penataan ulang ruangan secara aktif'.",
       "macros": [
         "@@newline@@",
         "@@newline@@",
@@ -2240,7 +2240,7 @@
       "key": "tutorial_capture_stream_control",
       "category": "tutorial",
       "en": "Use @@EquipUpButtonName@@ to equip Proton Equipment. To auto-wrangle a ghost, use the Blast Stream to damage the ghost until it's wounded. The stream will automatically enter capture mode and contain the ghost. While blasting, press @@DeployCaptBeamButtonName@@ to manually capture wounded ghosts. When a ghost is caught in the capture stream, direct the stream with @@CameraPAxisName@@ to pull or tug the ghost. Press @@ItemMode2ButtonName@@ to initiate a slam.",
-      "id": "",
+      "id": "Gunakan @@EquipUpButtonName@@ untuk memilih Proton Equipment. Untuk mengikat hantu secara otomatis, gunakan Blast Stream untuk melukai hantu hingga melemah; aliran akan otomatis beralih ke mode Capture Stream dan menahan hantu tersebut. Saat menembak, tekan @@DeployCaptBeamButtonName@@ untuk mengikat hantu yang terluka secara manual. Ketika hantu tertahan di dalam Capture Stream, arahkan aliran dengan @@CameraPAxisName@@ untuk menarik hantu. Tekan @@ItemMode2ButtonName@@ untuk melakukan bantingan Slam.",
       "macros": [
         "@@EquipUpButtonName@@",
         "@@DeployCaptBeamButtonName@@",
@@ -2253,14 +2253,14 @@
       "key": "tutorial_slime_blower_name",
       "category": "tutorial",
       "en": "Slime Blower Use",
-      "id": ""
+      "id": "Penggunaan Slime Blower"
     },
     {
       "line_no": 413,
       "key": "tutorial_slime_blower_desc",
       "category": "tutorial",
       "en": "The Slime Blower launches a stream of modified, self-regulating ectoplasm that can severely damage paranormal entities, neutralize black slime, and even drive ghosts out of possessed people. @@newline@@ The Slime Blower will let loose a jet of slime as long as you fire it or until its temporary reservoir runs low. If your other weapons don't seem to be too effective, try using your Slime Blower. The slime in your tank will regenerate so what have you got to lose?",
-      "id": "",
+      "id": "Slime Blower menyemprotkan aliran ektoplasma swa-regulasi termodifikasi yang dapat melukai entitas paranormal dengan parah, menetralkan Black Slime, dan bahkan mengusir hantu keluar dari tubuh orang yang kerasukan. @@newline@@ Slime Blower akan terus menyemburkan lendir selama kamu menembakkannya atau hingga tangki penampung sementaranya menipis. Jika senjata lain terasa kurang mempan, cobalah gunakan Slime Blower. Lendir di dalam tangkimu akan terisi kembali dengan sendirinya, jadi tidak ada ruginya mencoba, bukan?",
       "macros": [
         "@@newline@@"
       ]
@@ -2270,7 +2270,7 @@
       "key": "tutorial_slime_blower_control",
       "category": "tutorial",
       "en": "Press @@EquipDownButtonName@@ to equip the Plasm Distribution System and then press and hold @@ItemMode1ButtonName@@ to fire.",
-      "id": "",
+      "id": "Tekan @@EquipDownButtonName@@ untuk memilih Plasm Distribution System, lalu tekan dan tahan @@ItemMode1ButtonName@@ untuk menembak.",
       "macros": [
         "@@EquipDownButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -2281,14 +2281,14 @@
       "key": "tutorial_slime_tether_name",
       "category": "tutorial",
       "en": "Slime Tether Use",
-      "id": ""
+      "id": "Penggunaan Slime Tether"
     },
     {
       "line_no": 417,
       "key": "tutorial_slime_tether_desc",
       "category": "tutorial",
       "en": "The Slime Blower can also be used to launch strands of ectoplasm called slime tethers that will contract and pull on whatever is connected to each end of the tether. Slime tethers can be used to lift or move heavy objects. The Slime Blower's tether launching feature is a new development so it is possible other tether uses remain to be discovered. @@newline@@ To create a Slime Tether you must first enter Slime Tether mode by equipping the Slime Blower. Fire the weapon to launch the tether's first anchor point then aim somewhere else and fire again to launch the tether's final anchor. Then just stand back and enjoy.",
-      "id": "",
+      "id": "Slime Blower juga dapat digunakan untuk meluncurkan untaian ektoplasma bernama Slime Tether yang akan mengerut dan menarik apa pun yang terhubung di kedua ujungnya. Slime Tether dapat dimanfaatkan untuk mengangkat atau memindahkan benda-benda berat. Fitur pelontar tali pada Slime Blower ini merupakan pengembangan baru, sehingga berbagai kegunaan lainnya mungkin saja masih bisa ditemukan. @@newline@@ Untuk memasang Slime Tether, pilih terlebih dahulu Slime Blower. Tembakkan titik jangkar pertama ke satu objek, lalu arahkan ke titik lain dan tembakkan kembali untuk menambatkan ujung keduanya. Setelah itu, mundurlah sejenak dan nikmati hasilnya.",
       "macros": [
         "@@newline@@"
       ]
@@ -2298,7 +2298,7 @@
       "key": "tutorial_slime_tether_control",
       "category": "tutorial",
       "en": "Press @@EquipDownButtonName@@ to equip the Plasm Distribution System. Press @@ItemMode2ButtonName@@ to launch two tether anchor points.",
-      "id": "",
+      "id": "Tekan @@EquipDownButtonName@@ untuk memilih Plasm Distribution System. Tekan @@ItemMode2ButtonName@@ untuk menembakkan dua titik jangkar tali.",
       "macros": [
         "@@EquipDownButtonName@@",
         "@@ItemMode2ButtonName@@"
@@ -2309,14 +2309,14 @@
       "key": "tutorial_shock_blast_name",
       "category": "tutorial",
       "en": "Shock Blast Use",
-      "id": ""
+      "id": "Penggunaan Shock Blast"
     },
     {
       "line_no": 421,
       "key": "tutorial_shock_blast_desc",
       "category": "tutorial",
       "en": "The Shock Blast fires a high-powered, conical blast of stripped dark matter particles. It is a very powerful, close range device but becomes much less effective with distance. @@newline@@ The Shock Blast is definitely a close-range weapon and well-aimed shots can hit multiple targets at the same time.",
-      "id": "",
+      "id": "Shock Blast menembakkan semburan kerucut berdaya tinggi yang terdiri dari partikel materi gelap terlucuti. Alat ini sangat mematikan pada jarak dekat, tetapi keefektifannya menurun drastis seiring bertambahnya jarak. @@newline@@ Shock Blast memang dirancang sebagai senjata jarak dekat, dan tembakan yang terarah dengan baik dapat menghantam beberapa sasaran sekaligus.",
       "macros": [
         "@@newline@@"
       ]
@@ -2326,7 +2326,7 @@
       "key": "tutorial_shock_blast_control",
       "category": "tutorial",
       "en": "Press @@EquipLeftButtonName@@ to equip the Dark Matter Generator, press @@ItemMode1ButtonName@@ to fire.",
-      "id": "",
+      "id": "Tekan @@EquipLeftButtonName@@ untuk memilih Dark Matter Generator, lalu tekan @@ItemMode1ButtonName@@ untuk menembak.",
       "macros": [
         "@@EquipLeftButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -2337,14 +2337,14 @@
       "key": "tutorial_stasis_stream_name",
       "category": "tutorial",
       "en": "Stasis Stream Use",
-      "id": ""
+      "id": "Penggunaan Stasis Stream"
     },
     {
       "line_no": 425,
       "key": "tutorial_stasis_stream_desc",
       "category": "tutorial",
       "en": "The Stasis Stream emits a powerful stream of order-reversing particles that slows and ultimately immobilizes ghosts and other paranormal entities. @@newline@@ The Stasis Stream will fire as long as you want or until the Proton Pack overheats. Don't forget that dazed ghosts that have been completely immobilized by the stasis stream are especially susceptible to the ghost trap.  Also remember that entities are only temporarily immobilized by the Stasis Stream. You can't fire and forget with the Stasis Stream!.",
-      "id": "",
+      "id": "Stasis Stream memancarkan aliran kuat partikel pembalik keteraturan yang memperlambat dan akhirnya membekukan gerak hantu maupun entitas paranormal lainnya. @@newline@@ Stasis Stream akan terus memancar selama kamu menahannya atau hingga Proton Pack mengalami Overheat. Ingatlah bahwa hantu pusing yang telah dibekukan sepenuhnya oleh Stasis Stream menjadi sangat mudah disedot oleh Ghost Trap. Ingat pula bahwa entitas hanya lumpuh sementara akibat Stasis Stream. Kamu tidak bisa sekadar menembakkannya lalu meninggalkannya begitu saja!",
       "macros": [
         "@@newline@@"
       ]
@@ -2354,7 +2354,7 @@
       "key": "tutorial_stasis_stream_control",
       "category": "tutorial",
       "en": "Press @@EquipLeftButtonName@@ to equip the Dark Matter Generator, press and hold @@ItemMode2ButtonName@@ to fire.",
-      "id": "",
+      "id": "Tekan @@EquipLeftButtonName@@ untuk memilih Dark Matter Generator, lalu tekan dan tahan @@ItemMode2ButtonName@@ untuk menembak.",
       "macros": [
         "@@EquipLeftButtonName@@",
         "@@ItemMode2ButtonName@@"
@@ -2365,14 +2365,14 @@
       "key": "tutorial_meson_collider_name",
       "category": "tutorial",
       "en": "Meson Collider Use",
-      "id": ""
+      "id": "Penggunaan Meson Collider"
     },
     {
       "line_no": 429,
       "key": "tutorial_meson_collider_desc",
       "category": "tutorial",
       "en": "The Meson Collider launches a brief stream of hyper compacted particles creating a very effective, long-range particle stream. @@newline@@ The Meson Collider fires a very focused energy stream so careful aiming is required but it is very effective at medium to long ranges.  @@newline@@  The first target hit by Meson Collider fire is marked by a homing beacon that will draw the weapon's alternative fired, Overload Pulse projectiles resulting in a powerful combined fire homing system.",
-      "id": "",
+      "id": "Meson Collider meluncurkan pancaran singkat partikel terpadatkan-hiper yang menciptakan tembakan partikel jarak jauh yang sangat mematikan. @@newline@@ Meson Collider menembakkan pancaran energi yang sangat terfokus sehingga membutuhkan bidikan cermat, tetapi sangat efektif pada jarak menengah hingga jauh. @@newline@@ Sasaran pertama yang terkena tembakan Meson Collider akan ditandai oleh suar pengunci yang menarik rentetan proyektil mode alternatifnya, Overload Pulse, menghasilkan sistem tembakan gabungan berpengunci sasaran yang dahsyat.",
       "macros": [
         "@@newline@@",
         "@@newline@@"
@@ -2383,7 +2383,7 @@
       "key": "tutorial_meson_collider_control",
       "category": "tutorial",
       "en": "Press @@EquipRightButtonName@@ to equip the Composite Particle System, press @@ItemMode1ButtonName@@ to fire.",
-      "id": "",
+      "id": "Tekan @@EquipRightButtonName@@ untuk memilih Composite Particle System, lalu tekan @@ItemMode1ButtonName@@ untuk menembak.",
       "macros": [
         "@@EquipRightButtonName@@",
         "@@ItemMode1ButtonName@@"
@@ -2394,14 +2394,14 @@
       "key": "tutorial_overload_pulse_name",
       "category": "tutorial",
       "en": "Overload Pulse Use",
-      "id": ""
+      "id": "Penggunaan Overload Pulse"
     },
     {
       "line_no": 433,
       "key": "tutorial_overload_pulse_desc",
       "category": "tutorial",
       "en": "Triggering the Overload Pulse releases a rapid-fire stream of highly unstable and potentially volatile particles. If a Meson Collider-tagged homing target is active these Overload Pulse projectiles will home in on it.  (See the Training Entry of the Meson Collider for more information.) @@newline@@ Overload Pulse projectiles that are launched without an active homing target fire in a straight, unguided and less accurate line.",
-      "id": "",
+      "id": "Memicu Overload Pulse akan melepaskan rentetan cepat partikel yang sangat tidak stabil dan mudah meledak. Jika terdapat sasaran aktif yang telah ditandai oleh Meson Collider, proyektil Overload Pulse akan langsung mengejarnya. (Lihat halaman Pelatihan tentang Meson Collider untuk informasi lebih lanjut.) @@newline@@ Proyektil Overload Pulse yang diluncurkan tanpa pengunci sasaran aktif akan melesat lurus tanpa pemandu dengan akurasi yang lebih rendah.",
       "macros": [
         "@@newline@@"
       ]
@@ -2411,7 +2411,7 @@
       "key": "tutorial_overload_pulse_control",
       "category": "tutorial",
       "en": "Press @@EquipRightButtonName@@ to equip the Composite Particle System, press @@ItemMode2ButtonName@@ to fire.",
-      "id": "",
+      "id": "Tekan @@EquipRightButtonName@@ untuk memilih Composite Particle System, lalu tekan @@ItemMode2ButtonName@@ untuk menembak.",
       "macros": [
         "@@EquipRightButtonName@@",
         "@@ItemMode2ButtonName@@"

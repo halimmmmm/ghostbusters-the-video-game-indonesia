@@ -884,21 +884,21 @@
       "key": "TraceEvidence_class",
       "category": "ui_or_other",
       "en": "Class I Supernatural Secretion",
-      "id": ""
+      "id": "Class I - Sekresi Supranatural"
     },
     {
       "line_no": 193,
       "key": "TraceEvidence_scan",
       "category": "ui_or_other",
       "en": "Paranormal Substance",
-      "id": ""
+      "id": "Zat Paranormal"
     },
     {
       "line_no": 194,
       "key": "TraceEvidence_desc",
       "category": "ui_or_other",
       "en": "Ectoplasmic residue identifies areas of paranormal contact or interaction. While some ectoplasm can be seen with the naked eye, ectoplasmic residue can only be seen while using the PKE Meter-enhanced Paragoggles.",
-      "id": ""
+      "id": "Ectoplasmic Residue menandai area yang pernah mengalami kontak atau interaksi paranormal. Meskipun sebagian Ectoplasm dapat dilihat dengan mata telanjang, Ectoplasmic Residue hanya dapat terlihat saat menggunakan ParaGoggles yang diperkuat PKE Meter."
     },
     {
       "line_no": 196,
@@ -912,21 +912,21 @@
       "key": "Ectoplasm_class",
       "category": "ui_or_other",
       "en": "Class I Supernatural Secretion",
-      "id": ""
+      "id": "Class I - Sekresi Supranatural"
     },
     {
       "line_no": 198,
       "key": "Ectoplasm_scan",
       "category": "ui_or_other",
       "en": "Paranormal Substance",
-      "id": ""
+      "id": "Zat Paranormal"
     },
     {
       "line_no": 199,
       "key": "Ectoplasm_desc",
       "category": "ui_or_other",
       "en": "A thick, slimy substance, ectoplasm is formed when ghosts interact with the physical world. Usually seen as a viscous, mucus-like slime, ectoplasm has also been encountered in mist-like and even crystalline forms.",
-      "id": ""
+      "id": "Sebagai zat kental dan berlendir, Ectoplasm terbentuk ketika hantu berinteraksi dengan dunia fisik. Biasanya tampak berupa lendir pekat menyerupai mukus, Ectoplasm juga pernah dijumpai dalam wujud menyerupai kabut hingga kristal."
     },
     {
       "line_no": 201,
@@ -940,21 +940,21 @@
       "key": "BlackSlimePool_class",
       "category": "ui_or_other",
       "en": "Class I Caustic Seep",
-      "id": ""
+      "id": "Class I - Rembesan Korosif"
     },
     {
       "line_no": 203,
       "key": "BlackSlimePool_scan",
       "category": "ui_or_other",
       "en": "Paranormal Substance",
-      "id": ""
+      "id": "Zat Paranormal"
     },
     {
       "line_no": 204,
       "key": "BlackSlimePool_desc",
       "category": "ui_or_other",
       "en": "Black slime is encountered in locations of intersection between the real and the ghost worlds. It is a dangerous substance formed of ectoplasm super-saturated with negative energy. Black slime is incredibly caustic and will cause severe damage to anyone heedless enough to come into contact with it.  @@newline@@  Based on its spectral resonance echo, Black Slime also appears to function as a conduit for PKE energy and could, if saturated with enough spiritual energy, conceivably act as a ghost portal.",
-      "id": "",
+      "id": "Black Slime ditemukan di titik-titik persinggungan antara dunia nyata dan dunia hantu. Ini adalah zat berbahaya yang terbentuk dari Ectoplasm yang jenuh oleh energi negatif tingkat tinggi. Black Slime bersifat sangat korosif dan akan melukai parah siapa pun yang cukup ceroboh hingga menyentuhnya. @@newline@@ Berdasarkan gema resonansi spektralnya, Black Slime juga tampak berfungsi sebagai penghantar PK Energy dan, jika terisi cukup banyak energi spiritual, berpotensi bertindak sebagai Portal hantu.",
       "macros": [
         "@@newline@@"
       ]
@@ -971,21 +971,21 @@
       "key": "BlackSlimePortal_class",
       "category": "ui_or_other",
       "en": "Class I Transdimensional Conduit",
-      "id": ""
+      "id": "Class I - Saluran Lintas Dimensi"
     },
     {
       "line_no": 208,
       "key": "BlackSlimePortal_scan",
       "category": "ui_or_other",
       "en": "Bi-Dimensional Conduit",
-      "id": ""
+      "id": "Saluran Dua Dimensi"
     },
     {
       "line_no": 209,
       "key": "BlackSlimePortal_desc",
       "category": "ui_or_other",
       "en": "These conduits or dimensional rips provide temporary and highly unstable portals between our world and the ghostworld. It is not known if these portals are formed in especially dense pockets of black slime or if the portal forms first and the black slime follows through the resulting weakened dimensional intersection. Either way, these conduits are inextricably tied to black slime and the neutralization of surrounding black slime has been known to close the black slime portal as well.",
-      "id": ""
+      "id": "Saluran atau robekan dimensi ini membuka Portal sementara yang sangat tidak stabil di antara dunia kita dan dunia hantu. Belum diketahui apakah Portal ini terbentuk di kantong-kantong Black Slime yang sangat pekat, atau justru Portal tersebut muncul lebih dulu lalu Black Slime merembes masuk melalui titik persinggungan dimensi yang melemah. Bagaimana pun prosesnya, saluran ini terikat erat dengan Black Slime, dan penetralan Black Slime di sekitarnya terbukti dapat menutup Black Slime Portal tersebut."
     },
     {
       "line_no": 211,
@@ -999,21 +999,21 @@
       "key": "PappySargassi_class",
       "category": "ui_or_other",
       "en": "Class III Roaming Animator",
-      "id": ""
+      "id": "Class III - Animator Pengembara"
     },
     {
       "line_no": 213,
       "key": "PappySargassi_scan",
       "category": "ui_or_other",
       "en": "Class III Full-Roaming Animator",
-      "id": ""
+      "id": "Class III - Full-Roaming Animator"
     },
     {
       "line_no": 214,
       "key": "PappySargassi_desc",
       "category": "ui_or_other",
       "en": "Descending from a long, proud line of seafarers and fishermen, Pappy Sargassi attempted to avoid the notoriously unlucky early deaths on the water that plagued his family by pursuing a more landlocked career. In 1950 he opened a restaurant, Sargassi's, and attempted to turn his back on the sea. In later years, he overcame his fear of the water and took up fishing.  @@newline@@ His family's curse caught up with him or he was the unluckiest fisherman who ever lived and he died choking on a fish stick while being eaten by a great white shark.",
-      "id": "",
+      "id": "Berasal dari garis keturunan pelaut dan nelayan yang panjang serta membanggakan, Pappy Sargassi berusaha menghindari kutukan kematian dini di perairan yang menghantui keluarganya dengan memilih karier di daratan. Pada tahun 1950, ia membuka restoran bernama Sargassi's dan mencoba berpaling sepenuhnya dari laut. Di masa tuanya, ia berhasil mengatasi rasa takutnya terhadap air dan mulai memancing. @@newline@@ Entah kutukan keluarganya berhasil menyusulnya atau ia memang nelayan paling sial yang pernah hidup, ia tewas tersedak stik ikan tepat ketika sedang dilahap seekor hiu putih besar.",
       "macros": [
         "@@newline@@"
       ]
@@ -1030,14 +1030,14 @@
       "key": "VikingLady_class",
       "category": "ui_or_other",
       "en": "Class IV Full-Roaming Phantom",
-      "id": ""
+      "id": "Class IV - Full-Roaming Phantom"
     },
     {
       "line_no": 218,
       "key": "VikingLady_desc",
       "category": "ui_or_other",
       "en": "In the popular and long-running Broadway adaptation of Wagner's epic opera cycle: 'RING!' Brunhilde was sung by world-renowned soprano Carlotta Caprizzi in her most famous role. The entire cast was killed when, in a burst of thunderous applause near the end of Carlotta's aria, the old and structurally questionable stage collapsed underneath them. @@newline@@ These fat ladies never finished singing.",
-      "id": "",
+      "id": "Dalam adaptasi Broadway populer yang bertahan lama dari siklus opera epik karya Wagner, 'RING!', peran Brunhilde dinyanyikan oleh soprano ternama dunia, Carlotta Caprizzi, dalam peran paling ikoniknya. Seluruh jajaran pemainnya tewas ketika, di tengah gemuruh tepuk tangan meriah menjelang akhir aria Carlotta, panggung tua yang rapuh itu ambruk tepat di bawah kaki mereka. @@newline@@ Para primadona bertubuh subur ini tidak pernah sempat menuntaskan nyanyian terakhir mereka.",
       "macros": [
         "@@newline@@"
       ]
@@ -1054,14 +1054,14 @@
       "key": "CivilWarSwordsman_class",
       "category": "ui_or_other",
       "en": "Class IV Full-Torsoed Specter",
-      "id": ""
+      "id": "Class IV - Specter Bertubuh Utuh"
     },
     {
       "line_no": 222,
       "key": "CivilWarSwordsman_desc",
       "category": "ui_or_other",
       "en": "These ghosts, fighting for Poindexter's Partisan Rangers, were so dedicated and focused during their battle that when it ended - with their deaths - they failed to realize it. Trained to unerringly follow their regimental banner, when that tattered battle flag made its way into the museum's collection so did they. Unfortunately, there they encountered other ghosts loyal to the Union, and the resulting fight has raged ever since.  @@newline@@ Poindexter's Partisan Rangers evidently believe that the South will rise again - even if it takes more than a lifetime.",
-      "id": "",
+      "id": "Hantu-hantu yang bertempur untuk Poindexter's Partisan Rangers ini begitu berdedikasi dan fokus selama pertempuran hingga ketika laga berakhir - dengan kematian mereka sendiri - mereka sama sekali tidak menyadarinya. Terlatih untuk selalu mengikuti panji resimen tanpa ragu, saat bendera perang yang compang-camping itu masuk ke koleksi museum, mereka pun ikut serta. Sayangnya, di sana mereka berpapasan dengan hantu-hantu lain yang setia pada pihak Union, sehingga pertempuran sengit pun kembali berkobar sejak saat itu. @@newline@@ Pasukan Poindexter's Partisan Rangers tampaknya yakin bahwa pihak Selatan akan bangkit kembali - sekalipun butuh waktu lebih dari satu masa kehidupan.",
       "macros": [
         "@@newline@@"
       ]
@@ -1078,14 +1078,14 @@
       "key": "SlothGhost_class",
       "category": "ui_or_other",
       "en": "Class V Full-Roaming Cardinal",
-      "id": ""
+      "id": "Class V - Full-Roaming Cardinal"
     },
     {
       "line_no": 226,
       "key": "SlothGhost_desc",
       "category": "ui_or_other",
       "en": "The Sedgewick Hotel traditionally auctioned off a family Thanksgiving feast and donated the proceeds to charity (usually the St. Nicholas Rehabilitation Mission for Wayward Angels). @@newline@@ In 1937, Arbison Morguncher, a wealthy but lonely epicurean, bid upon and won the feast. On Thanksgiving Day, he arrived to dine alone. The Sedgewick's manager protested that the feast was intended for more than 12 people, but Morguncher insisted that he be fed the entire meal. The Manager shrugged, and finally relented. @@newline@@ Morguncher sat down and ate the entire meal, leaving not a crumb. \"My compliments to the Chef\" he said, 7 hours later. Swallowing the last bite, he died from a gastric rupture due to massive overeating. @@newline@@ Authorities later found a suicide note at Morguncher's home, outlining that he intended to die while indulging his greatest fantasy.",
-      "id": "",
+      "id": "Sedgewick Hotel memiliki tradisi melelang jamuan makan besar keluarga saat Hari Thanksgiving dan menyumbangkan hasilnya untuk amal (biasanya kepada St. Nicholas Rehabilitation Mission for Wayward Angels). @@newline@@ Pada tahun 1937, Arbison Morguncher, seorang pencinta kuliner kaya raya yang kesepian, menawar dan memenangkan lelang jamuan tersebut. Pada Hari Thanksgiving, ia datang untuk bersantap seorang diri. Manajer Sedgewick sempat memprotes karena hidangan itu disiapkan untuk lebih dari 12 orang, tetapi Morguncher bersikeras agar seluruh makanan itu disajikan untuknya. Sang Manajer pun mengangkat bahu dan akhirnya mengalah. @@newline@@ Morguncher duduk dan melahap seluruh jamuan tersebut tanpa menyisakan sebutir remah pun. \"Pujian saya untuk Sang Koki,\" ucapnya 7 jam kemudian. Begitu menelan suapan terakhir, ia langsung tewas akibat lambung pecah karena makan secara berlebihan. @@newline@@ Pihak berwenang kemudian menemukan surat wasiat bunuh diri di kediaman Morguncher, yang menjelaskan niatnya untuk mati sembari memuaskan fantasi terbesarnya.",
       "macros": [
         "@@newline@@",
         "@@newline@@",
@@ -1104,14 +1104,14 @@
       "key": "BlackSlime_class",
       "category": "ui_or_other",
       "en": "Class V Black Slime Floater",
-      "id": ""
+      "id": "Class V - Black Slime Floater"
     },
     {
       "line_no": 230,
       "key": "BlackSlime_desc",
       "category": "ui_or_other",
       "en": "These entities are unique among Class V ghosts. Unlike other phantoms, the ectoplasm that creates the form of these creatures is infused with black slime.  The resulting hybrid is an exceptionally dangerous enemy that can be difficult to overcome. @@newline@@ Recent developments have indicated that Black Slime Floaters may not be a naturally occurring denizen of the ghost world.",
-      "id": "",
+      "id": "Entitas ini tergolong unik di antara hantu Class V lainnya. Berbeda dengan Phantom pada umumnya, Ectoplasm pembentuk wujud makhluk ini telah tercemar oleh Black Slime. Perpaduan tersebut menghasilkan musuh yang luar biasa berbahaya dan sulit ditaklukkan. @@newline@@ Perkembangan terbaru mengindikasikan bahwa Black Slime Floater mungkin bukan penghuni alami dari dunia hantu.",
       "macros": [
         "@@newline@@"
       ]
@@ -1128,14 +1128,14 @@
       "key": "RangedCultist_class",
       "category": "ui_or_other",
       "en": "Class III Elevated Remnant",
-      "id": ""
+      "id": "Class III - Roh Pemuja Terangkat"
     },
     {
       "line_no": 234,
       "key": "RangedCultist_desc",
       "category": "ui_or_other",
       "en": "Shandor's horde of Gozer worshippers are drawn from around the world. Shandor cultivated his minions carefully, drawing followers both from the world's most affluent quarters and from the halls of intelligentsia. He promised them all stations of power and glory in the new post-Gozer millennia, while secretly binding them to his own service in life and afterwards. Though fairly powerful entities, these cultists seem to be subservient to other, more powerful creatures.",
-      "id": ""
+      "id": "Gerombolan pemuja Gozer pengikut Shandor dihimpun dari berbagai penjuru dunia. Shandor membina para pengikutnya dengan cermat, menarik anggota baik dari kalangan elit terkaya maupun dari lingkaran kaum intelektual. Ia menjanjikan kedudukan penuh kuasa dan kejayaan bagi mereka semua di milenium baru pasca-kedatangan Gozer, sembari diam-diam mengikat jiwa mereka agar terus mengabdi kepadanya baik semasa hidup maupun sesudah mati. Meskipun tergolong entitas yang cukup kuat, para Cultist ini tampak tunduk kepada makhluk-makhluk lain yang lebih berkuasa."
     },
     {
       "line_no": 236,
@@ -1149,14 +1149,14 @@
       "key": "Hobo_class",
       "category": "ui_or_other",
       "en": "Class V Free Roaming Vapor",
-      "id": ""
+      "id": "Class V - Free-Roaming Vapor"
     },
     {
       "line_no": 238,
       "key": "Hobo_desc",
       "category": "ui_or_other",
       "en": "The big city can take a toll on people, especially those on the fringes of society, and New York is no exception. Many of its wanderers and outcasts have met unfortunate ends and some of those still remain, attempting to extend those unfortunate ends to others.",
-      "id": ""
+      "id": "Kerasnya kota besar dapat menggilas siapa saja, terutama mereka yang terpinggirkan dari masyarakat, tidak terkecuali New York. Banyak pengembara dan kaum terbuang di kota ini yang menemui ajal tragis, dan sebagian dari mereka masih bergentayangan serta berusaha menularkan nasib malang tersebut kepada orang lain."
     },
     {
       "line_no": 240,
@@ -1170,14 +1170,14 @@
       "key": "CivilWarRifleman_class",
       "category": "ui_or_other",
       "en": "Class IV Full-Torsoed Floater",
-      "id": ""
+      "id": "Class IV - Hantu Melayang Bertubuh Utuh"
     },
     {
       "line_no": 242,
       "key": "CivilWarRifleman_desc",
       "category": "ui_or_other",
       "en": "A local Civil War unit, The New York 87th: \"Thurbold's Wrongways,\" got lost on the way to battle, wandered in circles in the coldest winter in East Coast history, and eventually died of exposure only thirty miles from home. They now haunt the city, looking for battle. In the museum, it seems, they've found it.",
-      "id": ""
+      "id": "Sebuah unit Perang Saudara lokal, Resimen ke-87 New York yang dijuluki \"Thurbold's Wrongways\", tersesat dalam perjalanan menuju medan tempur, berputar-putar tanpa arah di tengah musim dingin paling ekstrem dalam sejarah Pantai Timur, dan akhirnya tewas kedinginan hanya berjarak tiga puluh mil dari rumah. Kini mereka menghantui kota demi mencari pertempuran. Tampaknya, di dalam museum ini, mereka akhirnya menemukannya."
     },
     {
       "line_no": 244,
@@ -1191,14 +1191,14 @@
       "key": "Cook_class",
       "category": "ui_or_other",
       "en": "Class III Animating Specter",
-      "id": ""
+      "id": "Class III - Animating Specter"
     },
     {
       "line_no": 246,
       "key": "Cook_desc",
       "category": "ui_or_other",
       "en": "To avoid a scathing review, the famous French chef DeForrest poisoned a food critic's dessert course. Unfortunately he did a poor job of hiding the poison and the next night it accidentally found its way into his staff's dinner, causing them all horrible and painful deaths.  @@newline@@ When the state-of-the-art kitchen equipment was bought and imported to NY by the Sedgewick Hotel, the ghosts of the chef and his now post-mortal staff unfortunately came with it.",
-      "id": "",
+      "id": "Demi menghindari ulasan pedas, koki Prancis ternama Chef DeForrest meracuni hidangan penutup seorang kritikus kuliner. Sayangnya, ia ceroboh saat menyembunyikan racun tersebut hingga keesokan malamnya racun itu tanpa sengaja tercampur ke dalam makan malam staf dapurnya sendiri, menewaskan mereka semua secara mengenaskan dan menyakitkan. @@newline@@ Ketika peralatan dapur mutakhir itu dibeli dan diimpor ke New York oleh Sedgewick Hotel, hantu sang koki beserta stafnya yang telah tiada sayangnya turut terbawa bersama peralatan tersebut.",
       "macros": [
         "@@newline@@"
       ]
@@ -1215,14 +1215,14 @@
       "key": "ConstructionWorker_class",
       "category": "ui_or_other",
       "en": "Class III Animating Specter",
-      "id": ""
+      "id": "Class III - Animating Specter"
     },
     {
       "line_no": 250,
       "key": "ConstructionWorker_desc",
       "category": "ui_or_other",
       "en": "Skyscraper and bridge construction crews: brave souls that, since the evolution of the Manhattan skyline, have met their fates in terrible accidents. They've fallen from great heights, been crushed by swinging steel, drowned in vats of setting concrete and scalded by hot pitch. @@newline@@ The city is built on the bones of these victims of on-the-job construction accidents. Now they've all found new careers in deconstruction.",
-      "id": "",
+      "id": "Para pekerja konstruksi gedung pencakar langit dan jembatan adalah jiwa-jiwa pemberani yang, sejak menjulangnya cakrawala Manhattan, telah menemui ajal dalam berbagai kecelakaan mengerikan. Mereka terjatuh dari ketinggian ekstrem, remuk dihantam balok baja yang berayun, tenggelam di dalam tangki adukan beton basah, hingga melepuh tersiram aspal mendidih. @@newline@@ Kota ini dibangun di atas tulang-belulang para korban kecelakaan kerja konstruksi tersebut. Kini mereka semua telah beralih profesi ke bidang penghancuran.",
       "macros": [
         "@@newline@@"
       ]
@@ -1239,14 +1239,14 @@
       "key": "Bellhop_class",
       "category": "ui_or_other",
       "en": "Class III Animating Specter",
-      "id": ""
+      "id": "Class III - Animating Specter"
     },
     {
       "line_no": 254,
       "key": "Bellhop_desc",
       "category": "ui_or_other",
       "en": "While all grand old hotels have their dark secrets, the elegant Sedgewick Hotel has them all trumped. Ever since it opened in 1897, the Sedgewick has exuded an eerie atmosphere. An inordinate number of guests and staff have met untimely ends due to strange accidents and sometimes foul play.  Most of them stay forever, drawn to an inexorable force that traps them in the Sedgewick's many corridors, suites, ballrooms, and service areas. @@newline@@ The spectral staff takes great care of the Hotel, and don't appreciate disturbances other than the ones they create themselves.",
-      "id": "",
+      "id": "Meskipun setiap hotel tua nan megah menyimpan rahasia kelamnya masing-masing, Sedgewick Hotel yang elegan mengungguli semuanya. Sejak dibuka pada tahun 1897, Sedgewick telah memancarkan aura mencekam. Begitu banyak tamu dan staf yang menemui ajal sebelum waktunya akibat kecelakaan ganjil maupun tindak kejahatan. Sebagian besar dari mereka menetap selamanya, tersedot oleh kekuatan tak terelakkan yang mengurung mereka di berbagai lorong, kamar suite, ruang dansa, dan area layanan Sedgewick. @@newline@@ Para staf spektral ini merawat Hotel dengan sangat teliti, dan sama sekali tidak menyukai gangguan selain keributan yang mereka ciptakan sendiri.",
       "macros": [
         "@@newline@@"
       ]
@@ -1263,21 +1263,21 @@
       "key": "ChefDeMassi_class",
       "category": "ui_or_other",
       "en": "Class IV Anchored Phantom",
-      "id": ""
+      "id": "Class IV - Phantom Terikat"
     },
     {
       "line_no": 258,
       "key": "ChefDeMassi_special",
       "category": "ui_or_other",
       "en": "Summons Minions",
-      "id": ""
+      "id": "Memanggil Anak Buah"
     },
     {
       "line_no": 259,
       "key": "ChefDeMassi_desc",
       "category": "ui_or_other",
       "en": "Chef DeForrest was a talented chef on the verge of becoming world-famous. The night the restaurant critic came to his restaurant, however, things went poorly. In order to avoid a bad review, the intensely paranoid Chef poisoned the critic's dessert course. He hid the poison poorly, though, and it accidentally found its way into the staff's dinner the following evening. The entire staff, including Chef DeForest himself, died horrible and painful deaths. @@newline@@  Like the rest of his staff, Chef DeForrest was imported to NYC and the Sedgewick hotel with his kitchen equipment.",
-      "id": "",
+      "id": "Chef DeForrest dulunya adalah juru masak berbakat yang nyaris meraih ketenaran dunia. Namun, pada malam kedatangan seorang kritikus kuliner ke restorannya, segalanya berjalan kacau. Demi menghindari ulasan buruk, sang Koki yang amat paranoid meracuni hidangan penutup kritikus tersebut. Sayangnya ia menyembunyikan racun itu dengan ceroboh, sehingga keesokan malamnya racun tersebut tanpa sengaja masuk ke santapan makan malam para staf. Seluruh staf dapur, termasuk Chef DeForrest sendiri, tewas dengan cara yang mengerikan dan menyakitkan. @@newline@@ Sama seperti stafnya yang lain, Chef DeForrest ikut terbawa ke New York dan Sedgewick Hotel bersama peralatan dapurnya.",
       "macros": [
         "@@newline@@"
       ]
@@ -1294,21 +1294,21 @@
       "key": "SummonerCultist_class",
       "category": "ui_or_other",
       "en": "Class III Mortal Remnant",
-      "id": ""
+      "id": "Class III - Roh Fana Tersisa"
     },
     {
       "line_no": 263,
       "key": "SummonerCultist_special",
       "category": "ui_or_other",
       "en": "Summoning Ability",
-      "id": ""
+      "id": "Kemampuan Pemanggil"
     },
     {
       "line_no": 264,
       "key": "SummonerCultist_desc",
       "category": "ui_or_other",
       "en": "Once lesser leaders in Shandor's cult, these 'elevated' cultist are now part of his paranormal horde of minions. Though they seem to possess elevated positions of power over the lesser cultists, these 'Elevated' Cultists are all still utterly subservient to Shandor's will.",
-      "id": ""
+      "id": "Dulunya menjabat sebagai pemimpin tingkat menengah dalam sekte Shandor, para pemuja 'terangkat' ini kini menjadi bagian dari gerombolan antek paranormalnya. Meskipun tampak memegang kedudukan dan kuasa lebih tinggi di atas para Cultist biasa, mereka semua tetap tunduk sepenuhnya pada kehendak Shandor."
     },
     {
       "line_no": 266,
@@ -1322,21 +1322,21 @@
       "key": "FemalePossessor_class",
       "category": "ui_or_other",
       "en": "Class VII Wandering Possessor",
-      "id": ""
+      "id": "Class VII - Perasuk Pengembara"
     },
     {
       "line_no": 268,
       "key": "FemalePossessor_special",
       "category": "ui_or_other",
       "en": "Possess Bystanders",
-      "id": ""
+      "id": "Merasuki Warga Sekitar"
     },
     {
       "line_no": 269,
       "key": "FemalePossessor_desc",
       "category": "ui_or_other",
       "en": "Mrs. Myrnick, a pragmatist with a vision, opened the St. Nicholas Rehabilitation Mission for Wayward Angels. The mission took 'fallen' and destitute women off the mean streets and cleaned them up, gave them hope, and trained them for 'new' careers.  St Nick's provided its desirable charges to the many gentleman's club events, fraternity parties, and business conventions that occurred around the City on a regular basis, in return for considerable donations. @@newline@@ Shrewd Mrs. Myrnick could always spot an opportunity and knew that her 'customers' could not afford to let word of its excesses get around: these were highly respected and upstanding men in the community, after all. She told them she was willing to remain discreet, for a sizeable donation. @@newline@@ Unfortunately, Mrs. Myrnick failed to realize the lengths some would go to preserve their reputation and one night, a gang of Pinkertons paid a visit to St. Nick's. Now Mrs. Myrnick's ghost, and those of her charges, has appeared in many fine establishments and hotels since 1923, but they tend to favor the Museum of Natural History.",
-      "id": "",
+      "id": "Mrs. Myrnick, seorang wanita pragmatis yang visioner, mendirikan St. Nicholas Rehabilitation Mission for Wayward Angels. Panti tersebut menampung para wanita telantar dan 'tersesat' dari kerasnya jalanan, merawat penampilan mereka, memberi mereka harapan, serta melatih mereka untuk menjalani karier 'baru'. St. Nick's menyalurkan para anak asuh memikatnya ke berbagai acara klub pria terhormat, pesta perkumpulan, dan konvensi bisnis yang rutin digelar di penjuru kota, dengan imbalan donasi dalam jumlah besar. @@newline@@ Mrs. Myrnick yang cerdik selalu pandai membaca peluang dan tahu betul bahwa para 'pelanggannya' tidak mungkin membiarkan skandal pesta pora mereka tersebar luas: bagaimanapun, mereka adalah pria-pria terpandang dan terhormat di masyarakat. Ia pun menyampaikan kesediaannya untuk tutup mulut, tentu dengan imbalan sumbangan yang menggiurkan. @@newline@@ Sayangnya, Mrs. Myrnick gagal menyadari sejauh mana sebagian orang rela bertindak demi menjaga reputasi mereka hingga pada suatu malam, segerombolan agen bayaran Pinkerton menyambangi St. Nick's. Kini hantu Mrs. Myrnick beserta para anak asuhnya kerap menampakkan diri di berbagai tempat mewah dan hotel sejak tahun 1923, tetapi mereka paling gemar menghantui Museum of Natural History.",
       "macros": [
         "@@newline@@",
         "@@newline@@"
@@ -1354,21 +1354,21 @@
       "key": "ParadeQueens_class",
       "category": "ui_or_other",
       "en": "Class IV Wandering Possessor",
-      "id": ""
+      "id": "Class IV - Perasuk Pengembara"
     },
     {
       "line_no": 273,
       "key": "ParadeQueens_special",
       "category": "ui_or_other",
       "en": "Possess Bystanders",
-      "id": ""
+      "id": "Merasuki Warga Sekitar"
     },
     {
       "line_no": 274,
       "key": "ParadeQueens_desc",
       "category": "ui_or_other",
       "en": "Beauty pageants and parades of all sorts have always been a big part of the culture of NYC, and Beauty Queens have been among the city's crowning jewels.  Beauty Queens hate to be replaced, though, and for some, perching atop thrones and waving to the masses is the high point in life. In death, they remain desperate for attention, and return to reign and be adored all over again in spectral splendor.",
-      "id": ""
+      "id": "Kontes kecantikan dan beragam pawai selalu menjadi bagian besar dari budaya kota New York, dan para Beauty Queen merupakan permata kebanggaan kota ini. Namun, para ratu kecantikan paling benci posisinya tergantikan; bagi sebagian dari mereka, duduk di atas singgasana sambil melambaikan tangan kepada khalayak ramai adalah puncak tertinggi dalam hidup. Bahkan setelah mati, mereka tetap haus perhatian, lalu kembali bergentayangan demi berkuasa dan dipuja sekali lagi dalam kemegahan spektral."
     },
     {
       "line_no": 276,
@@ -1382,14 +1382,14 @@
       "key": "Cruster_class",
       "category": "ui_or_other",
       "en": "Class V Telekinetic Animator",
-      "id": ""
+      "id": "Class V - Animator Telekinetik"
     },
     {
       "line_no": 278,
       "key": "Cruster_desc",
       "category": "ui_or_other",
       "en": "These animator ghosts never walked the Earth as humans. They are ectoplasmic entities that came through inter-dimensional tears to our world. These creatures seem to personify sloth and, unlike most ghosts, these Class V entities don't seem to operate alone - they almost always seem to be accompanied by another of their kind.",
-      "id": ""
+      "id": "Hantu penggerak benda ini tidak pernah menapaki Bumi sebagai manusia. Mereka adalah entitas ektoplasmik yang menembus robekan antar-dimensi menuju dunia kita. Makhluk-makhluk ini tampak mempersonifikasikan kemalasan dan, tidak seperti kebanyakan hantu lainnya, entitas Class V ini jarang beraksi sendirian - mereka hampir selalu muncul berpasangan dengan sesama jenisnya."
     },
     {
       "line_no": 280,
@@ -1403,14 +1403,14 @@
       "key": "Crusto_class",
       "category": "ui_or_other",
       "en": "Class V Telekinetic Animator",
-      "id": ""
+      "id": "Class V - Animator Telekinetik"
     },
     {
       "line_no": 282,
       "key": "Crusto_desc",
       "category": "ui_or_other",
       "en": "These animator ghosts never walked the Earth as humans. They are ectoplasmic entities that came through inter-dimensional tears to our world. These creatures seem to personify sloth and, unlike most ghosts, these Class V entities don't seem to operate alone - they almost always seem to be accompanied by another of their kind.",
-      "id": ""
+      "id": "Hantu penggerak benda ini tidak pernah menapaki Bumi sebagai manusia. Mereka adalah entitas ektoplasmik yang menembus robekan antar-dimensi menuju dunia kita. Makhluk-makhluk ini tampak mempersonifikasikan kemalasan dan, tidak seperti kebanyakan hantu lainnya, entitas Class V ini jarang beraksi sendirian - mereka hampir selalu muncul berpasangan dengan sesama jenisnya."
     },
     {
       "line_no": 284,
@@ -1424,14 +1424,14 @@
       "key": "DeadFish_class",
       "category": "ui_or_other",
       "en": "Class I Inhabiting Swarmer",
-      "id": ""
+      "id": "Class I - Pengeroyok Perasuk Benda"
     },
     {
       "line_no": 286,
       "key": "DeadFish_desc",
       "category": "ui_or_other",
       "en": "These minor spirits seem to be subservient to a greater entity's will and have been driven to protect it by possessing and controlling a variety of fish market castoffs. Like other Class I swarmers, Dead Fish Fliers are quick moving but fairly weak creatures that, once disrupted, quickly fade back into the depths of the ghost world.",
-      "id": ""
+      "id": "Roh-roh tingkat rendah ini tampak tunduk pada kehendak entitas yang lebih besar dan dikerahkan untuk melindunginya dengan cara merasuki serta mengendalikan aneka bangkai ikan buangan pasar. Seperti pengeroyok Class I lainnya, Dead Fish Flier bergerak gesit tetapi tergolong lemah, sehingga begitu berhasil dibuyarkan, wujudnya cepat memudar kembali ke kedalaman dunia hantu."
     },
     {
       "line_no": 288,
@@ -1445,14 +1445,14 @@
       "key": "KitchenUtensils_class",
       "category": "ui_or_other",
       "en": "Class I Inhabiting Swarmer",
-      "id": ""
+      "id": "Class I - Pengeroyok Perasuk Benda"
     },
     {
       "line_no": 290,
       "key": "KitchenUtensils_desc",
       "category": "ui_or_other",
       "en": "These restless spirits have been driven to inhabit and control small kitchen utensils. Quick moving but fairly weak, these swarmers' insubstantial forms quickly fade back into the depths of the ghost world when dislodged from the objects they possess. @@newline@@ Statistically kitchens are the location of a large number of injuries, especially when filled with swarms of attacking utensils.",
-      "id": "",
+      "id": "Roh-roh penasaran ini terdorong untuk merasuki dan mengendalikan perkakas dapur berukuran kecil. Gesit namun tergolong lemah, wujud tak kasatmata dari para pengeroyok ini akan cepat memudar kembali ke kedalaman dunia hantu begitu terpental keluar dari benda yang dirasukinya. @@newline@@ Secara statistik, dapur memang menjadi lokasi terjadinya banyak kecelakaan fisik, terlebih lagi bila dipenuhi kawanan pisau dan panci terbang yang menyerang.",
       "macros": [
         "@@newline@@"
       ]
@@ -1469,14 +1469,14 @@
       "key": "BookBat_class",
       "category": "ui_or_other",
       "en": "Class I Inhabiting Swarmer",
-      "id": ""
+      "id": "Class I - Pengeroyok Perasuk Benda"
     },
     {
       "line_no": 294,
       "key": "BookBat_desc",
       "category": "ui_or_other",
       "en": "It's a book... but it acts like a bat! They can be very dangerous when flocking in swarms. These bat-like minion spirits have been forced into the mortal plane where they animate books and tomes. Book Bats often travel in swarms and are very territorial, attacking when disturbed. Under some circumstances these Class I entities can be coerced or controlled by more powerful entities.",
-      "id": ""
+      "id": "Wujudnya memang buku... tetapi tingkahnya persis kelelawar! Mereka bisa sangat berbahaya ketika menyerbu dalam kawanan besar. Roh-roh pelayan menyerupai kelelawar ini dipaksa masuk ke alam fana, tempat mereka menghidupkan buku-buku serta kitab tebal. Book Bat sering bergerak bergerombol dan sangat teritorial, menyerang begitu terusik. Dalam kondisi tertentu, entitas Class I ini dapat dipaksa atau dikendalikan oleh entitas yang lebih kuat."
     },
     {
       "line_no": 296,
@@ -1490,14 +1490,14 @@
       "key": "FlyingSkull_class",
       "category": "ui_or_other",
       "en": "Class I Osteo-Focused Swarmer",
-      "id": ""
+      "id": "Class I - Pengeroyok Perasuk Tulang"
     },
     {
       "line_no": 298,
       "key": "FlyingSkull_desc",
       "category": "ui_or_other",
       "en": "Skulls are scary, especially when they fly around with glowing eyes and try to kill you. These Class I swarmers are drawn strangely but exclusively to skulls, real or imitation. @@newline@@ Like other swarmers, Flying Skulls defend their territory with exceptional vigor. It's best not to trespass unless accompanied by a fully-charged Proton Pack.",
-      "id": "",
+      "id": "Tengkorak saja sudah cukup menyeramkan, apalagi jika terbang melayang dengan mata menyala dan berusaha membunuh Anda. Pengeroyok Class I ini secara aneh tertarik khusus hanya pada tengkorak, baik asli maupun tiruan. @@newline@@ Seperti pengeroyok lainnya, Flying Skull mempertahankan wilayahnya dengan keganasan luar biasa. Sebaiknya jangan coba-coba melintas tanpa membawa Proton Pack yang terisi penuh.",
       "macros": [
         "@@newline@@"
       ]
@@ -1514,14 +1514,14 @@
       "key": "StoneGargoyles_class",
       "category": "ui_or_other",
       "en": "Class VI Kinetic Animator",
-      "id": ""
+      "id": "Class VI - Animator Kinetik"
     },
     {
       "line_no": 302,
       "key": "StoneGargoyles_desc",
       "category": "ui_or_other",
       "en": "Created when normal, stone gargoyles are inhabited by powerful, ghostworld entities, these Class VI Kinetic Animators possess all the inherent strength of their original stone fortified by a large dose of PK energy. Stone Gargoyles are strong and dangerous but also susceptible to taking impact damage. All Class VI creatures are openly hostile to humanity and great care must be made when dealing with them to minimize the risk of innocent lives.",
-      "id": ""
+      "id": "Tercipta ketika patung gargoyle batu biasa dirasuki oleh entitas kuat dari dunia hantu, Animator Kinetik Class VI ini memiliki seluruh kekuatan alami batu aslinya yang diperkuat oleh dosis besar PK Energy. Stone Gargoyle sangat kuat dan berbahaya, tetapi juga rentan terhadap kerusakan akibat benturan keras. Seluruh makhluk Class VI secara terang-terangan memusuhi umat manusia, sehingga penanganannya menuntut kehati-hatian ekstra demi meminimalkan risiko jatuh korban tak berdosa."
     },
     {
       "line_no": 304,
@@ -1535,14 +1535,14 @@
       "key": "StoneAngels_class",
       "category": "ui_or_other",
       "en": "Class V Minor Kinetic Animator",
-      "id": ""
+      "id": "Class V - Animator Kinetik Minor"
     },
     {
       "line_no": 306,
       "key": "StoneAngels_desc",
       "category": "ui_or_other",
       "en": "Weaker entities possibly related to those at the heart of each Stone Gargoyle, these Kinetic Animators make up for their individual weakness by attacking in greater numbers.",
-      "id": ""
+      "id": "Merupakan entitas lebih lemah yang kemungkinan masih berkerabat dengan roh di balik setiap Stone Gargoyle, para Animator Kinetik ini menutupi kelemahan individu mereka dengan menyerang dalam jumlah yang jauh lebih banyak."
     },
     {
       "line_no": 308,
@@ -1556,21 +1556,21 @@
       "key": "PaperConstructs_class",
       "category": "ui_or_other",
       "en": "Class VI Transformed Composite",
-      "id": ""
+      "id": "Class VI - Komposit Berubah Wujud"
     },
     {
       "line_no": 310,
       "key": "PaperConstructs_special",
       "category": "ui_or_other",
       "en": "Can Teleport",
-      "id": ""
+      "id": "Dapat Berteleportasi"
     },
     {
       "line_no": 311,
       "key": "PaperConstructs_desc",
       "category": "ui_or_other",
       "en": "Drawn inexplicably to old libraries and archives, these malicious apparitions have been known to clothe their insubstantial forms with paper, books, tomes, parchments and even ancient scrolls in order to manifest in and interact with the mortal world. Paper Constructs seem to be lesser manifestations that are controlled by more powerful entities. @@newline@@ If only print was dead!",
-      "id": "",
+      "id": "Tertarik secara misterius ke perpustakaan dan ruang arsip tua, Apparition ganas ini kerap membungkus wujud tak kasatmata mereka dengan lembaran kertas, buku, kitab tebal, perkamen, dan bahkan gulungan naskah kuno agar dapat bermanifestasi serta berinteraksi dengan dunia fana. Paper Construct tampaknya merupakan manifestasi tingkat bawah yang dikendalikan oleh entitas yang lebih kuat. @@newline@@ Andai saja media cetak memang benar-benar sudah mati!",
       "macros": [
         "@@newline@@"
       ]
@@ -1587,21 +1587,21 @@
       "key": "AmbusherFiend_class",
       "category": "ui_or_other",
       "en": "Class V Webbed Fiend",
-      "id": ""
+      "id": "Class V - Webbed Fiend"
     },
     {
       "line_no": 315,
       "key": "AmbusherFiend_special",
       "category": "ui_or_other",
       "en": "Ambusher",
-      "id": ""
+      "id": "Penyergap"
     },
     {
       "line_no": 316,
       "key": "AmbusherFiend_desc",
       "category": "ui_or_other",
       "en": "Outwardly humanoid in appearance, Webbed Fiends can draw upon PKE energy to alter their appearance in order to present a terrifying visage that can cause those with weaker wills to flee. As though they are trapped between two worlds, Webbed Fiends quickly transition between the ghost world and the physical world. @@newline@@ Just don't be there when they do!",
-      "id": "",
+      "id": "Tampak menyerupai manusia dari luar, Webbed Fiend mampu menyerap PK Energy untuk mengubah wujudnya demi menampilkan rupa mengerikan yang sanggup membuat orang bermental lemah lari tunggang-langgang. Seolah terperangkap di antara dua alam, Webbed Fiend dapat berpindah dengan cepat antara dunia hantu dan dunia fisik. @@newline@@ Pastikan saja Anda tidak sedang berdiri di dekatnya saat mereka muncul!",
       "macros": [
         "@@newline@@"
       ]
@@ -1618,21 +1618,21 @@
       "key": "BlackSlimeFiend_class",
       "category": "ui_or_other",
       "en": "Class V Black Slime Fiend",
-      "id": ""
+      "id": "Class V - Black Slime Fiend"
     },
     {
       "line_no": 320,
       "key": "BlackSlimeFiend_special",
       "category": "ui_or_other",
       "en": "Ambusher",
-      "id": ""
+      "id": "Penyergap"
     },
     {
       "line_no": 321,
       "key": "BlackSlimeFiend_desc",
       "category": "ui_or_other",
       "en": "These humanoid fiends are composed entirely of PKE-saturated black slime. Motivated by a seething anger and caustic to the touch, Black Slime Fiends are dangerous, if straightforward and unimaginative fighters. But don't be lulled by their apparent simplicity! Black Slime Fiends are seldom encountered alone.",
-      "id": ""
+      "id": "Iblis berwujud humanoid ini tersusun sepenuhnya dari Black Slime yang jenuh akan PKE. Didorong oleh amarah membara dan bersifat korosif bila disentuh, Black Slime Fiend adalah petarung yang berbahaya meski serangannya lugas dan kurang imajinatif. Namun, jangan terlena oleh kesederhanaan mereka! Black Slime Fiend hampir tidak pernah dijumpai sendirian."
     },
     {
       "line_no": 323,
@@ -1646,14 +1646,14 @@
       "key": "GraveFiend_class",
       "category": "ui_or_other",
       "en": "Class VI Reanimator",
-      "id": ""
+      "id": "Class VI - Reanimator"
     },
     {
       "line_no": 325,
       "key": "GraveFiend_desc",
       "category": "ui_or_other",
       "en": "Known to haunt cemeteries and other, less official bone yards, Grave Fiends are semi-sentient, self aware entities whose hatred and anger in life now fuels their malicious and highly anti-social behavior in death. Not a terribly imaginative or cunning fighter, your average Grave Fiend makes up for its simple nature by sheer volume, inhabiting as many interred skeletons and bodies as possible. @@newline@@ These dangerous entities prove that the living dead are not entirely the products of a fevered mind or a tired genre.",
-      "id": "",
+      "id": "Dikenal suka menghantui area pemakaman dan tempat penimbunan tulang-belulang tak resmi lainnya, Grave Fiend adalah entitas setengah sadar yang kebencian serta amarahnya semasa hidup kini menyulut perilaku keji dan sangat antisosial setelah mati. Meski bukan petarung yang cerdik maupun penuh tipu daya, Grave Fiend pada umumnya menutupi sifat sederhananya lewat jumlah masif, dengan merasuki sebanyak mungkin kerangka dan jasad yang terkubur. @@newline@@ Entitas berbahaya ini membuktikan bahwa mayat hidup bukanlah sekadar khayalan pikiran yang mengigau atau genre film horor yang sudah usang.",
       "macros": [
         "@@newline@@"
       ]
@@ -1670,14 +1670,14 @@
       "key": "PossessedMannequin_class",
       "category": "ui_or_other",
       "en": "Class III Possessor Host",
-      "id": ""
+      "id": "Class III - Inang Perasuk"
     },
     {
       "line_no": 329,
       "key": "PossessedMannequin_desc",
       "category": "ui_or_other",
       "en": "Possessor ghosts can also possess and take control of some statuary and mannequins and are thus often encountered in a wide variety of museums as well as in far more clothing stores than one would reasonably expect. @@newline@@ Fortunately, possessing an inanimate, nonliving object like a mannequin or a statue binds the possessing spirit to that object. Not only is the ghost unable to leave, but it is also disrupted when the possessed object is destroyed.",
-      "id": "",
+      "id": "Possessor Ghost juga dapat merasuki serta mengambil alih kendali atas sejumlah patung dan manekin, sehingga sering dijumpai di berbagai museum maupun di jauh lebih banyak toko pakaian daripada yang diperkirakan akal sehat. @@newline@@ Untungnya, merasuki benda mati seperti manekin atau patung akan mengikat roh perasuk tersebut pada objeknya. Hantu itu bukan hanya tidak bisa keluar, melainkan juga langsung buyar begitu benda yang dirasukinya dihancurkan.",
       "macros": [
         "@@newline@@"
       ]
@@ -1694,21 +1694,21 @@
       "key": "CenturionConstruct_class",
       "category": "ui_or_other",
       "en": "Class VI Armored Composite",
-      "id": ""
+      "id": "Class VI - Komposit Berlapis Baja"
     },
     {
       "line_no": 333,
       "key": "CenturionConstruct_special",
       "category": "ui_or_other",
       "en": "Damage Blocking Shield",
-      "id": ""
+      "id": "Perisai Penahan Serangan"
     },
     {
       "line_no": 334,
       "key": "CenturionConstruct_desc",
       "category": "ui_or_other",
       "en": "It's not known if the attraction is the books or the actual stored knowledge, but these Class VI entities favor the same book and scroll-filled locations that Paper Constructs are drawn to. Book Centurions are composed of PKE-bonded books and papers, but with a higher book concentration. Most notably, however, Book Centurions carry a distinctive shield, a concentrated PKE barrier that blocks most directed energy attacks. Fortunately, the Capture Stream can still indirectly attack and can be used to tear the shield from the Centurion's hand.",
-      "id": ""
+      "id": "Belum diketahui apakah daya tariknya terletak pada fisik bukunya atau ilmu pengetahuan yang tersimpan di dalamnya, tetapi entitas Class VI ini menyukai lokasi penuh buku dan gulungan naskah yang sama dengan Paper Construct. Book Centurion tersusun dari buku serta kertas yang direkatkan oleh PKE, namun dengan kepadatan buku yang jauh lebih tinggi. Ciri paling mencoloknya, Book Centurion membawa perisai khas berupa penghalang PKE terfokus yang mampu menahan sebagian besar tembakan energi langsung. Untungnya, Capture Stream masih bisa digunakan secara tak langsung untuk merenggut paksa perisai tersebut dari genggaman sang Centurion."
     },
     {
       "line_no": 336,
@@ -1722,14 +1722,14 @@
       "key": "PossessedHuman_class",
       "category": "ui_or_other",
       "en": "Class III Possessor Host",
-      "id": ""
+      "id": "Class III - Inang Perasuk"
     },
     {
       "line_no": 338,
       "key": "PossessedHuman_desc",
       "category": "ui_or_other",
       "en": "Possessed Humans are innocent bystanders possessed and controlled by Class III Possessor ghosts. Slime Blower use will drive Possessor Ghosts out of their human victims but beware, its lingering PK resonance is not enough to prevent Possessors from re-possessing anyone already slimed.",
-      "id": ""
+      "id": "Possessed Human adalah warga sekitar tak bersalah yang dirasuki serta dikendalikan oleh Possessor Ghost Class III. Semprotan Slime Blower akan mengusir keluar Possessor Ghost dari tubuh korbannya, tetapi waspadalah, sisa resonansi PK yang tertinggal belum cukup kuat untuk mencegah hantu perasuk kembali merasuki orang yang sudah berlumuran lendir."
     },
     {
       "line_no": 340,
@@ -1743,14 +1743,14 @@
       "key": "GraveMonster_class",
       "category": "ui_or_other",
       "en": "Class VI Focused Animator",
-      "id": ""
+      "id": "Class VI - Animator Terfokus"
     },
     {
       "line_no": 342,
       "key": "GraveMonster_desc",
       "category": "ui_or_other",
       "en": "Grave Monsters are creatures composed of animated cemetery debris, possessed by hellfire and driven by hatred of all things living. These are slower moving, but exceptionally powerful creatures. @@newline@@ Defeating a Grave Monster is not easy. Their accumulated cemetery rubble gives them an additional layer of defense, allowing them to soak up a lot more damage than commonly expected.",
-      "id": "",
+      "id": "Grave Monster adalah makhluk yang terbentuk dari puing-puing pemakaman hidup, dirasuki api neraka, serta digerakkan oleh kebencian terhadap segala makhluk hidup. Gerakannya memang lebih lamban, tetapi kekuatannya luar biasa dahsyat. @@newline@@ Mengalahkan Grave Monster bukanlah perkara mudah. Tumpukan puing makam yang menyelimuti tubuhnya memberikan lapisan pertahanan tambahan, sehingga memungkinkannya menahan jauh lebih banyak serangan daripada perkiraan umum.",
       "macros": [
         "@@newline@@"
       ]
@@ -1767,14 +1767,14 @@
       "key": "KeyHeadMonster_class",
       "category": "ui_or_other",
       "en": "Class VI Semi-Merged Attractor",
-      "id": ""
+      "id": "Class VI - Penarik Semi-Menyatu"
     },
     {
       "line_no": 346,
       "key": "KeyHeadMonster_desc",
       "category": "ui_or_other",
       "en": "Closely related to other bi-dimensional attractors, these golems have been bound to a will greater than theirs to serve as sentries tasked to eternally guard otherworldly portals and gates.",
-      "id": ""
+      "id": "Berkerabat dekat dengan entitas penarik dua dimensi lainnya, golem-golem ini telah diikat pada kehendak yang lebih tinggi untuk bertugas sebagai penjaga abadi bagi gerbang dan Portal dunia lain."
     },
     {
       "line_no": 348,
@@ -1788,14 +1788,14 @@
       "key": "BlackSlimeMonster_class",
       "category": "ui_or_other",
       "en": "Class VI Slime Shambler",
-      "id": ""
+      "id": "Class VI - Monster Lendir Pengintai"
     },
     {
       "line_no": 350,
       "key": "BlackSlimeMonster_desc",
       "category": "ui_or_other",
       "en": "These power brokers hailed from and dominated their respective industries in the late 1800's through the mid 1900's. Shandor used his dark abilities to help each of them in some state of their careers, and they were indebted to him. They came together publicly as trustees of the Natural History Museum, and privately misused their influence to help Shandor implement and maintain his Mandala throughout the city. @@newline@@ When each of them died, they returned as guardians to the Mandala. Their closeness to Shandor's evil regenerated them as entities made of Black Slime.",
-      "id": "",
+      "id": "Para makelar kekuasaan ini berasal dari dan mendominasi bidang industri masing-masing sejak akhir abad ke-19 hingga pertengahan abad ke-20. Shandor menggunakan kemampuan gelapnya untuk membantu karier mereka pada suatu titik, sehingga mereka berutang budi kepadanya. Di hadapan publik mereka berkumpul sebagai dewan pengawas Natural History Museum, sementara secara diam-diam mereka menyalahgunakan pengaruh untuk membantu Shandor membangun serta memelihara jaringan Mandala miliknya di seluruh penjuru kota. @@newline@@ Saat meninggal dunia, mereka masing-masing bangkit kembali sebagai penjaga Mandala. Kedekatan mereka dengan kejahatan Shandor melahirkan kembali wujud mereka sebagai entitas yang terbuat dari Black Slime.",
       "macros": [
         "@@newline@@"
       ]
@@ -1812,14 +1812,14 @@
       "key": "CoalGolem_class",
       "category": "ui_or_other",
       "en": "Class VI Bi-Dimensional Attractor",
-      "id": ""
+      "id": "Class VI - Penarik Dua Dimensi"
     },
     {
       "line_no": 354,
       "key": "CoalGolem_desc",
       "category": "ui_or_other",
       "en": "Golems can bend objects to their will, manipulating them to form portions of their own physically manifested form. PK Energy greatly grants the golem the ability to reconstitute damaged or destroyed portions of its 'body'. This golem was formed from PKE charged coal in the NYC Public Library's furnace room. @@newline@@ What's so scary about a pile of coal?  Nothing until it balls up a massive fist and smacks you with it.",
-      "id": "",
+      "id": "Golem mampu menundukkan benda mati sesuai kehendaknya, memanipulasi objek-objek tersebut untuk membentuk bagian dari wujud fisiknya. PK Energy memberikan kemampuan besar bagi golem untuk menyusun ulang bagian 'tubuhnya' yang rusak atau hancur. Golem ini terbentuk dari tumpukan batu bara bermuatan PKE di ruang tungku pemanas Public Library New York. @@newline@@ Memangnya apa yang menakutkan dari setumpuk batu bara? Tidak ada, sampai tumpukan itu mengepal menjadi tinju raksasa dan menghantam wajah Anda.",
       "macros": [
         "@@newline@@"
       ]
@@ -1836,14 +1836,14 @@
       "key": "BookGolem_class",
       "category": "ui_or_other",
       "en": "Class VI Bi-Dimensional Attractor",
-      "id": ""
+      "id": "Class VI - Penarik Dua Dimensi"
     },
     {
       "line_no": 358,
       "key": "BookGolem_desc",
       "category": "ui_or_other",
       "en": "Golems can bend objects to their will, manipulating them to form portions of their own physically manifested form. PK Energy greatly enhances the golem's ability to reconstitute damaged or destroyed portions of its 'body'. This golem was formed from overly energetic PKE charged books in the Public Library.",
-      "id": ""
+      "id": "Golem mampu menundukkan benda mati sesuai kehendaknya, memanipulasi objek-objek tersebut untuk membentuk bagian dari wujud fisiknya. PK Energy secara drastis memperkuat kemampuan golem untuk menyusun ulang bagian 'tubuhnya' yang rusak atau hancur. Golem ini terbentuk dari kumpulan buku bermuatan PKE yang kelewat aktif di dalam Public Library."
     },
     {
       "line_no": 360,
@@ -1857,14 +1857,14 @@
       "key": "KitchenGolem_class",
       "category": "ui_or_other",
       "en": "Class VI Bi-Dimensional Attractor",
-      "id": ""
+      "id": "Class VI - Penarik Dua Dimensi"
     },
     {
       "line_no": 362,
       "key": "KitchenGolem_desc",
       "category": "ui_or_other",
       "en": "Golems can bend objects to their will, manipulating them to form portions of their own physically manifested form. PK Energy greatly grants the golem the ability to reconstitute damaged or destroyed portions of its 'body.' This golem was formed from paranormally compromised items from the kitchen of a restaurant located in the Hotel Sedgewick.",
-      "id": ""
+      "id": "Golem mampu menundukkan benda mati sesuai kehendaknya, memanipulasi objek-objek tersebut untuk membentuk bagian dari wujud fisiknya. PK Energy memberikan kemampuan besar bagi golem untuk menyusun ulang bagian 'tubuhnya' yang rusak atau hancur. Golem ini terbentuk dari perabotan dapur yang terkontaminasi energi paranormal di sebuah restoran dalam Hotel Sedgewick."
     },
     {
       "line_no": 364,
@@ -1878,14 +1878,14 @@
       "key": "Insectoid_class",
       "category": "ui_or_other",
       "en": "Class VI Vermin Dominant",
-      "id": ""
+      "id": "Class VI - Hama Dominan"
     },
     {
       "line_no": 366,
       "key": "Insectoid_desc",
       "category": "ui_or_other",
       "en": "Venom Crawlers are physical manifestations of the vermin spirits that power Candelabrum Crawlers, having managed to breach the planar barriers and cross over to our world. @@newline@@ Being actual physical entities, Venom Crawlers are much more powerful - and dangerous - than their lesser forms and should be treated with caution.",
-      "id": "",
+      "id": "Venom Crawler adalah manifestasi fisik dari roh-roh hama penggerak Candelabrum Crawler yang berhasil menjebol penghalang antar-alam dan menyeberang ke dunia kita. @@newline@@ Karena berwujud entitas fisik sejati, Venom Crawler jauh lebih kuat - sekaligus berbahaya - dibandingkan wujud tingkat rendahnya, sehingga harus dihadapi dengan penuh kewaspadaan.",
       "macros": [
         "@@newline@@"
       ]
@@ -1902,14 +1902,14 @@
       "key": "SpiderScuttler_class",
       "category": "ui_or_other",
       "en": "Class VI Vermin Entity",
-      "id": ""
+      "id": "Class VI - Entitas Hama"
     },
     {
       "line_no": 370,
       "key": "SpiderScuttler_desc",
       "category": "ui_or_other",
       "en": "A close relative of the Venom Crawler, Spider Crawlers are also physical manifestations of the vermin spirits though of a different order. Encounters with these creatures have only been reported on the ghost plane where they are usually the heralds of other, more dangerous powers.",
-      "id": ""
+      "id": "Kerabat dekat dari Venom Crawler, Spider Crawler juga merupakan manifestasi fisik dari roh-roh hama meskipun berasal dari tingkatan yang berbeda. Perjumpaan dengan makhluk ini baru pernah dilaporkan terjadi di alam hantu, tempat kemunculan mereka biasanya menjadi pertanda hadirnya kekuatan lain yang jauh lebih berbahaya."
     },
     {
       "line_no": 372,
@@ -1923,14 +1923,14 @@
       "key": "Candelabra_class",
       "category": "ui_or_other",
       "en": "Class II Vermin Imprinter",
-      "id": ""
+      "id": "Class II - Roh Hama Perekat"
     },
     {
       "line_no": 374,
       "key": "Candelabra_desc",
       "category": "ui_or_other",
       "en": "Candelabrum Crawlers are powered by swarming little vermin spirits who animate seemingly innocent light fixtures and turn them to sinister purpose. These spirits, primarily the imprint of an animal life-force that once existed in our physical world, take over simple objects and then force them into a rough copy of their original physical form.",
-      "id": ""
+      "id": "Candelabrum Crawler digerakkan oleh kerumunan roh hama kecil yang menghidupkan tempat lilin tampak tak berdosa dan mengubahnya demi tujuan jahat. Roh-roh ini, yang pada dasarnya merupakan jejak energi kehidupan hewan yang pernah hidup di dunia fisik kita, mengambil alih benda-benda sederhana lalu memaksanya menyerupai tiruan kasar dari wujud asli mereka."
     },
     {
       "line_no": 376,
@@ -1944,14 +1944,14 @@
       "key": "CemeteryCrawler_class",
       "category": "ui_or_other",
       "en": "Class II Vermin Mimic",
-      "id": ""
+      "id": "Class II - Peniru Hama"
     },
     {
       "line_no": 378,
       "key": "CemeteryCrawler_desc",
       "category": "ui_or_other",
       "en": "Cemetery Closely related to Imprinting Vermin Spirits (aka 'Candelabrum Crawlers'), like other scuttlers, these class II Vermin Mimics are powered by swarming minor spirits that animate gravestones and other funerary monuments. @@newline@@ Because Cemetery Crawlers are composed primarily of stone, they are more resistant to damage than is typical for class II entities and is another reason why it is probably best to spend as little time in haunted cemeteries as possible.",
-      "id": "",
+      "id": "Berkerabat dekat dengan Roh Hama Perekat (alias 'Candelabrum Crawler'), layaknya makhluk merayap sejenis, Peniru Hama Class II ini digerakkan oleh kerumunan roh minor yang menghidupkan batu nisan serta monumen pemakaman lainnya. @@newline@@ Karena Cemetery Crawler sebagian besar tersusun dari batu, daya tahannya terhadap serangan jauh lebih tinggi dibandingkan entitas Class II pada umumnya - menjadi satu alasan lagi mengapa sebaiknya kita menghabiskan sesedikit mungkin waktu di pemakaman berhantu.",
       "macros": [
         "@@newline@@"
       ]
@@ -1968,21 +1968,21 @@
       "key": "MarshmallowMini_class",
       "category": "ui_or_other",
       "en": "Class V Manifesting Outworlder",
-      "id": ""
+      "id": "Class V - Makhluk Dunia Lain Bermanifestasi"
     },
     {
       "line_no": 382,
       "key": "MarshmallowMini_special",
       "category": "ui_or_other",
       "en": "Spawn of Stay Puft",
-      "id": ""
+      "id": "Anak Buah Stay Puft"
     },
     {
       "line_no": 383,
       "key": "MarshmallowMini_desc",
       "category": "ui_or_other",
       "en": "These class V entities are the mischievous spawn of the Stay-Puft Marshmallow Man, a not-so-tasty blend of corn syrup, water, gelatin, tetrasodium pyrophosphate, and evil.",
-      "id": ""
+      "id": "Entitas Class V ini adalah anak-anak nakal hasil pecahan Stay Puft Marshmallow Man, racikan kurang sedap dari sirup jagung, air, gelatin, tetranatrium pirofosfat, dan kejahatan murni."
     },
     {
       "line_no": 385,
@@ -1996,14 +1996,14 @@
       "key": "Slimer_class",
       "category": "ui_or_other",
       "en": "Class V Full-Roaming Vapor",
-      "id": ""
+      "id": "Class V - Full-Roaming Vapor"
     },
     {
       "line_no": 387,
       "key": "Slimer_desc",
       "category": "ui_or_other",
       "en": "Sometimes called \"Onionhead\" or simply \"the Mean Green Ghost,\" Ray purportedly named this creature \"Slimer\" specifically to annoy Peter (who still carries a long-standing distrust of the creature). Regardless of what he's called, this focused, non-terminal repeating phantasm personifies gluttony and is drawn to anything edible. While this Class V, Full Roaming Vapor isn't especially malicious, you don't want to be between him and a snack. @@newline@@ Use caution when he's hungry, which is all the time.",
-      "id": "",
+      "id": "Terkadang dijuluki \"Onionhead\" atau sekadar \"Si Hantu Hijau Menyebalkan\", Ray konon menamai makhluk ini \"Slimer\" khusus untuk menjengkelkan Peter (yang masih menyimpan rasa curiga menahun terhadap makhluk tersebut). Apa pun julukannya, Phantasm berulang non-terminal yang terfokus ini adalah perwujudan kerakusan dan tertarik pada segala sesuatu yang bisa dimakan. Meskipun Full-Roaming Vapor Class V ini tidak terlalu jahat, Anda jelas tidak ingin berdiri menghalangi jalannya menuju camilan. @@newline@@ Berhati-hatilah saat ia sedang lapar, yang artinya setiap saat.",
       "macros": [
         "@@newline@@"
       ]
@@ -2020,21 +2020,21 @@
       "key": "Librarian_class",
       "category": "ui_or_other",
       "en": "Class IV Semi-Anchored Entity",
-      "id": ""
+      "id": "Class IV - Entitas Semi-Terikat"
     },
     {
       "line_no": 391,
       "key": "Librarian_special",
       "category": "ui_or_other",
       "en": "Summons Bookbats",
-      "id": ""
+      "id": "Memanggil Book Bat"
     },
     {
       "line_no": 392,
       "key": "Librarian_desc",
       "category": "ui_or_other",
       "en": "Dr. Eleanor Twitty was the head librarian of the New York Public Library and overseer of its collection of ancient artifacts, stone tablets, and thought-forgotten parchments. In March, 1924, Dr. Twitty went missing. The New York Police Department made every effort to find her, including repeated room-to-room searches of the underground library stacks where she was last seen, but she was never found.  Alive, that is.  @@newline@@ Now she wanders the stacks of the New York City Public Library still organizing books and keeping louder library patrons shushed with a bony finger to the lips. By most appearances she is still the same quaint and genteel-looking woman she was in life.  Aggravate her, however, and she will transform into a rage-filled horror and heaven help you if you have any overdue books.",
-      "id": "",
+      "id": "Dr. Eleanor Twitty dulunya adalah kepala pustakawan di New York Public Library sekaligus pengawas koleksi artefak kuno, loh batu, dan perkamen yang dikira telah terlupakan. Pada bulan Maret 1924, Dr. Twitty menghilang. Kepolisian New York telah mengerahkan segala upaya untuk mencarinya, termasuk penyisiran berulang kali dari ruang ke ruang di rak-rak arsip bawah tanah tempat ia terakhir terlihat, tetapi ia tidak pernah ditemukan. Setidaknya, dalam keadaan hidup. @@newline@@ Kini ia menyusuri lorong-lorong rak New York Public Library, masih menata buku dan menyuruh diam pengunjung perpustakaan yang berisik dengan jari kurus kering menempel di bibirnya. Sekilas ia masih tampak seperti wanita tua anggun dan sopan sebagaimana semasa hidupnya. Namun, coba saja mengusiknya, maka ia akan berubah menjadi sosok mengerikan yang penuh murka - dan semoga Tuhan menolong Anda bila Anda punya pinjaman buku yang terlambat dikembalikan.",
       "macros": [
         "@@newline@@"
       ]
@@ -2051,21 +2051,21 @@
       "key": "StayPuft_class",
       "category": "ui_or_other",
       "en": "Class VII Outsider Avatar",
-      "id": ""
+      "id": "Class VII - Avatar Dunia Luar"
     },
     {
       "line_no": 396,
       "key": "StayPuft_special",
       "category": "ui_or_other",
       "en": "Spawns Marshmallow Minis",
-      "id": ""
+      "id": "Melahirkan Marshmallow Mini"
     },
     {
       "line_no": 397,
       "key": "StayPuft_desc",
       "category": "ui_or_other",
       "en": "Once only the cartoon mascot of the Stay Puft Marshmallow Corporation, Stay Puft became a giant marshmallow menace when Gozer, the powerful Sumerian god, forced the Ghostbusters to choose the form of his physical manifestation. Though they all tried to clear their minds, Ray couldn't help but think of his favorite childhood icon.  \"It just popped in there,\" he said. Stay Puft was initially defeated when the Ghostbusters crossed their streams at Gozer's portal, resulting in total protonic reversal. @@newline@@ It's not certain why or how Stay Puft has returned but, without a portal to the ghostworld handy, crossing the streams to defeat it again is probably not an option.",
-      "id": "",
+      "id": "Dulunya hanyalah maskot kartun dari perusahaan Stay Puft Marshmallow Corporation, Stay Puft berubah menjadi ancaman marshmallow raksasa ketika Gozer, dewa Sumeria yang berkuasa, memaksa para Ghostbusters memilih wujud manifestasi fisiknya. Meskipun mereka semua sudah berusaha mengosongkan pikiran, Ray tidak kuasa menahan bayangan ikon masa kecil kesayangannya itu. \"Tiba-tiba saja terlintas di kepalaku,\" ujarnya. Stay Puft awalnya berhasil dikalahkan saat para Ghostbusters menyilangkan aliran proton di Portal Gozer, sehingga memicu pembalikan protonik total. @@newline@@ Belum dapat dipastikan mengapa atau bagaimana Stay Puft bisa kembali, tetapi tanpa adanya Portal menuju dunia hantu di dekat sini, menyilangkan aliran proton untuk mengalahkannya lagi tampaknya bukan pilihan.",
       "macros": [
         "@@newline@@"
       ]
@@ -2082,21 +2082,21 @@
       "key": "Azetlor_class",
       "category": "ui_or_other",
       "en": "Class VI Elevated Remnant",
-      "id": ""
+      "id": "Class VI - Roh Pemuja Terangkat"
     },
     {
       "line_no": 401,
       "key": "Azetlor_special",
       "category": "ui_or_other",
       "en": "Limited Weak Points",
-      "id": ""
+      "id": "Titik Lemah Terbatas"
     },
     {
       "line_no": 402,
       "key": "Azetlor_desc",
       "category": "ui_or_other",
       "en": "Azetlor, Keeper of Knowledge, was once a powerful leader in Shandor's 'Cult of Gozer' and, as a reward for a lifetime of service, was given eternal life as a transformed demi-god in the twisted ghostworld plane. Now, Golem-like, he clothes himself in a dense 'skin' of environmental debris, that, with the addition of his massive reserves of PK energy, makes him a devastating and dangerous opponent.",
-      "id": ""
+      "id": "Azetlor, Sang Penjaga Pengetahuan, dulunya merupakan pemimpin berpengaruh dalam 'Sekte Gozer' bentukan Shandor dan, sebagai imbalan atas pengabdian seumur hidupnya, dianugerahi hidup abadi sebagai manusia setengah dewa berwujud mengerikan di alam dunia hantu yang menyimpang. Kini, layaknya Golem, ia membungkus dirinya dalam lapisan 'kulit' padat dari puing-puing lingkungan sekitar yang, ditambah cadangan PK Energy miliknya yang sangat besar, menjadikannya lawan yang menghancurkan dan amat berbahaya."
     },
     {
       "line_no": 404,
@@ -2110,14 +2110,14 @@
       "key": "Chairman_class",
       "category": "ui_or_other",
       "en": "Class VII Ectoplasmic Entity",
-      "id": ""
+      "id": "Class VII - Entitas Ektoplasmik"
     },
     {
       "line_no": 406,
       "key": "Chairman_desc",
       "category": "ui_or_other",
       "en": "Shandor and his cult made many powerful connections, perhaps none more so than NYC's most powerful business leaders and power brokers.  Shandor used his dark abilities to help each of them in some state of their careers, and they were indebted to him. They came together publicly as trustees of the Natural History Museum, and privately misused their influence to help Shandor implement and maintain his Mandala throughout the city. @@newline@@ When they died, each of them returned as guardians to the Mandala, and the Natural History Museum in particular. Their closeness to Shandor's evil regenerated them as ectoplasmic entities. The Chairman (formerly Cornelius Wellesly, Chairman of International Steel), wielded the most power when alive, and likewise is the most powerful in death, becoming one of Shandor's mightiest servants.",
-      "id": "",
+      "id": "Shandor beserta sektenya menjalin banyak koneksi berpengaruh, tidak ada yang lebih kuat daripada para pemimpin bisnis dan makelar kekuasaan terkemuka di kota New York. Shandor memanfaatkan kemampuan gelapnya untuk mendongkrak karier mereka masing-masing, sehingga mereka berutang budi kepadanya. Di hadapan publik mereka berkumpul sebagai dewan pengawas Natural History Museum, sementara secara diam-diam mereka menyalahgunakan pengaruh demi membantu Shandor membangun dan memelihara Mandala miliknya di seluruh penjuru kota. @@newline@@ Ketika wafat, mereka masing-masing kembali sebagai penjaga Mandala, khususnya di Natural History Museum. Kedekatan mereka dengan kejahatan Shandor membangkitkan mereka kembali sebagai entitas ektoplasmik. The Chairman (dulunya Cornelius Wellesly, Komisaris Utama International Steel), memegang kekuasaan terbesar semasa hidup, dan begitu pula setelah mati, menjadikannya salah satu pelayan terkuat Shandor.",
       "macros": [
         "@@newline@@"
       ]
@@ -2134,14 +2134,14 @@
       "key": "Spiderwitch_class",
       "category": "ui_or_other",
       "en": "Class VI Elevated Remnant",
-      "id": ""
+      "id": "Class VI - Roh Pemuja Terangkat"
     },
     {
       "line_no": 410,
       "key": "Spiderwitch_desc",
       "category": "ui_or_other",
       "en": "This anonymous woman (the authorities never discovered her identity) spent several years in the '20's living in the Hotel Sedgewick. There, for purposes only known to herself and to her master, Ivo Shandor, she lured men into her rooms and then murdered them (though it's uncertain if they were killed before or after they were hung from the ceiling and drained of their blood). @@newline@@ As a reward for her efforts as a member of his inner circle, after her death, Shandor used his substantial powers to 'elevate' her, creating the Spiderwitch. Now a terrifying spider-human fusion, she and her insect-like minions protect Shandor's interests in the strange, twisted plane that exists immediately between our world and the ghostworld.",
-      "id": "",
+      "id": "Wanita tak dikenal ini (pihak berwenang tidak pernah berhasil mengungkap identitasnya) menghabiskan beberapa tahun pada era 1920-an dengan menetap di Hotel Sedgewick. Di sana, demi tujuan yang hanya diketahui oleh dirinya sendiri dan tuannya, Ivo Shandor, ia memikat para pria ke dalam kamarnya lalu membunuh mereka (meski belum pasti apakah mereka dibunuh sebelum atau sesudah digantung di langit-langit dan dikuras habis darahnya). @@newline@@ Sebagai hadiah atas jasanya sebagai anggota lingkaran dalam Shandor, sesudah kematiannya, Shandor menggunakan kekuatan besarnya untuk 'mengangkat' derajat rohnya dan menciptakan Spiderwitch. Kini berwujud perpaduan laba-laba dan manusia yang mengerikan, ia beserta antek-antek serangganya melindungi kepentingan Shandor di alam ganjil nan menyimpang yang terletak tepat di antara dunia kita dan dunia hantu.",
       "macros": [
         "@@newline@@"
       ]
@@ -2158,14 +2158,14 @@
       "key": "BlackSlimeBoss_class",
       "category": "ui_or_other",
       "en": "Class VII Ectoplasmic Outsider",
-      "id": ""
+      "id": "Class VII - Entitas Luar Ektoplasmik"
     },
     {
       "line_no": 414,
       "key": "BlackSlimeBoss_desc",
       "category": "ui_or_other",
       "en": "Somehow Shandor's cult, guided by Ivo himself, discovered a way to lure a young Slor from its home hell dimension into our world.  More impressively they also managed to imprison that Slor within a ghostworld pocket at the heart of Shandor's island mansion. Fueled by hatred, bile and anger and assisted by mechanical monstrosities of Shandor's own design, this captive Slor serves as the powerful guardian of the Lost Island's dimension-aligning orrery machinery.",
-      "id": ""
+      "id": "Entah bagaimana caranya, sekte Shandor di bawah bimbingan Ivo sendiri menemukan cara untuk memancing seekor Slor muda dari dimensi neraka asalnya menuju dunia kita. Lebih mengesankannya lagi, mereka juga berhasil memenjarakan Slor tersebut di dalam kantong dimensi dunia hantu tepat di jantung wastu pulau milik Shandor. Digerakkan oleh kebencian, kedengkian, dan amarah serta ditopang oleh mesin-mesin mengerikan rancangan Shandor sendiri, Slor tawanan ini berfungsi sebagai penjaga tangguh bagi mesin oreri penyelarasan dimensi di Lost Island."
     },
     {
       "line_no": 416,
@@ -2179,21 +2179,21 @@
       "key": "Shandor_class",
       "category": "ui_or_other",
       "en": "Class VII Transformed Mortal Remnant",
-      "id": ""
+      "id": "Class VII - Roh Fana Berubah Wujud"
     },
     {
       "line_no": 418,
       "key": "Shandor_special",
       "category": "ui_or_other",
       "en": "Protected by Mystical Barriers",
-      "id": ""
+      "id": "Dilindungi Penghalang Mistis"
     },
     {
       "line_no": 419,
       "key": "Shandor_desc",
       "category": "ui_or_other",
       "en": "Though his early history is problematic and open to debate, it is known that Ivo Shandor was a medical doctor who performed a lot of unnecessary surgery as well as an architect of some renown. After World War I, Shandor decided that society was too sick to survive. On June 6th, 1920, he started a secret society of Gozer Worshipers, numbering nearly 1,000, dedicated to bringing about the end of the world. @@newline@@ It is now known that Shandor and his followers researched heavily into the paranormal, especially in the areas of pre-apocalism and ectoplasmic hybridology. @@newline@@ During the same time, Shandor apparently also made some serious connections within the Gozarian pantheon because, following his death, he has undergone a complete transformation and has become a major Gozerian power himself.",
-      "id": "",
+      "id": "Meskipun riwayat masa mudanya simpang siur dan masih diperdebatkan, diketahui bahwa Ivo Shandor dulunya adalah seorang dokter medis yang gemar melakukan banyak operasi tak perlu sekaligus arsitek yang cukup ternama. Seusai Perang Dunia I, Shandor menyimpulkan bahwa masyarakat manusia sudah terlalu bobrok untuk bertahan hidup. Pada tanggal 6 Juni 1920, ia mendirikan perkumpulan rahasia pemuja Gozer yang beranggotakan hampir 1.000 orang dan berdedikasi untuk mendatangkan kiamat bagi dunia. @@newline@@ Kini diketahui bahwa Shandor dan para pengikutnya melakukan riset mendalam di bidang paranormal, terutama mengenai pra-apokaliptisisme serta hibridologi ektoplasmik. @@newline@@ Pada kurun waktu yang sama, Shandor rupanya juga menjalin hubungan serius dengan jajaran dewa Gozerian karena, setelah kematiannya, ia mengalami transformasi menyeluruh dan menjelma menjadi salah satu kekuatan besar Gozerian itu sendiri.",
       "macros": [
         "@@newline@@",
         "@@newline@@"
@@ -2218,14 +2218,14 @@
       "key": "envCollect_10_preName",
       "category": "ui_or_other",
       "en": "Old suitcase",
-      "id": ""
+      "id": "Koper tua"
     },
     {
       "line_no": 440,
       "key": "envCollect_10_scan",
       "category": "ui_or_other",
       "en": "Old-fashioned suitcase plastered with travel stickers from around the world.",
-      "id": ""
+      "id": "Koper model lama yang penuh tempelan stiker perjalanan dari seluruh penjuru dunia."
     },
     {
       "line_no": 441,
@@ -2239,7 +2239,7 @@
       "key": "envCollect_10_desc",
       "category": "ui_or_other",
       "en": "c.1865 The Voyaging Case Internationale has been appearing at train stations, loading docks, and airports since the mid 1800's. Porters and baggage handlers around the globe whisper its legend. Generally regarded as friendly.",
-      "id": ""
+      "id": "Sekitar 1865. Voyaging Case Internationale telah menampakkan diri di berbagai stasiun kereta api, dermaga bongkar muat, dan bandara sejak pertengahan abad ke-19. Para porter dan petugas bagasi di seluruh dunia membisikkan legendanya. Secara umum dianggap bersahabat."
     },
     {
       "line_no": 444,
@@ -2260,14 +2260,14 @@
       "key": "envCollect_11_preName",
       "category": "ui_or_other",
       "en": "Antique service bell",
-      "id": ""
+      "id": "Bel layanan antik"
     },
     {
       "line_no": 447,
       "key": "envCollect_11_scan",
       "category": "ui_or_other",
       "en": "An antique brass service bell.",
-      "id": ""
+      "id": "Sebuah bel meja layanan antik berbahan kuningan."
     },
     {
       "line_no": 448,
@@ -2281,7 +2281,7 @@
       "key": "envCollect_11_desc",
       "category": "ui_or_other",
       "en": "Origin unknown, but reportedly seen in the Hotel de Jardin Printanier just before its disappearance (the hotel, not the bell). How this paranormally significant artifact ended up in the Hotel Sedgewick is anyone's guess, though its impact on customer service cannot be underestimated.",
-      "id": ""
+      "id": "Asal-usulnya tidak diketahui, tetapi dilaporkan sempat terlihat di Hotel de Jardin Printanier tepat sebelum lenyap secara misterius (hotelnya yang lenyap, bukan belnya). Bagaimana artefak bernilai paranormal tinggi ini bisa berakhir di Hotel Sedgewick masih menjadi teka-teki, meskipun dampaknya terhadap layanan pelanggan jelas tidak bisa diremehkan."
     },
     {
       "line_no": 451,
@@ -2302,14 +2302,14 @@
       "key": "envCollect_12_preName",
       "category": "ui_or_other",
       "en": "Room service tray",
-      "id": ""
+      "id": "Nampan layanan kamar"
     },
     {
       "line_no": 454,
       "key": "envCollect_12_scan",
       "category": "ui_or_other",
       "en": "A very old silver, smoke-stained room service tray.",
-      "id": ""
+      "id": "Nampan perak layanan kamar yang sangat tua dan bernoda asap."
     },
     {
       "line_no": 455,
@@ -2323,7 +2323,7 @@
       "key": "envCollect_12_desc",
       "category": "ui_or_other",
       "en": "c.1893 Fine silver service set purchased as a lot from the famed Austrian Hotel de Gustav after it mysteriously burned down. This is the only piece from the set known to appear at the Sedgewick rooms unbidden and unaccompanied. Frightened guests are often unsure as to the proper gratuity for this service.",
-      "id": ""
+      "id": "Sekitar 1893. Satu set peralatan saji perak halus yang dibeli borongan dari Hotel de Gustav yang ternama di Austria setelah gedung itu terbakar habis secara misterius. Ini adalah satu-satunya bagian dari set tersebut yang kerap muncul di kamar-kamar Sedgewick tanpa dipesan dan tanpa pengantar. Para tamu yang ketakutan sering kali bingung menentukan besaran tip yang pantas untuk layanan ini."
     },
     {
       "line_no": 458,
@@ -2344,14 +2344,14 @@
       "key": "envCollect_13_preName",
       "category": "ui_or_other",
       "en": "Old painting",
-      "id": ""
+      "id": "Lukisan tua"
     },
     {
       "line_no": 461,
       "key": "envCollect_13_scan",
       "category": "ui_or_other",
       "en": "A portrait of G. M. Sedgewick, misanthrope turned hotelier.",
-      "id": ""
+      "id": "Lukisan potret G. M. Sedgewick, pembenci manusia yang beralih profesi menjadi pengusaha hotel."
     },
     {
       "line_no": 462,
@@ -2365,7 +2365,7 @@
       "key": "envCollect_13_desc",
       "category": "ui_or_other",
       "en": "c.1910 When Godfrey McCallister Sedgewick opened his grand hotel, many thought it strange that someone who detested people so thoroughly would open a business where so many were invited to come.",
-      "id": ""
+      "id": "Sekitar 1910. Ketika Godfrey McCallister Sedgewick membuka hotel megahnya, banyak orang merasa heran mengapa seseorang yang begitu membenci sesama manusia justru membuka bisnis yang mengundang kedatangan begitu banyak tamu."
     },
     {
       "line_no": 465,
@@ -2386,14 +2386,14 @@
       "key": "envCollect_14_preName",
       "category": "ui_or_other",
       "en": "Stainless steel toaster",
-      "id": ""
+      "id": "Pemanggang roti baja nirkarat"
     },
     {
       "line_no": 468,
       "key": "envCollect_14_scan",
       "category": "ui_or_other",
       "en": "This two slice toaster resonates with PK energy.",
-      "id": ""
+      "id": "Pemanggang roti dua iris ini beresonansi dengan PK Energy."
     },
     {
       "line_no": 469,
@@ -2407,7 +2407,7 @@
       "key": "envCollect_14_desc",
       "category": "ui_or_other",
       "en": "c.1968 Madame Dee, a powerful but dying medium, cast her estimable power for prophecy into the object nearest to her as she drew her final breath. The Toaster of Sights Unseen can answer any questions posed about the future.",
-      "id": ""
+      "id": "Sekitar 1968. Madame Dee, seorang cenayang sakti yang sedang sekarat, menyalurkan kekuatan ramalannya yang luar biasa ke benda terdekat saat mengembuskan napas terakhirnya. Toaster of Sights Unseen mampu menjawab pertanyaan apa pun yang diajukan mengenai masa depan."
     },
     {
       "line_no": 472,
@@ -2428,14 +2428,14 @@
       "key": "envCollect_15_preName",
       "category": "ui_or_other",
       "en": "A familiar-looking doll",
-      "id": ""
+      "id": "Boneka yang tampak familier"
     },
     {
       "line_no": 475,
       "key": "envCollect_15_scan",
       "category": "ui_or_other",
       "en": "This model of Stay Puft just can't seem to stay in one place.",
-      "id": ""
+      "id": "Figur Stay Puft ini tampaknya tidak pernah bisa diam di satu tempat."
     },
     {
       "line_no": 476,
@@ -2449,7 +2449,7 @@
       "key": "envCollect_15_desc",
       "category": "ui_or_other",
       "en": "c.1989 A Ghostbusters craze broke throughout NYC following the Vigo Incident of '89. Souvenir street vendors moved literal tons of unlicensed clothing and cheap knockoff novelties. It's estimated that Stay Puft figures outsold the usually bestselling Statue of Liberty by more than two to one that year (even the new windup walking version of Libby). The trend faded almost as quickly as it began, and sales of Ghostbusters merchandise dwindled. Some remainders can still be found on the streets of Manhattan and the Boroughs, and may even be imbued with supernatural elements.",
-      "id": ""
+      "id": "Sekitar 1989. Demam Ghostbusters melanda seluruh kota New York menyusul Insiden Vigo tahun '89. Para pedagang suvenir kaki lima menjual berton-ton pakaian tanpa lisensi dan pernak-pernik tiruan murahan. Diperkirakan penjualan figur Stay Puft mengalahkan suvenir terlaris biasanya, Patung Liberty, dengan perbandingan lebih dari dua banding satu pada tahun itu (bahkan mengalahkan versi mainan putar Patung Liberty yang bisa berjalan). Tren tersebut meredup hampir secepat kemunculannya, dan penjualan pernak-pernik Ghostbusters pun merosot. Sebagian sisa stoknya masih dapat ditemukan di jalanan Manhattan dan wilayah sekitarnya, bahkan mungkin telah terisi unsur-unsur supranatural."
     },
     {
       "line_no": 480,
@@ -2470,14 +2470,14 @@
       "key": "envCollect_20_preName",
       "category": "ui_or_other",
       "en": "Bottle wrapped in a brown paper bag",
-      "id": ""
+      "id": "Botol berbungkus kantong kertas cokelat"
     },
     {
       "line_no": 483,
       "key": "envCollect_20_scan",
       "category": "ui_or_other",
       "en": "This bottle of cough syrup never runs dry.",
-      "id": ""
+      "id": "Botol sirup obat batuk ini tidak pernah habis isinya."
     },
     {
       "line_no": 484,
@@ -2491,7 +2491,7 @@
       "key": "envCollect_20_desc",
       "category": "ui_or_other",
       "en": "c.1944 The fabled Bottomless Bottle of 3-Toed Jenkins, a notoriously unrepentant tramp that rode the rails in the 30's and 40's. The legend goes that he was called \"Speedy Jenkins\" before he exchanged something dear to him for a bottle of cough syrup that never runs dry.",
-      "id": ""
+      "id": "Sekitar 1944. Botol Tak Berdasar yang melegenda milik 3-Toed Jenkins, seorang gelandangan bengal yang terkenal suka menumpang kereta barang pada era 30-an dan 40-an. Menurut legenda, ia dulunya dijuluki \"Speedy Jenkins\" sebelum menukarkan sesuatu yang sangat berharga dari tubuhnya demi sebotol sirup obat batuk yang tak pernah kering."
     },
     {
       "line_no": 487,
@@ -2512,14 +2512,14 @@
       "key": "envCollect_21_preName",
       "category": "ui_or_other",
       "en": "A large, abstract painting",
-      "id": ""
+      "id": "Lukisan abstrak berukuran besar"
     },
     {
       "line_no": 490,
       "key": "envCollect_21_scan",
       "category": "ui_or_other",
       "en": "This painting's image shifts unnaturally.",
-      "id": ""
+      "id": "Gambar pada lukisan ini bergeser secara tak wajar."
     },
     {
       "line_no": 491,
@@ -2533,7 +2533,7 @@
       "key": "envCollect_21_desc",
       "category": "ui_or_other",
       "en": "c.1954 Painted by the famed \"Madman of the Hague,\" Remco de Groot. De Groot was infamous for supposedly using his own blood, and the blood of others, to construct his modernist masterpieces. This was later proven just a wild rumor, however.",
-      "id": ""
+      "id": "Sekitar 1954. Dilukis oleh sosok termasyhur berjuluk \"Si Gila dari Den Haag\", Remco de Groot. De Groot terkenal karena konon menggunakan darahnya sendiri, serta darah orang lain, untuk menciptakan mahakarya modernisnya. Namun, kabar itu belakangan terbukti hanya desas-desus liar semata."
     },
     {
       "line_no": 494,
@@ -2554,14 +2554,14 @@
       "key": "envCollect_22_preName",
       "category": "ui_or_other",
       "en": "Bright orange traffic cone",
-      "id": ""
+      "id": "Kerucut lalu lintas oranye terang"
     },
     {
       "line_no": 497,
       "key": "envCollect_22_scan",
       "category": "ui_or_other",
       "en": "Ordinary looking traffic cone that just won't keep still.",
-      "id": ""
+      "id": "Kerucut lalu lintas yang tampak biasa saja namun tidak mau diam."
     },
     {
       "line_no": 498,
@@ -2575,7 +2575,7 @@
       "key": "envCollect_22_desc",
       "category": "ui_or_other",
       "en": "c.1979 Charged with a high level of PK energy as well as a strange sense of mischievousness, this ordinary looking traffic cone has been known to maliciously change position - confusing drivers and racking up an impressive string of bizarre traffic accidents.",
-      "id": ""
+      "id": "Sekitar 1979. Bermuatan PK Energy tingkat tinggi sekaligus selera kejahilan yang aneh, kerucut lalu lintas yang tampak biasa ini terkenal suka berpindah posisi secara usil - membingungkan para pengemudi dan mencatatkan rentetan panjang kecelakaan lalu lintas yang ganjil."
     },
     {
       "line_no": 501,
@@ -2596,14 +2596,14 @@
       "key": "envCollect_23_preName",
       "category": "ui_or_other",
       "en": "Scale Model of a Building",
-      "id": ""
+      "id": "Maket Skala Gedung"
     },
     {
       "line_no": 504,
       "key": "envCollect_23_scan",
       "category": "ui_or_other",
       "en": "This model building emits a disturbing glow.",
-      "id": ""
+      "id": "Maket gedung ini memancarkan pendar cahaya yang meresahkan."
     },
     {
       "line_no": 505,
@@ -2617,7 +2617,7 @@
       "key": "envCollect_23_desc",
       "category": "ui_or_other",
       "en": "c.1926 American occultist John George Hohman commissioned a scale model for a domestic center of evil, \"Black Low-Rise of Tri\" from the Shandor architectural firm. The model was completed, but Hohman never returned to claim, or pay for it.",
-      "id": ""
+      "id": "Sekitar 1926. Okultis asal Amerika, John George Hohman, memesan pembuatan maket skala untuk pusat kejahatan domestik bernama \"Black Low-Rise of Tri\" kepada biro arsitektur Shandor. Maket tersebut selesai dikerjakan, tetapi Hohman tidak pernah kembali untuk mengambil ataupun membayarnya."
     },
     {
       "line_no": 508,
@@ -2638,14 +2638,14 @@
       "key": "envCollect_24_preName",
       "category": "ui_or_other",
       "en": "Desk Phone",
-      "id": ""
+      "id": "Telepon Meja"
     },
     {
       "line_no": 511,
       "key": "envCollect_24_scan",
       "category": "ui_or_other",
       "en": "A gleaming red desk phone.",
-      "id": ""
+      "id": "Sebuah telepon meja berwarna merah mengilap."
     },
     {
       "line_no": 512,
@@ -2659,7 +2659,7 @@
       "key": "envCollect_24_desc",
       "category": "ui_or_other",
       "en": "c.1965 There were only five production models of TeleCo's \"Red Phone\" ever made. It's rumored that the phone only completed calls for those about to die.",
-      "id": ""
+      "id": "Sekitar 1965. Hanya ada lima unit produksi \"Telepon Merah\" buatan TeleCo yang pernah dibuat. Konon, telepon ini hanya menyambungkan panggilan bagi mereka yang sebentar lagi akan menjemput ajal."
     },
     {
       "line_no": 515,
@@ -2680,14 +2680,14 @@
       "key": "envCollect_25_preName",
       "category": "ui_or_other",
       "en": "A large lunchbox",
-      "id": ""
+      "id": "Kotak bekal besar"
     },
     {
       "line_no": 518,
       "key": "envCollect_25_scan",
       "category": "ui_or_other",
       "en": "A suspiciously lively lunchbox.",
-      "id": ""
+      "id": "Kotak bekal yang bergerak lincah secara mencurigakan."
     },
     {
       "line_no": 519,
@@ -2701,7 +2701,7 @@
       "key": "envCollect_25_desc",
       "category": "ui_or_other",
       "en": "c.1940 World-famous magician Angelo Gaillano had an older brother, Ronald, who was said to be an even more talented magician than Angelo. Ronald wasn't good with audiences, though, so took up construction work when he couldn't get regular stage work.",
-      "id": ""
+      "id": "Sekitar 1940. Pesulap tersohor dunia Angelo Gaillano memiliki seorang kakak laki-laki bernama Ronald, yang disebut-sebut memiliki bakat sulap melebihi Angelo. Namun, Ronald canggung menghadapi penonton, sehingga ia beralih menjadi pekerja konstruksi ketika gagal mendapatkan pekerjaan panggung tetap."
     },
     {
       "line_no": 523,
@@ -2722,14 +2722,14 @@
       "key": "envCollect_30_preName",
       "category": "ui_or_other",
       "en": "Chair",
-      "id": ""
+      "id": "Kursi"
     },
     {
       "line_no": 526,
       "key": "envCollect_30_scan",
       "category": "ui_or_other",
       "en": "This chair hisses unnervingly.",
-      "id": ""
+      "id": "Kursi ini mendesis secara menggelisahkan."
     },
     {
       "line_no": 527,
@@ -2743,7 +2743,7 @@
       "key": "envCollect_30_desc",
       "category": "ui_or_other",
       "en": "c.1957 Originally owned by self-proclaimed wizard and prankster, Franklin \"Laffy\" Wurst. Wurst felt that the famous whoopee cushion gag, while amusing, needed an update. He supposedly summoned a sub-demon and bound it to the chair, then invited obnoxious dinner guests to have a seat, to their eventual horror and embarrassment. Wurst was shot and killed by a particularly temperamental victim.",
-      "id": ""
+      "id": "Sekitar 1957. Awalnya dimiliki oleh pria yang mengaku sebagai penyihir sekaligus tukang jahil, Franklin \"Laffy\" Wurst. Wurst merasa bahwa lelucon bantal kentut klasik, meskipun lucu, perlu diperbarui. Ia konon memanggil iblis tingkat rendah dan mengikatnya ke kursi tersebut, lalu mempersilakan tamu-tamu makan malam yang menyebalkan untuk duduk di atasnya, hingga membuat mereka ngeri dan malu setengah mati. Wurst akhirnya tewas ditembak oleh salah satu korbannya yang sangat pemarah."
     },
     {
       "line_no": 530,
@@ -2764,14 +2764,14 @@
       "key": "envCollect_31_preName",
       "category": "ui_or_other",
       "en": "Painting of an old woman",
-      "id": ""
+      "id": "Lukisan seorang wanita tua"
     },
     {
       "line_no": 533,
       "key": "envCollect_31_scan",
       "category": "ui_or_other",
       "en": "This portrait of the Librarian is strangely... dynamic.",
-      "id": ""
+      "id": "Lukisan potret sang Pustakawan ini terasa aneh dan... begitu hidup."
     },
     {
       "line_no": 534,
@@ -2785,7 +2785,7 @@
       "key": "envCollect_31_desc",
       "category": "ui_or_other",
       "en": "c.1923 Eleanor Twitty, head of the New York Public Library's Special Collections, was murdered by her lover, philologist Edmund Hoover, when she denied him further access to Special Collections. Hoover was later revealed as an incorrigible serial killer and was executed by the state. Twitty is memorialized as a dedicated Librarian that gave her life protecting the books she so dearly loved.",
-      "id": ""
+      "id": "Sekitar 1923. Eleanor Twitty, kepala bagian Koleksi Khusus di New York Public Library, dibunuh oleh kekasihnya sendiri, ahli filologi Edmund Hoover, ketika ia menolak memberikan akses lebih lanjut ke ruang Koleksi Khusus. Hoover kemudian terungkap sebagai pembunuh berantai berdarah dingin dan dieksekusi mati oleh negara. Twitty dikenang sebagai Pustakawan berdedikasi yang mengorbankan nyawanya demi melindungi buku-buku yang begitu ia cintai."
     },
     {
       "line_no": 537,
@@ -2806,14 +2806,14 @@
       "key": "envCollect_32_preName",
       "category": "ui_or_other",
       "en": "Reading Lamp",
-      "id": ""
+      "id": "Lampu Baca"
     },
     {
       "line_no": 540,
       "key": "envCollect_32_scan",
       "category": "ui_or_other",
       "en": "Green-shaded brass reading lamp that turns itself on and off.",
-      "id": ""
+      "id": "Lampu baca kuningan berkap hijau yang menyala dan mati dengan sendirinya."
     },
     {
       "line_no": 541,
@@ -2827,7 +2827,7 @@
       "key": "envCollect_32_desc",
       "category": "ui_or_other",
       "en": "c.1959 Celebrated novelist Arthur Houston conceived and conducted research for his new books at this library table, under this lamp, for over thirty years. Severe writer's block gripped him in his sixties and wouldn't let go. Houston's psychic frustration channeled to the lamp and resides there now, refusing to let anyone read under its light.",
-      "id": ""
+      "id": "Sekitar 1959. Novelis ternama Arthur Houston menggagas dan melakukan riset untuk buku-buku barunya di meja perpustakaan ini, di bawah sorot lampu ini, selama lebih dari tiga puluh tahun. Kebuntuan menulis yang parah melandanya saat menginjak usia enam puluhan dan tak kunjung hilang. Rasa frustrasi psikis Houston tersalurkan ke dalam lampu tersebut dan menetap di sana hingga kini, menolak membiarkan siapa pun membaca di bawah cahayanya."
     },
     {
       "line_no": 544,
@@ -2848,14 +2848,14 @@
       "key": "envCollect_33_preName",
       "category": "ui_or_other",
       "en": "Persian Rug",
-      "id": ""
+      "id": "Permadani Persia"
     },
     {
       "line_no": 547,
       "key": "envCollect_33_scan",
       "category": "ui_or_other",
       "en": "A strangely buoyant Persian Rug",
-      "id": ""
+      "id": "Permadani Persia yang melayang secara ganjil."
     },
     {
       "line_no": 548,
@@ -2869,7 +2869,7 @@
       "key": "envCollect_33_desc",
       "category": "ui_or_other",
       "en": "c.1256 Antique carpet imbued with the power of flight by minor Persian magus Ali El-Baluu. On its maiden flight around his palace, the rug dipped erratically, and the corpulent El-Baluu tumbled off while more than 90 feet in the air. He died instantly on impact.",
-      "id": ""
+      "id": "Sekitar 1256. Permadani antik yang diberi kekuatan terbang oleh penyihir minor asal Persia, Ali El-Baluu. Dalam penerbangan perdananya mengelilingi istana, permadani tersebut menukik tak terkendali hingga El-Baluu yang bertubuh tambun terjungkal dari ketinggian lebih dari 90 kaki. Ia tewas seketika saat menghantam tanah."
     },
     {
       "line_no": 551,
@@ -2890,14 +2890,14 @@
       "key": "envCollect_34_preName",
       "category": "ui_or_other",
       "en": "Chair",
-      "id": ""
+      "id": "Kursi"
     },
     {
       "line_no": 554,
       "key": "envCollect_34_scan",
       "category": "ui_or_other",
       "en": "This chair apparently has trouble staying in the same place.",
-      "id": ""
+      "id": "Kursi ini rupanya sulit berdiam di tempat yang sama."
     },
     {
       "line_no": 555,
@@ -2911,7 +2911,7 @@
       "key": "envCollect_34_desc",
       "category": "ui_or_other",
       "en": "c.1976 Nate Featherwell, aspiring ventriloquist, had big dreams but not much talent. He spent his life savings on a charm from a voodoo priestess. When used correctly the spell would bring wood to life. Nate hoped to use it to charm his dummy, Smuggy, but accidentally worked his spell on the chair he sat on instead. The chair, alive but ignored, grew jealous of the attention Featherwell lavished on the inanimate Smuggy, and did away with them both in a rage-fueled wood-chipper \"accident.\" The chair slipped away unnoticed and remains at large to this day.",
-      "id": ""
+      "id": "Sekitar 1976. Nate Featherwell, seorang calon pesulap suara perut, memiliki mimpi besar tetapi minim bakat. Ia menguras tabungan seumur hidupnya demi membeli jimat dari seorang pendeta wanita voodoo. Bila digunakan dengan benar, mantra itu akan menghidupkan benda kayu. Nate berharap dapat menggunakannya untuk menyihir boneka kayunya, Smuggy, tetapi ia justru tanpa sengaja merapalkan mantra tersebut ke kursi yang sedang ia duduki. Sang kursi, yang kini hidup namun terabaikan, menjadi cemburu melihat perhatian yang dicurahkan Featherwell kepada Smuggy yang mati, lalu menghabisi keduanya dalam sebuah \"kecelakaan\" mesin pencacah kayu yang dipicu amarah. Kursi itu menyelinap pergi tanpa terlihat dan masih berkeliaran bebas hingga hari ini."
     },
     {
       "line_no": 558,
@@ -2932,14 +2932,14 @@
       "key": "envCollect_35_preName",
       "category": "ui_or_other",
       "en": "Wall calendar",
-      "id": ""
+      "id": "Kalender dinding"
     },
     {
       "line_no": 561,
       "key": "envCollect_35_scan",
       "category": "ui_or_other",
       "en": "The calendar's vegetable-themed pin-up girl seems to change.",
-      "id": ""
+      "id": "Gambar gadis pin-up bertema sayuran pada kalender ini tampak berubah-ubah."
     },
     {
       "line_no": 562,
@@ -2953,7 +2953,7 @@
       "key": "envCollect_35_desc",
       "category": "ui_or_other",
       "en": "c.1975, While surveying the contents of seventeen crates of old stock photographs he'd bought as a lot at an auction, calendar publisher Werner Gischman came across a treasure-trove of photos: a twenty-year collection of ravishing pin-ups of Parade Queens from New York Thanksgiving Parade. Gischman recognized the goldmine he'd stumbled upon, a nostalgic pin-up craze was sweeping the nation in '75, and he rushed to print the collection as a sixteen-month calendar. @@newline@@ What Gischman didn't know was that the photos, when arranged in a certain order, deciphered a code that points toward the true origin of the Devil (an origin that, as it turns out, is far less impressive than most people think). @@newline@@ Foresworn to protect this secret for untold generations, dark cultist sect, The Vigilant Legion of the Black Pit, realized the calendar had reached store shelves too late to stop it. In a last-ditch effort to keep the code secure, the Vigilant Legion cast a spell over all the crates of calendars, so that the pages would flip and switch constantly. As it turned out, nobody was really interested in Parade Queens from the 50's and 60's, and the calendar sold less than a dozen copies. The Vigilant Legion bought up most of them, and Gischman gave the rest to friends and family at Christmas. Embarrassed by their alacrity, the Vigilant Legion of the Black Pit murdered them all anyway, just to be thorough.",
-      "id": "",
+      "id": "Sekitar 1975. Saat memeriksa isi tujuh belas peti foto stok lama yang ia beli borongan di sebuah lelang, penerbit kalender Werner Gischman menemukan harta karun berupa koleksi foto selama dua puluh tahun yang menampilkan potret pin-up memikat para Ratu Pawai dari Parade Thanksgiving New York. Gischman langsung menyadari tambang emas yang ia temukan; tren nostalgia pin-up sedang melanda seluruh negeri pada tahun '75, sehingga ia bergegas mencetak koleksi tersebut menjadi kalender enam belas bulan. @@newline@@ Apa yang tidak diketahui Gischman adalah bahwa foto-foto tersebut, apabila disusun dalam urutan tertentu, akan memecahkan sebuah sandi yang menunjuk pada asal-usul sejati sang Iblis (asal-usul yang, ternyata, jauh kurang mengesankan dari bayangan kebanyakan orang). @@newline@@ Telah bersumpah untuk menjaga rahasia ini selama bergenerasi-generasi, sekte sesat bernama The Vigilant Legion of the Black Pit terlambat menyadari bahwa kalender tersebut sudah telanjur dipajang di rak-rak toko. Dalam upaya terakhir demi mengamankan sandi itu, Vigilant Legion merapalkan mantra ke seluruh peti kalender agar lembar-lembar halamannya terus membalik dan bertukar posisi tanpa henti. Namun kenyataannya, tak seorang pun benar-benar tertarik pada Ratu Pawai dari era 50-an dan 60-an, sehingga kalender itu terjual kurang dari selusin eksemplar. Vigilant Legion memborong sebagian besar sisanya, sementara Gischman membagikan sisanya lagi kepada teman dan keluarganya saat Natal. Merasa malu atas kepanikan berlebihan mereka sendiri, The Vigilant Legion of the Black Pit tetap saja membantai mereka semua, sekadar demi ketuntasan kerja.",
       "macros": [
         "@@newline@@",
         "@@newline@@"
@@ -2978,14 +2978,14 @@
       "key": "envCollect_40_preName",
       "category": "ui_or_other",
       "en": "Pre-Columbian Mask",
-      "id": ""
+      "id": "Topeng Pra-Columbus"
     },
     {
       "line_no": 569,
       "key": "envCollect_40_scan",
       "category": "ui_or_other",
       "en": "A faint whispering rises from this ritual mask.",
-      "id": ""
+      "id": "Bisikan samar terdengar keluar dari topeng ritual ini."
     },
     {
       "line_no": 570,
@@ -2999,7 +2999,7 @@
       "key": "envCollect_40_desc",
       "category": "ui_or_other",
       "en": "c.1915 Leslie Campbell, niece of archaeologist Professor Gordon Campbell, received the Huxatli Ritual Mask of Bad Advice in a package from her uncle. It was the last anyone ever heard from him. In the package was a cryptic note: \"Don't listen.\" But, eventually, she did.",
-      "id": ""
+      "id": "Sekitar 1915. Leslie Campbell, keponakan arkeolog Profesor Gordon Campbell, menerima Huxatli Ritual Mask of Bad Advice di dalam paket kiriman pamannya. Itulah kabar terakhir yang pernah terdengar dari sang profesor. Di dalam paket tersebut terselip secarik pesan singkat yang misterius: \"Jangan dengarkan.\" Namun, pada akhirnya, Leslie tetap mendengarkannya."
     },
     {
       "line_no": 573,
@@ -3020,14 +3020,14 @@
       "key": "envCollect_41_preName",
       "category": "ui_or_other",
       "en": "Civil War rifle",
-      "id": ""
+      "id": "Senapan Perang Saudara"
     },
     {
       "line_no": 576,
       "key": "envCollect_41_scan",
       "category": "ui_or_other",
       "en": "This plaque-mounted Civil War rifle suffused with PK energy.",
-      "id": ""
+      "id": "Senapan Perang Saudara berbingkai plakat ini sarat akan PK Energy."
     },
     {
       "line_no": 577,
@@ -3041,7 +3041,7 @@
       "key": "envCollect_41_desc",
       "category": "ui_or_other",
       "en": "c.1868 Confederate artillery gunner Cecil Starkey deserted his post in the midst of a bloody battle that wiped out his platoon. The last surviving man in his platoon cursed Starkey with his dying breath, \"The cannon you desecrated will yet find ye.\" Starkey was killed years later in a hunting accident, where witnesses claim he somehow fired a 12-pounder cannon shot from his rifle. The shot allegedly bounced from tree to tree until returning to its terrified owner, Cecil Starkey.",
-      "id": ""
+      "id": "Sekitar 1868. Penembak artileri Konfederasi, Cecil Starkey, kabur meninggalkan posnya di tengah pertempuran berdarah yang membantai habis peletonnya. Prajurit terakhir yang bertahan hidup di peletonnya mengutuk Starkey dengan napas penghabisan, \"Meriam yang kaunodai ini kelak akan menemukanmu.\" Starkey tewas bertahun-tahun kemudian dalam sebuah insiden berburu, ketika para saksi mata mengklaim ia entah bagaimana menembakkan peluru meriam seberat 12 pon dari senapannya. Peluru itu konon memantul dari pohon ke pohon sebelum akhirnya berbalik menghantam pemiliknya yang ketakutan setengah mati, Cecil Starkey."
     },
     {
       "line_no": 580,
@@ -3062,14 +3062,14 @@
       "key": "envCollect_42_preName",
       "category": "ui_or_other",
       "en": "Bagged stone head",
-      "id": ""
+      "id": "Kepala batu terbungkus karung"
     },
     {
       "line_no": 583,
       "key": "envCollect_42_scan",
       "category": "ui_or_other",
       "en": "Is this giant stone head... breathing?",
-      "id": ""
+      "id": "Apakah kepala batu raksasa ini... bernapas?"
     },
     {
       "line_no": 584,
@@ -3083,7 +3083,7 @@
       "key": "envCollect_42_desc",
       "category": "ui_or_other",
       "en": "c.1967 BC Once part of a mammoth statue of the evil Egyptian god/warrior Azathotep, this stone head has never been able to keep its mouth shut.  Normally it just breathes heavily and mumbles but occasionally it will whisper a maddening, sanity-dissolving riddle that has sent more than one unlucky listener into the asylum.",
-      "id": ""
+      "id": "Sekitar 1967 SM. Dulunya merupakan bagian dari patung raksasa dewa sekaligus panglima perang Mesir yang jahat, Azathotep, kepala batu ini tidak pernah bisa menutup mulutnya. Biasanya ia hanya bernapas berat dan bergumam, tetapi sesekali ia akan membisikkan teka-teki pengguncang jiwa yang telah mengirim lebih dari satu pendengar sial ke rumah sakit jiwa."
     },
     {
       "line_no": 587,
@@ -3104,14 +3104,14 @@
       "key": "envCollect_43_preName",
       "category": "ui_or_other",
       "en": "Red clay vase",
-      "id": ""
+      "id": "Vas tanah liat merah"
     },
     {
       "line_no": 590,
       "key": "envCollect_43_scan",
       "category": "ui_or_other",
       "en": "Faint scurrying sounds drift from this ancient red clay pot.",
-      "id": ""
+      "id": "Suara cakaran samar terdengar dari dalam guci tanah liat merah kuno ini."
     },
     {
       "line_no": 591,
@@ -3125,7 +3125,7 @@
       "key": "envCollect_43_desc",
       "category": "ui_or_other",
       "en": "c.1700 BC Worshipers of Resheph surreptitiously placed these vessels among goods shipments to enemies. When activated, the vessels produced hordes of various plagues to overwhelm and terrorize enemies. The writing on this particular specimen translates as \"sacred rat jar.\"",
-      "id": ""
+      "id": "Sekitar 1700 SM. Para pemuja Resheph diam-diam menyelipkan guci-guci ini di antara pengiriman barang dagangan ke wilayah musuh. Saat diaktifkan, guci tersebut mengeluarkan gerombolan pembawa berbagai wabah penyakit untuk melumpuhkan dan meneror musuh. Tulisan pada spesimen yang satu ini diterjemahkan sebagai \"guci tikus suci\"."
     },
     {
       "line_no": 594,
@@ -3146,14 +3146,14 @@
       "key": "envCollect_44_preName",
       "category": "ui_or_other",
       "en": "Large painting of gathered businessmen.",
-      "id": ""
+      "id": "Lukisan besar sekumpulan pengusaha."
     },
     {
       "line_no": 597,
       "key": "envCollect_44_scan",
       "category": "ui_or_other",
       "en": "An unusually dynamic painting",
-      "id": ""
+      "id": "Sebuah lukisan yang bergerak hidup secara tak lazim."
     },
     {
       "line_no": 598,
@@ -3167,7 +3167,7 @@
       "key": "envCollect_44_desc",
       "category": "ui_or_other",
       "en": "c.1936 Painter Ambrose Whitman captured the city's most powerful captains of industry in a moment of solemn reflection in a painting entitled, \"The Chairman and the Board of Trustees\".",
-      "id": ""
+      "id": "Sekitar 1936. Pelukis Ambrose Whitman mengabadikan para tokoh industri paling berkuasa di kota ini dalam momen perenungan khidmat melalui lukisan berjudul \"The Chairman and the Board of Trustees\"."
     },
     {
       "line_no": 601,
@@ -3188,14 +3188,14 @@
       "key": "envCollect_45_preName",
       "category": "ui_or_other",
       "en": "Toy Car",
-      "id": ""
+      "id": "Mobil Mainan"
     },
     {
       "line_no": 604,
       "key": "envCollect_45_scan",
       "category": "ui_or_other",
       "en": "A remote controlled Ecto-1 that twitches and whirs on its own.",
-      "id": ""
+      "id": "Mainan Ecto-1 kendali jarak jauh yang menyentak dan menderu sendiri."
     },
     {
       "line_no": 605,
@@ -3209,7 +3209,7 @@
       "key": "envCollect_45_desc",
       "category": "ui_or_other",
       "en": "c.1987 Created as part of the merchandising flood that followed the Ghostbuster's initial success, this remote controlled Ecto-1 was a favorite among the fans. Judging from its occasional twitching and wheel spinning this particular car seems to have had a run-in with a low level possessing sprite who has somewhere else to be.",
-      "id": ""
+      "id": "Sekitar 1987. Diproduksi sebagai bagian dari banjir pernak-pernik yang menyusul kesuksesan awal Ghostbusters, mainan Ecto-1 kendali jarak jauh ini menjadi favorit di kalangan penggemar. Dilihat dari gerakannya yang sesekali menyentak dan rodanya yang berputar sendiri, mobil mainan yang satu ini tampaknya telah dirasuki roh perasuk tingkat rendah yang sedang terburu-buru hendak pergi ke suatu tempat."
     },
     {
       "line_no": 609,
@@ -3230,14 +3230,14 @@
       "key": "envCollect_50_preName",
       "category": "ui_or_other",
       "en": "Strange-looking toilet",
-      "id": ""
+      "id": "Kloset berpenampilan aneh"
     },
     {
       "line_no": 612,
       "key": "envCollect_50_scan",
       "category": "ui_or_other",
       "en": "This scary toilet emits frightening sounds... is someone drowning?",
-      "id": ""
+      "id": "Kloset menyeramkan ini mengeluarkan suara mengerikan... apakah ada orang yang tenggelam?"
     },
     {
       "line_no": 613,
@@ -3251,7 +3251,7 @@
       "key": "envCollect_50_desc",
       "category": "ui_or_other",
       "en": "c.1906, Presented to His Majesty Edward VII as a diplomatic gift from the Moroccan ambassador, this stunning specimen of engineering and craftsmanship has been a harbinger of disaster and death since its initial casting. Unbeknownst to the ambassador, a Turkish drowning demon was bound to the magnificent throne as a fiendish assassination ploy. @@newline@@ An insolent underbutler became the seat's first British victim, when said servant tried to use it before Edward had a chance. The underbutler was dragged to his horrible watery doom, and the toilet was quickly removed from the Royal Palace and thrown in the rubbish. It has since passed through many hands and households, spawning terror and tragedy in each. Even in this day and age, it is difficult to imagine that such a work of beauty is so incredibly deadly.",
-      "id": "",
+      "id": "Sekitar 1906. Dipersembahkan kepada Yang Mulia Raja Edward VII sebagai hadiah diplomatik dari duta besar Maroko, mahakarya teknik dan kerajinan yang memukau ini telah menjadi pembawa petaka serta kematian sejak pertama kali dicetak. Tanpa sepengetahuan sang duta besar, sesosok iblis penenggelam asal Turki telah diikatkan pada singgasana porselen megah tersebut sebagai muslihat pembunuhan yang keji. @@newline@@ Seorang asisten kepala pelayan yang lancang menjadi korban pertamanya di Inggris, ketika pelayan tersebut nekat mencobanya sebelum Raja Edward sempat menggunakannya. Pelayan malang itu diseret menuju ajal mengerikan di dalam air, dan kloset tersebut segera disingkirkan dari Istana Kerajaan lalu dibuang ke tempat sampah. Sejak saat itu, kloset ini berpindah dari tangan ke tangan dan dari rumah ke rumah, menebar teror serta tragedi di setiap tempat. Bahkan di zaman sekarang, sulit membayangkan bahwa karya seindah ini bisa begitu mematikan.",
       "macros": [
         "@@newline@@"
       ]
@@ -3275,14 +3275,14 @@
       "key": "envCollect_51_preName",
       "category": "ui_or_other",
       "en": "A microwave oven",
-      "id": ""
+      "id": "Sebuah oven microwave"
     },
     {
       "line_no": 619,
       "key": "envCollect_51_scan",
       "category": "ui_or_other",
       "en": "Alarming banging and cries for help drift from this microwave.",
-      "id": ""
+      "id": "Suara gedoran mengkhawatirkan dan teriakan minta tolong terdengar dari microwave ini."
     },
     {
       "line_no": 620,
@@ -3296,7 +3296,7 @@
       "key": "envCollect_51_desc",
       "category": "ui_or_other",
       "en": "The origins of this evil cooking device are unclear. What is known, however, is that demons and devils apparently love a home-cooked meal.",
-      "id": ""
+      "id": "Asal-usul alat masak jahat ini belum diketahui secara jelas. Namun satu hal yang pasti, para iblis dan setan rupanya sangat menyukai masakan rumahan."
     },
     {
       "line_no": 623,
@@ -3317,14 +3317,14 @@
       "key": "envCollect_52_preName",
       "category": "ui_or_other",
       "en": "A tangled beard",
-      "id": ""
+      "id": "Janggut kusut"
     },
     {
       "line_no": 626,
       "key": "envCollect_52_scan",
       "category": "ui_or_other",
       "en": "This disgusting, tangled mass of hair twitches and squirms.",
-      "id": ""
+      "id": "Gumpalan rambut kusut yang menjijikkan ini berkedut dan menggeliat."
     },
     {
       "line_no": 627,
@@ -3338,7 +3338,7 @@
       "key": "envCollect_52_desc",
       "category": "ui_or_other",
       "en": "c.1933 Russian demonologist Vladmir Belascu, performed exorcisms throughout Central Russia in the twenties and early thirties. He never noticed that one of the very minor subdemons he cast out had escaped into his beard, a massive and wild nest that stirred envy in most men. Upon his death, the possessed beard left Belascu's face and stowed aboard a freighter to the Americas. The beard has a tendency to affix itself to the chins of unknowing victims while they speak to mock them, but rarely does any real harm.",
-      "id": ""
+      "id": "Sekitar 1933. Pakar demonologi asal Rusia, Vladmir Belascu, melakukan pengusiran setan di seluruh Rusia Tengah pada era dua puluhan hingga awal tiga puluhan. Ia tidak pernah menyadari bahwa salah satu iblis bawahan sangat kecil yang ia usir telah kabur dan bersembunyi di dalam janggutnya - janggut lebat nan liar yang membuat iri kebanyakan pria. Saat Belascu wafat, janggut kerasukan itu melepaskan diri dari wajahnya lalu menyelinap naik ke kapal barang menuju benua Amerika. Janggut ini gemar menempelkan dirinya ke dagu korban yang tak sadar saat mereka sedang berbicara demi memperolok mereka, tetapi jarang menimbulkan bahaya nyata."
     },
     {
       "line_no": 630,
@@ -3359,14 +3359,14 @@
       "key": "envCollect_53_preName",
       "category": "ui_or_other",
       "en": "Old blue jeans",
-      "id": ""
+      "id": "Celana jin biru tua"
     },
     {
       "line_no": 633,
       "key": "envCollect_53_scan",
       "category": "ui_or_other",
       "en": "These pants just keep on truckin'... WITH NOBODY INSIDE!",
-      "id": ""
+      "id": "Celana ini terus melangkah santai... TANPA ADA ORANG DI DALAMNYA!"
     },
     {
       "line_no": 634,
@@ -3380,7 +3380,7 @@
       "key": "envCollect_53_desc",
       "category": "ui_or_other",
       "en": "c.1970, Rumored to have first been haunted during a seance on the Merry Prankster's tour bus, these jeans have long been a staple of the psychedelic supernatural underground. Spotted backstage at Woodstock, caught on grainy 16mm film in the candlelit background of a Haight-Ashbury love-in, photographed riding behind a member of a notorious biker gang fleeing Altamont, the 'Walking Pants' have been around whenever weirdness or tragedy strikes the hipster scene. The 'Walking Pants' are the hippie equivalent to the 'Girl on the Road' ghost story. Prior to their resurfacing this year, they haven't been seen since 1981.",
-      "id": ""
+      "id": "Sekitar 1970. Konon pertama kali kerasukan dalam sebuah ritual pemanggilan arwah di atas bus tur kelompok Merry Pranksters, celana jin ini telah lama menjadi legenda di kalangan bawah tanah supranatural psikedelik. Sempat terlihat di belakang panggung Woodstock, terekam dalam film 16mm berbintik di latar belakang acara kumpul-kumpul Haight-Ashbury yang diterangi lilin, hingga terpotret membonceng anggota geng motor terkenal yang kabur dari Altamont, 'Si Celana Berjalan' selalu hadir setiap kali keanehan atau tragedi menimpa komunitas hipster. 'Si Celana Berjalan' adalah versi kaum hippie dari kisah hantu klasik 'Gadis Penumpang di Tepi Jalan'. Sebelum muncul kembali tahun ini, celana tersebut belum pernah terlihat lagi sejak 1981."
     },
     {
       "line_no": 637,
@@ -3401,14 +3401,14 @@
       "key": "envCollect_54_preName",
       "category": "ui_or_other",
       "en": "An antique clock",
-      "id": ""
+      "id": "Sebuah jam antik"
     },
     {
       "line_no": 640,
       "key": "envCollect_54_scan",
       "category": "ui_or_other",
       "en": "This clock displays the time of death of anyone that sees it.",
-      "id": ""
+      "id": "Jam ini menampilkan waktu kematian siapa saja yang melihatnya."
     },
     {
       "line_no": 641,
@@ -3422,7 +3422,7 @@
       "key": "envCollect_54_desc",
       "category": "ui_or_other",
       "en": "c.1821 The Infamous Swiss Death Clock was constructed by Herschel Glueke, genius but demented watchmaker. It is intended to show the exact time of death of anyone that comes near it. When placed in the Firehouse in close proximity to so many past-life entities, the clock's hands spins out of control. Peter uses it as a desk fan.",
-      "id": ""
+      "id": "Sekitar 1821. Swiss Death Clock yang terkenal keji ini dirakit oleh Herschel Glueke, seorang pembuat jam jenius yang tidak waras. Jam ini dirancang untuk menunjukkan waktu kematian pasti dari siapa pun yang mendekatinya. Begitu diletakkan di dalam Firehouse yang berdekatan dengan begitu banyak entitas masa lampau, jarum jam ini berputar liar tak terkendali. Peter memakainya sebagai kipas angin meja."
     },
     {
       "line_no": 644,
@@ -3443,14 +3443,14 @@
       "key": "envCollect_55_preName",
       "category": "ui_or_other",
       "en": "A book",
-      "id": ""
+      "id": "Sebuah buku"
     },
     {
       "line_no": 647,
       "key": "envCollect_55_scan",
       "category": "ui_or_other",
       "en": "Sounds of music, clinking champagne glasses waft up from this book.",
-      "id": ""
+      "id": "Alunan musik dan denting gelas sampanye menguar keluar dari buku ini."
     },
     {
       "line_no": 648,
@@ -3464,7 +3464,7 @@
       "key": "envCollect_55_desc",
       "category": "ui_or_other",
       "en": "c.1973 As related in her book, \"Confessions of a Broccoli Queen\", the beautiful Sydney Chalmers came to the big city with big dreams and a modeling contract, and was selected Broccoli Queen of the Thanksgiving Day parade in 1967. Little did she know that would be the pinnacle of her career. She went to Hollywood to make movies, but only appeared in a string of low grade exploitation films. A life of ongoing wild parties and desperation led her to pen a sexy and scathing tell-all of the beauty industry. Sydney died in a tragic and somewhat suspect hot tub accident the day the book hit the stands. She never knew that she'd finally found the success she craved, as the book entered bestseller lists and remained there for over two years. Not really cursed, but it's a really good airplane read.",
-      "id": ""
+      "id": "Sekitar 1973. Sebagaimana dikisahkan dalam bukunya, \"Confessions of a Broccoli Queen\", si cantik Sydney Chalmers merantau ke kota besar berbekal mimpi tinggi serta kontrak model, lalu terpilih sebagai Ratu Brokoli dalam pawai Hari Thanksgiving tahun 1967. Tak sedikit pun ia menyangka bahwa itulah puncak tertinggi dalam kariernya. Ia pergi ke Hollywood demi membintangi film layar lebar, tetapi hanya tampil dalam deretan film eksploitasi kelas teri. Kehidupan yang dipenuhi pesta liar dan keputusasaan mendorongnya menulis buku memoar panas nan pedas yang membongkar habis sisi gelap industri kecantikan. Sydney tewas dalam insiden bak mandi air panas yang tragis dan agak mencurigakan tepat pada hari bukunya mulai dijual di pasaran. Ia tidak pernah tahu bahwa dirinya akhirnya meraih kesuksesan yang selama ini ia dambakan, ketika buku itu menembus daftar buku terlaris dan bertahan di sana selama lebih dari dua tahun. Sebenarnya tidak benar-benar terkutuk, tetapi sangat asyik dibaca di pesawat."
     },
     {
       "line_no": 652,
@@ -3485,14 +3485,14 @@
       "key": "envCollect_60_preName",
       "category": "ui_or_other",
       "en": "Strange book",
-      "id": ""
+      "id": "Buku aneh"
     },
     {
       "line_no": 655,
       "key": "envCollect_60_scan",
       "category": "ui_or_other",
       "en": "A dirge-like chanting rises quietly from this dark book.",
-      "id": ""
+      "id": "Lantunan kidung duka terdengar lirih dari buku kelam ini."
     },
     {
       "line_no": 656,
@@ -3506,7 +3506,7 @@
       "key": "envCollect_60_desc",
       "category": "ui_or_other",
       "en": "c.1919 Having resuscitated the Dark Church of Gozer and wanting to increase its popular appeal, Ivo Shandor made attempts at updating ancient Sumerian droning rituals to modern-day worship songs. The practice of singing in the Dark Church was abandoned soon afterward.",
-      "id": ""
+      "id": "Sekitar 1919. Setelah membangkitkan kembali Gereja Gelap Gozer dan ingin mendongkrak daya tarik populernya, Ivo Shandor mencoba memperbarui ritual gumaman Sumeria kuno menjadi lagu-lagu pemujaan bergaya modern. Praktik bernyanyi di dalam Gereja Gelap itu segera ditinggalkan tak lama kemudian."
     },
     {
       "line_no": 659,
@@ -3527,14 +3527,14 @@
       "key": "envCollect_61_preName",
       "category": "ui_or_other",
       "en": "Large painting",
-      "id": ""
+      "id": "Lukisan besar"
     },
     {
       "line_no": 662,
       "key": "envCollect_61_scan",
       "category": "ui_or_other",
       "en": "A strange, transforming painting.",
-      "id": ""
+      "id": "Sebuah lukisan aneh yang wujud gambarnya berubah-ubah."
     },
     {
       "line_no": 663,
@@ -3548,7 +3548,7 @@
       "key": "envCollect_61_desc",
       "category": "ui_or_other",
       "en": "c.1910 Artist and Shandor devotee Vikram Veedam painted this fanciful scene after attending a prestigious foxhunt on Tiamat Island.",
-      "id": ""
+      "id": "Sekitar 1910. Pelukis sekaligus pengikut setia Shandor, Vikram Veedam, melukis pemandangan imajinatif ini seusai menghadiri acara perburuan rubah bergengsi di Tiamat Island."
     },
     {
       "line_no": 666,
@@ -3569,14 +3569,14 @@
       "key": "envCollect_62_preName",
       "category": "ui_or_other",
       "en": "A thin, plastic box",
-      "id": ""
+      "id": "Kotak plastik tipis"
     },
     {
       "line_no": 669,
       "key": "envCollect_62_scan",
       "category": "ui_or_other",
       "en": "An artifact from the future!",
-      "id": ""
+      "id": "Sebuah artefak dari masa depan!"
     },
     {
       "line_no": 670,
@@ -3590,7 +3590,7 @@
       "key": "envCollect_62_desc",
       "category": "ui_or_other",
       "en": "c.2008 Shandor cultists, searching for artifacts from the future that would reveal the outcome of their plan for world destruction, retrieved only this sad, transparent attempt at cross-marketing. It's an awesome movie, though. Available now, only on DVD!",
-      "id": ""
+      "id": "Sekitar 2008. Para pemuja sekte Shandor, yang mencari artefak dari masa depan demi mengetahui hasil akhir rencana penghancuran dunia mereka, justru hanya menemukan upaya pemasaran silang yang menyedihkan dan terang-terangan ini. Meskipun begitu, filmnya memang luar biasa keren. Tersedia sekarang, eksklusif dalam format DVD!"
     },
     {
       "line_no": 673,
@@ -3611,14 +3611,14 @@
       "key": "envCollect_63_preName",
       "category": "ui_or_other",
       "en": "An old captain's wheel",
-      "id": ""
+      "id": "Kemudi kapal tua"
     },
     {
       "line_no": 676,
       "key": "envCollect_63_scan",
       "category": "ui_or_other",
       "en": "This ancient ship wheel creaks, groans and occasionally thunders.",
-      "id": ""
+      "id": "Kemudi kapal kuno ini berderit, mengerang, dan sesekali bergemuruh."
     },
     {
       "line_no": 677,
@@ -3632,7 +3632,7 @@
       "key": "envCollect_63_desc",
       "category": "ui_or_other",
       "en": "c.1796 The Alabaster Wretch was lost with all hands while carrying unspecified cargo from Zanzibar. The ship's manifest records the uneasy misgivings of Captain Alfred Ghaster: \"Crew is on edge. We hear the blasted singing from below decks both night and day now. But there's no one down there! I have resolved to pitch that cursed Albanian's strange-shaped crates overboard tonight, and if he protests he'll go too.\"",
-      "id": ""
+      "id": "Sekitar 1796. Kapal Alabaster Wretch hilang bersama seluruh awaknya saat mengangkut muatan tak dirinci dari Zanzibar. Manifes kapal mencatat firasat gelisah Kapten Alfred Ghaster: \"Para awak kapal mulai tegang. Kami terus mendengar nyanyian terkutuk dari bawah geladak baik siang maupun malam. Padahal tidak ada seorang pun di bawah sana! Aku telah membulatkan tekad untuk membuang peti-peti berbentuk ganjil milik orang Albania terkutuk itu ke laut malam ini, dan jika ia berani protes, ia akan ikut dilempar juga.\""
     },
     {
       "line_no": 680,
@@ -3653,14 +3653,14 @@
       "key": "envCollect_64_preName",
       "category": "ui_or_other",
       "en": "Weird Colored Jars",
-      "id": ""
+      "id": "Stoples Berwarna Aneh"
     },
     {
       "line_no": 683,
       "key": "envCollect_64_scan",
       "category": "ui_or_other",
       "en": "These jars of slime sing a wordless, barbershop-style, harmony.",
-      "id": ""
+      "id": "Stoples-stoples berisi lendir ini menyanyikan harmoni tanpa kata ala kuartet barbershop."
     },
     {
       "line_no": 684,
@@ -3674,7 +3674,7 @@
       "key": "envCollect_64_desc",
       "category": "ui_or_other",
       "en": "The origin of these colorful jars of slime is not known but it can't be all bad. I mean they're singing barbershop, right?",
-      "id": ""
+      "id": "Asal-usul stoples lendir berwarna-warni ini tidak diketahui, tetapi rasanya tidak mungkin sepenuhnya jahat. Maksudku, mereka menyanyikan harmoni barbershop, bukan?"
     },
     {
       "line_no": 687,
@@ -3695,14 +3695,14 @@
       "key": "envCollect_65_preName",
       "category": "ui_or_other",
       "en": "Old stuffed animal",
-      "id": ""
+      "id": "Boneka binatang tua"
     },
     {
       "line_no": 690,
       "key": "envCollect_65_scan",
       "category": "ui_or_other",
       "en": "This decrepit stuffed bear sometimes sounds as bad as it looks.",
-      "id": ""
+      "id": "Boneka beruang usang ini terkadang mengeluarkan suara semengenaskan tampilannya."
     },
     {
       "line_no": 691,
@@ -3716,7 +3716,7 @@
       "key": "envCollect_65_desc",
       "category": "ui_or_other",
       "en": "The origin of this ratty old stuffed bear is not known but its paranormal behavior, the emitting of an off-putting (though strangely compelling) cry of anguish, has been periodically heard since the day it was removed from \"Clough's Museum of Taxidermic Curiosities\" in December, 1867.",
-      "id": ""
+      "id": "Asal-usul boneka beruang tua yang compang-camping ini tidak diketahui, tetapi perilaku paranormalnya - berupa lengkingan pedih yang membuat bulu kuduk merinding (meski entah mengapa memikat) - telah terdengar secara berkala sejak hari boneka ini dipindahkan dari \"Clough's Museum of Taxidermic Curiosities\" pada bulan Desember 1867."
     },
     {
       "line_no": 694,
@@ -3737,14 +3737,14 @@
       "key": "envCollect_70_preName",
       "category": "ui_or_other",
       "en": "Marble funerary bust",
-      "id": ""
+      "id": "Patung dada pemakaman dari marmer"
     },
     {
       "line_no": 697,
       "key": "envCollect_70_scan",
       "category": "ui_or_other",
       "en": "This stone bust just won't meet your eye, no matter how hard you try.",
-      "id": ""
+      "id": "Patung dada batu ini selalu membuang muka dan enggan menatap mata Anda, sekeras apa pun Anda mencoba."
     },
     {
       "line_no": 698,
@@ -3758,7 +3758,7 @@
       "key": "envCollect_70_desc",
       "category": "ui_or_other",
       "en": "c.1734 Friedrich der Mausch was a damned sneak, and was always up to something. His bust, carved by the Italian genius Marscapone, is the exact same way.",
-      "id": ""
+      "id": "Sekitar 1734. Friedrich der Mausch semasa hidupnya adalah bajingan licik yang selalu merencanakan akal bulus. Patung dadanya, yang dipahat oleh seniman jenius asal Italia bernama Marscapone, memiliki tabiat yang persis sama."
     },
     {
       "line_no": 701,
@@ -3779,14 +3779,14 @@
       "key": "envCollect_71_preName",
       "category": "ui_or_other",
       "en": "A mug and balloon",
-      "id": ""
+      "id": "Sebuah mug dan balon"
     },
     {
       "line_no": 704,
       "key": "envCollect_71_scan",
       "category": "ui_or_other",
       "en": "A classy souvenir Ghostbuster's Mug and Balloon",
-      "id": ""
+      "id": "Suvenir berkelas berupa Mug dan Balon Ghostbusters."
     },
     {
       "line_no": 705,
@@ -3800,7 +3800,7 @@
       "key": "envCollect_71_desc",
       "category": "ui_or_other",
       "en": "c.1989 The Ghostbusters offered this souvenir mug and balloon as a service premium during the 'comeback' phase of their career. It's assumed that one of the escapee ghosts from the containment unit snatched these and carried them to the Central Park Cemetery: even ghosts like to pick up a souvenir occasionally.",
-      "id": ""
+      "id": "Sekitar 1989. Para Ghostbusters menawarkan paket suvenir mug dan balon ini sebagai bonus layanan selama fase 'kebangkitan kembali' karier mereka. Diperkirakan salah satu hantu yang kabur dari Containment Unit menyambar benda ini dan membawanya ke Central Park Cemetery: rupanya hantu pun sesekali gemar mengoleksi cendera mata."
     },
     {
       "line_no": 708,
@@ -3821,14 +3821,14 @@
       "key": "envCollect_72_preName",
       "category": "ui_or_other",
       "en": "Cracked head of a Stone Angel",
-      "id": ""
+      "id": "Kepala Stone Angel yang retak"
     },
     {
       "line_no": 711,
       "key": "envCollect_72_scan",
       "category": "ui_or_other",
       "en": "This marble head cries, sobs and wails.",
-      "id": ""
+      "id": "Kepala marmer ini menangis, terisak-isak, dan meratap."
     },
     {
       "line_no": 712,
@@ -3842,7 +3842,7 @@
       "key": "envCollect_72_desc",
       "category": "ui_or_other",
       "en": "c.1943, This statue originally resided with many others in a fountain in a quiet piazza near the Ponte Vecchio. Stories have it that, during World War II, a squad of Blackshirts was brutalizing a woman and her small children. When one of the children fell, his head struck the rim of the fountain, and he died instantly. The fountain's cherubs stirred to life at that moment, wailing and crying, beseeching \"Perche, Il Duce? Perche?\" Indeed, the stone cherubs never stopped, and made such an awful and pain-filled sound that the fountain had to be demolished by explosives. A single stone angel head was gathered up by villagers and hidden in a deep well until Mussolini was overthrown, which is the exact moment the head stopped crying.",
-      "id": ""
+      "id": "Sekitar 1943. Patung ini awalnya berdiri bersama banyak patung lain di sebuah air mancur pada alun-alun tenang dekat Ponte Vecchio. Konon, semasa Perang Dunia II, satu regu milisi Blackshirts menganiaya seorang ibu beserta anak-anaknya yang masih kecil secara brutal. Ketika salah seorang anak terjatuh, kepalanya membentur bibir air mancur hingga tewas seketika. Patung-patung malaikat kecil di air mancur itu sontak bergerak hidup saat itu juga, meratap dan menangis pilu sembari memohon, \"Perche, Il Duce? Perche?\" Patung-patung batu tersebut tak kunjung berhenti menangis dan mengeluarkan suara begitu memilukan hingga air mancur itu terpaksa dihancurkan dengan bahan peledak. Satu kepala malaikat batu dipungut oleh warga desa lalu disembunyikan di dasar sumur tua yang dalam hingga rezim Mussolini tumbang - tepat pada detik ketika kepala batu ini akhirnya berhenti menangis."
     },
     {
       "line_no": 715,
@@ -3863,14 +3863,14 @@
       "key": "envCollect_73_preName",
       "category": "ui_or_other",
       "en": "A strange, black-fruited tree",
-      "id": ""
+      "id": "Pohon aneh berbuah hitam"
     },
     {
       "line_no": 718,
       "key": "envCollect_73_scan",
       "category": "ui_or_other",
       "en": "This tree's fruit matures and then is gone in a burst of smoke.",
-      "id": ""
+      "id": "Buah pohon ini matang seketika lalu lenyap dalam kepulan asap."
     },
     {
       "line_no": 719,
@@ -3884,7 +3884,7 @@
       "key": "envCollect_73_desc",
       "category": "ui_or_other",
       "en": "c.1983 The extremely rare and delicate ghostfruit tree was imported from the deepest swamps of Louisiana by horticulturist Fran Abernathy. Abernathy hybridized the plant with other strains that she never revealed to make it hardier and easier to grow in slightly less satanic climates.",
-      "id": ""
+      "id": "Sekitar 1983. Pohon buah hantu yang sangat langka dan sensitif ini diimpor dari rawa-rawa terdalam di Louisiana oleh ahli hortikultura Fran Abernathy. Abernathy menyilangkan tanaman ini dengan varietas lain yang tak pernah ia ungkapkan agar lebih tangguh dan mudah tumbuh di iklim yang sedikit kurang bernuansa setan."
     },
     {
       "line_no": 722,
@@ -3905,14 +3905,14 @@
       "key": "envCollect_74_preName",
       "category": "ui_or_other",
       "en": "A leering skull",
-      "id": ""
+      "id": "Tengkorak yang menyeringai licik"
     },
     {
       "line_no": 725,
       "key": "envCollect_74_scan",
       "category": "ui_or_other",
       "en": "This skull is overflowing with PK energy.",
-      "id": ""
+      "id": "Tengkorak ini meluap-luap oleh PK Energy."
     },
     {
       "line_no": 726,
@@ -3926,7 +3926,7 @@
       "key": "envCollect_74_desc",
       "category": "ui_or_other",
       "en": "Convinced that society was too sick to survive, Ivo Shandor created a cult dedicated to bringing about the end of the world.  He had more than 1,000 followers when he died and they made sure he was interred in dramatic fashion; following hours of Gozerian rituals his body was carefully placed in a dramatic, if unnerving mausoleum.  In the end, however, time and decay did to him what they do for all - with one exception:  though he rests in pieces, Shandor doesn't rest in peace and his skull occasionally lapses into ranting fits and the odd soliloquies on disappointment and faded glory.",
-      "id": ""
+      "id": "Yakin bahwa masyarakat manusia sudah terlalu bobrok untuk bertahan hidup, Ivo Shandor mendirikan sekte yang berdedikasi untuk mendatangkan kiamat bagi dunia. Ia memiliki lebih dari 1.000 pengikut saat wafat, dan mereka memastikan jasadnya dimakamkan secara megah; seusai ritual Gozerian selama berjam-jam, jenazahnya disemayamkan dengan penuh ketelitian di dalam mausoleum yang dramatis sekaligus mencekam. Namun pada akhirnya, waktu dan pembusukan memperlakukannya sama seperti makhluk fana lainnya - dengan satu pengecualian: meskipun tulang-belulangnya telah tercerai-berai, Shandor sama sekali tidak beristirahat dengan tenang, karena tengkoraknya sesekali masih mengoceh penuh amarah serta melantunkan monolog ganjil tentang kekecewaan dan kejayaan yang telah pudar."
     },
     {
       "line_no": 729,
@@ -3947,14 +3947,14 @@
       "key": "envCollect_75_preName",
       "category": "ui_or_other",
       "en": "A jar containing... something.",
-      "id": ""
+      "id": "Stoples berisi... sesuatu."
     },
     {
       "line_no": 732,
       "key": "envCollect_75_scan",
       "category": "ui_or_other",
       "en": "A jar of formaldehyde containing an unidentifiable, golden organ.",
-      "id": ""
+      "id": "Stoples berisi larutan formalin dengan organ berwarna keemasan yang tak teridentifikasi di dalamnya."
     },
     {
       "line_no": 733,
@@ -3968,7 +3968,7 @@
       "key": "envCollect_75_desc",
       "category": "ui_or_other",
       "en": "c.mid-1300s An unknown Turkish merchant found this curiosity lying in a field. It has changed hands countless times since then. It has no known purpose or use, but instills a sense of wellbeing, and has therefore been treasured by each of its subsequent owners.",
-      "id": ""
+      "id": "Sekitar pertengahan 1300-an. Seorang saudagar Turki tak dikenal menemukan benda unik ini tergeletak di sebuah ladang. Sejak saat itu, benda ini telah berpindah tangan tak terhitung banyaknya. Tidak ada yang tahu fungsi maupun kegunaannya, tetapi benda ini menumbuhkan perasaan tenteram dan nyaman, sehingga selalu dijaga bak harta karun oleh setiap pemiliknya."
     }
   ]
 }
