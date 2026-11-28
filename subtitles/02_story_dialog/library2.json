@@ -190,14 +190,14 @@
       "key": "Diag_Egon_FH3_S_004",
       "category": "subtitle",
       "en": "I added something new to the pack.",
-      "id": "Aku menambahkan sesuatu yang baru ke paket."
+      "id": "Aku menambahkan sesuatu yang baru pada Proton Pack."
     },
     {
       "line_no": 50,
       "key": "Diag_Egon_FH3_S_005",
       "category": "subtitle",
       "en": "This is the PDS: Plasm Distribution System. Basically, it's slime blower, Mark II, heavily modified from the earlier version.",
-      "id": "Ini PDS: Sistem Distribusi Plasma. Pada dasarnya, ini adalah lendir Blower, Mark II, yang banyak dimodifikasi dari versi sebelumnya."
+      "id": "Ini adalah PDS: Plasm Distribution System. Pada dasarnya ini Slime Blower Mark II, hasil modifikasi besar dari versi sebelumnya."
     },
     {
       "line_no": 51,
@@ -267,21 +267,21 @@
       "key": "Diag_Winston_MUS_S_021",
       "category": "subtitle",
       "en": "Whoah! Re-modified Slime Blowers!",
-      "id": "Wah! lendir Blower yang dimodifikasi ulang!"
+      "id": "Wah! Slime Blower yang sudah dimodifikasi ulang!"
     },
     {
       "line_no": 62,
       "key": "Diag_Ray_MUS_S_022",
       "category": "subtitle",
       "en": "Yep. Switch out the nozzles and hose down the goo. The positively charged slime from your pack reacts with black slime, negating it's emanations. Give it a try.",
-      "id": "Ya. Matikan nosel dan selangkan cairannya. lendir bermuatan positif dari paket kamu bereaksi dengan Black Slime, meniadakan pancarannya. Cobalah."
+      "id": "Ya. Ganti noselnya dan semprot lendir itu. Lendir bermuatan positif dari Proton Pack kamu akan bereaksi dengan Black Slime dan menetralkan pancarannya. Cobalah."
     },
     {
       "line_no": 63,
       "key": "Diag_Ray_MUS_S_023",
       "category": "subtitle",
       "en": "See! Neutronized Slime.",
-      "id": "Melihat! lendir yang dinetronisasi."
+      "id": "Lihat! Lendir yang dinetralkan."
     },
     {
       "line_no": 64,
@@ -302,7 +302,7 @@
       "key": "Diag_Ray_MUS_S_111",
       "category": "subtitle",
       "en": "Okay. Listen. Equip your Slime Blower for traction-levitation. Flip that switch on the nozzle. Got it? That activates the Tether function. Use this alternate feature to launch a glob of slime. Then pick a second point and launch another glob. Two consecutive globs stretch a plasmic strand between them. The strands contract, and pull the two ends together. It works for all sorts of things: move heavy objects, slow down fast-moving enemies, hell, even make a web.",
-      "id": "Oke. Mendengarkan. Lengkapi lendir Blower kamu untuk levitasi traksi. Balikkan tombol itu pada nosel. Mengerti? Itu mengaktifkan fungsi Tether. Gunakan fitur alternatif ini untuk meluncurkan segumpal lendir. Kemudian pilih titik kedua dan luncurkan gumpalan lainnya. Dua gumpalan yang berurutan merenggangkan untaian plasma di antara keduanya. Untaiannya berkontraksi, dan menarik kedua ujungnya menjadi satu. Ia berfungsi untuk segala macam hal: memindahkan benda berat, memperlambat musuh yang bergerak cepat, neraka, bahkan membuat jaring."
+      "id": "Oke, dengar. Pasang Slime Blower untuk mode levitasi traksi. Balikkan sakelar di noselnya. Mengerti? Itu akan mengaktifkan fungsi Tether. Gunakan fitur ini untuk menembakkan segumpal lendir, lalu bidik titik kedua dan tembakkan gumpalan lainnya. Dua gumpalan itu akan merentangkan untaian plasma yang berkontraksi dan menarik kedua ujungnya hingga menyatu. Fungsinya macam-macam: memindahkan benda berat, memperlambat musuh yang lincah, bahkan membuat jaring."
     },
     {
       "line_no": 70,
@@ -330,14 +330,14 @@
       "key": "Diag_Ray_GEN_E_600",
       "category": "subtitle",
       "en": "Slime Tether!",
-      "id": "lendir Tether!"
+      "id": "Slime Tether!"
     },
     {
       "line_no": 74,
       "key": "Diag_Ray_GEN_E_592",
       "category": "subtitle",
       "en": "Looks like a good place for Slime Tether.",
-      "id": "Sepertinya tempat yang bagus untuk lendir Tether."
+      "id": "Sepertinya tempat yang bagus untuk Slime Tether."
     },
     {
       "line_no": 75,
@@ -372,7 +372,7 @@
       "key": "Diag_Ray_LIB_PU_046",
       "category": "subtitle",
       "en": "To stretch a Slime Tether, point and launch the first anchor, then point and shoot the second. The launched slime tether will then contract.",
-      "id": "Untuk meregangkan lendir Tether, arahkan dan luncurkan jangkar pertama, lalu arahkan dan tembak jangkar kedua. lendir Tether yang diluncurkan kemudian akan berkontraksi."
+      "id": "Untuk membentangkan Slime Tether, bidik dan tembakkan jangkar pertama, lalu bidik dan tembak jangkar kedua. Slime Tether itu kemudian akan berkontraksi."
     },
     {
       "line_no": 82,
@@ -568,7 +568,7 @@
       "key": "Diag_Egon_LIB_PU_025",
       "category": "subtitle",
       "en": "Recruit, I had some trouble getting to the portal. Use the Slime Tether to bring the portal to you.",
-      "id": "Rookie, aku mengalami kesulitan untuk mencapai Portal. Gunakan lendir Tether untuk menghadirkan Portal kepada kamu."
+      "id": "Rookie, aku kesulitan menjangkau Portal itu. Gunakan Slime Tether untuk menarik Portal mendekat ke arahmu."
     },
     {
       "line_no": 120,
@@ -603,7 +603,7 @@
       "key": "Diag_Ray_LIB_PU_081",
       "category": "subtitle",
       "en": "We need to clear that slime off his mask! Use the slime blower, Rook!",
-      "id": "Kita harus membersihkan lendir dari topengnya! Gunakan lendir Blower, Benteng!"
+      "id": "Kita harus membersihkan lendir dari topengnya! Gunakan Slime Blower, Rook!"
     },
     {
       "line_no": 126,
@@ -673,7 +673,7 @@
       "key": "Diag_Egon_LIB_PU_032",
       "category": "subtitle",
       "en": "Don't question it, Rook! Just blast the glowy part!",
-      "id": "Jangan mempertanyakannya, Benteng! Hancurkan saja bagian yang bersinar!"
+      "id": "Jangan banyak tanya, Rook! Tembak saja bagian yang bersinar itu!"
     },
     {
       "line_no": 140,
@@ -757,21 +757,21 @@
       "key": "Diag_Ray_LIB_PU_090",
       "category": "subtitle",
       "en": "There's a new portal back here! C'mon rook that's gotta be the way out.",
-      "id": "Ada Portal baru di sini! Ayolah, itu pasti jalan keluarnya."
+      "id": "Ayo, Rook..."
     },
     {
       "line_no": 154,
       "key": "Diag_Winston_LIB_PU_001",
       "category": "subtitle",
       "en": "Guys...? [static] Where are you guys?",
-      "id": "Teman-teman...? [statis] Dimana kalian?"
+      "id": "Teman-teman...? [statis] Di mana kalian?"
     },
     {
       "line_no": 155,
       "key": "Diag_Ray_LIB_PU_091",
       "category": "subtitle",
       "en": "C'mon rook! We gotta get out of here!",
-      "id": "Ayo benteng! Kita harus keluar dari sini!"
+      "id": "Ayo, Rook! Kita harus keluar dari sini!"
     },
     {
       "line_no": 156,

@@ -420,7 +420,7 @@
       "key": "Diag_Ray_EXT_S_045",
       "category": "subtitle",
       "en": "If a full portal has been opened, it has to be sealed using your Slime Blower. That's the key reason we developed that tech.",
-      "id": "Jika Portal lengkap sudah dibuka, harus disegel menggunakan lendir Blower kamu. Itulah alasan utama kami mengembangkan teknologi tersebut."
+      "id": "Jika Portal lengkap sudah dibuka, harus disegel menggunakan Slime Blower kamu. Itulah alasan utama kami mengembangkan teknologi tersebut."
     },
     {
       "line_no": 88,
@@ -574,7 +574,7 @@
       "key": "Diag_Winston_MUS_PU_026",
       "category": "subtitle",
       "en": "Ray, can you see where they went?",
-      "id": "Ray, bisakah kamu melihat kemana mereka pergi?"
+      "id": "Ray, bisakah kamu melihat ke mana mereka pergi?"
     },
     {
       "line_no": 112,
@@ -910,7 +910,7 @@
       "key": "Diag_FormalM_GEN_E_018",
       "category": "subtitle",
       "en": "Say there!",
-      "id": "Katakan di sana!"
+      "id": "Hei, di sana!"
     },
     {
       "line_no": 178,

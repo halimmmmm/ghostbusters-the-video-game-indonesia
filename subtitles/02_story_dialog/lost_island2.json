@@ -312,14 +312,14 @@
       "key": "Diag_Ray_GEN_E_592",
       "category": "subtitle",
       "en": "Looks like a good place for Slime Tether.",
-      "id": "Sepertinya tempat yang bagus untuk lendir Tether."
+      "id": "Sepertinya tempat yang bagus untuk Slime Tether."
     },
     {
       "line_no": 87,
       "key": "Diag_Ray_GEN_E_593",
       "category": "subtitle",
       "en": "Howabout some Slime Tethering?",
-      "id": "Bagaimana dengan lendir Tethering?"
+      "id": "Bagaimana dengan Slime Tether?"
     },
     {
       "line_no": 89,
@@ -361,7 +361,7 @@
       "key": "Diag_Winston_LOS_PU_034",
       "category": "subtitle",
       "en": "Hey, Rook! I'm trapped in a dark place. Can barely move my arms. Can you find me?",
-      "id": "Hei, Benteng! Aku terjebak di tempat yang gelap. Hampir tidak bisa menggerakkan tanganku. Bisakah kamu menemukanku?"
+      "id": "Hei, Rook! Aku terjebak di tempat gelap. Tanganku hampir tidak bisa digerakkan. Bisakah kamu menemukanku?"
     },
     {
       "line_no": 101,
@@ -459,7 +459,7 @@
       "key": "Diag_Winston_LOS_PU_048",
       "category": "subtitle",
       "en": "What about the slime tether?",
-      "id": "Bagaimana dengan lendir Tether?"
+      "id": "Bagaimana dengan Slime Tether?"
     },
     {
       "line_no": 117,
@@ -508,7 +508,7 @@
       "key": "Diag_Winston_LOS_PU_055",
       "category": "subtitle",
       "en": "You make a better wall than a door, rook.",
-      "id": "Kamu membuat tembok yang lebih baik dari pada pintu, benteng."
+      "id": "Kamu ini menghalangi jalan saja, Rook."
     },
     {
       "line_no": 125,
@@ -732,7 +732,7 @@
       "key": "Diag_Winston_LOS_PU_069",
       "category": "subtitle",
       "en": "So far this goofy island has been a slime tether amusement park. Why should that change now?",
-      "id": "Sejauh ini pulau konyol ini telah menjadi taman hiburan lendir Tether. Mengapa hal itu harus berubah sekarang?"
+      "id": "Sejauh ini pulau konyol ini telah menjadi taman hiburan Slime Tether. Mengapa hal itu harus berubah sekarang?"
     },
     {
       "line_no": 163,
@@ -984,7 +984,7 @@
       "key": "Diag_Winston_RF_PU_162",
       "category": "subtitle",
       "en": "How come people smart enough to use science always try to take over the Universe? Huh? Egon? Ray? Anyone..didn't think so.",
-      "id": "Mengapa orang-orang yang cukup pintar menggunakan ilmu pengetahuan selalu berusaha mengambil alih alam semesta? Hah? Egon? Ray? Siapapun..tidak berpikir begitu."
+      "id": "Mengapa orang-orang yang cukup pintar menggunakan ilmu pengetahuan selalu berusaha mengambil alih alam semesta? Hah? Egon? Ray? Siapa pun..tidak berpikir begitu."
     },
     {
       "line_no": 206,

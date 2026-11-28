@@ -263,7 +263,7 @@
       "key": "Diag_Peter_GEN_C_040_a",
       "category": "subtitle",
       "en": "Watch it now.",
-      "id": "Tonton sekarang."
+      "id": "Hati-hati."
     },
     {
       "line_no": 62,
@@ -354,7 +354,7 @@
       "key": "Diag_Ray_EXT_S_045",
       "category": "subtitle",
       "en": "If a full portal has been opened, it has to be sealed using your Slime Blower.  That's the key reason we developed that tech.",
-      "id": "Jika Portal lengkap sudah dibuka, harus disegel menggunakan lendir Blower kamu. Itulah alasan utama kami mengembangkan teknologi tersebut."
+      "id": "Jika Portal lengkap sudah dibuka, harus disegel menggunakan Slime Blower kamu. Itulah alasan utama kami mengembangkan teknologi tersebut."
     },
     {
       "line_no": 76,
@@ -599,7 +599,7 @@
       "key": "Diag_Winston_MUS_PU_085",
       "category": "subtitle",
       "en": "Cool. All together again. Now where's that Chairman?",
-      "id": "Dingin. Bersama-sama lagi. Sekarang di mana Ketua itu?"
+      "id": "Bagus. Sudah berkumpul lagi. Sekarang di mana Ketua itu?"
     }
   ]
 }

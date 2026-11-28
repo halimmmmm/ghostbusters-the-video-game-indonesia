@@ -178,14 +178,14 @@
       "key": "Diag_Egon_FH3_S_004",
       "category": "subtitle",
       "en": "I added something new to the pack.",
-      "id": "Aku menambahkan sesuatu yang baru ke paket."
+      "id": "Aku menambahkan sesuatu yang baru pada Proton Pack."
     },
     {
       "line_no": 46,
       "key": "Diag_Egon_FH3_S_005",
       "category": "subtitle",
       "en": "This is the PDS: Plasm Distribution System. Basically, it's slime blower, Mark II, heavily modified from the earlier version.",
-      "id": "Ini PDS: Sistem Distribusi Plasma. Pada dasarnya, ini adalah lendir Blower, Mark II, yang banyak dimodifikasi dari versi sebelumnya."
+      "id": "Ini adalah PDS: Plasm Distribution System. Pada dasarnya ini Slime Blower Mark II, hasil modifikasi besar dari versi sebelumnya."
     },
     {
       "line_no": 47,
@@ -255,21 +255,21 @@
       "key": "Diag_Winston_MUS_S_021",
       "category": "subtitle",
       "en": "Whoah! Re-modified Slime Blowers!",
-      "id": "Wah! lendir Blower yang dimodifikasi ulang!"
+      "id": "Wah! Slime Blower yang sudah dimodifikasi ulang!"
     },
     {
       "line_no": 58,
       "key": "Diag_Ray_MUS_S_022",
       "category": "subtitle",
       "en": "Yep. Switch out the nozzles and hose down the goo. The positively charged slime from your pack reacts with black slime, negating it's emanations. Give it a try.",
-      "id": "Ya. Matikan nosel dan selangkan cairannya. lendir bermuatan positif dari paket kamu bereaksi dengan Black Slime, meniadakan pancarannya. Cobalah."
+      "id": "Ya. Ganti noselnya dan semprot lendir itu. Lendir bermuatan positif dari Proton Pack kamu akan bereaksi dengan Black Slime dan menetralkan pancarannya. Cobalah."
     },
     {
       "line_no": 59,
       "key": "Diag_Ray_MUS_S_023",
       "category": "subtitle",
       "en": "See! Neutronized Slime.",
-      "id": "Melihat! lendir yang dinetronisasi."
+      "id": "Lihat! Lendir yang dinetralkan."
     },
     {
       "line_no": 60,
@@ -339,7 +339,7 @@
       "key": "Diag_Ray_GEN_E_636",
       "category": "subtitle",
       "en": "Come out, come out, wherever you are.",
-      "id": "Keluarlah, keluarlah, di manapun kamu berada."
+      "id": "Keluarlah, keluarlah, di mana pun kamu berada."
     },
     {
       "line_no": 71,
@@ -542,7 +542,7 @@
       "key": "Diag_Ray_LIB_PU_022",
       "category": "subtitle",
       "en": "Listen!",
-      "id": "Mendengarkan!"
+      "id": "Dengar!"
     },
     {
       "line_no": 110,
@@ -794,7 +794,7 @@
       "key": "Diag_Ray_LIB_PU_045",
       "category": "subtitle",
       "en": "To use the Slime Blower, just point and squirt. It'll help neutralize any active patches of Black Slime. It'll close any portals they're opening, too.",
-      "id": "Untuk menggunakan lendir Blower, cukup arahkan dan semprotkan. Ini akan membantu menetralisir patch aktif Black Slime. Itu juga akan menutup semua Portal yang mereka buka."
+      "id": "Untuk menggunakan Slime Blower, cukup arahkan dan semprotkan. Itu akan membantu menetralkan gumpalan Black Slime yang aktif sekaligus menutup Portal yang dibukanya."
     }
   ]
 }

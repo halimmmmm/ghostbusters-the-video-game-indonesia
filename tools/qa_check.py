@@ -21,6 +21,32 @@ SLANG_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
+EYD_TYPO_PATTERN = re.compile(
+    r"\b(dimana|kemana|disini|disana|disitu|apapun|siapapun|manapun|dari pada)\b",
+    re.IGNORECASE,
+)
+
+EYD_REPLACEMENTS = [
+    (re.compile(r"\bDimana\b"), "Di mana"),
+    (re.compile(r"\bdimana\b"), "di mana"),
+    (re.compile(r"\bKemana\b"), "Ke mana"),
+    (re.compile(r"\bkemana\b"), "ke mana"),
+    (re.compile(r"\bDisini\b"), "Di sini"),
+    (re.compile(r"\bdisini\b"), "di sini"),
+    (re.compile(r"\bDisana\b"), "Di sana"),
+    (re.compile(r"\bdisana\b"), "di sana"),
+    (re.compile(r"\bDisitu\b"), "Di situ"),
+    (re.compile(r"\bdisitu\b"), "di situ"),
+    (re.compile(r"\bApapun\b"), "Apa pun"),
+    (re.compile(r"\bapapun\b"), "apa pun"),
+    (re.compile(r"\bSiapapun\b"), "Siapa pun"),
+    (re.compile(r"\bsiapapun\b"), "siapa pun"),
+    (re.compile(r"\bManapun\b"), "Mana pun"),
+    (re.compile(r"\bmanapun\b"), "mana pun"),
+    (re.compile(r"\bDari pada\b"), "Daripada"),
+    (re.compile(r"\bdari pada\b"), "daripada"),
+]
+
 TITLE_CASE_TERMS = [
     "Proton Pack",
     "Neutrona Wand",
@@ -56,6 +82,10 @@ TITLE_CASE_TERMS = [
     "Wraith",
     "Mandala",
     "Codex",
+    "Portal",
+    "Node",
+    "Rookie",
+    "Cadet",
     "Destructor Form",
 ]
 
@@ -85,7 +115,9 @@ def main() -> None:
 
     macro_issues = []
     slang_issues = []
+    eyd_issues = []
     case_issues = []
+    mistrans_issues = []
     non_ascii_issues = []
     fixed_files = 0
 
@@ -102,6 +134,8 @@ def main() -> None:
 
             if fix_mode:
                 norm = normalize_punct(id_val)
+                for pat, rep in EYD_REPLACEMENTS:
+                    norm = pat.sub(rep, norm)
                 if norm != id_val:
                     item["id"] = norm
                     id_val = norm
@@ -119,6 +153,19 @@ def main() -> None:
             sm = SLANG_PATTERN.findall(id_val)
             if sm:
                 slang_issues.append(f"{loc} slang {sm}: {id_val}")
+
+            # 2b. EYD preposition/particle typos
+            em = EYD_TYPO_PATTERN.findall(id_val)
+            if em:
+                eyd_issues.append(f"{loc} EYD typo {em}: {id_val}")
+
+            # 2c. Known machine-translation traps
+            if re.search(r"\brook\b", en_val, re.I) and re.search(r"\bbenteng\b", id_val, re.I):
+                mistrans_issues.append(f"{loc} Rook->Benteng: {id_val}")
+            if re.search(r"lendir\s+(blower|tether)", id_val, re.I):
+                mistrans_issues.append(f"{loc} broken Slime Blower/Tether: {id_val}")
+            if re.search(r"cross\w*\s+the\s+stream", en_val, re.I) and re.search(r"seberang\w*\s+sungai", id_val, re.I):
+                mistrans_issues.append(f"{loc} Cross the streams->Seberangi sungai: {id_val}")
 
             # 3. Title Case glossary terms
             for term in TITLE_CASE_TERMS:
@@ -145,9 +192,11 @@ def main() -> None:
     print(f"QA Summary (fix_mode={fix_mode}, fixed_files={fixed_files}):")
     print(f"  Macro issues    : {len(macro_issues)}")
     print(f"  Slang issues    : {len(slang_issues)}")
+    print(f"  EYD typo issues : {len(eyd_issues)}")
     print(f"  Case issues     : {len(case_issues)}")
+    print(f"  Mistrans issues : {len(mistrans_issues)}")
     print(f"  Non-ASCII issues: {len(non_ascii_issues)}")
-    for lst in (macro_issues, slang_issues, case_issues, non_ascii_issues):
+    for lst in (macro_issues, slang_issues, eyd_issues, case_issues, mistrans_issues, non_ascii_issues):
         for msg in lst[:25]:
             print("   !", msg)
 

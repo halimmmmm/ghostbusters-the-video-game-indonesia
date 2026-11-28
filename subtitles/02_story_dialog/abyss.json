@@ -137,7 +137,7 @@
       "key": "Diag_Ray_CEM_F_183",
       "category": "subtitle",
       "en": "He's through! Now de-activate your pulse and we'll cross the streams with the blast function!",
-      "id": "Dia sudah masuk! Sekarang matikan pulsamu dan kita silangkan aliran dengan fungsi ledakan!"
+      "id": "Dia sudah masuk! Sekarang matikan pulsamu dan kita silangkan aliran dengan Blast Stream!"
     },
     {
       "line_no": 33,
@@ -529,7 +529,7 @@
       "key": "Diag_Ray_GEN_E_600",
       "category": "subtitle",
       "en": "Slime tether!",
-      "id": "lendir Tether!"
+      "id": "Slime Tether!"
     },
     {
       "line_no": 111,

@@ -135,21 +135,21 @@
       "key": "Diag_Winston_MUS_S_021",
       "category": "subtitle",
       "en": "Whoah! Re-modified Slime Blowers!",
-      "id": "Wah! lendir Blower yang dimodifikasi ulang!"
+      "id": "Wah! Slime Blower yang sudah dimodifikasi ulang!"
     },
     {
       "line_no": 20,
       "key": "Diag_Ray_MUS_S_022",
       "category": "subtitle",
       "en": "Yep. Switch out the nozzles and hose down the goo. The positively charged slime from your pack reacts with black slime, negating its emanations. Give it a try.",
-      "id": "Ya. Matikan nosel dan selangkan cairannya. lendir bermuatan positif dari paket kamu bereaksi dengan Black Slime, meniadakan pancarannya. Cobalah."
+      "id": "Ya. Ganti noselnya dan semprot lendir itu. Lendir bermuatan positif dari Proton Pack kamu akan bereaksi dengan Black Slime dan menetralkan pancarannya. Cobalah."
     },
     {
       "line_no": 21,
       "key": "Diag_Ray_MUS_S_023",
       "category": "subtitle",
       "en": "See! Neutronized Slime.",
-      "id": "Melihat! lendir yang dinetronisasi."
+      "id": "Lihat! Lendir yang dinetralkan."
     },
     {
       "line_no": 22,
@@ -576,7 +576,7 @@
       "key": "Diag_Mayor_MUS_S_092",
       "category": "subtitle",
       "en": "What in the hell is going on here?!",
-      "id": "Apa yang sedang terjadi disini?!"
+      "id": "Apa yang sedang terjadi di sini?!"
     },
     {
       "line_no": 83,
@@ -674,7 +674,7 @@
       "key": "Diag_Ray_MUS_S_111",
       "category": "subtitle",
       "en": "Okay. Listen. Equip your Slime Blower for traction-levitation. Flip that switch on the nozzle. Got it? That activates the Tether function. Use this alternate feature to launch a glob of slime. Then pick a second point and launch another glob. Two consecutive globs stretch a plasmic strand between them. The strands contract, and pull the two ends together. It works for all sorts of things: move heavy objects, slow down fast-moving enemies, hell, even make a web.",
-      "id": "Oke. Mendengarkan. Lengkapi lendir Blower kamu untuk levitasi traksi. Balikkan tombol itu pada nosel. Mengerti? Itu mengaktifkan fungsi Tether. Gunakan fitur alternatif ini untuk meluncurkan segumpal lendir. Kemudian pilih titik kedua dan luncurkan gumpalan lainnya. Dua gumpalan yang berurutan merenggangkan untaian plasma di antara keduanya. Untaiannya berkontraksi, dan menarik kedua ujungnya menjadi satu. Ia berfungsi untuk segala macam hal: memindahkan benda berat, memperlambat musuh yang bergerak cepat, neraka, bahkan membuat jaring."
+      "id": "Oke, dengar. Pasang Slime Blower untuk mode levitasi traksi. Balikkan sakelar di noselnya. Mengerti? Itu akan mengaktifkan fungsi Tether. Gunakan fitur ini untuk menembakkan segumpal lendir, lalu bidik titik kedua dan tembakkan gumpalan lainnya. Dua gumpalan itu akan merentangkan untaian plasma yang berkontraksi dan menarik kedua ujungnya hingga menyatu. Fungsinya macam-macam: memindahkan benda berat, memperlambat musuh yang lincah, bahkan membuat jaring."
     },
     {
       "line_no": 97,
@@ -723,7 +723,7 @@
       "key": "Diag_Ray_MUS_S_144",
       "category": "subtitle",
       "en": "Cool! Ectoplasmic mitosis! Great! Each of the two parts are too insubstantial to affect your nutrona stream! Try using the slime tether to snap them back together again! Then you might have a chance to capture it!",
-      "id": "Dingin! Mitosis ektoplasma! Bagus! Masing-masing dari dua bagian tersebut terlalu kecil untuk mempengaruhi aliran nutrona kamu! Coba gunakan lendir Tether untuk menyatukannya kembali! Maka kamu mungkin memiliki kesempatan untuk mengabadikannya!"
+      "id": "Keren! Mitosis ektoplasma! Bagus! Masing-masing bagian itu terlalu tipis untuk ditembak Neutrona Wand! Coba gunakan Slime Tether untuk menyatukannya kembali! Baru setelah itu kamu punya peluang menangkapnya!"
     },
     {
       "line_no": 104,
@@ -751,7 +751,7 @@
       "key": "Diag_Peter_MUS_F_080",
       "category": "subtitle",
       "en": "Where's his honor, Pecker? We've got news for him...and a photo-op.",
-      "id": "Dimana kehormatannya, Pecker? Kami punya kabar untuknya...dan sesi foto."
+      "id": "Di mana Yang Terhormat Pak Wali Kota, Pecker? Kami punya kabar untuknya... sekaligus sesi foto."
     },
     {
       "line_no": 108,
