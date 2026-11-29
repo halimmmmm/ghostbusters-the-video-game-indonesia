@@ -29,7 +29,11 @@ def scan_folder(rel_dir: str, only_subtitle_cat: bool = False) -> tuple[int, int
             continue
         total_files += 1
         f_total = len(entries)
-        f_done = sum(1 for e in entries if (e.get("id") or "").strip())
+        f_done = sum(
+            1
+            for e in entries
+            if not (e.get("en") or "").strip() or (e.get("id") or "").strip()
+        )
         total_lines += f_total
         done_lines += f_done
         if f_done > 0:

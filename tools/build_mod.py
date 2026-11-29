@@ -32,6 +32,33 @@ def validate_macros(en_text: str, id_text: str, context: str) -> list[str]:
     return warnings
 
 
+def split_lines_preserve(raw: bytes) -> list[bytes]:
+    """Split raw bytes into lines while preserving CRLF/LF/CR endings exactly."""
+    lines: list[bytes] = []
+    start = 0
+    i = 0
+    n = len(raw)
+    while i < n:
+        if raw[i] == 13:  # CR
+            if i + 1 < n and raw[i + 1] == 10:  # CRLF
+                lines.append(raw[start:i + 2])
+                i += 2
+                start = i
+            else:  # lone CR
+                lines.append(raw[start:i + 1])
+                i += 1
+                start = i
+        elif raw[i] == 10:  # LF
+            lines.append(raw[start:i + 1])
+            i += 1
+            start = i
+        else:
+            i += 1
+    if start < n:
+        lines.append(raw[start:n])
+    return lines
+
+
 def collect_txt_replacements(orig_en_dir: str, json_dirs: list[str]) -> tuple[dict[str, bytes], int, list[str]]:
     replacements: dict[str, bytes] = {}
     translated_lines = 0
@@ -62,9 +89,8 @@ def collect_txt_replacements(orig_en_dir: str, json_dirs: list[str]) -> tuple[di
                 continue
 
             raw_bytes = open(orig_txt_path, "rb").read()
-            # Preserve CRLF line endings used by original files
-            raw_text = raw_bytes.decode("utf-8", errors="replace")
-            lines = raw_text.splitlines(keepends=True)
+            # Preserve original bytes for untouched lines; only re-emit translated ids as UTF-8.
+            lines = split_lines_preserve(raw_bytes)
 
             modified_this_file = False
             for idx, line in enumerate(lines):
@@ -74,20 +100,29 @@ def collect_txt_replacements(orig_en_dir: str, json_dirs: list[str]) -> tuple[di
                 expected_key, en_val, id_val = trans_by_lineno[lno]
                 warnings.extend(validate_macros(en_val, id_val, f"{base}:{lno} ({expected_key})"))
 
-                # Preserve original newline ending (\r\n or \n) and spacing after first comma
-                ending = "\r\n" if line.endswith("\r\n") else ("\n" if line.endswith("\n") else "")
+                # Preserve original newline ending (\r\n, \n, or \r) and spacing after first comma.
+                if line.endswith(b"\r\n"):
+                    ending = b"\r\n"
+                elif line.endswith(b"\n"):
+                    ending = b"\n"
+                elif line.endswith(b"\r"):
+                    ending = b"\r"
+                else:
+                    ending = b""
                 body = line[: len(line) - len(ending)] if ending else line
-                if "," not in body:
+                comma_idx = body.find(b",")
+                if comma_idx < 0:
                     continue
-                prefix_key, orig_rest = body.split(",", 1)
-                leading_ws_match = re.match(r"^(\s*)", orig_rest)
-                leading_ws = leading_ws_match.group(1) if leading_ws_match else " "
-                lines[idx] = f"{prefix_key},{leading_ws}{id_val}{ending}"
+                prefix_key = body[:comma_idx]
+                orig_rest = body[comma_idx + 1:]
+                leading_ws_match = re.match(rb"^(\s*)", orig_rest)
+                leading_ws = leading_ws_match.group(1) if leading_ws_match else b" "
+                lines[idx] = prefix_key + b"," + leading_ws + id_val.encode("utf-8") + ending
                 translated_lines += 1
                 modified_this_file = True
 
             if modified_this_file:
-                replacements[internal_path] = "".join(lines).encode("utf-8")
+                replacements[internal_path] = b"".join(lines)
 
     return replacements, translated_lines, warnings
 
