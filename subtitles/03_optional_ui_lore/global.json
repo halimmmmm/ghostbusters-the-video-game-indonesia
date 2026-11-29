@@ -51,833 +51,833 @@
       "key": "checkpointFH_Basement",
       "category": "ui_or_other",
       "en": "Get Back Here Slimer",
-      "id": ""
+      "id": "Kembali Sini, Slimer!"
     },
     {
       "line_no": 22,
       "key": "checkpointFH_From_Intro",
       "category": "ui_or_other",
       "en": "You're Hired",
-      "id": ""
+      "id": "Kamu Diterima"
     },
     {
       "line_no": 23,
       "key": "checkpointFH_From_Times_Square",
       "category": "ui_or_other",
       "en": "The Man from P.C.O.C.",
-      "id": ""
+      "id": "Pria dari P.C.O.C."
     },
     {
       "line_no": 24,
       "key": "checkpointFH_From_Library",
       "category": "ui_or_other",
       "en": "The Shandor Legacy",
-      "id": ""
+      "id": "Warisan Shandor"
     },
     {
       "line_no": 25,
       "key": "checkpointFH_From_Parade",
       "category": "ui_or_other",
       "en": "Mandala Revealed",
-      "id": ""
+      "id": "Mandala Terungkap"
     },
     {
       "line_no": 26,
       "key": "checkpointFH_From_Lost_Island",
       "category": "ui_or_other",
       "en": "Hero's Welcome",
-      "id": ""
+      "id": "Sambutan Pahlawan"
     },
     {
       "line_no": 27,
       "key": "checkpointFH_From_Abyss",
       "category": "ui_or_other",
       "en": "A Job Well Done",
-      "id": ""
+      "id": "Kerja Bagus"
     },
     {
       "line_no": 30,
       "key": "checkpoint_hot1a_Lobby1_descr",
       "category": "ui_or_other",
       "en": "Extended Service Agreement",
-      "id": ""
+      "id": "Perjanjian Layanan Tambahan"
     },
     {
       "line_no": 31,
       "key": "checkpoint_hot1a_12thFloorA_descr",
       "category": "ui_or_other",
       "en": "On-The-Job-Training",
-      "id": ""
+      "id": "Pelatihan di Lapangan"
     },
     {
       "line_no": 32,
       "key": "checkpoint_hot1a_12thFloorB_descr",
       "category": "ui_or_other",
       "en": "Slime Trail",
-      "id": ""
+      "id": "Jejak Lendir"
     },
     {
       "line_no": 33,
       "key": "checkpoint_hot1a_Lobby2a_descr",
       "category": "ui_or_other",
       "en": "Rough Descent",
-      "id": ""
+      "id": "Turun dengan Kasar"
     },
     {
       "line_no": 34,
       "key": "checkpoint_hot1a_Lobby2b_descr",
       "category": "ui_or_other",
       "en": "Bad Service",
-      "id": ""
+      "id": "Layanan Buruk"
     },
     {
       "line_no": 35,
       "key": "checkpoint_hot1a_Kitchen_descr",
       "category": "ui_or_other",
       "en": "Air in the Lines",
-      "id": ""
+      "id": "Udara di Pipa"
     },
     {
       "line_no": 36,
       "key": "checkpoint_hot1a_Ballroom_descr",
       "category": "ui_or_other",
       "en": "Rodriguez Bar Mitzvah",
-      "id": ""
+      "id": "Bar Mitzvah Rodriguez"
     },
     {
       "line_no": 37,
       "key": "checkpoint_hot1a_Lobby3a_descr",
       "category": "ui_or_other",
       "en": "The Bellhops Are Restless",
-      "id": ""
+      "id": "Para Pelayan Mengamuk"
     },
     {
       "line_no": 38,
       "key": "checkpoint_hot1a_Lobby3b_descr",
       "category": "ui_or_other",
       "en": "Fishing & Trapping",
-      "id": ""
+      "id": "Memancing & Menjebak"
     },
     {
       "line_no": 41,
       "key": "checkpoint_hot1b_3rdFloor_descr",
       "category": "ui_or_other",
       "en": "Charge of the Light Brigade",
-      "id": ""
+      "id": "Serbuan Brigade Cahaya"
     },
     {
       "line_no": 42,
       "key": "checkpoint_hot1b_Lounge_descr",
       "category": "ui_or_other",
       "en": "Sargassi's by the Sea",
-      "id": ""
+      "id": "Sargassi di Tepi Laut"
     },
     {
       "line_no": 43,
       "key": "checkpoint_hot1b_Boss_descr",
       "category": "ui_or_other",
       "en": "And the Kitchen Sink, Too",
-      "id": ""
+      "id": "Sekaligus Bak Cucinya"
     },
     {
       "line_no": 46,
       "key": "checkpoint_TimesSqaure1StartCheck",
       "category": "ui_or_other",
       "en": "Mass Panic",
-      "id": ""
+      "id": "Kepanikan Massal"
     },
     {
       "line_no": 47,
       "key": "checkpoint_laundromatFightCheck",
       "category": "ui_or_other",
       "en": "Ghosts & Gargoyles",
-      "id": ""
+      "id": "Hantu & Gargoyle"
     },
     {
       "line_no": 48,
       "key": "checkpoint_laundromatCheck",
       "category": "ui_or_other",
       "en": "Spin Cycle",
-      "id": ""
+      "id": "Putaran Pengering"
     },
     {
       "line_no": 49,
       "key": "checkpoint_operaHouseCheck",
       "category": "ui_or_other",
       "en": "Hindenburg: The Musical",
-      "id": ""
+      "id": "Hindenburg: Sang Musikal"
     },
     {
       "line_no": 52,
       "key": "checkpoint_TimesSquare1bStartCheck",
       "category": "ui_or_other",
       "en": "Shadow of the Stay Puft",
-      "id": ""
+      "id": "Bayangan Stay Puft"
     },
     {
       "line_no": 53,
       "key": "checkpoint_enterLobby",
       "category": "ui_or_other",
       "en": "Marshmallow Minis",
-      "id": ""
+      "id": "Marshmallow Mini"
     },
     {
       "line_no": 56,
       "key": "checkpointText_BeginTS2",
       "category": "ui_or_other",
       "en": "Race to the Roof",
-      "id": ""
+      "id": "Balapan ke Atap"
     },
     {
       "line_no": 57,
       "key": "checkpointText_StaypuftSighting",
       "category": "ui_or_other",
       "en": "Puffy White Menace",
-      "id": ""
+      "id": "Ancaman Putih Gempal"
     },
     {
       "line_no": 58,
       "key": "checkpointText_MeetIlyssa",
       "category": "ui_or_other",
       "en": "Damsel, Distressed",
-      "id": ""
+      "id": "Gadis dalam Bahaya"
     },
     {
       "line_no": 59,
       "key": "checkpointText_Rooftops",
       "category": "ui_or_other",
       "en": "Ghosts at Work",
-      "id": ""
+      "id": "Hantu Beraksi"
     },
     {
       "line_no": 60,
       "key": "checkpointText_MeetStaypuft",
       "category": "ui_or_other",
       "en": "The Rise and Fall of Stay Puft",
-      "id": ""
+      "id": "Bangkit dan Runtuhnya Stay Puft"
     },
     {
       "line_no": 63,
       "key": "checkpoint_Meet_StayPuft",
       "category": "ui_or_other",
       "en": "The Rise and Fall of Stay Puft",
-      "id": ""
+      "id": "Bangkit dan Runtuhnya Stay Puft"
     },
     {
       "line_no": 66,
       "key": "checkpointText_BeginLibrary1a",
       "category": "ui_or_other",
       "en": "One of Our Lions is Missing",
-      "id": ""
+      "id": "Satu Singa Kita Hilang"
     },
     {
       "line_no": 67,
       "key": "checkpointText_StartLobby",
       "category": "ui_or_other",
       "en": "Cruster & Crusto",
-      "id": ""
+      "id": "Cruster & Crusto"
     },
     {
       "line_no": 68,
       "key": "checkpointText_LargeReadingRoom",
       "category": "ui_or_other",
       "en": "Dangerous Books",
-      "id": ""
+      "id": "Buku Berbahaya"
     },
     {
       "line_no": 69,
       "key": "checkpointText_AfterGolemFight",
       "category": "ui_or_other",
       "en": "There She Is!",
-      "id": ""
+      "id": "Itu Dia!"
     },
     {
       "line_no": 70,
       "key": "checkpointText_ReadingStacks",
       "category": "ui_or_other",
       "en": "Ssshhed Again",
-      "id": ""
+      "id": "Disuruh Diam Lagi"
     },
     {
       "line_no": 71,
       "key": "checkpointText_Stacks",
       "category": "ui_or_other",
       "en": "Scary Stories",
-      "id": ""
+      "id": "Kisah Menyeramkan"
     },
     {
       "line_no": 72,
       "key": "checkpointText_SortingRoom",
       "category": "ui_or_other",
       "en": "Sorted Out",
-      "id": ""
+      "id": "Sudah Terpilah"
     },
     {
       "line_no": 73,
       "key": "checkpointText_LargeMicroficheArea",
       "category": "ui_or_other",
       "en": "Slippery",
-      "id": ""
+      "id": "Licin"
     },
     {
       "line_no": 74,
       "key": "checkpointText_FinalBookBatFight",
       "category": "ui_or_other",
       "en": "Hey! Look Behind You!",
-      "id": ""
+      "id": "Hei! Lihat ke Belakangmu!"
     },
     {
       "line_no": 77,
       "key": "checkpointLib1b_KidsRoom",
       "category": "ui_or_other",
       "en": "Story Hour",
-      "id": ""
+      "id": "Jam Dongeng"
     },
     {
       "line_no": 78,
       "key": "checkpointLib1b_SpecCol",
       "category": "ui_or_other",
       "en": "Special Collections",
-      "id": ""
+      "id": "Koleksi Khusus"
     },
     {
       "line_no": 79,
       "key": "checkpointLib1b_OldStacks",
       "category": "ui_or_other",
       "en": "Old Secret Places",
-      "id": ""
+      "id": "Tempat Rahasia Lama"
     },
     {
       "line_no": 80,
       "key": "checkpointLib1b_Basement",
       "category": "ui_or_other",
       "en": "Dark & Damp",
-      "id": ""
+      "id": "Gelap & Lembap"
     },
     {
       "line_no": 81,
       "key": "checkpointLib1b_BoilerRoom",
       "category": "ui_or_other",
       "en": "The Trouble with Golems",
-      "id": ""
+      "id": "Masalah dengan Golem"
     },
     {
       "line_no": 84,
       "key": "checkpointLib2_Start",
       "category": "ui_or_other",
       "en": "The Gozerian Codex",
-      "id": ""
+      "id": "Codex Gozerian"
     },
     {
       "line_no": 85,
       "key": "checkpointLib2_LairExplosion",
       "category": "ui_or_other",
       "en": "Eleanor's Plan",
-      "id": ""
+      "id": "Rencana Eleanor"
     },
     {
       "line_no": 86,
       "key": "checkpointLib2_Stacks1",
       "category": "ui_or_other",
       "en": "The Other Side",
-      "id": ""
+      "id": "Sisi Sebelah Sana"
     },
     {
       "line_no": 87,
       "key": "checkpointLib2_Drawbridge",
       "category": "ui_or_other",
       "en": "Across the Bridge",
-      "id": ""
+      "id": "Menyeberangi Jembatan"
     },
     {
       "line_no": 88,
       "key": "checkpointLib2_HoM",
       "category": "ui_or_other",
       "en": "Hall of Mirrors",
-      "id": ""
+      "id": "Aula Cermin"
     },
     {
       "line_no": 89,
       "key": "checkpointLib2_BridgeToNowhere",
       "category": "ui_or_other",
       "en": "Curioser & Curioser",
-      "id": ""
+      "id": "Makin Aneh Saja"
     },
     {
       "line_no": 90,
       "key": "checkpointLib2_Stacks2",
       "category": "ui_or_other",
       "en": "Ghostworld Library",
-      "id": ""
+      "id": "Perpustakaan Ghostworld"
     },
     {
       "line_no": 91,
       "key": "checkpointLib2_Stacks3",
       "category": "ui_or_other",
       "en": "Topsy Turvy",
-      "id": ""
+      "id": "Jungkir Balik"
     },
     {
       "line_no": 92,
       "key": "checkpointLib2_Stacks4",
       "category": "ui_or_other",
       "en": "The Long Staircase",
-      "id": ""
+      "id": "Tangga Panjang"
     },
     {
       "line_no": 93,
       "key": "checkpointLib2_Azetlor",
       "category": "ui_or_other",
       "en": "Wrath of the Collector",
-      "id": ""
+      "id": "Amarah Sang Kolektor"
     },
     {
       "line_no": 96,
       "key": "checkpointText_MuseumStart",
       "category": "ui_or_other",
       "en": "Dr. Rutherford, I Presume?",
-      "id": ""
+      "id": "Dr. Rutherford, Benar?"
     },
     {
       "line_no": 97,
       "key": "checkpointText_Shandor",
       "category": "ui_or_other",
       "en": "Opening Night",
-      "id": ""
+      "id": "Malam Pembukaan"
     },
     {
       "line_no": 98,
       "key": "checkpointText_Mayan",
       "category": "ui_or_other",
       "en": "Ilyssa Lost",
-      "id": ""
+      "id": "Ilyssa Menghilang"
     },
     {
       "line_no": 99,
       "key": "checkpointText_Temple",
       "category": "ui_or_other",
       "en": "Chairman Chase",
-      "id": ""
+      "id": "Mengejar The Chairman"
     },
     {
       "line_no": 100,
       "key": "checkpointText_brokenHall",
       "category": "ui_or_other",
       "en": "Ruined Hallway",
-      "id": ""
+      "id": "Lorong Runtuh"
     },
     {
       "line_no": 101,
       "key": "checkpointText_1800s",
       "category": "ui_or_other",
       "en": "American History",
-      "id": ""
+      "id": "Sejarah Amerika"
     },
     {
       "line_no": 102,
       "key": "checkpointText_CivilWarFight",
       "category": "ui_or_other",
       "en": "Ghost War",
-      "id": ""
+      "id": "Perang Hantu"
     },
     {
       "line_no": 105,
       "key": "checkpoint_EgyptStart_desc",
       "category": "ui_or_other",
       "en": "Little Egypt",
-      "id": ""
+      "id": "Mesir Mini"
     },
     {
       "line_no": 106,
       "key": "checkpoint_Before_Mumification_desc",
       "category": "ui_or_other",
       "en": "Unexpected Guests",
-      "id": ""
+      "id": "Tamu Tak Diundang"
     },
     {
       "line_no": 107,
       "key": "checkpoint_Mumification_desc",
       "category": "ui_or_other",
       "en": "The Ossuary",
-      "id": ""
+      "id": "Ruang Tulang Belulang"
     },
     {
       "line_no": 108,
       "key": "checkpoint_Diarama1_desc",
       "category": "ui_or_other",
       "en": "Board of Trustees",
-      "id": ""
+      "id": "Dewan Pengawas"
     },
     {
       "line_no": 109,
       "key": "checkpoint_Rotunda_desc",
       "category": "ui_or_other",
       "en": "Ilyssa Found",
-      "id": ""
+      "id": "Ilyssa Ditemukan"
     },
     {
       "line_no": 112,
       "key": "checkpointM3_start_descr",
       "category": "ui_or_other",
       "en": "Deep, Dark & Spooky",
-      "id": ""
+      "id": "Dalam, Gelap & Seram"
     },
     {
       "line_no": 113,
       "key": "checkpointM3_boss_descr",
       "category": "ui_or_other",
       "en": "It's the Chairman",
-      "id": ""
+      "id": "Itu The Chairman!"
     },
     {
       "line_no": 116,
       "key": "checkpointHotel2_Checkpoint0",
       "category": "ui_or_other",
       "en": "Access Denied",
-      "id": ""
+      "id": "Akses Ditolak"
     },
     {
       "line_no": 117,
       "key": "checkpointHotel2_Checkpoint1",
       "category": "ui_or_other",
       "en": "Endless Party",
-      "id": ""
+      "id": "Pesta Tiada Henti"
     },
     {
       "line_no": 118,
       "key": "checkpointHotel2_Checkpoint2",
       "category": "ui_or_other",
       "en": "Enter the Spiderwitch",
-      "id": ""
+      "id": "Masuknya Spiderwitch"
     },
     {
       "line_no": 119,
       "key": "checkpointHotel2_Checkpoint3",
       "category": "ui_or_other",
       "en": "The Kitchen",
-      "id": ""
+      "id": "Dapur"
     },
     {
       "line_no": 120,
       "key": "checkpointHotel2_Checkpoint4",
       "category": "ui_or_other",
       "en": "Emergency Generator",
-      "id": ""
+      "id": "Generator Darurat"
     },
     {
       "line_no": 121,
       "key": "checkpointHotel2_Checkpoint5",
       "category": "ui_or_other",
       "en": "Power Restored",
-      "id": ""
+      "id": "Listrik Pulih"
     },
     {
       "line_no": 122,
       "key": "checkpointHotel2_Checkpoint7",
       "category": "ui_or_other",
       "en": "Splitting Up",
-      "id": ""
+      "id": "Berpencar"
     },
     {
       "line_no": 123,
       "key": "checkpointHotel2_Checkpoint8",
       "category": "ui_or_other",
       "en": "Up to the 12th",
-      "id": ""
+      "id": "Naik ke Lantai 12"
     },
     {
       "line_no": 124,
       "key": "checkpointHotel2_Checkpoint9",
       "category": "ui_or_other",
       "en": "The 12th Floor?",
-      "id": ""
+      "id": "Lantai 12?"
     },
     {
       "line_no": 125,
       "key": "checkpointHotel2_Checkpoint10",
       "category": "ui_or_other",
       "en": "Ghostworld Again",
-      "id": ""
+      "id": "Ghostworld Lagi"
     },
     {
       "line_no": 126,
       "key": "checkpointHotel2_Checkpoint11",
       "category": "ui_or_other",
       "en": "The 13th Floor",
-      "id": ""
+      "id": "Lantai 13"
     },
     {
       "line_no": 129,
       "key": "checkpoint_SpiderWitch_Intro",
       "category": "ui_or_other",
       "en": "Lair of the Spiderwitch",
-      "id": ""
+      "id": "Sarang Spiderwitch"
     },
     {
       "line_no": 130,
       "key": "checkpoint_SpiderWitch_Fight",
       "category": "ui_or_other",
       "en": "The Spiderwitch's Wrath",
-      "id": ""
+      "id": "Amarah Spiderwitch"
     },
     {
       "line_no": 133,
       "key": "checkpointLI_Start_descr",
       "category": "ui_or_other",
       "en": "The Old Docks",
-      "id": ""
+      "id": "Dermaga Tua"
     },
     {
       "line_no": 134,
       "key": "checkpointLI_Past_Hole",
       "category": "ui_or_other",
       "en": "Long Climb",
-      "id": ""
+      "id": "Pendakian Panjang"
     },
     {
       "line_no": 135,
       "key": "checkpointLI_Overlook",
       "category": "ui_or_other",
       "en": "Million-Dollar View",
-      "id": ""
+      "id": "Pemandangan Sejuta Dolar"
     },
     {
       "line_no": 136,
       "key": "checkpointLI_Rampart_Top",
       "category": "ui_or_other",
       "en": "On the Ramparts",
-      "id": ""
+      "id": "Di Atas Benteng"
     },
     {
       "line_no": 137,
       "key": "checkpointLI_Hedge_Maze",
       "category": "ui_or_other",
       "en": "The Hedge Maze",
-      "id": ""
+      "id": "Labirin Tanaman"
     },
     {
       "line_no": 138,
       "key": "checkpointLI_Crank",
       "category": "ui_or_other",
       "en": "Gaining Entrance",
-      "id": ""
+      "id": "Menerobos Masuk"
     },
     {
       "line_no": 139,
       "key": "checkpointLI_Black_Mass",
       "category": "ui_or_other",
       "en": "Black Mass",
-      "id": ""
+      "id": "Misa Hitam"
     },
     {
       "line_no": 140,
       "key": "checkpointLI_Orrery",
       "category": "ui_or_other",
       "en": "Gozer Worshippers",
-      "id": ""
+      "id": "Para Pemuja Gozer"
     },
     {
       "line_no": 143,
       "key": "checkpointText_LostIsland2Start",
       "category": "ui_or_other",
       "en": "Rescue Mission",
-      "id": ""
+      "id": "Misi Penyelamatan"
     },
     {
       "line_no": 144,
       "key": "checkpointText_cataCombs",
       "category": "ui_or_other",
       "en": "Rivers of Slime",
-      "id": ""
+      "id": "Sungai Lendir"
     },
     {
       "line_no": 145,
       "key": "checkpointText_cataCombsFight",
       "category": "ui_or_other",
       "en": "Black Slime What!?",
-      "id": ""
+      "id": "Black Slime Apa?!"
     },
     {
       "line_no": 146,
       "key": "checkpointText_sewerMaze",
       "category": "ui_or_other",
       "en": "Sewer Maze",
-      "id": ""
+      "id": "Labirin Saluran Air"
     },
     {
       "line_no": 147,
       "key": "checkpointText_slimeLabs",
       "category": "ui_or_other",
       "en": "The Slime Labs",
-      "id": ""
+      "id": "Laboratorium Lendir"
     },
     {
       "line_no": 148,
       "key": "checkpointText_RescueEgon",
       "category": "ui_or_other",
       "en": "Rescue Egon",
-      "id": ""
+      "id": "Selamatkan Egon"
     },
     {
       "line_no": 149,
       "key": "checkpointText_orrery",
       "category": "ui_or_other",
       "en": "Black Slime Beast",
-      "id": ""
+      "id": "Monster Black Slime"
     },
     {
       "line_no": 150,
       "key": "checkpointText_EscapeSection",
       "category": "ui_or_other",
       "en": "Sinking Fast",
-      "id": ""
+      "id": "Tenggelam Cepat"
     },
     {
       "line_no": 153,
       "key": "checkpoint_CemStart_descr",
       "category": "ui_or_other",
       "en": "Outside the Gates",
-      "id": ""
+      "id": "Di Luar Gerbang"
     },
     {
       "line_no": 154,
       "key": "checkpoint_entryPlots_descr",
       "category": "ui_or_other",
       "en": "Stone Gardens",
-      "id": ""
+      "id": "Taman Batu"
     },
     {
       "line_no": 155,
       "key": "checkpoint_gateControl_descr",
       "category": "ui_or_other",
       "en": "The Elusive Key",
-      "id": ""
+      "id": "Kunci yang Sulit Ditemukan"
     },
     {
       "line_no": 156,
       "key": "checkpoint_summoner_descr",
       "category": "ui_or_other",
       "en": "Battle in the Boneyard",
-      "id": ""
+      "id": "Pertempuran di Kuburan"
     },
     {
       "line_no": 157,
       "key": "checkpoint_cryptAlley_descr",
       "category": "ui_or_other",
       "en": "Crypt Alley",
-      "id": ""
+      "id": "Lorong Makam"
     },
     {
       "line_no": 160,
       "key": "checkpointText_BeginCemetery2",
       "category": "ui_or_other",
       "en": "Chance for Rain",
-      "id": ""
+      "id": "Berpotensi Hujan"
     },
     {
       "line_no": 161,
       "key": "checkpointText_PlotsFight",
       "category": "ui_or_other",
       "en": "Airstrike",
-      "id": ""
+      "id": "Serangan Udara"
     },
     {
       "line_no": 162,
       "key": "checkpointText_AfterGate",
       "category": "ui_or_other",
       "en": "Full Assault",
-      "id": ""
+      "id": "Serangan Penuh"
     },
     {
       "line_no": 163,
       "key": "checkpointText_MeetGhostbusters",
       "category": "ui_or_other",
       "en": "Together Again",
-      "id": ""
+      "id": "Berkumpul Kembali"
     },
     {
       "line_no": 164,
       "key": "checkpointText_Underground",
       "category": "ui_or_other",
       "en": "Underground",
-      "id": ""
+      "id": "Bawah Tanah"
     },
     {
       "line_no": 165,
       "key": "checkpointText_UndergroundEnd",
       "category": "ui_or_other",
       "en": "Surfacing",
-      "id": ""
+      "id": "Muncul ke Permukaan"
     },
     {
       "line_no": 166,
       "key": "checkpointText_StoneAngels",
       "category": "ui_or_other",
       "en": "Attack of the Stone Angels",
-      "id": ""
+      "id": "Serangan Malaikat Batu"
     },
     {
       "line_no": 167,
       "key": "checkpointText_DestroyedGate",
       "category": "ui_or_other",
       "en": "The Final Gate",
-      "id": ""
+      "id": "Gerbang Terakhir"
     },
     {
       "line_no": 168,
       "key": "checkpointText_Mausoleum",
       "category": "ui_or_other",
       "en": "Shandor Mausoleum",
-      "id": ""
+      "id": "Mausoleum Shandor"
     },
     {
       "line_no": 169,
       "key": "checkpointText_KeyGolems",
       "category": "ui_or_other",
       "en": "Headstones",
-      "id": ""
+      "id": "Batu Nisan"
     },
     {
       "line_no": 172,
       "key": "checkpointText_BeginAbyss",
       "category": "ui_or_other",
       "en": "Destructor Form",
-      "id": ""
+      "id": "Destructor Form"
     },
     {
       "line_no": 173,
       "key": "checkpointText_Architect",
       "category": "ui_or_other",
       "en": "Cross the Streams!",
-      "id": ""
+      "id": "Silangkan Aliran Proton!"
     },
     {
       "line_no": 187,
       "key": "BlackSlimePool_Rollover",
       "category": "ui_or_other",
       "en": "Black Slime",
-      "id": ""
+      "id": "Black Slime"
     },
     {
       "line_no": 188,
       "key": "Ectoplasm_Rollover",
       "category": "ui_or_other",
       "en": "Ectoplasm",
-      "id": ""
+      "id": "Ectoplasm"
     },
     {
       "line_no": 189,
       "key": "TraceEvidence_Rollover",
       "category": "ui_or_other",
       "en": "Ectoplasmic Residue",
-      "id": ""
+      "id": "Residu Ektoplasma"
     },
     {
       "line_no": 191,
       "key": "TraceEvidence_name",
       "category": "ui_or_other",
       "en": "Ectoplasmic Residue",
-      "id": ""
+      "id": "Residu Ektoplasma"
     },
     {
       "line_no": 192,
@@ -905,7 +905,7 @@
       "key": "Ectoplasm_name",
       "category": "ui_or_other",
       "en": "Ectoplasm",
-      "id": ""
+      "id": "Ectoplasm"
     },
     {
       "line_no": 197,
@@ -933,7 +933,7 @@
       "key": "BlackSlimePool_name",
       "category": "ui_or_other",
       "en": "Black Slime",
-      "id": ""
+      "id": "Black Slime"
     },
     {
       "line_no": 202,
@@ -964,7 +964,7 @@
       "key": "BlackSlimePortal_name",
       "category": "ui_or_other",
       "en": "Black Slime Portal",
-      "id": ""
+      "id": "Black Slime Portal"
     },
     {
       "line_no": 207,
@@ -992,7 +992,7 @@
       "key": "PappySargassi_name",
       "category": "ui_or_other",
       "en": "Pappy Sargassi",
-      "id": ""
+      "id": "Pappy Sargassi"
     },
     {
       "line_no": 212,
@@ -1023,7 +1023,7 @@
       "key": "VikingLady_name",
       "category": "ui_or_other",
       "en": "Opera Diva Ghost",
-      "id": ""
+      "id": "Hantu Diva Opera"
     },
     {
       "line_no": 217,
@@ -1047,7 +1047,7 @@
       "key": "CivilWarSwordsman_name",
       "category": "ui_or_other",
       "en": "Confederate Ghost",
-      "id": ""
+      "id": "Hantu Tentara Konfederasi"
     },
     {
       "line_no": 221,
@@ -1071,7 +1071,7 @@
       "key": "SlothGhost_name",
       "category": "ui_or_other",
       "en": "Sloth Ghost",
-      "id": ""
+      "id": "Sloth Ghost"
     },
     {
       "line_no": 225,
@@ -1097,7 +1097,7 @@
       "key": "BlackSlime_name",
       "category": "ui_or_other",
       "en": "Black Slime Ghost",
-      "id": ""
+      "id": "Hantu Black Slime"
     },
     {
       "line_no": 229,
@@ -1121,7 +1121,7 @@
       "key": "RangedCultist_name",
       "category": "ui_or_other",
       "en": "Cultist",
-      "id": ""
+      "id": "Anggota Sekte"
     },
     {
       "line_no": 233,
@@ -1142,7 +1142,7 @@
       "key": "Hobo_name",
       "category": "ui_or_other",
       "en": "Hobo Ghost",
-      "id": ""
+      "id": "Hantu Gelandangan"
     },
     {
       "line_no": 237,
@@ -1163,7 +1163,7 @@
       "key": "CivilWarRifleman_name",
       "category": "ui_or_other",
       "en": "Union Ghost",
-      "id": ""
+      "id": "Hantu Tentara Union"
     },
     {
       "line_no": 241,
@@ -1184,7 +1184,7 @@
       "key": "Cook_name",
       "category": "ui_or_other",
       "en": "Cook Ghost",
-      "id": ""
+      "id": "Hantu Juru Masak"
     },
     {
       "line_no": 245,
@@ -1208,7 +1208,7 @@
       "key": "ConstructionWorker_name",
       "category": "ui_or_other",
       "en": "Construction Worker Ghost",
-      "id": ""
+      "id": "Hantu Pekerja Konstruksi"
     },
     {
       "line_no": 249,
@@ -1232,7 +1232,7 @@
       "key": "Bellhop_name",
       "category": "ui_or_other",
       "en": "Bellhop Ghost",
-      "id": ""
+      "id": "Bellhop Ghost"
     },
     {
       "line_no": 253,
@@ -1256,7 +1256,7 @@
       "key": "ChefDeMassi_name",
       "category": "ui_or_other",
       "en": "Chef DeForrest",
-      "id": ""
+      "id": "Chef DeForrest"
     },
     {
       "line_no": 257,
@@ -1287,7 +1287,7 @@
       "key": "SummonerCultist_name",
       "category": "ui_or_other",
       "en": "Cultist Summoner",
-      "id": ""
+      "id": "Pemanggil Sekte"
     },
     {
       "line_no": 262,
@@ -1315,7 +1315,7 @@
       "key": "FemalePossessor_name",
       "category": "ui_or_other",
       "en": "Possessor Ghost",
-      "id": ""
+      "id": "Hantu Perasuk"
     },
     {
       "line_no": 267,
@@ -1347,7 +1347,7 @@
       "key": "ParadeQueens_name",
       "category": "ui_or_other",
       "en": "Beauty Queen Ghost",
-      "id": ""
+      "id": "Hantu Ratu Kecantikan"
     },
     {
       "line_no": 272,
@@ -1375,7 +1375,7 @@
       "key": "Cruster_name",
       "category": "ui_or_other",
       "en": "Cruster",
-      "id": ""
+      "id": "Cruster"
     },
     {
       "line_no": 277,
@@ -1396,7 +1396,7 @@
       "key": "Crusto_name",
       "category": "ui_or_other",
       "en": "Crusto",
-      "id": ""
+      "id": "Crusto"
     },
     {
       "line_no": 281,
@@ -1417,7 +1417,7 @@
       "key": "DeadFish_name",
       "category": "ui_or_other",
       "en": "Dead Fish Flier",
-      "id": ""
+      "id": "Ikan Mati Terbang"
     },
     {
       "line_no": 285,
@@ -1438,7 +1438,7 @@
       "key": "KitchenUtensils_name",
       "category": "ui_or_other",
       "en": "Kitchen Flier",
-      "id": ""
+      "id": "Perkakas Dapur Terbang"
     },
     {
       "line_no": 289,
@@ -1462,7 +1462,7 @@
       "key": "BookBat_name",
       "category": "ui_or_other",
       "en": "Book Bat",
-      "id": ""
+      "id": "Book Bat"
     },
     {
       "line_no": 293,
@@ -1483,7 +1483,7 @@
       "key": "FlyingSkull_name",
       "category": "ui_or_other",
       "en": "Flying Skull",
-      "id": ""
+      "id": "Tengkorak Terbang"
     },
     {
       "line_no": 297,
@@ -1507,7 +1507,7 @@
       "key": "StoneGargoyles_name",
       "category": "ui_or_other",
       "en": "Stone Gargoyle",
-      "id": ""
+      "id": "Gargoyle Batu"
     },
     {
       "line_no": 301,
@@ -1528,7 +1528,7 @@
       "key": "StoneAngels_name",
       "category": "ui_or_other",
       "en": "Stone Angel",
-      "id": ""
+      "id": "Malaikat Batu"
     },
     {
       "line_no": 305,
@@ -1549,7 +1549,7 @@
       "key": "PaperConstructs_name",
       "category": "ui_or_other",
       "en": "Paper Construct",
-      "id": ""
+      "id": "Paper Construct"
     },
     {
       "line_no": 309,
@@ -1580,7 +1580,7 @@
       "key": "AmbusherFiend_name",
       "category": "ui_or_other",
       "en": "Webbed Fiend",
-      "id": ""
+      "id": "Webbed Fiend"
     },
     {
       "line_no": 314,
@@ -1611,7 +1611,7 @@
       "key": "BlackSlimeFiend_name",
       "category": "ui_or_other",
       "en": "Black Slime Fiend",
-      "id": ""
+      "id": "Black Slime Fiend"
     },
     {
       "line_no": 319,
@@ -1639,7 +1639,7 @@
       "key": "GraveFiend_name",
       "category": "ui_or_other",
       "en": "Grave Fiend",
-      "id": ""
+      "id": "Iblis Kuburan"
     },
     {
       "line_no": 324,
@@ -1663,7 +1663,7 @@
       "key": "PossessedMannequin_name",
       "category": "ui_or_other",
       "en": "Possessed Statue",
-      "id": ""
+      "id": "Patung Kerasukan"
     },
     {
       "line_no": 328,
@@ -1687,7 +1687,7 @@
       "key": "CenturionConstruct_name",
       "category": "ui_or_other",
       "en": "Book Centurion",
-      "id": ""
+      "id": "Centurion Buku"
     },
     {
       "line_no": 332,
@@ -1715,7 +1715,7 @@
       "key": "PossessedHuman_name",
       "category": "ui_or_other",
       "en": "Possessed Human",
-      "id": ""
+      "id": "Manusia Kerasukan"
     },
     {
       "line_no": 337,
@@ -1736,7 +1736,7 @@
       "key": "GraveMonster_name",
       "category": "ui_or_other",
       "en": "Grave Monster",
-      "id": ""
+      "id": "Monster Kuburan"
     },
     {
       "line_no": 341,
@@ -1760,7 +1760,7 @@
       "key": "KeyHeadMonster_name",
       "category": "ui_or_other",
       "en": "Keyhead Monster",
-      "id": ""
+      "id": "Monster Kepala Kunci"
     },
     {
       "line_no": 345,
@@ -1781,7 +1781,7 @@
       "key": "BlackSlimeMonster_name",
       "category": "ui_or_other",
       "en": "Black Slime Monster",
-      "id": ""
+      "id": "Monster Black Slime"
     },
     {
       "line_no": 349,
@@ -1805,7 +1805,7 @@
       "key": "CoalGolem_name",
       "category": "ui_or_other",
       "en": "Coal Golem",
-      "id": ""
+      "id": "Coal Golem"
     },
     {
       "line_no": 353,
@@ -1829,7 +1829,7 @@
       "key": "BookGolem_name",
       "category": "ui_or_other",
       "en": "Book Golem",
-      "id": ""
+      "id": "Book Golem"
     },
     {
       "line_no": 357,
@@ -1850,7 +1850,7 @@
       "key": "KitchenGolem_name",
       "category": "ui_or_other",
       "en": "Kitchen Golem",
-      "id": ""
+      "id": "Kitchen Golem"
     },
     {
       "line_no": 361,
@@ -1871,7 +1871,7 @@
       "key": "Insectoid_name",
       "category": "ui_or_other",
       "en": "Venom Crawler",
-      "id": ""
+      "id": "Perayap Berbisa"
     },
     {
       "line_no": 365,
@@ -1895,7 +1895,7 @@
       "key": "SpiderScuttler_name",
       "category": "ui_or_other",
       "en": "Spider Crawler",
-      "id": ""
+      "id": "Perayap Laba-laba"
     },
     {
       "line_no": 369,
@@ -1916,7 +1916,7 @@
       "key": "Candelabra_name",
       "category": "ui_or_other",
       "en": "Candelabrum Crawler",
-      "id": ""
+      "id": "Perayap Kandelabra"
     },
     {
       "line_no": 373,
@@ -1937,7 +1937,7 @@
       "key": "CemeteryCrawler_name",
       "category": "ui_or_other",
       "en": "Cemetery Crawler",
-      "id": ""
+      "id": "Perayap Kuburan"
     },
     {
       "line_no": 377,
@@ -1961,7 +1961,7 @@
       "key": "MarshmallowMini_name",
       "category": "ui_or_other",
       "en": "Marshmallow Mini",
-      "id": ""
+      "id": "Marshmallow Mini"
     },
     {
       "line_no": 381,
@@ -1989,7 +1989,7 @@
       "key": "Slimer_name",
       "category": "ui_or_other",
       "en": "Slimer",
-      "id": ""
+      "id": "Slimer"
     },
     {
       "line_no": 386,
@@ -2013,7 +2013,7 @@
       "key": "Librarian_name",
       "category": "ui_or_other",
       "en": "Librarian Ghost",
-      "id": ""
+      "id": "Hantu Pustakawan"
     },
     {
       "line_no": 390,
@@ -2044,7 +2044,7 @@
       "key": "StayPuft_name",
       "category": "ui_or_other",
       "en": "Stay Puft",
-      "id": ""
+      "id": "Stay Puft"
     },
     {
       "line_no": 395,
@@ -2075,7 +2075,7 @@
       "key": "Azetlor_name",
       "category": "ui_or_other",
       "en": "Azetlor the Destroyer",
-      "id": ""
+      "id": "Azetlor the Destroyer"
     },
     {
       "line_no": 400,
@@ -2103,7 +2103,7 @@
       "key": "Chairman_name",
       "category": "ui_or_other",
       "en": "The Chairman",
-      "id": ""
+      "id": "The Chairman"
     },
     {
       "line_no": 405,
@@ -2127,7 +2127,7 @@
       "key": "Spiderwitch_name",
       "category": "ui_or_other",
       "en": "Spiderwitch",
-      "id": ""
+      "id": "Spiderwitch"
     },
     {
       "line_no": 409,
@@ -2151,7 +2151,7 @@
       "key": "BlackSlimeBoss_name",
       "category": "ui_or_other",
       "en": "Imprisoned Juvenile Slor",
-      "id": ""
+      "id": "Imprisoned Juvenile Slor"
     },
     {
       "line_no": 413,
@@ -2172,7 +2172,7 @@
       "key": "Shandor_name",
       "category": "ui_or_other",
       "en": "Shandor the Architect",
-      "id": ""
+      "id": "Shandor the Architect"
     },
     {
       "line_no": 417,
@@ -2204,14 +2204,14 @@
       "key": "envCollect_10_name",
       "category": "ui_or_other",
       "en": "Voyaging Case International",
-      "id": ""
+      "id": "Koper Voyaging International"
     },
     {
       "line_no": 438,
       "key": "envCollect_10_menuname",
       "category": "ui_or_other",
       "en": "Voyaging Case International",
-      "id": ""
+      "id": "Koper Voyaging International"
     },
     {
       "line_no": 439,
@@ -2246,14 +2246,14 @@
       "key": "envCollect_11_name",
       "category": "ui_or_other",
       "en": "The Summoner Bell",
-      "id": ""
+      "id": "Bel Pemanggil Arwah"
     },
     {
       "line_no": 445,
       "key": "envCollect_11_menuname",
       "category": "ui_or_other",
       "en": "The Summoner Bell",
-      "id": ""
+      "id": "Bel Pemanggil Arwah"
     },
     {
       "line_no": 446,
@@ -2288,14 +2288,14 @@
       "key": "envCollect_12_name",
       "category": "ui_or_other",
       "en": "Gustav Self-Service Tray",
-      "id": ""
+      "id": "Nampan Saji Gustav"
     },
     {
       "line_no": 452,
       "key": "envCollect_12_menuname",
       "category": "ui_or_other",
       "en": "Gustav Self-Service Tray",
-      "id": ""
+      "id": "Nampan Saji Gustav"
     },
     {
       "line_no": 453,
@@ -2330,14 +2330,14 @@
       "key": "envCollect_13_name",
       "category": "ui_or_other",
       "en": "Portrait of G. Sedgewick",
-      "id": ""
+      "id": "Lukisan G. Sedgewick"
     },
     {
       "line_no": 459,
       "key": "envCollect_13_menuname",
       "category": "ui_or_other",
       "en": "Portrait of G. Sedgewick",
-      "id": ""
+      "id": "Lukisan G. Sedgewick"
     },
     {
       "line_no": 460,
@@ -2372,14 +2372,14 @@
       "key": "envCollect_14_name",
       "category": "ui_or_other",
       "en": "Toaster of Sights Unseen",
-      "id": ""
+      "id": "Pemanggang Roti Penglihat Gaib"
     },
     {
       "line_no": 466,
       "key": "envCollect_14_menuname",
       "category": "ui_or_other",
       "en": "Toaster of Sights Unseen",
-      "id": ""
+      "id": "Pemanggang Roti Penglihat Gaib"
     },
     {
       "line_no": 467,
@@ -2414,14 +2414,14 @@
       "key": "envCollect_15_name",
       "category": "ui_or_other",
       "en": "Stay Puft Figure",
-      "id": ""
+      "id": "Figur Stay Puft"
     },
     {
       "line_no": 473,
       "key": "envCollect_15_menuname",
       "category": "ui_or_other",
       "en": "Stay Puft Figure",
-      "id": ""
+      "id": "Figur Stay Puft"
     },
     {
       "line_no": 474,
@@ -2456,14 +2456,14 @@
       "key": "envCollect_20_name",
       "category": "ui_or_other",
       "en": "3-Toed Jenkin's Midnight Goose",
-      "id": ""
+      "id": "Botol Tengah Malam 3-Toed Jenkins"
     },
     {
       "line_no": 481,
       "key": "envCollect_20_menuname",
       "category": "ui_or_other",
       "en": "3-Toed Jenkin's Midnight Goose",
-      "id": ""
+      "id": "Botol Tengah Malam 3-Toed Jenkins"
     },
     {
       "line_no": 482,
@@ -2498,14 +2498,14 @@
       "key": "envCollect_21_name",
       "category": "ui_or_other",
       "en": "\"The Ravishing Red Prince\"",
-      "id": ""
+      "id": "\"Pangeran Merah Memesona\""
     },
     {
       "line_no": 488,
       "key": "envCollect_21_menuname",
       "category": "ui_or_other",
       "en": "\"The Ravishing Red Prince\"",
-      "id": ""
+      "id": "\"Pangeran Merah Memesona\""
     },
     {
       "line_no": 489,
@@ -2540,14 +2540,14 @@
       "key": "envCollect_22_name",
       "category": "ui_or_other",
       "en": "Patrelli's Mischievous Cone",
-      "id": ""
+      "id": "Kerucut Jahil Patrelli"
     },
     {
       "line_no": 495,
       "key": "envCollect_22_menuname",
       "category": "ui_or_other",
       "en": "Patrelli's Mischievous Cone",
-      "id": ""
+      "id": "Kerucut Jahil Patrelli"
     },
     {
       "line_no": 496,
@@ -2582,14 +2582,14 @@
       "key": "envCollect_23_name",
       "category": "ui_or_other",
       "en": "Hohman's Black Low-Rise",
-      "id": ""
+      "id": "Maket Menara Hitam Hohman"
     },
     {
       "line_no": 502,
       "key": "envCollect_23_menuname",
       "category": "ui_or_other",
       "en": "Hohman's Black Low-Rise",
-      "id": ""
+      "id": "Maket Menara Hitam Hohman"
     },
     {
       "line_no": 503,
@@ -2624,14 +2624,14 @@
       "key": "envCollect_24_name",
       "category": "ui_or_other",
       "en": "Asmodeus' Hotline",
-      "id": ""
+      "id": "Telepon Hotline Asmodeus"
     },
     {
       "line_no": 509,
       "key": "envCollect_24_menuname",
       "category": "ui_or_other",
       "en": "Asmodeus' Hotline",
-      "id": ""
+      "id": "Telepon Hotline Asmodeus"
     },
     {
       "line_no": 510,
@@ -2666,14 +2666,14 @@
       "key": "envCollect_25_name",
       "category": "ui_or_other",
       "en": "Gaillano's Enchanted Pail",
-      "id": ""
+      "id": "Ember Ajaib Gaillano"
     },
     {
       "line_no": 516,
       "key": "envCollect_25_menuname",
       "category": "ui_or_other",
       "en": "Gaillano's Enchanted Pail",
-      "id": ""
+      "id": "Ember Ajaib Gaillano"
     },
     {
       "line_no": 517,
@@ -2708,14 +2708,14 @@
       "key": "envCollect_30_name",
       "category": "ui_or_other",
       "en": "Seat of Vapors Foul",
-      "id": ""
+      "id": "Kursi Uap Busuk"
     },
     {
       "line_no": 524,
       "key": "envCollect_30_menuname",
       "category": "ui_or_other",
       "en": "Seat of Vapors Foul",
-      "id": ""
+      "id": "Kursi Uap Busuk"
     },
     {
       "line_no": 525,
@@ -2750,14 +2750,14 @@
       "key": "envCollect_31_name",
       "category": "ui_or_other",
       "en": "Portrait of Eleanor Twitty",
-      "id": ""
+      "id": "Lukisan Eleanor Twitty"
     },
     {
       "line_no": 531,
       "key": "envCollect_31_menuname",
       "category": "ui_or_other",
       "en": "Portrait of Eleanor Twitty",
-      "id": ""
+      "id": "Lukisan Eleanor Twitty"
     },
     {
       "line_no": 532,
@@ -2792,14 +2792,14 @@
       "key": "envCollect_32_name",
       "category": "ui_or_other",
       "en": "Reluctant Reading Lamp",
-      "id": ""
+      "id": "Lampu Baca Enggan Menyala"
     },
     {
       "line_no": 538,
       "key": "envCollect_32_menuname",
       "category": "ui_or_other",
       "en": "Reluctant Reading Lamp",
-      "id": ""
+      "id": "Lampu Baca Enggan Menyala"
     },
     {
       "line_no": 539,
@@ -2834,14 +2834,14 @@
       "key": "envCollect_33_name",
       "category": "ui_or_other",
       "en": "Ali El-Baluu's Irksome Rug",
-      "id": ""
+      "id": "Permadani Pengganggu Ali El-Baluu"
     },
     {
       "line_no": 545,
       "key": "envCollect_33_menuname",
       "category": "ui_or_other",
       "en": "Ali El-Baluu's Irksome Rug",
-      "id": ""
+      "id": "Permadani Pengganggu Ali El-Baluu"
     },
     {
       "line_no": 546,
@@ -2876,14 +2876,14 @@
       "key": "envCollect_34_name",
       "category": "ui_or_other",
       "en": "Featherwell's Stalking Chair",
-      "id": ""
+      "id": "Kursi Penguntit Featherwell"
     },
     {
       "line_no": 552,
       "key": "envCollect_34_menuname",
       "category": "ui_or_other",
       "en": "Featherwell's Stalking Chair",
-      "id": ""
+      "id": "Kursi Penguntit Featherwell"
     },
     {
       "line_no": 553,
@@ -2918,14 +2918,14 @@
       "key": "envCollect_35_name",
       "category": "ui_or_other",
       "en": "Pin-up Calendar of DOOM!",
-      "id": ""
+      "id": "Kalender Pin-up MAUT!"
     },
     {
       "line_no": 559,
       "key": "envCollect_35_menuname",
       "category": "ui_or_other",
       "en": "Pin-up Calendar of DOOM!",
-      "id": ""
+      "id": "Kalender Pin-up MAUT!"
     },
     {
       "line_no": 560,
@@ -2964,14 +2964,14 @@
       "key": "envCollect_40_name",
       "category": "ui_or_other",
       "en": "Ritual Mask of Bad Advice",
-      "id": ""
+      "id": "Topeng Ritual Nasihat Buruk"
     },
     {
       "line_no": 567,
       "key": "envCollect_40_menuname",
       "category": "ui_or_other",
       "en": "Ritual Mask of Bad Advice",
-      "id": ""
+      "id": "Topeng Ritual Nasihat Buruk"
     },
     {
       "line_no": 568,
@@ -3006,14 +3006,14 @@
       "key": "envCollect_41_name",
       "category": "ui_or_other",
       "en": "Cursed Musket of C. Starkey",
-      "id": ""
+      "id": "Senapan Terkutuk C. Starkey"
     },
     {
       "line_no": 574,
       "key": "envCollect_41_menuname",
       "category": "ui_or_other",
       "en": "Cursed Musket of C. Starkey",
-      "id": ""
+      "id": "Senapan Terkutuk C. Starkey"
     },
     {
       "line_no": 575,
@@ -3048,14 +3048,14 @@
       "key": "envCollect_42_name",
       "category": "ui_or_other",
       "en": "Bagged Head of Azathotep",
-      "id": ""
+      "id": "Kepala Karung Azathotep"
     },
     {
       "line_no": 581,
       "key": "envCollect_42_menuname",
       "category": "ui_or_other",
       "en": "Bagged Head of Azathotep",
-      "id": ""
+      "id": "Kepala Karung Azathotep"
     },
     {
       "line_no": 582,
@@ -3090,14 +3090,14 @@
       "key": "envCollect_43_name",
       "category": "ui_or_other",
       "en": "Phoenician Plague Vase",
-      "id": ""
+      "id": "Vas Wabah Fenisia"
     },
     {
       "line_no": 588,
       "key": "envCollect_43_menuname",
       "category": "ui_or_other",
       "en": "Phoenician Plague Vase",
-      "id": ""
+      "id": "Vas Wabah Fenisia"
     },
     {
       "line_no": 589,
@@ -3132,14 +3132,14 @@
       "key": "envCollect_44_name",
       "category": "ui_or_other",
       "en": "Painting of the Trustees",
-      "id": ""
+      "id": "Lukisan Dewan Pengawas"
     },
     {
       "line_no": 595,
       "key": "envCollect_44_menuname",
       "category": "ui_or_other",
       "en": "Painting of the Trustees",
-      "id": ""
+      "id": "Lukisan Dewan Pengawas"
     },
     {
       "line_no": 596,
@@ -3174,14 +3174,14 @@
       "key": "envCollect_45_name",
       "category": "ui_or_other",
       "en": "Remote Controlled Ecto-1",
-      "id": ""
+      "id": "Ecto-1 Remote Control"
     },
     {
       "line_no": 602,
       "key": "envCollect_45_menuname",
       "category": "ui_or_other",
       "en": "Remote Controlled Ecto-1",
-      "id": ""
+      "id": "Ecto-1 Remote Control"
     },
     {
       "line_no": 603,
@@ -3216,14 +3216,14 @@
       "key": "envCollect_50_name",
       "category": "ui_or_other",
       "en": "Phantom Flush Toilet",
-      "id": ""
+      "id": "Kloset Bilas Hantu"
     },
     {
       "line_no": 610,
       "key": "envCollect_50_menuname",
       "category": "ui_or_other",
       "en": "Phantom Flush Toilet",
-      "id": ""
+      "id": "Kloset Bilas Hantu"
     },
     {
       "line_no": 611,
@@ -3261,14 +3261,14 @@
       "key": "envCollect_51_name",
       "category": "ui_or_other",
       "en": "Cruel Oven",
-      "id": ""
+      "id": "Oven Kejam"
     },
     {
       "line_no": 617,
       "key": "envCollect_51_menuname",
       "category": "ui_or_other",
       "en": "Cruel Oven",
-      "id": ""
+      "id": "Oven Kejam"
     },
     {
       "line_no": 618,
@@ -3303,14 +3303,14 @@
       "key": "envCollect_52_name",
       "category": "ui_or_other",
       "en": "The Unruly Beard of V. Belascu",
-      "id": ""
+      "id": "Janggut Liar V. Belascu"
     },
     {
       "line_no": 624,
       "key": "envCollect_52_menuname",
       "category": "ui_or_other",
       "en": "The Unruly Beard of V. Belascu",
-      "id": ""
+      "id": "Janggut Liar V. Belascu"
     },
     {
       "line_no": 625,
@@ -3345,14 +3345,14 @@
       "key": "envCollect_53_name",
       "category": "ui_or_other",
       "en": "Possessed Bell-Bottom Jeans",
-      "id": ""
+      "id": "Celana Jin Cutbray Kerasukan"
     },
     {
       "line_no": 631,
       "key": "envCollect_53_menuname",
       "category": "ui_or_other",
       "en": "Possessed Bell-Bottom Jeans",
-      "id": ""
+      "id": "Celana Jin Cutbray Kerasukan"
     },
     {
       "line_no": 632,
@@ -3387,14 +3387,14 @@
       "key": "envCollect_54_name",
       "category": "ui_or_other",
       "en": "Swiss Death Clock",
-      "id": ""
+      "id": "Jam Kematian Swiss"
     },
     {
       "line_no": 638,
       "key": "envCollect_54_menuname",
       "category": "ui_or_other",
       "en": "Swiss Death Clock",
-      "id": ""
+      "id": "Jam Kematian Swiss"
     },
     {
       "line_no": 639,
@@ -3429,14 +3429,14 @@
       "key": "envCollect_55_name",
       "category": "ui_or_other",
       "en": "Broccoli Queen Autobiography",
-      "id": ""
+      "id": "Autobiografi Ratu Brokoli"
     },
     {
       "line_no": 645,
       "key": "envCollect_55_menuname",
       "category": "ui_or_other",
       "en": "Broccoli Queen Autobiography",
-      "id": ""
+      "id": "Autobiografi Ratu Brokoli"
     },
     {
       "line_no": 646,
@@ -3471,14 +3471,14 @@
       "key": "envCollect_60_name",
       "category": "ui_or_other",
       "en": "Church of Gozer Songbook",
-      "id": ""
+      "id": "Buku Pujian Gereja Gozer"
     },
     {
       "line_no": 653,
       "key": "envCollect_60_menuname",
       "category": "ui_or_other",
       "en": "Church of Gozer Songbook",
-      "id": ""
+      "id": "Buku Pujian Gereja Gozer"
     },
     {
       "line_no": 654,
@@ -3513,14 +3513,14 @@
       "key": "envCollect_61_name",
       "category": "ui_or_other",
       "en": "\"Fox Hunt on Tiamat Island\"",
-      "id": ""
+      "id": "\"Berburu Rubah di Pulau Tiamat\""
     },
     {
       "line_no": 660,
       "key": "envCollect_61_menuname",
       "category": "ui_or_other",
       "en": "\"Fox Hunt on Tiamat Island\"",
-      "id": ""
+      "id": "\"Berburu Rubah di Pulau Tiamat\""
     },
     {
       "line_no": 661,
@@ -3555,14 +3555,14 @@
       "key": "envCollect_62_name",
       "category": "ui_or_other",
       "en": "Ghostbusters DVD",
-      "id": ""
+      "id": "DVD Ghostbusters"
     },
     {
       "line_no": 667,
       "key": "envCollect_62_menuname",
       "category": "ui_or_other",
       "en": "Ghostbusters DVD",
-      "id": ""
+      "id": "DVD Ghostbusters"
     },
     {
       "line_no": 668,
@@ -3597,14 +3597,14 @@
       "key": "envCollect_63_name",
       "category": "ui_or_other",
       "en": "Wheel of the Alabaster Wretch",
-      "id": ""
+      "id": "Kemudi Kapal Alabaster Wretch"
     },
     {
       "line_no": 674,
       "key": "envCollect_63_menuname",
       "category": "ui_or_other",
       "en": "Wheel of the Alabaster Wretch",
-      "id": ""
+      "id": "Kemudi Kapal Alabaster Wretch"
     },
     {
       "line_no": 675,
@@ -3639,14 +3639,14 @@
       "key": "envCollect_64_name",
       "category": "ui_or_other",
       "en": "Singing Slime",
-      "id": ""
+      "id": "Lendir Bernyanyi"
     },
     {
       "line_no": 681,
       "key": "envCollect_64_menuname",
       "category": "ui_or_other",
       "en": "Singing Slime",
-      "id": ""
+      "id": "Lendir Bernyanyi"
     },
     {
       "line_no": 682,
@@ -3681,14 +3681,14 @@
       "key": "envCollect_65_name",
       "category": "ui_or_other",
       "en": "Anguished Stuffed Bear",
-      "id": ""
+      "id": "Boneka Beruang Merana"
     },
     {
       "line_no": 688,
       "key": "envCollect_65_menuname",
       "category": "ui_or_other",
       "en": "Anguished Stuffed Bear",
-      "id": ""
+      "id": "Boneka Beruang Merana"
     },
     {
       "line_no": 689,
@@ -3723,14 +3723,14 @@
       "key": "envCollect_70_name",
       "category": "ui_or_other",
       "en": "Whistling Bust of Mausch",
-      "id": ""
+      "id": "Patung Dada Bersiul Mausch"
     },
     {
       "line_no": 695,
       "key": "envCollect_70_menuname",
       "category": "ui_or_other",
       "en": "Whistling Bust of Mausch",
-      "id": ""
+      "id": "Patung Dada Bersiul Mausch"
     },
     {
       "line_no": 696,
@@ -3765,14 +3765,14 @@
       "key": "envCollect_71_name",
       "category": "ui_or_other",
       "en": "Ghostbuster's Mug & Balloon",
-      "id": ""
+      "id": "Mug & Balon Ghostbusters"
     },
     {
       "line_no": 702,
       "key": "envCollect_71_menuname",
       "category": "ui_or_other",
       "en": "Ghostbuster's Mug & Balloon",
-      "id": ""
+      "id": "Mug & Balon Ghostbusters"
     },
     {
       "line_no": 703,
@@ -3807,14 +3807,14 @@
       "key": "envCollect_72_name",
       "category": "ui_or_other",
       "en": "Stone Angel Head",
-      "id": ""
+      "id": "Kepala Malaikat Batu"
     },
     {
       "line_no": 709,
       "key": "envCollect_72_menuname",
       "category": "ui_or_other",
       "en": "Stone Angel Head",
-      "id": ""
+      "id": "Kepala Malaikat Batu"
     },
     {
       "line_no": 710,
@@ -3849,14 +3849,14 @@
       "key": "envCollect_73_name",
       "category": "ui_or_other",
       "en": "Ghostfruit Tree",
-      "id": ""
+      "id": "Pohon Buah Hantu"
     },
     {
       "line_no": 716,
       "key": "envCollect_73_menuname",
       "category": "ui_or_other",
       "en": "Ghostfruit Tree",
-      "id": ""
+      "id": "Pohon Buah Hantu"
     },
     {
       "line_no": 717,
@@ -3891,14 +3891,14 @@
       "key": "envCollect_74_name",
       "category": "ui_or_other",
       "en": "The Skull of Ivo Shandor",
-      "id": ""
+      "id": "Tengkorak Ivo Shandor"
     },
     {
       "line_no": 723,
       "key": "envCollect_74_menuname",
       "category": "ui_or_other",
       "en": "The Skull of Ivo Shandor",
-      "id": ""
+      "id": "Tengkorak Ivo Shandor"
     },
     {
       "line_no": 724,
@@ -3933,14 +3933,14 @@
       "key": "envCollect_75_name",
       "category": "ui_or_other",
       "en": "Archangel's Gallbladder",
-      "id": ""
+      "id": "Empedu Malaikat Agung"
     },
     {
       "line_no": 730,
       "key": "envCollect_75_menuname",
       "category": "ui_or_other",
       "en": "Archangel's Gallbladder",
-      "id": ""
+      "id": "Empedu Malaikat Agung"
     },
     {
       "line_no": 731,
