@@ -164,8 +164,14 @@ def main() -> None:
                 mistrans_issues.append(f"{loc} Rook->Benteng: {id_val}")
             if re.search(r"lendir\s+(blower|tether)", id_val, re.I):
                 mistrans_issues.append(f"{loc} broken Slime Blower/Tether: {id_val}")
-            if re.search(r"cross\w*\s+the\s+stream", en_val, re.I) and re.search(r"seberang\w*\s+sungai", id_val, re.I):
-                mistrans_issues.append(f"{loc} Cross the streams->Seberangi sungai: {id_val}")
+            if re.search(r"stream", en_val, re.I) and re.search(r"\bsungai\b", id_val, re.I) and not re.search(r"fly-fishing|river", en_val, re.I):
+                mistrans_issues.append(f"{loc} Stream->Sungai: {id_val}")
+            if re.search(r"\bduck\b", en_val, re.I) and re.search(r"\bbebek\b", id_val, re.I):
+                mistrans_issues.append(f"{loc} Duck->Bebek: {id_val}")
+            if re.search(r"\bwaralaba\b", id_val, re.I):
+                mistrans_issues.append(f"{loc} Waralaba (use Franchise): {id_val}")
+            if re.search(r"watch\s+(it|out)", en_val, re.I) and re.search(r"\b(tonton|menonton)\b", id_val, re.I):
+                mistrans_issues.append(f"{loc} Watch it->Tonton: {id_val}")
 
             # 3. Title Case glossary terms
             for term in TITLE_CASE_TERMS:
