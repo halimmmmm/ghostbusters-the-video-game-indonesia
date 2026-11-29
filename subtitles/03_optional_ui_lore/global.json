@@ -51,224 +51,224 @@
       "key": "checkpointFH_Basement",
       "category": "ui_or_other",
       "en": "Get Back Here Slimer",
-      "id": "Kembali Sini, Slimer!"
+      "id": "Get Back Here Slimer"
     },
     {
       "line_no": 22,
       "key": "checkpointFH_From_Intro",
       "category": "ui_or_other",
       "en": "You're Hired",
-      "id": "Kamu Diterima"
+      "id": "You're Hired"
     },
     {
       "line_no": 23,
       "key": "checkpointFH_From_Times_Square",
       "category": "ui_or_other",
       "en": "The Man from P.C.O.C.",
-      "id": "Pria dari P.C.O.C."
+      "id": "The Man from P.C.O.C."
     },
     {
       "line_no": 24,
       "key": "checkpointFH_From_Library",
       "category": "ui_or_other",
       "en": "The Shandor Legacy",
-      "id": "Warisan Shandor"
+      "id": "The Shandor Legacy"
     },
     {
       "line_no": 25,
       "key": "checkpointFH_From_Parade",
       "category": "ui_or_other",
       "en": "Mandala Revealed",
-      "id": "Mandala Terungkap"
+      "id": "Mandala Revealed"
     },
     {
       "line_no": 26,
       "key": "checkpointFH_From_Lost_Island",
       "category": "ui_or_other",
       "en": "Hero's Welcome",
-      "id": "Sambutan Pahlawan"
+      "id": "Hero's Welcome"
     },
     {
       "line_no": 27,
       "key": "checkpointFH_From_Abyss",
       "category": "ui_or_other",
       "en": "A Job Well Done",
-      "id": "Kerja Bagus"
+      "id": "A Job Well Done"
     },
     {
       "line_no": 30,
       "key": "checkpoint_hot1a_Lobby1_descr",
       "category": "ui_or_other",
       "en": "Extended Service Agreement",
-      "id": "Perjanjian Layanan Tambahan"
+      "id": "Extended Service Agreement"
     },
     {
       "line_no": 31,
       "key": "checkpoint_hot1a_12thFloorA_descr",
       "category": "ui_or_other",
       "en": "On-The-Job-Training",
-      "id": "Pelatihan di Lapangan"
+      "id": "On-The-Job-Training"
     },
     {
       "line_no": 32,
       "key": "checkpoint_hot1a_12thFloorB_descr",
       "category": "ui_or_other",
       "en": "Slime Trail",
-      "id": "Jejak Lendir"
+      "id": "Slime Trail"
     },
     {
       "line_no": 33,
       "key": "checkpoint_hot1a_Lobby2a_descr",
       "category": "ui_or_other",
       "en": "Rough Descent",
-      "id": "Turun dengan Kasar"
+      "id": "Rough Descent"
     },
     {
       "line_no": 34,
       "key": "checkpoint_hot1a_Lobby2b_descr",
       "category": "ui_or_other",
       "en": "Bad Service",
-      "id": "Layanan Buruk"
+      "id": "Bad Service"
     },
     {
       "line_no": 35,
       "key": "checkpoint_hot1a_Kitchen_descr",
       "category": "ui_or_other",
       "en": "Air in the Lines",
-      "id": "Udara di Pipa"
+      "id": "Air in the Lines"
     },
     {
       "line_no": 36,
       "key": "checkpoint_hot1a_Ballroom_descr",
       "category": "ui_or_other",
       "en": "Rodriguez Bar Mitzvah",
-      "id": "Bar Mitzvah Rodriguez"
+      "id": "Rodriguez Bar Mitzvah"
     },
     {
       "line_no": 37,
       "key": "checkpoint_hot1a_Lobby3a_descr",
       "category": "ui_or_other",
       "en": "The Bellhops Are Restless",
-      "id": "Para Pelayan Mengamuk"
+      "id": "The Bellhops Are Restless"
     },
     {
       "line_no": 38,
       "key": "checkpoint_hot1a_Lobby3b_descr",
       "category": "ui_or_other",
       "en": "Fishing & Trapping",
-      "id": "Memancing & Menjebak"
+      "id": "Fishing & Trapping"
     },
     {
       "line_no": 41,
       "key": "checkpoint_hot1b_3rdFloor_descr",
       "category": "ui_or_other",
       "en": "Charge of the Light Brigade",
-      "id": "Serbuan Brigade Cahaya"
+      "id": "Charge of the Light Brigade"
     },
     {
       "line_no": 42,
       "key": "checkpoint_hot1b_Lounge_descr",
       "category": "ui_or_other",
       "en": "Sargassi's by the Sea",
-      "id": "Sargassi di Tepi Laut"
+      "id": "Sargassi's by the Sea"
     },
     {
       "line_no": 43,
       "key": "checkpoint_hot1b_Boss_descr",
       "category": "ui_or_other",
       "en": "And the Kitchen Sink, Too",
-      "id": "Sekaligus Bak Cucinya"
+      "id": "And the Kitchen Sink, Too"
     },
     {
       "line_no": 46,
       "key": "checkpoint_TimesSqaure1StartCheck",
       "category": "ui_or_other",
       "en": "Mass Panic",
-      "id": "Kepanikan Massal"
+      "id": "Mass Panic"
     },
     {
       "line_no": 47,
       "key": "checkpoint_laundromatFightCheck",
       "category": "ui_or_other",
       "en": "Ghosts & Gargoyles",
-      "id": "Hantu & Gargoyle"
+      "id": "Ghosts & Gargoyles"
     },
     {
       "line_no": 48,
       "key": "checkpoint_laundromatCheck",
       "category": "ui_or_other",
       "en": "Spin Cycle",
-      "id": "Putaran Pengering"
+      "id": "Spin Cycle"
     },
     {
       "line_no": 49,
       "key": "checkpoint_operaHouseCheck",
       "category": "ui_or_other",
       "en": "Hindenburg: The Musical",
-      "id": "Hindenburg: Sang Musikal"
+      "id": "Hindenburg: The Musical"
     },
     {
       "line_no": 52,
       "key": "checkpoint_TimesSquare1bStartCheck",
       "category": "ui_or_other",
       "en": "Shadow of the Stay Puft",
-      "id": "Bayangan Stay Puft"
+      "id": "Shadow of the Stay Puft"
     },
     {
       "line_no": 53,
       "key": "checkpoint_enterLobby",
       "category": "ui_or_other",
       "en": "Marshmallow Minis",
-      "id": "Marshmallow Mini"
+      "id": "Marshmallow Minis"
     },
     {
       "line_no": 56,
       "key": "checkpointText_BeginTS2",
       "category": "ui_or_other",
       "en": "Race to the Roof",
-      "id": "Balapan ke Atap"
+      "id": "Race to the Roof"
     },
     {
       "line_no": 57,
       "key": "checkpointText_StaypuftSighting",
       "category": "ui_or_other",
       "en": "Puffy White Menace",
-      "id": "Ancaman Putih Gempal"
+      "id": "Puffy White Menace"
     },
     {
       "line_no": 58,
       "key": "checkpointText_MeetIlyssa",
       "category": "ui_or_other",
       "en": "Damsel, Distressed",
-      "id": "Gadis dalam Bahaya"
+      "id": "Damsel, Distressed"
     },
     {
       "line_no": 59,
       "key": "checkpointText_Rooftops",
       "category": "ui_or_other",
       "en": "Ghosts at Work",
-      "id": "Hantu Beraksi"
+      "id": "Ghosts at Work"
     },
     {
       "line_no": 60,
       "key": "checkpointText_MeetStaypuft",
       "category": "ui_or_other",
       "en": "The Rise and Fall of Stay Puft",
-      "id": "Bangkit dan Runtuhnya Stay Puft"
+      "id": "The Rise and Fall of Stay Puft"
     },
     {
       "line_no": 63,
       "key": "checkpoint_Meet_StayPuft",
       "category": "ui_or_other",
       "en": "The Rise and Fall of Stay Puft",
-      "id": "Bangkit dan Runtuhnya Stay Puft"
+      "id": "The Rise and Fall of Stay Puft"
     },
     {
       "line_no": 66,
       "key": "checkpointText_BeginLibrary1a",
       "category": "ui_or_other",
       "en": "One of Our Lions is Missing",
-      "id": "Satu Singa Kita Hilang"
+      "id": "One of Our Lions is Missing"
     },
     {
       "line_no": 67,
@@ -282,560 +282,560 @@
       "key": "checkpointText_LargeReadingRoom",
       "category": "ui_or_other",
       "en": "Dangerous Books",
-      "id": "Buku Berbahaya"
+      "id": "Dangerous Books"
     },
     {
       "line_no": 69,
       "key": "checkpointText_AfterGolemFight",
       "category": "ui_or_other",
       "en": "There She Is!",
-      "id": "Itu Dia!"
+      "id": "There She Is!"
     },
     {
       "line_no": 70,
       "key": "checkpointText_ReadingStacks",
       "category": "ui_or_other",
       "en": "Ssshhed Again",
-      "id": "Disuruh Diam Lagi"
+      "id": "Ssshhed Again"
     },
     {
       "line_no": 71,
       "key": "checkpointText_Stacks",
       "category": "ui_or_other",
       "en": "Scary Stories",
-      "id": "Kisah Menyeramkan"
+      "id": "Scary Stories"
     },
     {
       "line_no": 72,
       "key": "checkpointText_SortingRoom",
       "category": "ui_or_other",
       "en": "Sorted Out",
-      "id": "Sudah Terpilah"
+      "id": "Sorted Out"
     },
     {
       "line_no": 73,
       "key": "checkpointText_LargeMicroficheArea",
       "category": "ui_or_other",
       "en": "Slippery",
-      "id": "Licin"
+      "id": "Slippery"
     },
     {
       "line_no": 74,
       "key": "checkpointText_FinalBookBatFight",
       "category": "ui_or_other",
       "en": "Hey! Look Behind You!",
-      "id": "Hei! Lihat ke Belakangmu!"
+      "id": "Hey! Look Behind You!"
     },
     {
       "line_no": 77,
       "key": "checkpointLib1b_KidsRoom",
       "category": "ui_or_other",
       "en": "Story Hour",
-      "id": "Jam Dongeng"
+      "id": "Story Hour"
     },
     {
       "line_no": 78,
       "key": "checkpointLib1b_SpecCol",
       "category": "ui_or_other",
       "en": "Special Collections",
-      "id": "Koleksi Khusus"
+      "id": "Special Collections"
     },
     {
       "line_no": 79,
       "key": "checkpointLib1b_OldStacks",
       "category": "ui_or_other",
       "en": "Old Secret Places",
-      "id": "Tempat Rahasia Lama"
+      "id": "Old Secret Places"
     },
     {
       "line_no": 80,
       "key": "checkpointLib1b_Basement",
       "category": "ui_or_other",
       "en": "Dark & Damp",
-      "id": "Gelap & Lembap"
+      "id": "Dark & Damp"
     },
     {
       "line_no": 81,
       "key": "checkpointLib1b_BoilerRoom",
       "category": "ui_or_other",
       "en": "The Trouble with Golems",
-      "id": "Masalah dengan Golem"
+      "id": "The Trouble with Golems"
     },
     {
       "line_no": 84,
       "key": "checkpointLib2_Start",
       "category": "ui_or_other",
       "en": "The Gozerian Codex",
-      "id": "Codex Gozerian"
+      "id": "The Gozerian Codex"
     },
     {
       "line_no": 85,
       "key": "checkpointLib2_LairExplosion",
       "category": "ui_or_other",
       "en": "Eleanor's Plan",
-      "id": "Rencana Eleanor"
+      "id": "Eleanor's Plan"
     },
     {
       "line_no": 86,
       "key": "checkpointLib2_Stacks1",
       "category": "ui_or_other",
       "en": "The Other Side",
-      "id": "Sisi Sebelah Sana"
+      "id": "The Other Side"
     },
     {
       "line_no": 87,
       "key": "checkpointLib2_Drawbridge",
       "category": "ui_or_other",
       "en": "Across the Bridge",
-      "id": "Menyeberangi Jembatan"
+      "id": "Across the Bridge"
     },
     {
       "line_no": 88,
       "key": "checkpointLib2_HoM",
       "category": "ui_or_other",
       "en": "Hall of Mirrors",
-      "id": "Aula Cermin"
+      "id": "Hall of Mirrors"
     },
     {
       "line_no": 89,
       "key": "checkpointLib2_BridgeToNowhere",
       "category": "ui_or_other",
       "en": "Curioser & Curioser",
-      "id": "Makin Aneh Saja"
+      "id": "Curioser & Curioser"
     },
     {
       "line_no": 90,
       "key": "checkpointLib2_Stacks2",
       "category": "ui_or_other",
       "en": "Ghostworld Library",
-      "id": "Perpustakaan Ghostworld"
+      "id": "Ghostworld Library"
     },
     {
       "line_no": 91,
       "key": "checkpointLib2_Stacks3",
       "category": "ui_or_other",
       "en": "Topsy Turvy",
-      "id": "Jungkir Balik"
+      "id": "Topsy Turvy"
     },
     {
       "line_no": 92,
       "key": "checkpointLib2_Stacks4",
       "category": "ui_or_other",
       "en": "The Long Staircase",
-      "id": "Tangga Panjang"
+      "id": "The Long Staircase"
     },
     {
       "line_no": 93,
       "key": "checkpointLib2_Azetlor",
       "category": "ui_or_other",
       "en": "Wrath of the Collector",
-      "id": "Amarah Sang Kolektor"
+      "id": "Wrath of the Collector"
     },
     {
       "line_no": 96,
       "key": "checkpointText_MuseumStart",
       "category": "ui_or_other",
       "en": "Dr. Rutherford, I Presume?",
-      "id": "Dr. Rutherford, Benar?"
+      "id": "Dr. Rutherford, I Presume?"
     },
     {
       "line_no": 97,
       "key": "checkpointText_Shandor",
       "category": "ui_or_other",
       "en": "Opening Night",
-      "id": "Malam Pembukaan"
+      "id": "Opening Night"
     },
     {
       "line_no": 98,
       "key": "checkpointText_Mayan",
       "category": "ui_or_other",
       "en": "Ilyssa Lost",
-      "id": "Ilyssa Menghilang"
+      "id": "Ilyssa Lost"
     },
     {
       "line_no": 99,
       "key": "checkpointText_Temple",
       "category": "ui_or_other",
       "en": "Chairman Chase",
-      "id": "Mengejar The Chairman"
+      "id": "Chairman Chase"
     },
     {
       "line_no": 100,
       "key": "checkpointText_brokenHall",
       "category": "ui_or_other",
       "en": "Ruined Hallway",
-      "id": "Lorong Runtuh"
+      "id": "Ruined Hallway"
     },
     {
       "line_no": 101,
       "key": "checkpointText_1800s",
       "category": "ui_or_other",
       "en": "American History",
-      "id": "Sejarah Amerika"
+      "id": "American History"
     },
     {
       "line_no": 102,
       "key": "checkpointText_CivilWarFight",
       "category": "ui_or_other",
       "en": "Ghost War",
-      "id": "Perang Hantu"
+      "id": "Ghost War"
     },
     {
       "line_no": 105,
       "key": "checkpoint_EgyptStart_desc",
       "category": "ui_or_other",
       "en": "Little Egypt",
-      "id": "Mesir Mini"
+      "id": "Little Egypt"
     },
     {
       "line_no": 106,
       "key": "checkpoint_Before_Mumification_desc",
       "category": "ui_or_other",
       "en": "Unexpected Guests",
-      "id": "Tamu Tak Diundang"
+      "id": "Unexpected Guests"
     },
     {
       "line_no": 107,
       "key": "checkpoint_Mumification_desc",
       "category": "ui_or_other",
       "en": "The Ossuary",
-      "id": "Ruang Tulang Belulang"
+      "id": "The Ossuary"
     },
     {
       "line_no": 108,
       "key": "checkpoint_Diarama1_desc",
       "category": "ui_or_other",
       "en": "Board of Trustees",
-      "id": "Dewan Pengawas"
+      "id": "Board of Trustees"
     },
     {
       "line_no": 109,
       "key": "checkpoint_Rotunda_desc",
       "category": "ui_or_other",
       "en": "Ilyssa Found",
-      "id": "Ilyssa Ditemukan"
+      "id": "Ilyssa Found"
     },
     {
       "line_no": 112,
       "key": "checkpointM3_start_descr",
       "category": "ui_or_other",
       "en": "Deep, Dark & Spooky",
-      "id": "Dalam, Gelap & Seram"
+      "id": "Deep, Dark & Spooky"
     },
     {
       "line_no": 113,
       "key": "checkpointM3_boss_descr",
       "category": "ui_or_other",
       "en": "It's the Chairman",
-      "id": "Itu The Chairman!"
+      "id": "It's the Chairman"
     },
     {
       "line_no": 116,
       "key": "checkpointHotel2_Checkpoint0",
       "category": "ui_or_other",
       "en": "Access Denied",
-      "id": "Akses Ditolak"
+      "id": "Access Denied"
     },
     {
       "line_no": 117,
       "key": "checkpointHotel2_Checkpoint1",
       "category": "ui_or_other",
       "en": "Endless Party",
-      "id": "Pesta Tiada Henti"
+      "id": "Endless Party"
     },
     {
       "line_no": 118,
       "key": "checkpointHotel2_Checkpoint2",
       "category": "ui_or_other",
       "en": "Enter the Spiderwitch",
-      "id": "Masuknya Spiderwitch"
+      "id": "Enter the Spiderwitch"
     },
     {
       "line_no": 119,
       "key": "checkpointHotel2_Checkpoint3",
       "category": "ui_or_other",
       "en": "The Kitchen",
-      "id": "Dapur"
+      "id": "The Kitchen"
     },
     {
       "line_no": 120,
       "key": "checkpointHotel2_Checkpoint4",
       "category": "ui_or_other",
       "en": "Emergency Generator",
-      "id": "Generator Darurat"
+      "id": "Emergency Generator"
     },
     {
       "line_no": 121,
       "key": "checkpointHotel2_Checkpoint5",
       "category": "ui_or_other",
       "en": "Power Restored",
-      "id": "Listrik Pulih"
+      "id": "Power Restored"
     },
     {
       "line_no": 122,
       "key": "checkpointHotel2_Checkpoint7",
       "category": "ui_or_other",
       "en": "Splitting Up",
-      "id": "Berpencar"
+      "id": "Splitting Up"
     },
     {
       "line_no": 123,
       "key": "checkpointHotel2_Checkpoint8",
       "category": "ui_or_other",
       "en": "Up to the 12th",
-      "id": "Naik ke Lantai 12"
+      "id": "Up to the 12th"
     },
     {
       "line_no": 124,
       "key": "checkpointHotel2_Checkpoint9",
       "category": "ui_or_other",
       "en": "The 12th Floor?",
-      "id": "Lantai 12?"
+      "id": "The 12th Floor?"
     },
     {
       "line_no": 125,
       "key": "checkpointHotel2_Checkpoint10",
       "category": "ui_or_other",
       "en": "Ghostworld Again",
-      "id": "Ghostworld Lagi"
+      "id": "Ghostworld Again"
     },
     {
       "line_no": 126,
       "key": "checkpointHotel2_Checkpoint11",
       "category": "ui_or_other",
       "en": "The 13th Floor",
-      "id": "Lantai 13"
+      "id": "The 13th Floor"
     },
     {
       "line_no": 129,
       "key": "checkpoint_SpiderWitch_Intro",
       "category": "ui_or_other",
       "en": "Lair of the Spiderwitch",
-      "id": "Sarang Spiderwitch"
+      "id": "Lair of the Spiderwitch"
     },
     {
       "line_no": 130,
       "key": "checkpoint_SpiderWitch_Fight",
       "category": "ui_or_other",
       "en": "The Spiderwitch's Wrath",
-      "id": "Amarah Spiderwitch"
+      "id": "The Spiderwitch's Wrath"
     },
     {
       "line_no": 133,
       "key": "checkpointLI_Start_descr",
       "category": "ui_or_other",
       "en": "The Old Docks",
-      "id": "Dermaga Tua"
+      "id": "The Old Docks"
     },
     {
       "line_no": 134,
       "key": "checkpointLI_Past_Hole",
       "category": "ui_or_other",
       "en": "Long Climb",
-      "id": "Pendakian Panjang"
+      "id": "Long Climb"
     },
     {
       "line_no": 135,
       "key": "checkpointLI_Overlook",
       "category": "ui_or_other",
       "en": "Million-Dollar View",
-      "id": "Pemandangan Sejuta Dolar"
+      "id": "Million-Dollar View"
     },
     {
       "line_no": 136,
       "key": "checkpointLI_Rampart_Top",
       "category": "ui_or_other",
       "en": "On the Ramparts",
-      "id": "Di Atas Benteng"
+      "id": "On the Ramparts"
     },
     {
       "line_no": 137,
       "key": "checkpointLI_Hedge_Maze",
       "category": "ui_or_other",
       "en": "The Hedge Maze",
-      "id": "Labirin Tanaman"
+      "id": "The Hedge Maze"
     },
     {
       "line_no": 138,
       "key": "checkpointLI_Crank",
       "category": "ui_or_other",
       "en": "Gaining Entrance",
-      "id": "Menerobos Masuk"
+      "id": "Gaining Entrance"
     },
     {
       "line_no": 139,
       "key": "checkpointLI_Black_Mass",
       "category": "ui_or_other",
       "en": "Black Mass",
-      "id": "Misa Hitam"
+      "id": "Black Mass"
     },
     {
       "line_no": 140,
       "key": "checkpointLI_Orrery",
       "category": "ui_or_other",
       "en": "Gozer Worshippers",
-      "id": "Para Pemuja Gozer"
+      "id": "Gozer Worshippers"
     },
     {
       "line_no": 143,
       "key": "checkpointText_LostIsland2Start",
       "category": "ui_or_other",
       "en": "Rescue Mission",
-      "id": "Misi Penyelamatan"
+      "id": "Rescue Mission"
     },
     {
       "line_no": 144,
       "key": "checkpointText_cataCombs",
       "category": "ui_or_other",
       "en": "Rivers of Slime",
-      "id": "Sungai Lendir"
+      "id": "Rivers of Slime"
     },
     {
       "line_no": 145,
       "key": "checkpointText_cataCombsFight",
       "category": "ui_or_other",
       "en": "Black Slime What!?",
-      "id": "Black Slime Apa?!"
+      "id": "Black Slime What!?"
     },
     {
       "line_no": 146,
       "key": "checkpointText_sewerMaze",
       "category": "ui_or_other",
       "en": "Sewer Maze",
-      "id": "Labirin Saluran Air"
+      "id": "Sewer Maze"
     },
     {
       "line_no": 147,
       "key": "checkpointText_slimeLabs",
       "category": "ui_or_other",
       "en": "The Slime Labs",
-      "id": "Laboratorium Lendir"
+      "id": "The Slime Labs"
     },
     {
       "line_no": 148,
       "key": "checkpointText_RescueEgon",
       "category": "ui_or_other",
       "en": "Rescue Egon",
-      "id": "Selamatkan Egon"
+      "id": "Rescue Egon"
     },
     {
       "line_no": 149,
       "key": "checkpointText_orrery",
       "category": "ui_or_other",
       "en": "Black Slime Beast",
-      "id": "Monster Black Slime"
+      "id": "Black Slime Beast"
     },
     {
       "line_no": 150,
       "key": "checkpointText_EscapeSection",
       "category": "ui_or_other",
       "en": "Sinking Fast",
-      "id": "Tenggelam Cepat"
+      "id": "Sinking Fast"
     },
     {
       "line_no": 153,
       "key": "checkpoint_CemStart_descr",
       "category": "ui_or_other",
       "en": "Outside the Gates",
-      "id": "Di Luar Gerbang"
+      "id": "Outside the Gates"
     },
     {
       "line_no": 154,
       "key": "checkpoint_entryPlots_descr",
       "category": "ui_or_other",
       "en": "Stone Gardens",
-      "id": "Taman Batu"
+      "id": "Stone Gardens"
     },
     {
       "line_no": 155,
       "key": "checkpoint_gateControl_descr",
       "category": "ui_or_other",
       "en": "The Elusive Key",
-      "id": "Kunci yang Sulit Ditemukan"
+      "id": "The Elusive Key"
     },
     {
       "line_no": 156,
       "key": "checkpoint_summoner_descr",
       "category": "ui_or_other",
       "en": "Battle in the Boneyard",
-      "id": "Pertempuran di Kuburan"
+      "id": "Battle in the Boneyard"
     },
     {
       "line_no": 157,
       "key": "checkpoint_cryptAlley_descr",
       "category": "ui_or_other",
       "en": "Crypt Alley",
-      "id": "Lorong Makam"
+      "id": "Crypt Alley"
     },
     {
       "line_no": 160,
       "key": "checkpointText_BeginCemetery2",
       "category": "ui_or_other",
       "en": "Chance for Rain",
-      "id": "Berpotensi Hujan"
+      "id": "Chance for Rain"
     },
     {
       "line_no": 161,
       "key": "checkpointText_PlotsFight",
       "category": "ui_or_other",
       "en": "Airstrike",
-      "id": "Serangan Udara"
+      "id": "Airstrike"
     },
     {
       "line_no": 162,
       "key": "checkpointText_AfterGate",
       "category": "ui_or_other",
       "en": "Full Assault",
-      "id": "Serangan Penuh"
+      "id": "Full Assault"
     },
     {
       "line_no": 163,
       "key": "checkpointText_MeetGhostbusters",
       "category": "ui_or_other",
       "en": "Together Again",
-      "id": "Berkumpul Kembali"
+      "id": "Together Again"
     },
     {
       "line_no": 164,
       "key": "checkpointText_Underground",
       "category": "ui_or_other",
       "en": "Underground",
-      "id": "Bawah Tanah"
+      "id": "Underground"
     },
     {
       "line_no": 165,
       "key": "checkpointText_UndergroundEnd",
       "category": "ui_or_other",
       "en": "Surfacing",
-      "id": "Muncul ke Permukaan"
+      "id": "Surfacing"
     },
     {
       "line_no": 166,
       "key": "checkpointText_StoneAngels",
       "category": "ui_or_other",
       "en": "Attack of the Stone Angels",
-      "id": "Serangan Malaikat Batu"
+      "id": "Attack of the Stone Angels"
     },
     {
       "line_no": 167,
       "key": "checkpointText_DestroyedGate",
       "category": "ui_or_other",
       "en": "The Final Gate",
-      "id": "Gerbang Terakhir"
+      "id": "The Final Gate"
     },
     {
       "line_no": 168,
       "key": "checkpointText_Mausoleum",
       "category": "ui_or_other",
       "en": "Shandor Mausoleum",
-      "id": "Mausoleum Shandor"
+      "id": "Shandor Mausoleum"
     },
     {
       "line_no": 169,
       "key": "checkpointText_KeyGolems",
       "category": "ui_or_other",
       "en": "Headstones",
-      "id": "Batu Nisan"
+      "id": "Headstones"
     },
     {
       "line_no": 172,
@@ -849,7 +849,7 @@
       "key": "checkpointText_Architect",
       "category": "ui_or_other",
       "en": "Cross the Streams!",
-      "id": "Silangkan Aliran Proton!"
+      "id": "Cross the Streams!"
     },
     {
       "line_no": 187,
