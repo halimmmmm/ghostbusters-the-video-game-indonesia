@@ -895,7 +895,7 @@
       "key": "blaststream_u1_name",
       "category": "ui_or_other",
       "en": "Blast Stream Focusing",
-      "id": "Pemfokus Blast Stream"
+      "id": "Blast Stream Focusing"
     },
     {
       "line_no": 168,
@@ -934,7 +934,7 @@
       "key": "blaststream_u2_name",
       "category": "ui_or_other",
       "en": "Blast Stream Recoil Decrease",
-      "id": "Pengurang Hentakan Blast Stream"
+      "id": "Blast Stream Recoil Decrease"
     },
     {
       "line_no": 175,
@@ -1004,7 +1004,7 @@
       "key": "boson_u1_name",
       "category": "ui_or_other",
       "en": "Boson Dart Supercharge",
-      "id": "Supercharge Boson Dart"
+      "id": "Boson Dart Supercharge"
     },
     {
       "line_no": 188,
@@ -1042,7 +1042,7 @@
       "key": "boson_u2_name",
       "category": "ui_or_other",
       "en": "Boson Damage Immunity",
-      "id": "Kekebalan Kerusakan Boson"
+      "id": "Boson Damage Immunity"
     },
     {
       "line_no": 195,
@@ -1139,7 +1139,7 @@
       "key": "slimeblow_u1_name",
       "category": "ui_or_other",
       "en": "Slime Blower Force Increase",
-      "id": "Penambah Daya Slime Blower"
+      "id": "Slime Blower Force Increase"
     },
     {
       "line_no": 214,
@@ -1178,7 +1178,7 @@
       "key": "slimeblow_u2_name",
       "category": "ui_or_other",
       "en": "Reduced Slime Consumption",
-      "id": "Konsumsi Lendir Lebih Hemat"
+      "id": "Reduced Slime Consumption"
     },
     {
       "line_no": 221,
@@ -1250,7 +1250,7 @@
       "key": "slimetether_u1_name",
       "category": "ui_or_other",
       "en": "Slime Tether Duration Boost",
-      "id": "Durasi Slime Tether Lebih Lama"
+      "id": "Slime Tether Duration Boost"
     },
     {
       "line_no": 234,
@@ -1289,7 +1289,7 @@
       "key": "slimetether_u2_name",
       "category": "ui_or_other",
       "en": "Slime Tether Cost Reduction",
-      "id": "Biaya Slime Tether Lebih Hemat"
+      "id": "Slime Tether Cost Reduction"
     },
     {
       "line_no": 241,
@@ -1360,7 +1360,7 @@
       "key": "shockblast_u1_name",
       "category": "ui_or_other",
       "en": "Shock Blast Rate Increase",
-      "id": "Laju Tembak Shock Blast"
+      "id": "Shock Blast Rate Increase"
     },
     {
       "line_no": 254,
@@ -1399,14 +1399,14 @@
       "key": "shockblast_u2_name",
       "category": "ui_or_other",
       "en": "Shock Blast Heat Reduction",
-      "id": "Pengurang Panas Shock Blast"
+      "id": "Shock Blast Heat Reduction"
     },
     {
       "line_no": 261,
       "key": "shockblast_u2_category",
       "category": "ui_or_other",
       "en": "DarkMatter",
-      "id": "Dark Matter"
+      "id": "DarkMatter"
     },
     {
       "line_no": 262,
@@ -1445,7 +1445,7 @@
       "key": "stasis_b1_category",
       "category": "ui_or_other",
       "en": "DarkMatter",
-      "id": "Dark Matter"
+      "id": "DarkMatter"
     },
     {
       "line_no": 269,
@@ -1470,14 +1470,14 @@
       "key": "stasis_u1_name",
       "category": "ui_or_other",
       "en": "Stasis Stream Amplifier",
-      "id": "Penguat Stasis Stream"
+      "id": "Stasis Stream Amplifier"
     },
     {
       "line_no": 274,
       "key": "stasis_u1_category",
       "category": "ui_or_other",
       "en": "DarkMatter",
-      "id": "Dark Matter"
+      "id": "DarkMatter"
     },
     {
       "line_no": 275,
@@ -1509,14 +1509,14 @@
       "key": "stasis_u2_name",
       "category": "ui_or_other",
       "en": "Stasis Stream Heat Reduction",
-      "id": "Pengurang Panas Stasis Stream"
+      "id": "Stasis Stream Heat Reduction"
     },
     {
       "line_no": 281,
       "key": "stasis_u2_category",
       "category": "ui_or_other",
       "en": "DarkMatter",
-      "id": "Dark Matter"
+      "id": "DarkMatter"
     },
     {
       "line_no": 282,
@@ -1555,7 +1555,7 @@
       "key": "meson_b1_category",
       "category": "ui_or_other",
       "en": "Composite",
-      "id": "Komposit"
+      "id": "Composite"
     },
     {
       "line_no": 289,
@@ -1583,14 +1583,14 @@
       "key": "meson_u1_name",
       "category": "ui_or_other",
       "en": "Meson Collider Penetration",
-      "id": "Daya Tembus Meson Collider"
+      "id": "Meson Collider Penetration"
     },
     {
       "line_no": 294,
       "key": "meson_u1_category",
       "category": "ui_or_other",
       "en": "Composite",
-      "id": "Komposit"
+      "id": "Composite"
     },
     {
       "line_no": 295,
@@ -1622,14 +1622,14 @@
       "key": "meson_u2_name",
       "category": "ui_or_other",
       "en": "Meson Collider Accelerator",
-      "id": "Akselerator Meson Collider"
+      "id": "Meson Collider Accelerator"
     },
     {
       "line_no": 301,
       "key": "meson_u2_category",
       "category": "ui_or_other",
       "en": "Composite",
-      "id": "Komposit"
+      "id": "Composite"
     },
     {
       "line_no": 302,
@@ -1668,7 +1668,7 @@
       "key": "pulse_b1_category",
       "category": "ui_or_other",
       "en": "Composite",
-      "id": "Komposit"
+      "id": "Composite"
     },
     {
       "line_no": 309,
@@ -1693,14 +1693,14 @@
       "key": "pulse_u1_name",
       "category": "ui_or_other",
       "en": "Overload Pulse Accelerator",
-      "id": "Akselerator Overload Pulse"
+      "id": "Overload Pulse Accelerator"
     },
     {
       "line_no": 314,
       "key": "pulse_u1_category",
       "category": "ui_or_other",
       "en": "Composite",
-      "id": "Komposit"
+      "id": "Composite"
     },
     {
       "line_no": 315,
@@ -1732,14 +1732,14 @@
       "key": "pulse_u2_name",
       "category": "ui_or_other",
       "en": "Overload Pulse Enhancer",
-      "id": "Penguat Overload Pulse"
+      "id": "Overload Pulse Enhancer"
     },
     {
       "line_no": 321,
       "key": "pulse_u2_category",
       "category": "ui_or_other",
       "en": "Composite",
-      "id": "Komposit"
+      "id": "Composite"
     },
     {
       "line_no": 322,
@@ -1778,7 +1778,7 @@
       "key": "pke_b1_category",
       "category": "pke_scan",
       "en": "Detection",
-      "id": "Deteksi"
+      "id": "Detection"
     },
     {
       "line_no": 329,
@@ -1803,14 +1803,14 @@
       "key": "pke_u1_name",
       "category": "pke_scan",
       "en": "PKE Meter Scan Improvement",
-      "id": "Peningkatan Pindai PKE Meter"
+      "id": "PKE Meter Scan Improvement"
     },
     {
       "line_no": 334,
       "key": "pke_u1_category",
       "category": "pke_scan",
       "en": "Detection",
-      "id": "Deteksi"
+      "id": "Detection"
     },
     {
       "line_no": 335,
@@ -1842,14 +1842,14 @@
       "key": "pke_u2_name",
       "category": "pke_scan",
       "en": "PKE Meter Recharge Booster",
-      "id": "Pengisi Ulang Cepat PKE Meter"
+      "id": "PKE Meter Recharge Booster"
     },
     {
       "line_no": 341,
       "key": "pke_u2_category",
       "category": "pke_scan",
       "en": "Detection",
-      "id": "Deteksi"
+      "id": "Detection"
     },
     {
       "line_no": 342,
@@ -1888,7 +1888,7 @@
       "key": "paragoggles_b1_category",
       "category": "ui_or_other",
       "en": "Detection",
-      "id": "Deteksi"
+      "id": "Detection"
     },
     {
       "line_no": 349,
@@ -1909,7 +1909,7 @@
       "key": "muontrap_b1_category",
       "category": "ui_or_other",
       "en": "Trap",
-      "id": "Perangkap"
+      "id": "Trap"
     },
     {
       "line_no": 354,
@@ -1923,14 +1923,14 @@
       "key": "muontrap_u1_name",
       "category": "ui_or_other",
       "en": "Slam Dunk Trapping",
-      "id": "Jebakan Slam Dunk"
+      "id": "Slam Dunk Trapping"
     },
     {
       "line_no": 358,
       "key": "muontrap_u1_category",
       "category": "ui_or_other",
       "en": "Trap",
-      "id": "Perangkap"
+      "id": "Trap"
     },
     {
       "line_no": 359,
@@ -1958,14 +1958,14 @@
       "key": "muontrap_u2_name",
       "category": "ui_or_other",
       "en": "Fast Trap",
-      "id": "Ghost Trap Cepat"
+      "id": "Fast Trap"
     },
     {
       "line_no": 365,
       "key": "muontrap_u2_category",
       "category": "ui_or_other",
       "en": "Trap",
-      "id": "Perangkap"
+      "id": "Trap"
     },
     {
       "line_no": 366,
@@ -2000,7 +2000,7 @@
       "key": "superslammer_b1_category",
       "category": "ui_or_other",
       "en": "Trap",
-      "id": "Perangkap"
+      "id": "Trap"
     },
     {
       "line_no": 373,
