@@ -2204,14 +2204,14 @@
       "key": "envCollect_10_name",
       "category": "ui_or_other",
       "en": "Voyaging Case International",
-      "id": "Koper Voyaging International"
+      "id": "Voyaging Case International"
     },
     {
       "line_no": 438,
       "key": "envCollect_10_menuname",
       "category": "ui_or_other",
       "en": "Voyaging Case International",
-      "id": "Koper Voyaging International"
+      "id": "Voyaging Case International"
     },
     {
       "line_no": 439,
@@ -2246,14 +2246,14 @@
       "key": "envCollect_11_name",
       "category": "ui_or_other",
       "en": "The Summoner Bell",
-      "id": "Bel Pemanggil Arwah"
+      "id": "The Summoner Bell"
     },
     {
       "line_no": 445,
       "key": "envCollect_11_menuname",
       "category": "ui_or_other",
       "en": "The Summoner Bell",
-      "id": "Bel Pemanggil Arwah"
+      "id": "The Summoner Bell"
     },
     {
       "line_no": 446,
@@ -2288,14 +2288,14 @@
       "key": "envCollect_12_name",
       "category": "ui_or_other",
       "en": "Gustav Self-Service Tray",
-      "id": "Nampan Saji Gustav"
+      "id": "Gustav Self-Service Tray"
     },
     {
       "line_no": 452,
       "key": "envCollect_12_menuname",
       "category": "ui_or_other",
       "en": "Gustav Self-Service Tray",
-      "id": "Nampan Saji Gustav"
+      "id": "Gustav Self-Service Tray"
     },
     {
       "line_no": 453,
@@ -2330,14 +2330,14 @@
       "key": "envCollect_13_name",
       "category": "ui_or_other",
       "en": "Portrait of G. Sedgewick",
-      "id": "Lukisan G. Sedgewick"
+      "id": "Portrait of G. Sedgewick"
     },
     {
       "line_no": 459,
       "key": "envCollect_13_menuname",
       "category": "ui_or_other",
       "en": "Portrait of G. Sedgewick",
-      "id": "Lukisan G. Sedgewick"
+      "id": "Portrait of G. Sedgewick"
     },
     {
       "line_no": 460,
@@ -2372,14 +2372,14 @@
       "key": "envCollect_14_name",
       "category": "ui_or_other",
       "en": "Toaster of Sights Unseen",
-      "id": "Pemanggang Roti Penglihat Gaib"
+      "id": "Toaster of Sights Unseen"
     },
     {
       "line_no": 466,
       "key": "envCollect_14_menuname",
       "category": "ui_or_other",
       "en": "Toaster of Sights Unseen",
-      "id": "Pemanggang Roti Penglihat Gaib"
+      "id": "Toaster of Sights Unseen"
     },
     {
       "line_no": 467,
@@ -2414,14 +2414,14 @@
       "key": "envCollect_15_name",
       "category": "ui_or_other",
       "en": "Stay Puft Figure",
-      "id": "Figur Stay Puft"
+      "id": "Stay Puft Figure"
     },
     {
       "line_no": 473,
       "key": "envCollect_15_menuname",
       "category": "ui_or_other",
       "en": "Stay Puft Figure",
-      "id": "Figur Stay Puft"
+      "id": "Stay Puft Figure"
     },
     {
       "line_no": 474,
@@ -2456,14 +2456,14 @@
       "key": "envCollect_20_name",
       "category": "ui_or_other",
       "en": "3-Toed Jenkin's Midnight Goose",
-      "id": "Botol Tengah Malam 3-Toed Jenkins"
+      "id": "3-Toed Jenkin's Midnight Goose"
     },
     {
       "line_no": 481,
       "key": "envCollect_20_menuname",
       "category": "ui_or_other",
       "en": "3-Toed Jenkin's Midnight Goose",
-      "id": "Botol Tengah Malam 3-Toed Jenkins"
+      "id": "3-Toed Jenkin's Midnight Goose"
     },
     {
       "line_no": 482,
@@ -2498,14 +2498,14 @@
       "key": "envCollect_21_name",
       "category": "ui_or_other",
       "en": "\"The Ravishing Red Prince\"",
-      "id": "\"Pangeran Merah Memesona\""
+      "id": "\"The Ravishing Red Prince\""
     },
     {
       "line_no": 488,
       "key": "envCollect_21_menuname",
       "category": "ui_or_other",
       "en": "\"The Ravishing Red Prince\"",
-      "id": "\"Pangeran Merah Memesona\""
+      "id": "\"The Ravishing Red Prince\""
     },
     {
       "line_no": 489,
@@ -2540,14 +2540,14 @@
       "key": "envCollect_22_name",
       "category": "ui_or_other",
       "en": "Patrelli's Mischievous Cone",
-      "id": "Kerucut Jahil Patrelli"
+      "id": "Patrelli's Mischievous Cone"
     },
     {
       "line_no": 495,
       "key": "envCollect_22_menuname",
       "category": "ui_or_other",
       "en": "Patrelli's Mischievous Cone",
-      "id": "Kerucut Jahil Patrelli"
+      "id": "Patrelli's Mischievous Cone"
     },
     {
       "line_no": 496,
@@ -2582,14 +2582,14 @@
       "key": "envCollect_23_name",
       "category": "ui_or_other",
       "en": "Hohman's Black Low-Rise",
-      "id": "Maket Menara Hitam Hohman"
+      "id": "Hohman's Black Low-Rise"
     },
     {
       "line_no": 502,
       "key": "envCollect_23_menuname",
       "category": "ui_or_other",
       "en": "Hohman's Black Low-Rise",
-      "id": "Maket Menara Hitam Hohman"
+      "id": "Hohman's Black Low-Rise"
     },
     {
       "line_no": 503,
@@ -2624,14 +2624,14 @@
       "key": "envCollect_24_name",
       "category": "ui_or_other",
       "en": "Asmodeus' Hotline",
-      "id": "Telepon Hotline Asmodeus"
+      "id": "Asmodeus' Hotline"
     },
     {
       "line_no": 509,
       "key": "envCollect_24_menuname",
       "category": "ui_or_other",
       "en": "Asmodeus' Hotline",
-      "id": "Telepon Hotline Asmodeus"
+      "id": "Asmodeus' Hotline"
     },
     {
       "line_no": 510,
@@ -2666,14 +2666,14 @@
       "key": "envCollect_25_name",
       "category": "ui_or_other",
       "en": "Gaillano's Enchanted Pail",
-      "id": "Ember Ajaib Gaillano"
+      "id": "Gaillano's Enchanted Pail"
     },
     {
       "line_no": 516,
       "key": "envCollect_25_menuname",
       "category": "ui_or_other",
       "en": "Gaillano's Enchanted Pail",
-      "id": "Ember Ajaib Gaillano"
+      "id": "Gaillano's Enchanted Pail"
     },
     {
       "line_no": 517,
@@ -2708,14 +2708,14 @@
       "key": "envCollect_30_name",
       "category": "ui_or_other",
       "en": "Seat of Vapors Foul",
-      "id": "Kursi Uap Busuk"
+      "id": "Seat of Vapors Foul"
     },
     {
       "line_no": 524,
       "key": "envCollect_30_menuname",
       "category": "ui_or_other",
       "en": "Seat of Vapors Foul",
-      "id": "Kursi Uap Busuk"
+      "id": "Seat of Vapors Foul"
     },
     {
       "line_no": 525,
@@ -2750,14 +2750,14 @@
       "key": "envCollect_31_name",
       "category": "ui_or_other",
       "en": "Portrait of Eleanor Twitty",
-      "id": "Lukisan Eleanor Twitty"
+      "id": "Portrait of Eleanor Twitty"
     },
     {
       "line_no": 531,
       "key": "envCollect_31_menuname",
       "category": "ui_or_other",
       "en": "Portrait of Eleanor Twitty",
-      "id": "Lukisan Eleanor Twitty"
+      "id": "Portrait of Eleanor Twitty"
     },
     {
       "line_no": 532,
@@ -2792,14 +2792,14 @@
       "key": "envCollect_32_name",
       "category": "ui_or_other",
       "en": "Reluctant Reading Lamp",
-      "id": "Lampu Baca Enggan Menyala"
+      "id": "Reluctant Reading Lamp"
     },
     {
       "line_no": 538,
       "key": "envCollect_32_menuname",
       "category": "ui_or_other",
       "en": "Reluctant Reading Lamp",
-      "id": "Lampu Baca Enggan Menyala"
+      "id": "Reluctant Reading Lamp"
     },
     {
       "line_no": 539,
@@ -2834,14 +2834,14 @@
       "key": "envCollect_33_name",
       "category": "ui_or_other",
       "en": "Ali El-Baluu's Irksome Rug",
-      "id": "Permadani Pengganggu Ali El-Baluu"
+      "id": "Ali El-Baluu's Irksome Rug"
     },
     {
       "line_no": 545,
       "key": "envCollect_33_menuname",
       "category": "ui_or_other",
       "en": "Ali El-Baluu's Irksome Rug",
-      "id": "Permadani Pengganggu Ali El-Baluu"
+      "id": "Ali El-Baluu's Irksome Rug"
     },
     {
       "line_no": 546,
@@ -2876,14 +2876,14 @@
       "key": "envCollect_34_name",
       "category": "ui_or_other",
       "en": "Featherwell's Stalking Chair",
-      "id": "Kursi Penguntit Featherwell"
+      "id": "Featherwell's Stalking Chair"
     },
     {
       "line_no": 552,
       "key": "envCollect_34_menuname",
       "category": "ui_or_other",
       "en": "Featherwell's Stalking Chair",
-      "id": "Kursi Penguntit Featherwell"
+      "id": "Featherwell's Stalking Chair"
     },
     {
       "line_no": 553,
@@ -2918,14 +2918,14 @@
       "key": "envCollect_35_name",
       "category": "ui_or_other",
       "en": "Pin-up Calendar of DOOM!",
-      "id": "Kalender Pin-up MAUT!"
+      "id": "Pin-up Calendar of DOOM!"
     },
     {
       "line_no": 559,
       "key": "envCollect_35_menuname",
       "category": "ui_or_other",
       "en": "Pin-up Calendar of DOOM!",
-      "id": "Kalender Pin-up MAUT!"
+      "id": "Pin-up Calendar of DOOM!"
     },
     {
       "line_no": 560,
@@ -2964,14 +2964,14 @@
       "key": "envCollect_40_name",
       "category": "ui_or_other",
       "en": "Ritual Mask of Bad Advice",
-      "id": "Topeng Ritual Nasihat Buruk"
+      "id": "Ritual Mask of Bad Advice"
     },
     {
       "line_no": 567,
       "key": "envCollect_40_menuname",
       "category": "ui_or_other",
       "en": "Ritual Mask of Bad Advice",
-      "id": "Topeng Ritual Nasihat Buruk"
+      "id": "Ritual Mask of Bad Advice"
     },
     {
       "line_no": 568,
@@ -3006,14 +3006,14 @@
       "key": "envCollect_41_name",
       "category": "ui_or_other",
       "en": "Cursed Musket of C. Starkey",
-      "id": "Senapan Terkutuk C. Starkey"
+      "id": "Cursed Musket of C. Starkey"
     },
     {
       "line_no": 574,
       "key": "envCollect_41_menuname",
       "category": "ui_or_other",
       "en": "Cursed Musket of C. Starkey",
-      "id": "Senapan Terkutuk C. Starkey"
+      "id": "Cursed Musket of C. Starkey"
     },
     {
       "line_no": 575,
@@ -3048,14 +3048,14 @@
       "key": "envCollect_42_name",
       "category": "ui_or_other",
       "en": "Bagged Head of Azathotep",
-      "id": "Kepala Karung Azathotep"
+      "id": "Bagged Head of Azathotep"
     },
     {
       "line_no": 581,
       "key": "envCollect_42_menuname",
       "category": "ui_or_other",
       "en": "Bagged Head of Azathotep",
-      "id": "Kepala Karung Azathotep"
+      "id": "Bagged Head of Azathotep"
     },
     {
       "line_no": 582,
@@ -3090,14 +3090,14 @@
       "key": "envCollect_43_name",
       "category": "ui_or_other",
       "en": "Phoenician Plague Vase",
-      "id": "Vas Wabah Fenisia"
+      "id": "Phoenician Plague Vase"
     },
     {
       "line_no": 588,
       "key": "envCollect_43_menuname",
       "category": "ui_or_other",
       "en": "Phoenician Plague Vase",
-      "id": "Vas Wabah Fenisia"
+      "id": "Phoenician Plague Vase"
     },
     {
       "line_no": 589,
@@ -3132,14 +3132,14 @@
       "key": "envCollect_44_name",
       "category": "ui_or_other",
       "en": "Painting of the Trustees",
-      "id": "Lukisan Dewan Pengawas"
+      "id": "Painting of the Trustees"
     },
     {
       "line_no": 595,
       "key": "envCollect_44_menuname",
       "category": "ui_or_other",
       "en": "Painting of the Trustees",
-      "id": "Lukisan Dewan Pengawas"
+      "id": "Painting of the Trustees"
     },
     {
       "line_no": 596,
@@ -3174,14 +3174,14 @@
       "key": "envCollect_45_name",
       "category": "ui_or_other",
       "en": "Remote Controlled Ecto-1",
-      "id": "Ecto-1 Remote Control"
+      "id": "Remote Controlled Ecto-1"
     },
     {
       "line_no": 602,
       "key": "envCollect_45_menuname",
       "category": "ui_or_other",
       "en": "Remote Controlled Ecto-1",
-      "id": "Ecto-1 Remote Control"
+      "id": "Remote Controlled Ecto-1"
     },
     {
       "line_no": 603,
@@ -3216,14 +3216,14 @@
       "key": "envCollect_50_name",
       "category": "ui_or_other",
       "en": "Phantom Flush Toilet",
-      "id": "Kloset Bilas Hantu"
+      "id": "Phantom Flush Toilet"
     },
     {
       "line_no": 610,
       "key": "envCollect_50_menuname",
       "category": "ui_or_other",
       "en": "Phantom Flush Toilet",
-      "id": "Kloset Bilas Hantu"
+      "id": "Phantom Flush Toilet"
     },
     {
       "line_no": 611,
@@ -3261,14 +3261,14 @@
       "key": "envCollect_51_name",
       "category": "ui_or_other",
       "en": "Cruel Oven",
-      "id": "Oven Kejam"
+      "id": "Cruel Oven"
     },
     {
       "line_no": 617,
       "key": "envCollect_51_menuname",
       "category": "ui_or_other",
       "en": "Cruel Oven",
-      "id": "Oven Kejam"
+      "id": "Cruel Oven"
     },
     {
       "line_no": 618,
@@ -3303,14 +3303,14 @@
       "key": "envCollect_52_name",
       "category": "ui_or_other",
       "en": "The Unruly Beard of V. Belascu",
-      "id": "Janggut Liar V. Belascu"
+      "id": "The Unruly Beard of V. Belascu"
     },
     {
       "line_no": 624,
       "key": "envCollect_52_menuname",
       "category": "ui_or_other",
       "en": "The Unruly Beard of V. Belascu",
-      "id": "Janggut Liar V. Belascu"
+      "id": "The Unruly Beard of V. Belascu"
     },
     {
       "line_no": 625,
@@ -3345,14 +3345,14 @@
       "key": "envCollect_53_name",
       "category": "ui_or_other",
       "en": "Possessed Bell-Bottom Jeans",
-      "id": "Celana Jin Cutbray Kerasukan"
+      "id": "Possessed Bell-Bottom Jeans"
     },
     {
       "line_no": 631,
       "key": "envCollect_53_menuname",
       "category": "ui_or_other",
       "en": "Possessed Bell-Bottom Jeans",
-      "id": "Celana Jin Cutbray Kerasukan"
+      "id": "Possessed Bell-Bottom Jeans"
     },
     {
       "line_no": 632,
@@ -3387,14 +3387,14 @@
       "key": "envCollect_54_name",
       "category": "ui_or_other",
       "en": "Swiss Death Clock",
-      "id": "Jam Kematian Swiss"
+      "id": "Swiss Death Clock"
     },
     {
       "line_no": 638,
       "key": "envCollect_54_menuname",
       "category": "ui_or_other",
       "en": "Swiss Death Clock",
-      "id": "Jam Kematian Swiss"
+      "id": "Swiss Death Clock"
     },
     {
       "line_no": 639,
@@ -3429,14 +3429,14 @@
       "key": "envCollect_55_name",
       "category": "ui_or_other",
       "en": "Broccoli Queen Autobiography",
-      "id": "Autobiografi Ratu Brokoli"
+      "id": "Broccoli Queen Autobiography"
     },
     {
       "line_no": 645,
       "key": "envCollect_55_menuname",
       "category": "ui_or_other",
       "en": "Broccoli Queen Autobiography",
-      "id": "Autobiografi Ratu Brokoli"
+      "id": "Broccoli Queen Autobiography"
     },
     {
       "line_no": 646,
@@ -3471,14 +3471,14 @@
       "key": "envCollect_60_name",
       "category": "ui_or_other",
       "en": "Church of Gozer Songbook",
-      "id": "Buku Pujian Gereja Gozer"
+      "id": "Church of Gozer Songbook"
     },
     {
       "line_no": 653,
       "key": "envCollect_60_menuname",
       "category": "ui_or_other",
       "en": "Church of Gozer Songbook",
-      "id": "Buku Pujian Gereja Gozer"
+      "id": "Church of Gozer Songbook"
     },
     {
       "line_no": 654,
@@ -3513,14 +3513,14 @@
       "key": "envCollect_61_name",
       "category": "ui_or_other",
       "en": "\"Fox Hunt on Tiamat Island\"",
-      "id": "\"Berburu Rubah di Pulau Tiamat\""
+      "id": "\"Fox Hunt on Tiamat Island\""
     },
     {
       "line_no": 660,
       "key": "envCollect_61_menuname",
       "category": "ui_or_other",
       "en": "\"Fox Hunt on Tiamat Island\"",
-      "id": "\"Berburu Rubah di Pulau Tiamat\""
+      "id": "\"Fox Hunt on Tiamat Island\""
     },
     {
       "line_no": 661,
@@ -3555,14 +3555,14 @@
       "key": "envCollect_62_name",
       "category": "ui_or_other",
       "en": "Ghostbusters DVD",
-      "id": "DVD Ghostbusters"
+      "id": "Ghostbusters DVD"
     },
     {
       "line_no": 667,
       "key": "envCollect_62_menuname",
       "category": "ui_or_other",
       "en": "Ghostbusters DVD",
-      "id": "DVD Ghostbusters"
+      "id": "Ghostbusters DVD"
     },
     {
       "line_no": 668,
@@ -3597,14 +3597,14 @@
       "key": "envCollect_63_name",
       "category": "ui_or_other",
       "en": "Wheel of the Alabaster Wretch",
-      "id": "Kemudi Kapal Alabaster Wretch"
+      "id": "Wheel of the Alabaster Wretch"
     },
     {
       "line_no": 674,
       "key": "envCollect_63_menuname",
       "category": "ui_or_other",
       "en": "Wheel of the Alabaster Wretch",
-      "id": "Kemudi Kapal Alabaster Wretch"
+      "id": "Wheel of the Alabaster Wretch"
     },
     {
       "line_no": 675,
@@ -3639,14 +3639,14 @@
       "key": "envCollect_64_name",
       "category": "ui_or_other",
       "en": "Singing Slime",
-      "id": "Lendir Bernyanyi"
+      "id": "Singing Slime"
     },
     {
       "line_no": 681,
       "key": "envCollect_64_menuname",
       "category": "ui_or_other",
       "en": "Singing Slime",
-      "id": "Lendir Bernyanyi"
+      "id": "Singing Slime"
     },
     {
       "line_no": 682,
@@ -3681,14 +3681,14 @@
       "key": "envCollect_65_name",
       "category": "ui_or_other",
       "en": "Anguished Stuffed Bear",
-      "id": "Boneka Beruang Merana"
+      "id": "Anguished Stuffed Bear"
     },
     {
       "line_no": 688,
       "key": "envCollect_65_menuname",
       "category": "ui_or_other",
       "en": "Anguished Stuffed Bear",
-      "id": "Boneka Beruang Merana"
+      "id": "Anguished Stuffed Bear"
     },
     {
       "line_no": 689,
@@ -3723,14 +3723,14 @@
       "key": "envCollect_70_name",
       "category": "ui_or_other",
       "en": "Whistling Bust of Mausch",
-      "id": "Patung Dada Bersiul Mausch"
+      "id": "Whistling Bust of Mausch"
     },
     {
       "line_no": 695,
       "key": "envCollect_70_menuname",
       "category": "ui_or_other",
       "en": "Whistling Bust of Mausch",
-      "id": "Patung Dada Bersiul Mausch"
+      "id": "Whistling Bust of Mausch"
     },
     {
       "line_no": 696,
@@ -3765,14 +3765,14 @@
       "key": "envCollect_71_name",
       "category": "ui_or_other",
       "en": "Ghostbuster's Mug & Balloon",
-      "id": "Mug & Balon Ghostbusters"
+      "id": "Ghostbuster's Mug & Balloon"
     },
     {
       "line_no": 702,
       "key": "envCollect_71_menuname",
       "category": "ui_or_other",
       "en": "Ghostbuster's Mug & Balloon",
-      "id": "Mug & Balon Ghostbusters"
+      "id": "Ghostbuster's Mug & Balloon"
     },
     {
       "line_no": 703,
@@ -3807,14 +3807,14 @@
       "key": "envCollect_72_name",
       "category": "ui_or_other",
       "en": "Stone Angel Head",
-      "id": "Kepala Malaikat Batu"
+      "id": "Stone Angel Head"
     },
     {
       "line_no": 709,
       "key": "envCollect_72_menuname",
       "category": "ui_or_other",
       "en": "Stone Angel Head",
-      "id": "Kepala Malaikat Batu"
+      "id": "Stone Angel Head"
     },
     {
       "line_no": 710,
@@ -3849,14 +3849,14 @@
       "key": "envCollect_73_name",
       "category": "ui_or_other",
       "en": "Ghostfruit Tree",
-      "id": "Pohon Buah Hantu"
+      "id": "Ghostfruit Tree"
     },
     {
       "line_no": 716,
       "key": "envCollect_73_menuname",
       "category": "ui_or_other",
       "en": "Ghostfruit Tree",
-      "id": "Pohon Buah Hantu"
+      "id": "Ghostfruit Tree"
     },
     {
       "line_no": 717,
@@ -3891,14 +3891,14 @@
       "key": "envCollect_74_name",
       "category": "ui_or_other",
       "en": "The Skull of Ivo Shandor",
-      "id": "Tengkorak Ivo Shandor"
+      "id": "The Skull of Ivo Shandor"
     },
     {
       "line_no": 723,
       "key": "envCollect_74_menuname",
       "category": "ui_or_other",
       "en": "The Skull of Ivo Shandor",
-      "id": "Tengkorak Ivo Shandor"
+      "id": "The Skull of Ivo Shandor"
     },
     {
       "line_no": 724,
@@ -3933,14 +3933,14 @@
       "key": "envCollect_75_name",
       "category": "ui_or_other",
       "en": "Archangel's Gallbladder",
-      "id": "Empedu Malaikat Agung"
+      "id": "Archangel's Gallbladder"
     },
     {
       "line_no": 730,
       "key": "envCollect_75_menuname",
       "category": "ui_or_other",
       "en": "Archangel's Gallbladder",
-      "id": "Empedu Malaikat Agung"
+      "id": "Archangel's Gallbladder"
     },
     {
       "line_no": 731,
